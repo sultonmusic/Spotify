@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-28T20:38:44Z",
+ "updatedAt": "2026-11-28T23:00:50Z",
  "count": 614,
  "site": {
   "admins": [
@@ -4771,7 +4771,22 @@
    "albums": 57,
    "ytPhotoChecked": "2026-11-27T00:05:48Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCREdEwBdZcnQLIT0ThaAtmQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCREdEwBdZcnQLIT0ThaAtmQ",
+   "bioChecked": "2026-11-28T23:00:47Z",
+   "bio": {
+    "en": "Miley Ray Cyrus is an American singer, songwriter, and actress. An influential figure in popular music, Cyrus is known for her evolving artistry and image reinventions. She was an established child actress before developing a successful entertainment career as an adult. Cyrus emerged as a teen idol with her portrayal of Miley Stewart in the Disney Channel television series Hannah Montana (2006–2011), growing a profitable franchise and achieving two number-one soundtracks on the US Billboard 200.",
+    "ru": "Ма́йли Рэй Са́йрус — американская певица, автор песен и актриса. Выступая сразу в нескольких жанрах, включая поп, хип-хоп, кантри, рок и экспериментальную музыку, в последнее время её исполнению характерна фирменная хрипота в сочетании с контральто. Пять альбомов, записанных Сайрус, возглавили американский чарт Billboard 200, а всего в него вошло тринадцать пластинок артистки, что является одним из лучших результатов среди женщин в 21 веке. Её личная жизнь, имидж, поведение и перформансы вызывают споры и широкое освещение в СМИ по всему миру.",
+    "uz": "Miley Ray Cyrus – amerikalik aktrisa va musiqachidir. Country musiqachi Billy Ray Cyrus oilasida tugʻilgan Miley bolaligida Doc seriali va Big Fish filmida kichik rollarda suratga tushdi. 2006-yili Cyrus Disney Channel tayyorlagan Hannah Montana serialida Miley Stewart rolini ijro etib, oʻsmirlar idoliga aylandi. 2007-yili Hollywood Records bilan shartnoma tuzib, teleserial soundtracki va Cyrus'ning debut albomi boʻlgan Hannah Montana 2: Meet Miley Cyrus musiqiy albomini chiqardi. Albom Qoʻshma Shtatlarda uch million nusxada sotilib, \"See You Again\" singli Billboard oʻnligiga kirdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Miley_Cyrus",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B9%D1%80%D1%83%D1%81%2C_%D0%9C%D0%B0%D0%B9%D0%BB%D0%B8",
+    "uz": "https://uz.wikipedia.org/wiki/Miley_Cyrus"
+   },
+   "desc": {
+    "en": "American singer and actress (born 1992)",
+    "ru": "американская актриса и певица (род. 1992)"
+   }
   },
   "Taylor Swift": {
    "aliases": [],
@@ -4788,7 +4803,23 @@
    "albums": 120,
    "ytPhotoChecked": "2026-11-27T00:05:49Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCPC0L1d253x-KuMNwa05TpA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCPC0L1d253x-KuMNwa05TpA",
+   "bioChecked": "2026-11-28T23:00:48Z",
+   "bio": {
+    "en": "Taylor Alison Swift is an American singer-songwriter and video director. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions. She is the highest-grossing live music artist, the wealthiest female musician, and one of the best-selling music artists of all time.",
+    "ru": "Те́йлор Э́лисон Свифт — американская певица и автор песен. Известна своими автобиографическими песнями, творческими переосмыслениями и культурным влиянием. Одна из ключевых фигур в поп-музыке и объект широкого общественного интереса.",
+    "uz": "Taylor Alison Swift amerikalik qoʻshiqchi, qoʻshiqnavis va aktrisadir. Pennsilvaniyaning West Reading shahrida tugʻilib, Wyomissing shahrida oʻsgan. Swift oʻn toʻrt yoshida kantri-qoʻshiqchi boʻlish uchun Tennesseening Nashville shahriga koʻchgan. U Big Machine Records mustaqil studiyasi bilan shartnoma imzolab, Sony/ATV Music yollagan eng yosh qoʻshiqnavisga aylangan. Swiftning 2006-yilda eponimik debyut albomi chiqishi uni yoʻlga tushgan kantri-yulduziga aylantirgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Taylor_Swift",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B8%D1%84%D1%82%2C_%D0%A2%D0%B5%D0%B9%D0%BB%D0%BE%D1%80",
+    "uz": "https://uz.wikipedia.org/wiki/Taylor_Swift"
+   },
+   "desc": {
+    "en": "American singer-songwriter (born 1989)",
+    "ru": "американская певица, автор песен",
+    "uz": "amerikalik qoʻshiqchi va qoʻshiqnavis"
+   }
   },
   "Arctic Monkeys": {
    "aliases": [],
@@ -4805,7 +4836,22 @@
    "albums": 35,
    "ytPhotoChecked": "2026-11-27T00:05:51Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC8Yu1_yfN5qPh601Y4btsYw"
+   "youtubeMusic": "https://music.youtube.com/channel/UC8Yu1_yfN5qPh601Y4btsYw",
+   "bioChecked": "2026-11-28T23:00:50Z",
+   "bio": {
+    "en": "Arctic Monkeys are an English rock band formed in Sheffield in 2002. They comprise lead singer and guitarist Alex Turner, drummer Matt Helders, guitarist Jamie Cook and bassist Nick O'Malley, who replaced co-founder and original bassist Andy Nicholson in 2006. Though initially associated with the short-lived landfill indie movement, Arctic Monkeys were one of the earliest bands to come to public attention via the Internet, during the emerging \"blog rock\" era. Commentators have suggested that this period marked a shift in how new bands were promoted and marketed.",
+    "ru": "Arctic Monkeys — британская рок-группа, сформированная в 2002 году в Хай Грин, пригороде Шеффилда. В настоящий момент состоит из вокалиста и гитариста Алекса Тёрнера, гитариста Джейми Кука, барабанщика Мэтта Хелдерса и бас-гитариста Ника О’Мэлли, сменившего ранее игравшего в группе Энди Николсона, который покинул группу в 2006 году, вскоре после выхода дебютного альбома.",
+    "uz": "Arctic Monkeys - 2002-yilda Sheffilda tashkil etilgan ingliz rok guruhi. Guruh tarkibiga Alex Turner, Jeymi Kuk, Nik OʻMalli va Mett Xelders kiradi. Guruhning sobiq aʼzosi Endi Nikolson debyut albomi chiqqanidan koʻp oʻtmay, 2006-yili guruhni tark etdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Arctic_Monkeys",
+    "ru": "https://ru.wikipedia.org/wiki/Arctic_Monkeys",
+    "uz": "https://uz.wikipedia.org/wiki/Arctic_Monkeys"
+   },
+   "desc": {
+    "en": "English rock band",
+    "ru": "британская рок-группа"
+   }
   },
   "Linkin Park": {
    "aliases": [
