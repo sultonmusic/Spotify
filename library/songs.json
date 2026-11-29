@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T12:42:59Z",
- "count": 614,
+ "updatedAt": "2026-11-29T15:46:28Z",
+ "count": 615,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -5068,7 +5068,22 @@
    "albums": 59,
    "ytPhotoChecked": "2026-11-27T00:06:00Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCOcnYBwT1jb6EHlS0cwhNkA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCOcnYBwT1jb6EHlS0cwhNkA",
+   "bioChecked": "2026-11-29T15:46:15Z",
+   "bio": {
+    "en": "Curtis James Jackson III, known professionally as 50 Cent, is an American rapper, actor, television producer, record executive, and businessman. Born in Queens, a borough of New York City, Jackson began pursuing a musical career in 1996. In 1999–2000, he recorded his debut album, Power of the Dollar, for Columbia Records. During a shooting in May 2000, he was struck by nine bullets, causing its release to be canceled and Jackson to be dropped from the label. His 2002 mixtape Guess Who's Back? was discovered by Detroit rapper Eminem, who signed Jackson to his label Shady Records that year.",
+    "ru": "50 Cent — американский рэпер, актёр, писатель, боксёрский промоутер и продюсер. Известность пришла к нему с выпуском альбомов Get Rich or Die Tryin’ и The Massacre. 50 Cent добился успеха с обоими альбомами, продав более 40 миллионов экземпляров по всему миру.",
+    "uz": "Curtis James Jackson III – amerikalik reper boʻlib, u koʻproq 50 Cent nomi bilan mashhur. U oʻzining Get Rich or Die Tryinʼ (2003) va The Massacre (2005) albomlari bilan mashhurlikka erishdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/50_Cent",
+    "ru": "https://ru.wikipedia.org/wiki/50_Cent",
+    "uz": "https://uz.wikipedia.org/wiki/50_Cent"
+   },
+   "desc": {
+    "en": "American rapper and actor (born 1975)",
+    "ru": "американский рэпер"
+   }
   },
   "Joji": {
    "aliases": [],
@@ -5085,7 +5100,22 @@
    "albums": 31,
    "ytPhotoChecked": "2026-11-27T00:06:01Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCXi-Rme73-wjVK5IE78a3SQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCXi-Rme73-wjVK5IE78a3SQ",
+   "bioChecked": "2026-11-29T15:46:17Z",
+   "bio": {
+    "en": "George Kusunoki Miller , known professionally as Joji, is a Japanese-Australian singer, songwriter, rapper, comedian, and former internet personality. His music has been described as a mix between R&B, lo-fi, and trip-hop. Miller also created The Filthy Frank Show on YouTube in 2011, a comedy web-series while he was still living in Japan, playing the oddball characters Filthy Frank and Pink Guy.",
+    "ru": "Джордж Кусуно́ки Ми́ллер, более известный как Joji, Filthy Frank и Pink Guy — японо-австралийский рэпер, певец и бывший ютубер.",
+    "uz": "Jorj Kusunoki Miller, professional sifatida Joji nomi bilan tanilgan, ilgari Filthy Frank va Pink Guy obrazlarini oʻynagan, avstraliyalik va yaponiyalik qoʻshiqchi, qoʻshiqlar muallifi, repper, sobiq komediyachi va YouTuber. Joji musiqasi R&B, lo-fi va trip hop aralashmasi sifatida tasvirlanadi.Joji 2011-yilda YouTubeʼda „The Filthy Frank Show“ filmini yaratdi, Amerika Qoʻshma Shtatlariga koʻchib oʻtganidan koʻp oʻtmay, TVFilthyFrank, TooDamnFilthy va DizastaMusic komediya kanallarida gʻayrioddiy qahramonlarni oʻynagani uchun tan olindi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Joji_(musician)",
+    "ru": "https://ru.wikipedia.org/wiki/Joji",
+    "uz": "https://uz.wikipedia.org/wiki/Miller%2C_Jorj_(musiqachi)"
+   },
+   "desc": {
+    "en": "Japanese-Australian musician and comedian (born 1993)",
+    "ru": "Японский и австралийский музыкант"
+   }
   },
   "d4vd": {
    "aliases": [],
@@ -5102,7 +5132,24 @@
    "albums": 29,
    "ytPhotoChecked": "2026-11-27T00:06:03Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCGr1UQ4CwzRMmYoQfHQQWTg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCGr1UQ4CwzRMmYoQfHQQWTg",
+   "bioChecked": "2026-11-29T15:46:21Z",
+   "bio": {
+    "en": "David Anthony Burke, known professionally as D4vd, is an American singer-songwriter. Born in Queens, New York City, and raised in Houston, Texas, Burke began composing music in 2021 for his Fortnite gameplay montages. He first achieved commercial success with his 2022 singles \"Romantic Homicide\" and \"Here with Me\", both of which earned multiple platinum certifications. In 2023, he released the EPs Petals to Thorns and The Lost Petals; the former charted in six territories. In 2025, he released his only studio album, Withered, which peaked at number 13 on the US Billboard 200.",
+    "ru": "D4vd — американский певец и рэпер. В 2022 году выпустил синглы «Here with Me» и «Romantic Homicide», которые получили широкую популярность в TikTok и в привели его к подписанию контрактов с лейблами Darkroom и Interscope.",
+    "uz": "Devid Entoni Burk, professional ravishda D4vd nomi bilan tanilgan, amerikalik qo'shiqchi-qo'shiq muallifi. Nyu-Yorkning Kvins shahrida tug'ilgan va Texasning Xyuston shahrida o'sgan Burk 2021 yilda Fortnite o'yin montajlari uchun musiqa yozishni boshlagan. U birinchi marta 2022 yilgi \"Romantik qotillik\" va \"Men bilan birga\" singllari bilan tijorat muvaffaqiyatiga erishdi, ularning ikkalasi ham bir nechta platina sertifikatlariga sazovor bo'ldi. 2023-yilda u EPs Petals to Thorns va The Lost Petals ni chiqardi; Birinchisi oltita hududda chizilgan. 2025 yilda u o'zining yagona studiya albomi \"Widered\" ni chiqardi, u AQShning Billboard 200 ro'yxatida 13-o'rinni egalladi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/D4vd",
+    "ru": "https://ru.wikipedia.org/wiki/D4vd"
+   },
+   "desc": {
+    "en": "American singer-songwriter (born 2005)",
+    "ru": "американский певец и рэпер"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Stephen Sanchez": {
    "aliases": [],
@@ -6689,6 +6736,53 @@
   }
  },
  "songs": [
+  {
+   "id": "b069a7ac5c",
+   "title": "ما تيسر من سورة العنكبوت ١",
+   "artist": "عبدالرحمن مسعد",
+   "artists": [
+    "عبدالرحمن مسعد"
+   ],
+   "album": "Abdel Rahman Musad Collection",
+   "year": 2026,
+   "genre": "Religious",
+   "subgenre": "Islamic",
+   "moods": [
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.3,
+   "danceability": 0.35,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 516.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b069a7ac5c.m4a",
+   "cover": "library/covers/b069a7ac5c.jpg",
+   "color": "#34426b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes",
+    "shazam"
+   ],
+   "tg": {
+    "msgs": [
+     1041,
+     1042
+    ]
+   },
+   "addedAt": "2026-11-29T15:44:12Z",
+   "mime": "audio/mp4",
+   "size": 8356424,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "b069a7ac5c3535b0",
+   "story": "library/stories/b069a7ac5c.jpg"
+  },
   {
    "id": "054a4cec03",
    "title": "Shameless",
