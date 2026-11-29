@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-28T23:00:50Z",
+ "updatedAt": "2026-11-29T03:43:10Z",
  "count": 614,
  "site": {
   "admins": [
@@ -4870,7 +4870,23 @@
    "albums": 69,
    "ytPhotoChecked": "2026-11-27T00:05:52Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCxgN32UVVztKAQd2HkXzBtw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCxgN32UVVztKAQd2HkXzBtw",
+   "bioChecked": "2026-11-29T03:43:02Z",
+   "bio": {
+    "en": "Linkin Park is an American rock band formed in Agoura Hills, California, in 1996. The band's current lineup consists of vocalist/rhythm guitarist/keyboardist Mike Shinoda, lead guitarist Brad Delson, DJ/turntablist Joe Hahn, bassist Dave Farrell, vocalist Emily Armstrong, and drummer Colin Brittain. The lineup for the band's first seven studio albums included lead vocalist Chester Bennington and drummer Rob Bourdon; after Bennington's suicide in July 2017, the band endured a seven-year hiatus, during which Bourdon chose to depart from the band.",
+    "ru": "Linkin Park — американская рок-группа, основанная в 1996 году. Нынешний состав группы включает в себя вокалиста/ритм-гитариста/клавишника Майка Шиноду, соло-гитариста Брэда Делсона, басиста Дэйва Фаррелла, диджея Джо Хана, вокалистку Эмили Армстронг и барабанщика Колина Бриттэна. В период выхода первых семи студийных альбомов в составе группы были вокалист Честер Беннингтон и барабанщик Роб Бурдон. Linkin Park приостановили деятельность после самоубийства Беннингтона 20 июля 2017 года. В сентябре 2024 года было объявлено о воссоединении группы с Армстронг и Бриттэном в составе.",
+    "uz": "Linkin Park – vatani Los Anjeles (Kaliforniya) boʻlgan rok guruh, hozirgi paytda ular Warner Brothers Records (en) bilan shartnoma tuzganlar. Ular Nu-Metal janridagi eng mashhur va eng daromadli guruh deb hisoblanishadi. Debyut albomi „Hybrid Theory“ (2000) dunyo boʻylab 27 million nusxada sotilgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Linkin_Park",
+    "ru": "https://ru.wikipedia.org/wiki/Linkin_Park",
+    "uz": "https://uz.wikipedia.org/wiki/Linkin_Park"
+   },
+   "desc": {
+    "en": "American rock band",
+    "ru": "американская рок-группа",
+    "uz": "amerikalik musiqiy guruh"
+   }
   },
   "Evanescence": {
    "aliases": [],
@@ -4887,7 +4903,24 @@
    "albums": 33,
    "ytPhotoChecked": "2026-11-27T00:05:53Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC1ObIyFsDJn62iAZYLWcNxA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC1ObIyFsDJn62iAZYLWcNxA",
+   "bioChecked": "2026-11-29T03:43:06Z",
+   "bio": {
+    "en": "Evanescence is an American rock band founded in 1994 by singer and keyboardist Amy Lee and guitarist Ben Moody in Little Rock, Arkansas. After releasing independent EPs and a demo CD as a duo in the late 1990s, Evanescence released their debut studio album, Fallen, on Wind-up Records in 2003. Propelled by the success of hit singles including \"Bring Me to Life\" and \"My Immortal\", Fallen sold more than four million copies in the US by January 2004, garnering Evanescence two Grammy Awards out of six nominations.",
+    "ru": "Evanescence — американская рок-группа, основанная в 1994 году вокалисткой Эми Ли и гитаристом Беном Муди.",
+    "uz": "Evanescence - 1994 yilda qo'shiqchi va klaviaturachi Emi Li va gitarachi Ben Mudi tomonidan Arkanzas shtatining Little Rok shahrida tashkil etilgan amerikalik rok guruhi. 1990-yillarning oxirida duet sifatida mustaqil RaI va demo CD-ni chiqargandan so'ng, Evanescence 2003 yilda Wind-up Records-da o'zining Fallen debyut studiyaviy albomini chiqardi. \"Meni hayotga olib keling\" va \"Mening o'lmasim\" kabi xit singllarning muvaffaqiyati tufayli Fallen 2004 yil yanvariga qadar AQShda to'rt million nusxadan ko'proq sotilgan va Evanescence oltita nominatsiyadan ikkita Grammy mukofotiga sazovor bo'lgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Evanescence",
+    "ru": "https://ru.wikipedia.org/wiki/Evanescence"
+   },
+   "desc": {
+    "en": "American rock band",
+    "ru": "американская рок-группа"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Hozier": {
    "aliases": [],
@@ -4904,7 +4937,24 @@
    "albums": 32,
    "ytPhotoChecked": "2026-11-27T00:05:54Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCA3Zs9A2IeetfGT3Omi9ivw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCA3Zs9A2IeetfGT3Omi9ivw",
+   "bioChecked": "2026-11-29T03:43:10Z",
+   "bio": {
+    "en": "Andrew John Hozier-Byrne, known mononymously as Hozier, is an Irish singer and musician. His music primarily draws from folk, soul and blues, often using religious and literary themes and taking political or social justice stances.",
+    "ru": "Э́ндрю Джон Хо́зиер-Бёрн, также известный как Хо́зиер — ирландский музыкант, певец и автор песен. Известность ему принёс дебютный сингл «Take Me to Church» (2013), который достиг второй строчки в чарте Billboard Hot 100, был номинирован на премию «Грэмми» и получил бриллиантовый статус в нескольких странах. На счету у Хозиера три студийных альбома: Hozier (2014), Wasteland, Baby! (2019) и Unreal Unearth (2023).",
+    "uz": "Endryu Jon Xozier-Byrn, Xozier nomi bilan tanilgan, irlandiyalik qo'shiqchi va musiqachi. Uning musiqasi asosan folklor, soul va blyuzdan tortib, ko'pincha diniy va adabiy mavzulardan foydalanadi va siyosiy yoki ijtimoiy adolat pozitsiyasini egallaydi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Hozier",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%B7%D0%B8%D0%B5%D1%80"
+   },
+   "desc": {
+    "en": "Irish musician (born 1990)",
+    "ru": "Ирландский музыкант"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Passenger": {
    "aliases": [],
