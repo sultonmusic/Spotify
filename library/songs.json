@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T15:46:28Z",
+ "updatedAt": "2026-11-29T21:00:10Z",
  "count": 615,
  "site": {
   "admins": [
@@ -625,7 +625,7 @@
    "verifiedAt": "2026-09-30T16:56:37Z",
    "fans": 18088,
    "albums": 92,
-   "bioChecked": "2026-09-30T17:02:46Z",
+   "bioChecked": "2026-11-29T21:00:03Z",
    "ytPhotoChecked": "2026-11-26T20:51:56Z",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCGgeiSMVvdO6xpCRtA7P9Rg"
@@ -641,7 +641,7 @@
    "verifiedAt": "2026-09-30T16:56:39Z",
    "fans": 8193,
    "albums": 17,
-   "bioChecked": "2026-09-30T17:02:49Z",
+   "bioChecked": "2026-11-29T21:00:06Z",
    "ytPhotoChecked": "2026-11-26T20:51:58Z",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCnb-FqRYfagkdavB9qdmEmQ"
@@ -759,7 +759,7 @@
   "DaBaby": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-10-30T20:26:20Z",
+   "checked": "2026-11-29T20:59:58Z",
    "bioChecked": "2026-09-30T19:37:00Z",
    "bio": {
     "en": "Jonathan Lyndale Kirk, known professionally as DaBaby, is an American rapper. After releasing several mixtapes between 2014 and 2018, he signed with Interscope Records in January 2019. His debut studio album, Baby on Baby (2019), spawned the single \"Suge\", which peaked within the top ten of the Billboard Hot 100 a month after its release.",
@@ -5166,7 +5166,24 @@
    "albums": 22,
    "ytPhotoChecked": "2026-11-27T00:06:04Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCZukHZtjqY72iSEgkBF1QYA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCZukHZtjqY72iSEgkBF1QYA",
+   "bioChecked": "2026-11-29T21:00:10Z",
+   "bio": {
+    "en": "Stephen Christopher Sanchez is an American singer-songwriter. Based in Nashville, Sanchez released his debut extended play What Was, Not Now in October 2021. On September 1, 2021, Sanchez released the single \"Until I Found You\", which peaked at No. 23 on the Billboard Hot 100, No. 8 on the Australian ARIA Chart and No. 14 on the UK Singles Chart. The song was nominated for Top Rock Song and Push Performance of the Year at the Billboard Music Awards and MTV Video Music Awards respectively, in 2023.",
+    "uz": "Stiven Kristofer Sanchez – amerikalik qoʻshiqchi, musiqa yozuvchi. Nashvil joylashgan Sanchez 2021-yil oktyabr oyida oʻzining dastlabki kengaytirilgan \"What Was\", \"Not Now\" qoʻshiqlarini chiqargan. 2021-yil 1 sentyabrda Sanchez „Until I Found You“ musiqasini chiqardi. Qoʻshiq 2023-yilda Billboard Music Awards va MTV Video Music Awards uchun Push Performance of the Year va Top Rock Song uchun nomzod boʻldi. U shuningdek, iHeartRadio Music Awards va Peopleʼs Choice Awards uchun yilning yangi qoʻshiqchisi nominatsiyasini olgan",
+    "ru": "Стивен Кристофер Санчес — американский певец и автор песен. Базируясь в Нэшвилле, Санчес выпустил свой дебютный мини-альбом «Что было, не сейчас» в октябре 2021 года. 1 сентября 2021 года Санчес выпустил сингл «Until I Found You», который занял первое место. 23-е место в Billboard Hot 100, № 1. 8 место в австралийском чарте ARIA и 1 место. 14 место в британском чарте синглов. Песня была номинирована на премии «Лучшая рок-песня» и «Push Performance of the Year» на Billboard Music Awards и MTV Video Music Awards соответственно в 2023 году."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Stephen_Sanchez",
+    "uz": "https://uz.wikipedia.org/wiki/Stephen_Sanchez"
+   },
+   "desc": {
+    "en": "American singer-songwriter (born 2002)",
+    "uz": "Amerikalik qo'shiqchi va musiqa yozuvchisi"
+   },
+   "bioTr": [
+    "ru"
+   ]
   },
   "JVKE": {
    "aliases": [],
