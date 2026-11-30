@@ -1023,6 +1023,11 @@ async function handle(request, env, ctx) {
   if (url.pathname === "/api/music/dj-request" && request.method === "POST") return queueDjRequest(request, env);
   if (url.pathname === "/api/music/dj-batch" && request.method === "POST") return queueDjBatch(request, env);
   if (url.pathname === "/api/music/reel" && request.method === "POST") return queueReel(request, env);
+  // Is the download phone connected? (the phone's watchdog app restarts Termux when it isn't)
+  if (url.pathname === "/api/helper/status" && request.method === "GET") {
+    const online = await telegramInbox(env).fetch("https://telegram-inbox/dl/online").then((r) => r.json()).catch(() => ({}));
+    return Response.json({ online: Boolean(online.online) }, { headers: { "Cache-Control": "no-store" } });
+  }
   const reelJob = url.pathname.match(/^\/api\/music\/reel\/([a-f0-9-]{36})$/i);
   if (reelJob && request.method === "GET") return reelStatus(request, env, reelJob[1]);
   const djRequest = url.pathname.match(/^\/api\/music\/dj-request\/([a-f0-9-]{36})$/i);
