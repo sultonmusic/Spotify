@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T10:48:30Z",
- "count": 930,
+ "updatedAt": "2026-11-30T11:18:58Z",
+ "count": 1061,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -758,8 +758,8 @@
   },
   "DaBaby": {
    "aliases": [],
-   "verified": false,
-   "checked": "2026-11-29T20:59:58Z",
+   "verified": true,
+   "checked": "2026-11-30T11:00:33Z",
    "bioChecked": "2026-09-30T19:37:00Z",
    "bio": {
     "en": "Jonathan Lyndale Kirk, known professionally as DaBaby, is an American rapper. After releasing several mixtapes between 2014 and 2018, he signed with Interscope Records in January 2019. His debut studio album, Baby on Baby (2019), spawned the single \"Suge\", which peaked within the top ten of the Billboard Hot 100 a month after its release.",
@@ -779,7 +779,12 @@
    "image": "library/artists/dababy-yt.jpg",
    "color": "#c4b52e",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCtHsn1Jx_POCdTcR-ulootg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCtHsn1Jx_POCdTcR-ulootg",
+   "deezerId": 11363014,
+   "deezer": "https://www.deezer.com/artist/11363014",
+   "verifiedAt": "2026-11-30T11:00:33Z",
+   "fans": 1148478,
+   "albums": 75
   },
   "Alessia Cara": {
    "aliases": [],
@@ -1427,7 +1432,9 @@
    },
    "ytPhotoChecked": "2026-11-26T21:03:16Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCYR9erHSNBPjjNswR4FrMaw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCYR9erHSNBPjjNswR4FrMaw",
+   "itunesId": 973181994,
+   "apple": "https://music.apple.com/us/artist/zayn/973181994"
   },
   "Sia Andrew Lambrou": {
    "aliases": [
@@ -3834,7 +3841,9 @@
    },
    "bioTr": [
     "uz"
-   ]
+   ],
+   "itunesId": 78257321,
+   "apple": "https://music.apple.com/us/artist/ne-yo/78257321"
   },
   "Nayer": {
    "aliases": [],
@@ -6161,7 +6170,9 @@
    "albums": 66,
    "ytPhotoChecked": "2026-11-27T08:20:21Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCILuIcqzJMtkxCmftNVjNBQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCILuIcqzJMtkxCmftNVjNBQ",
+   "itunesId": 15885,
+   "apple": "https://music.apple.com/us/artist/usher/15885"
   },
   "Kid Cudi": {
    "aliases": [],
@@ -7098,7 +7109,9 @@
    "albums": 107
   },
   "Lil Wayne": {
-   "aliases": [],
+   "aliases": [
+    "Lil' Wayne"
+   ],
    "verified": true,
    "deezerId": 74309,
    "deezer": "https://www.deezer.com/artist/74309",
@@ -7135,7 +7148,9 @@
    "checked": "2026-11-30T09:42:29Z",
    "verifiedAt": "2026-11-30T09:42:29Z",
    "fans": 9098146,
-   "albums": 119
+   "albums": 119,
+   "itunesId": 95705522,
+   "apple": "https://music.apple.com/us/artist/chris-brown/95705522"
   },
   "John Ryan": {
    "aliases": [],
@@ -7573,9 +7588,6435 @@
   "PSYVideos": {
    "aliases": [],
    "verified": false
+  },
+  "Bad Bunny": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 10583405,
+   "deezer": "https://www.deezer.com/artist/10583405",
+   "image": "library/artists/bad-bunny.jpg",
+   "color": "#512573",
+   "checked": "2026-11-30T10:54:02Z",
+   "verifiedAt": "2026-11-30T10:54:02Z",
+   "fans": 8101165,
+   "albums": 92,
+   "itunesId": 1126808565,
+   "apple": "https://music.apple.com/us/artist/bad-bunny/1126808565"
+  },
+  "Chencho Corleone": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 49544582,
+   "deezer": "https://www.deezer.com/artist/49544582",
+   "image": "library/artists/chencho-corleone.jpg",
+   "color": "#07a0bf",
+   "checked": "2026-11-30T10:54:15Z",
+   "verifiedAt": "2026-11-30T10:54:15Z",
+   "fans": 627518,
+   "albums": 32
+  },
+  "Jhayco": {
+   "aliases": [
+    "JHAYCO"
+   ],
+   "verified": true,
+   "deezerId": 105047672,
+   "deezer": "https://www.deezer.com/artist/105047672",
+   "image": "library/artists/jhayco.jpg",
+   "color": "#967d69",
+   "checked": "2026-11-30T10:54:27Z",
+   "verifiedAt": "2026-11-30T10:54:27Z",
+   "fans": 250713,
+   "albums": 78
+  },
+  "Tainy": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4649104,
+   "deezer": "https://www.deezer.com/artist/4649104",
+   "image": "library/artists/tainy.jpg",
+   "color": "#9e8461",
+   "checked": "2026-11-30T10:55:02Z",
+   "verifiedAt": "2026-11-30T10:55:02Z",
+   "fans": 372695,
+   "albums": 49
+  },
+  "Bomba Estéreo": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 472353,
+   "deezer": "https://www.deezer.com/artist/472353",
+   "image": "library/artists/bomba-estereo.jpg",
+   "color": "#7f4a41",
+   "checked": "2026-11-30T10:55:30Z",
+   "verifiedAt": "2026-11-30T10:55:30Z",
+   "fans": 325918,
+   "albums": 46
+  },
+  "J Balvin": {
+   "aliases": [
+    "J. Balvin"
+   ],
+   "verified": true,
+   "deezerId": 4860761,
+   "itunesId": 444520760,
+   "deezer": "https://www.deezer.com/artist/4860761",
+   "apple": "https://music.apple.com/us/artist/j-balvin/444520760",
+   "image": "library/artists/j-balvin.jpg",
+   "color": "#016c8e",
+   "checked": "2026-11-30T10:56:01Z",
+   "verifiedAt": "2026-11-30T10:56:01Z",
+   "fans": 10355322,
+   "albums": 177
+  },
+  "Willy William": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1200692,
+   "deezer": "https://www.deezer.com/artist/1200692",
+   "image": "library/artists/willy-william.jpg",
+   "color": "#1f506f",
+   "checked": "2026-11-30T10:56:13Z",
+   "verifiedAt": "2026-11-30T10:56:13Z",
+   "fans": 310873,
+   "albums": 61
+  },
+  "BIA": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 67613892,
+   "deezer": "https://www.deezer.com/artist/67613892",
+   "image": "library/artists/bia.jpg",
+   "color": "#8d4d39",
+   "checked": "2026-11-30T10:56:30Z",
+   "verifiedAt": "2026-11-30T10:56:30Z",
+   "fans": 38024,
+   "albums": 72
+  },
+  "Sky": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 240427,
+   "deezer": "https://www.deezer.com/artist/240427",
+   "image": "library/artists/sky.jpg",
+   "color": "#41345b",
+   "checked": "2026-11-30T10:56:30Z",
+   "verifiedAt": "2026-11-30T10:56:30Z",
+   "fans": 64846,
+   "albums": 22
+  },
+  "Maria Becerra": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 14343187,
+   "deezer": "https://www.deezer.com/artist/14343187",
+   "image": "library/artists/maria-becerra.jpg",
+   "color": "#ca7b35",
+   "checked": "2026-11-30T10:57:39Z",
+   "verifiedAt": "2026-11-30T10:57:39Z",
+   "fans": 380767,
+   "albums": 77
+  },
+  "Maluma": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1424602,
+   "itunesId": 448916501,
+   "deezer": "https://www.deezer.com/artist/1424602",
+   "apple": "https://music.apple.com/us/artist/maluma/448916501",
+   "image": "library/artists/maluma.jpg",
+   "color": "#956a6c",
+   "checked": "2026-11-30T10:57:51Z",
+   "verifiedAt": "2026-11-30T10:57:51Z",
+   "fans": 8086045,
+   "albums": 136
+  },
+  "Nego do Borel": {
+   "aliases": [
+    "Nego Do Borel"
+   ],
+   "verified": true,
+   "deezerId": 253194722,
+   "deezer": "https://www.deezer.com/artist/253194722",
+   "image": "library/artists/nego-do-borel.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T10:58:10Z",
+   "verifiedAt": "2026-11-30T10:58:10Z",
+   "fans": 5,
+   "albums": 7
+  },
+  "Trap Capos": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 14393427,
+   "deezer": "https://www.deezer.com/artist/14393427",
+   "image": "library/artists/trap-capos.jpg",
+   "color": "#c3a03c",
+   "checked": "2026-11-30T10:59:18Z",
+   "verifiedAt": "2026-11-30T10:59:18Z",
+   "fans": 60260,
+   "albums": 6
+  },
+  "Noriel": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 8310400,
+   "deezer": "https://www.deezer.com/artist/8310400",
+   "image": "library/artists/noriel.jpg",
+   "color": "#76191c",
+   "checked": "2026-11-30T10:59:19Z",
+   "verifiedAt": "2026-11-30T10:59:19Z",
+   "fans": 716412,
+   "albums": 120
+  },
+  "Bryant Myers": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 9945206,
+   "deezer": "https://www.deezer.com/artist/9945206",
+   "image": "library/artists/bryant-myers.jpg",
+   "color": "#625f59",
+   "checked": "2026-11-30T10:59:19Z",
+   "verifiedAt": "2026-11-30T10:59:19Z",
+   "fans": 1023754,
+   "albums": 130
+  },
+  "Juhn": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 10388560,
+   "deezer": "https://www.deezer.com/artist/10388560",
+   "image": "library/artists/juhn.jpg",
+   "color": "#73301c",
+   "checked": "2026-11-30T10:59:19Z",
+   "verifiedAt": "2026-11-30T10:59:19Z",
+   "fans": 130382,
+   "albums": 90
+  },
+  "Jason Derulo": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 249599,
+   "itunesId": 259118085,
+   "deezer": "https://www.deezer.com/artist/249599",
+   "apple": "https://music.apple.com/us/artist/jason-derulo/259118085",
+   "image": "library/artists/jason-derulo.jpg",
+   "color": "#e68219",
+   "checked": "2026-11-30T11:02:29Z",
+   "verifiedAt": "2026-11-30T11:02:29Z",
+   "fans": 5615085,
+   "albums": 164
+  },
+  "2 Chainz": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1384338,
+   "deezer": "https://www.deezer.com/artist/1384338",
+   "image": "library/artists/2-chainz.jpg",
+   "color": "#8c3103",
+   "checked": "2026-11-30T11:02:29Z",
+   "verifiedAt": "2026-11-30T11:02:29Z",
+   "fans": 1355156,
+   "albums": 103
+  },
+  "Ty Dolla $ign": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4438587,
+   "deezer": "https://www.deezer.com/artist/4438587",
+   "image": "library/artists/ty-dolla-ign.jpg",
+   "color": "#4a85b5",
+   "checked": "2026-11-30T11:02:47Z",
+   "verifiedAt": "2026-11-30T11:02:47Z",
+   "fans": 946810,
+   "albums": 147
+  },
+  "Jawsh 685": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 92319522,
+   "itunesId": 1509064270,
+   "deezer": "https://www.deezer.com/artist/92319522",
+   "apple": "https://music.apple.com/us/artist/jawsh-685/1509064270",
+   "image": "library/artists/jawsh-685.jpg",
+   "color": "#c5973a",
+   "checked": "2026-11-30T11:03:10Z",
+   "verifiedAt": "2026-11-30T11:03:10Z",
+   "fans": 40095,
+   "albums": 6
+  },
+  "Kardinal Offishall": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 75490,
+   "deezer": "https://www.deezer.com/artist/75490",
+   "image": "library/artists/kardinal-offishall.jpg",
+   "color": "#e2921d",
+   "checked": "2026-11-30T11:06:34Z",
+   "verifiedAt": "2026-11-30T11:06:34Z",
+   "fans": 24957,
+   "albums": 31
+  },
+  "Lil Jon": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 330047311,
+   "deezer": "https://www.deezer.com/artist/330047311",
+   "image": "library/artists/lil-jon.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T11:08:08Z",
+   "verifiedAt": "2026-11-30T11:08:08Z",
+   "fans": 31,
+   "albums": 2
+  },
+  "Young Jeezy": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1338623,
+   "deezer": "https://www.deezer.com/artist/1338623",
+   "image": "library/artists/young-jeezy.jpg",
+   "color": "#797979",
+   "checked": "2026-11-30T11:08:54Z",
+   "verifiedAt": "2026-11-30T11:08:54Z",
+   "fans": 310201,
+   "albums": 74
+  },
+  "Jeezy": {
+   "aliases": [],
+   "verified": false
+  },
+  "will.i.am": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 10226,
+   "deezer": "https://www.deezer.com/artist/10226",
+   "image": "library/artists/will-i-am.jpg",
+   "color": "#006b8f",
+   "checked": "2026-11-30T11:09:06Z",
+   "verifiedAt": "2026-11-30T11:09:06Z",
+   "fans": 2396333,
+   "albums": 42
+  },
+  "Juelz Santana": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2660,
+   "deezer": "https://www.deezer.com/artist/2660",
+   "image": "library/artists/juelz-santana.jpg",
+   "color": "#f8ac07",
+   "checked": "2026-11-30T11:10:15Z",
+   "verifiedAt": "2026-11-30T11:10:15Z",
+   "fans": 29841,
+   "albums": 46
+  },
+  "Busta Rhymes": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 257714252,
+   "deezer": "https://www.deezer.com/artist/257714252",
+   "image": "library/artists/busta-rhymes.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T11:11:29Z",
+   "verifiedAt": "2026-11-30T11:11:29Z",
+   "fans": 138,
+   "albums": 7
+  },
+  "Benny Benassi": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 256918732,
+   "deezer": "https://www.deezer.com/artist/256918732",
+   "image": "library/artists/benny-benassi.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T11:11:54Z",
+   "verifiedAt": "2026-11-30T11:11:54Z",
+   "fans": 8,
+   "albums": 1
+  },
+  "Flo Rida": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 64333,
+   "itunesId": 255303209,
+   "deezer": "https://www.deezer.com/artist/64333",
+   "apple": "https://music.apple.com/us/artist/flo-rida/255303209",
+   "image": "library/artists/flo-rida.jpg",
+   "color": "#24008f",
+   "checked": "2026-11-30T11:12:03Z",
+   "verifiedAt": "2026-11-30T11:12:03Z",
+   "fans": 4751619,
+   "albums": 161
+  },
+  "Sage The Gemini": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4308309,
+   "deezer": "https://www.deezer.com/artist/4308309",
+   "image": "library/artists/sage-the-gemini.jpg",
+   "color": "#8d6d40",
+   "checked": "2026-11-30T11:13:26Z",
+   "verifiedAt": "2026-11-30T11:13:26Z",
+   "fans": 92073,
+   "albums": 54
+  },
+  "LooKas": {
+   "aliases": [
+    "Lookas"
+   ],
+   "verified": true,
+   "deezerId": 5651090,
+   "deezer": "https://www.deezer.com/artist/5651090",
+   "image": "library/artists/lookas.jpg",
+   "color": "#394c56",
+   "checked": "2026-11-30T11:13:26Z",
+   "verifiedAt": "2026-11-30T11:13:26Z",
+   "fans": 10744,
+   "albums": 78
+  },
+  "Avril Lavigne": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 35,
+   "itunesId": 459885,
+   "deezer": "https://www.deezer.com/artist/35",
+   "apple": "https://music.apple.com/us/artist/avril-lavigne/459885",
+   "image": "library/artists/avril-lavigne.jpg",
+   "color": "#b94646",
+   "checked": "2026-11-30T11:13:55Z",
+   "verifiedAt": "2026-11-30T11:13:55Z",
+   "fans": 5724265,
+   "albums": 38
+  },
+  "Kelly Clarkson": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 68,
+   "itunesId": 316265,
+   "deezer": "https://www.deezer.com/artist/68",
+   "apple": "https://music.apple.com/us/artist/kelly-clarkson/316265",
+   "image": "library/artists/kelly-clarkson.jpg",
+   "color": "#ca9235",
+   "checked": "2026-11-30T11:15:32Z",
+   "verifiedAt": "2026-11-30T11:15:32Z",
+   "fans": 3155543,
+   "albums": 121
+  },
+  "Karaoke Guru": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2587131,
+   "deezer": "https://www.deezer.com/artist/2587131",
+   "image": "library/artists/karaoke-guru.jpg",
+   "color": "#b52a5f",
+   "checked": "2026-11-30T11:18:32Z",
+   "verifiedAt": "2026-11-30T11:18:32Z",
+   "fans": 46,
+   "albums": 262
+  },
+  "Curtain Calls by Andrew": {
+   "aliases": [],
+   "verified": false
   }
  },
  "songs": [
+  {
+   "id": "bd6dd70f13",
+   "title": "Pink | So What | Tottenham Stadium London | 16/6/24 | Absolutely Amazing Flying Over The Audience",
+   "artist": "Curtain Calls by Andrew",
+   "artists": [
+    "Curtain Calls by Andrew"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 411.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/bd6dd70f13.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:18:58Z",
+   "mime": "audio/mp4",
+   "size": 6653805,
+   "storage": "release",
+   "lufs": -14.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ihmGmIiReNM",
+   "story": "library/stories/bd6dd70f13.jpg"
+  },
+  {
+   "id": "63e46d4f41",
+   "title": "Just Give Me a Reason (Originally By Pink)",
+   "artist": "Karaoke Guru",
+   "artists": [
+    "Karaoke Guru"
+   ],
+   "album": "Just Give Me a Reason (Originally By Pink) - Single",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 202.26,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/63e46d4f41.m4a",
+   "cover": "library/covers/63e46d4f41.jpg",
+   "color": "#b02655",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:18:34Z",
+   "mime": "audio/mp4",
+   "size": 3272939,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:UdsdCpfChIU",
+   "story": "library/stories/63e46d4f41.jpg"
+  },
+  {
+   "id": "9935ed313b",
+   "title": "Miss Independent",
+   "artist": "Kelly Clarkson",
+   "artists": [
+    "Kelly Clarkson"
+   ],
+   "album": "Thankful",
+   "year": 2003,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 176,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.9,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9935ed313b.m4a",
+   "cover": "library/covers/9935ed313b.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:18:10Z",
+   "mime": "audio/mp4",
+   "size": 3444165,
+   "storage": "release",
+   "lufs": -24.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:esJk2hnckLs",
+   "story": "library/stories/9935ed313b.jpg"
+  },
+  {
+   "id": "23f2f7e05f",
+   "title": "Underneath the Tree",
+   "artist": "Kelly Clarkson",
+   "artists": [
+    "Kelly Clarkson"
+   ],
+   "album": "Wrapped In Red",
+   "year": 2013,
+   "genre": "Other",
+   "subgenre": "Holiday",
+   "moods": [
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/23f2f7e05f.m4a",
+   "cover": "library/covers/23f2f7e05f.jpg",
+   "color": "#8c2328",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:17:40Z",
+   "mime": "audio/mp4",
+   "size": 3872249,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:thqw3zeTMII",
+   "story": "library/stories/23f2f7e05f.jpg"
+  },
+  {
+   "id": "5b4b3d56aa",
+   "title": "Piece by Piece (Idol Version)",
+   "artist": "Kelly Clarkson",
+   "artists": [
+    "Kelly Clarkson"
+   ],
+   "album": "Piece by Piece (Deluxe Version)",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5b4b3d56aa.m4a",
+   "cover": "library/covers/5b4b3d56aa.jpg",
+   "color": "#d2672d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:17:17Z",
+   "mime": "audio/mp4",
+   "size": 3434814,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:ZNR40BA8U14",
+   "story": "library/stories/5b4b3d56aa.jpg"
+  },
+  {
+   "id": "bd568cda97",
+   "title": "A Moment Like This",
+   "artist": "Kelly Clarkson",
+   "artists": [
+    "Kelly Clarkson"
+   ],
+   "album": "Thankful",
+   "year": 2003,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 146,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/bd568cda97.m4a",
+   "cover": "library/covers/bd568cda97.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:16:52Z",
+   "mime": "audio/mp4",
+   "size": 3649932,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:7DbZMr5ycu4",
+   "story": "library/stories/bd568cda97.jpg"
+  },
+  {
+   "id": "17e8d46ef7",
+   "title": "My Life Would Suck Without You",
+   "artist": "Kelly Clarkson",
+   "artists": [
+    "Kelly Clarkson"
+   ],
+   "album": "My Life Would Suck Without You",
+   "year": 2009,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 145,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/17e8d46ef7.m4a",
+   "cover": "library/covers/17e8d46ef7.jpg",
+   "color": "#921e21",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:16:27Z",
+   "mime": "audio/mp4",
+   "size": 3424663,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:WEzfptlK3Mw",
+   "story": "library/stories/17e8d46ef7.jpg"
+  },
+  {
+   "id": "2387010d9f",
+   "title": "Breakaway",
+   "artist": "Kelly Clarkson",
+   "artists": [
+    "Kelly Clarkson"
+   ],
+   "album": "Breakaway",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/2387010d9f.m4a",
+   "cover": "library/covers/2387010d9f.jpg",
+   "color": "#817168",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:16:19Z",
+   "mime": "audio/mp4",
+   "size": 3834996,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:r2QyLA5w3ps",
+   "story": "library/stories/2387010d9f.jpg"
+  },
+  {
+   "id": "0308e01db6",
+   "title": "Behind These Hazel Eyes",
+   "artist": "Kelly Clarkson",
+   "artists": [
+    "Kelly Clarkson"
+   ],
+   "album": "Breakaway",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 180,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 198.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0308e01db6.m4a",
+   "cover": "library/covers/0308e01db6.jpg",
+   "color": "#817168",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:16:12Z",
+   "mime": "audio/mp4",
+   "size": 3219613,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:J2wYJERAN3Q",
+   "story": "library/stories/0308e01db6.jpg"
+  },
+  {
+   "id": "664c7c9237",
+   "title": "Stronger (What Doesn't Kill You)",
+   "artist": "Kelly Clarkson",
+   "artists": [
+    "Kelly Clarkson"
+   ],
+   "album": "Stronger",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/664c7c9237.m4a",
+   "cover": "library/covers/664c7c9237.jpg",
+   "color": "#7e7b79",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:15:59Z",
+   "mime": "audio/mp4",
+   "size": 3590990,
+   "storage": "release",
+   "lufs": -6.3,
+   "gain": -7.7,
+   "via": "audio",
+   "fileKey": "yt:UxZH9lRdLD0",
+   "story": "library/stories/664c7c9237.jpg"
+  },
+  {
+   "id": "fe1adc43a5",
+   "title": "Because of You",
+   "artist": "Kelly Clarkson",
+   "artists": [
+    "Kelly Clarkson"
+   ],
+   "album": "Breakaway",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/fe1adc43a5.m4a",
+   "cover": "library/covers/fe1adc43a5.jpg",
+   "color": "#817168",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:15:51Z",
+   "mime": "audio/mp4",
+   "size": 3551551,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:49DL70klZjI",
+   "story": "library/stories/fe1adc43a5.jpg"
+  },
+  {
+   "id": "9b58f94582",
+   "title": "Since U Been Gone",
+   "artist": "Kelly Clarkson",
+   "artists": [
+    "Kelly Clarkson"
+   ],
+   "album": "Breakaway",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 131,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 188.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9b58f94582.m4a",
+   "cover": "library/covers/9b58f94582.jpg",
+   "color": "#817168",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:15:37Z",
+   "mime": "audio/mp4",
+   "size": 3057980,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:p0BiGek2bKA",
+   "story": "library/stories/9b58f94582.jpg"
+  },
+  {
+   "id": "990b77ce33",
+   "title": "What the Hell",
+   "artist": "Avril Lavigne",
+   "artists": [
+    "Avril Lavigne"
+   ],
+   "album": "Goodbye Lullaby (Expanded Edition)",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/990b77ce33.m4a",
+   "cover": "library/covers/990b77ce33.jpg",
+   "color": "#978168",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:15:27Z",
+   "mime": "audio/mp4",
+   "size": 3571348,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:a0y_T4H3Pto",
+   "story": "library/stories/990b77ce33.jpg"
+  },
+  {
+   "id": "dce3594ea8",
+   "title": "Here's to Never Growing Up",
+   "artist": "Avril Lavigne",
+   "artists": [
+    "Avril Lavigne"
+   ],
+   "album": "Pure... Woman",
+   "year": 2013,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 165,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 214.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/dce3594ea8.m4a",
+   "cover": "library/covers/dce3594ea8.jpg",
+   "color": "#49b3b6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:15:13Z",
+   "mime": "audio/mp4",
+   "size": 3467827,
+   "storage": "release",
+   "lufs": -6.5,
+   "gain": -7.5,
+   "via": "audio",
+   "fileKey": "yt:fLUB-1R53-c",
+   "story": "library/stories/dce3594ea8.jpg"
+  },
+  {
+   "id": "0d9590470d",
+   "title": "Keep Holding On",
+   "artist": "Avril Lavigne",
+   "artists": [
+    "Avril Lavigne"
+   ],
+   "album": "The Best Damn Thing (Expanded Edition)",
+   "year": 2006,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 161,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0d9590470d.m4a",
+   "cover": "library/covers/0d9590470d.jpg",
+   "color": "#814a52",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:15:04Z",
+   "mime": "audio/mp4",
+   "size": 3881662,
+   "storage": "release",
+   "lufs": -5.4,
+   "gain": -8.6,
+   "via": "audio",
+   "fileKey": "yt:5VRVPHWI9Dc",
+   "story": "library/stories/0d9590470d.jpg"
+  },
+  {
+   "id": "1e7edf35ac",
+   "title": "Nobody's Home",
+   "artist": "Avril Lavigne",
+   "artists": [
+    "Avril Lavigne"
+   ],
+   "album": "Under My Skin",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 93,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/1e7edf35ac.m4a",
+   "cover": "library/covers/1e7edf35ac.jpg",
+   "color": "#293d66",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:14:55Z",
+   "mime": "audio/mp4",
+   "size": 3437272,
+   "storage": "release",
+   "lufs": -5.5,
+   "gain": -8.5,
+   "via": "audio",
+   "fileKey": "yt:S-7WvNoKZDk",
+   "story": "library/stories/1e7edf35ac.jpg"
+  },
+  {
+   "id": "883f2bd0e6",
+   "title": "My Happy Ending",
+   "artist": "Avril Lavigne",
+   "artists": [
+    "Avril Lavigne"
+   ],
+   "album": "Voices",
+   "year": 2004,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 170,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 242.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/883f2bd0e6.m4a",
+   "cover": "library/covers/883f2bd0e6.jpg",
+   "color": "#b46f2f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:14:46Z",
+   "mime": "audio/mp4",
+   "size": 3922542,
+   "storage": "release",
+   "lufs": -5.5,
+   "gain": -8.5,
+   "via": "audio",
+   "fileKey": "yt:APe922QQTN0",
+   "story": "library/stories/883f2bd0e6.jpg"
+  },
+  {
+   "id": "30a84665da",
+   "title": "When You're Gone",
+   "artist": "Avril Lavigne",
+   "artists": [
+    "Avril Lavigne"
+   ],
+   "album": "The Best Damn Thing (Expanded Edition)",
+   "year": 2007,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 142,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 240.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/30a84665da.m4a",
+   "cover": "library/covers/30a84665da.jpg",
+   "color": "#814a52",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:14:37Z",
+   "mime": "audio/mp4",
+   "size": 3891347,
+   "storage": "release",
+   "lufs": -6.8,
+   "gain": -7.2,
+   "via": "audio",
+   "fileKey": "yt:9ep1pjnt2nI",
+   "story": "library/stories/30a84665da.jpg"
+  },
+  {
+   "id": "aca33339bd",
+   "title": "Girlfriend",
+   "artist": "Avril Lavigne",
+   "artists": [
+    "Avril Lavigne"
+   ],
+   "album": "Girlfriend EP",
+   "year": 2007,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 164,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 217.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/aca33339bd.m4a",
+   "cover": "library/covers/aca33339bd.jpg",
+   "color": "#716f7e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:14:28Z",
+   "mime": "audio/mp4",
+   "size": 3514374,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:g0TiuFwX0r8",
+   "story": "library/stories/aca33339bd.jpg"
+  },
+  {
+   "id": "00fa2a2987",
+   "title": "I'm with You",
+   "artist": "Avril Lavigne",
+   "artists": [
+    "Avril Lavigne"
+   ],
+   "album": "Let Go",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 152,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/00fa2a2987.m4a",
+   "cover": "library/covers/00fa2a2987.jpg",
+   "color": "#646272",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:14:19Z",
+   "mime": "audio/mp4",
+   "size": 3609375,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:_qHWIvq_WR4",
+   "story": "library/stories/00fa2a2987.jpg"
+  },
+  {
+   "id": "8c9747e91a",
+   "title": "Sk8er Boi",
+   "artist": "Avril Lavigne",
+   "artists": [
+    "Avril Lavigne"
+   ],
+   "album": "Let Go",
+   "year": 2002,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8c9747e91a.m4a",
+   "cover": "library/covers/8c9747e91a.jpg",
+   "color": "#646272",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:14:09Z",
+   "mime": "audio/mp4",
+   "size": 3301072,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:UYocLBXr7hQ",
+   "story": "library/stories/8c9747e91a.jpg"
+  },
+  {
+   "id": "5611b6256d",
+   "title": "Complicated",
+   "artist": "Avril Lavigne",
+   "artists": [
+    "Avril Lavigne"
+   ],
+   "album": "Let Go",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 156,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5611b6256d.m4a",
+   "cover": "library/covers/5611b6256d.jpg",
+   "color": "#646272",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:14:00Z",
+   "mime": "audio/mp4",
+   "size": 3955978,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:DTtb9rt1tnk",
+   "story": "library/stories/5611b6256d.jpg"
+  },
+  {
+   "id": "77da228e9b",
+   "title": "Where Them Girls At",
+   "artist": "David Guetta, Flo Rida, Nicki Minaj",
+   "artists": [
+    "David Guetta",
+    "Flo Rida",
+    "Nicki Minaj"
+   ],
+   "album": "Nothing But the Beat",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 194.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/77da228e9b.m4a",
+   "cover": "library/covers/77da228e9b.jpg",
+   "color": "#c1001f",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:13:50Z",
+   "mime": "audio/mp4",
+   "size": 3153205,
+   "storage": "release",
+   "lufs": -5.6,
+   "gain": -8.4,
+   "via": "audio",
+   "fileKey": "yt:EkrvL4fSpw4",
+   "story": "library/stories/77da228e9b.jpg"
+  },
+  {
+   "id": "bb50dc07f9",
+   "title": "I Cry",
+   "artist": "Flo Rida",
+   "artists": [
+    "Flo Rida"
+   ],
+   "album": "Wild Ones",
+   "year": 2012,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "sad",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.66,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/bb50dc07f9.m4a",
+   "cover": "library/covers/bb50dc07f9.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:13:44Z",
+   "mime": "audio/mp4",
+   "size": 3763701,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:GdtDNz461U4",
+   "story": "library/stories/bb50dc07f9.jpg"
+  },
+  {
+   "id": "25981317a0",
+   "title": "GDFR",
+   "artist": "Flo Rida, Sage The Gemini, LooKas",
+   "artists": [
+    "Flo Rida",
+    "Sage The Gemini",
+    "LooKas"
+   ],
+   "album": "My House",
+   "year": 2014,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 146,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/25981317a0.m4a",
+   "cover": "library/covers/25981317a0.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:13:32Z",
+   "mime": "audio/mp4",
+   "size": 3077654,
+   "storage": "release",
+   "lufs": -6.0,
+   "gain": -8.0,
+   "via": "audio",
+   "fileKey": "yt:Lq-33dD1b4Q",
+   "story": "library/stories/25981317a0.jpg"
+  },
+  {
+   "id": "4a8f62b162",
+   "title": "My House",
+   "artist": "Flo Rida",
+   "artists": [
+    "Flo Rida"
+   ],
+   "album": "My House",
+   "year": 2015,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "motivational",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 188,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/4a8f62b162.m4a",
+   "cover": "library/covers/4a8f62b162.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:13:21Z",
+   "mime": "audio/mp4",
+   "size": 3109928,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:epXQar_X9bM",
+   "story": "library/stories/4a8f62b162.jpg"
+  },
+  {
+   "id": "ea3de9029d",
+   "title": "Club Can't Handle Me",
+   "artist": "Flo Rida, David Guetta",
+   "artists": [
+    "Flo Rida",
+    "David Guetta"
+   ],
+   "album": "Club Can't Handle Me",
+   "year": 2010,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "party",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 234.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ea3de9029d.m4a",
+   "cover": "library/covers/ea3de9029d.jpg",
+   "color": "#6b3f24",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:13:11Z",
+   "mime": "audio/mp4",
+   "size": 3795695,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:xNeK2kLYY8Y",
+   "story": "library/stories/ea3de9029d.jpg"
+  },
+  {
+   "id": "97929a361d",
+   "title": "Wild Ones",
+   "artist": "Flo Rida, Sia",
+   "artists": [
+    "Flo Rida",
+    "Sia"
+   ],
+   "album": "Wild Ones",
+   "year": 2011,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "party",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/97929a361d.m4a",
+   "cover": "library/covers/97929a361d.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:12:59Z",
+   "mime": "audio/mp4",
+   "size": 3787375,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:c2S1x2kTYJM",
+   "story": "library/stories/97929a361d.jpg"
+  },
+  {
+   "id": "70a4d7636c",
+   "title": "Whistle",
+   "artist": "Flo Rida",
+   "artists": [
+    "Flo Rida"
+   ],
+   "album": "Whistle (Remixes)",
+   "year": 2012,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "calm",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 224.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/70a4d7636c.m4a",
+   "cover": "library/covers/70a4d7636c.jpg",
+   "color": "#8e0102",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:12:46Z",
+   "mime": "audio/mp4",
+   "size": 3634928,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:jv5061FsiHg",
+   "story": "library/stories/70a4d7636c.jpg"
+  },
+  {
+   "id": "a0baeac893",
+   "title": "Good Feeling",
+   "artist": "Flo Rida",
+   "artists": [
+    "Flo Rida"
+   ],
+   "album": "Wild Ones",
+   "year": 2011,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 248.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a0baeac893.m4a",
+   "cover": "library/covers/a0baeac893.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:12:34Z",
+   "mime": "audio/mp4",
+   "size": 4014563,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:Q_mQxKviRJM",
+   "story": "library/stories/a0baeac893.jpg"
+  },
+  {
+   "id": "0401bfb3a7",
+   "title": "Right Round",
+   "artist": "Flo Rida, Kesha, Ke$ha",
+   "artists": [
+    "Flo Rida",
+    "Kesha",
+    "Ke$ha"
+   ],
+   "album": "R.O.O.T.S. (Deluxe Version)",
+   "year": 2009,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "party",
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0401bfb3a7.m4a",
+   "cover": "library/covers/0401bfb3a7.jpg",
+   "color": "#9c7c4e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:12:22Z",
+   "mime": "audio/mp4",
+   "size": 3311246,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:iaeeZLnrFbA",
+   "story": "library/stories/0401bfb3a7.jpg"
+  },
+  {
+   "id": "ca8235bbf9",
+   "title": "Low",
+   "artist": "Flo Rida, T-Pain",
+   "artists": [
+    "Flo Rida",
+    "T-Pain"
+   ],
+   "album": "Mail On Sunday",
+   "year": 2007,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "party",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 231.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ca8235bbf9.m4a",
+   "cover": "library/covers/ca8235bbf9.jpg",
+   "color": "#76736e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:12:11Z",
+   "mime": "audio/mp4",
+   "size": 3744193,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:uUL8a7eJCk8",
+   "story": "library/stories/ca8235bbf9.jpg"
+  },
+  {
+   "id": "5017e97cd1",
+   "title": "Beautiful People",
+   "artist": "Chris Brown, Benny Benassi",
+   "artists": [
+    "Chris Brown",
+    "Benny Benassi"
+   ],
+   "album": "F.A.M.E. (Expanded Edition)",
+   "year": 2011,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5017e97cd1.m4a",
+   "cover": "library/covers/5017e97cd1.jpg",
+   "color": "#9e6b59",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:11:59Z",
+   "mime": "audio/mp4",
+   "size": 3710420,
+   "storage": "release",
+   "lufs": -19.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:UYR8fDz4jSk",
+   "story": "library/stories/5017e97cd1.jpg"
+  },
+  {
+   "id": "116341e8c4",
+   "title": "Yeah 3x",
+   "artist": "Chris Brown",
+   "artists": [
+    "Chris Brown"
+   ],
+   "album": "The Edge of Africa, Vol. 3",
+   "year": 2010,
+   "genre": "Other",
+   "subgenre": "Афробит",
+   "moods": [
+    "party",
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 241.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/116341e8c4.m4a",
+   "cover": "library/covers/116341e8c4.jpg",
+   "color": "#857459",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:11:50Z",
+   "mime": "audio/mp4",
+   "size": 3910181,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:fmYLvHnh8bQ",
+   "story": "library/stories/116341e8c4.jpg"
+  },
+  {
+   "id": "6724372f66",
+   "title": "Look At Me Now",
+   "artist": "Chris Brown, Lil Wayne, Busta Rhymes",
+   "artists": [
+    "Chris Brown",
+    "Lil Wayne",
+    "Busta Rhymes"
+   ],
+   "album": "F.A.M.E. (Expanded Edition)",
+   "year": 2011,
+   "genre": "R&B",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 146,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 222.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6724372f66.m4a",
+   "cover": "library/covers/6724372f66.jpg",
+   "color": "#9e6b59",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:11:39Z",
+   "mime": "audio/mp4",
+   "size": 3601818,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:x2_zcyJp2mE",
+   "story": "library/stories/6724372f66.jpg"
+  },
+  {
+   "id": "fbb7091694",
+   "title": "Kiss Kiss",
+   "artist": "Chris Brown, T-Pain",
+   "artists": [
+    "Chris Brown",
+    "T-Pain"
+   ],
+   "album": "Exclusive (Expanded Edition)",
+   "year": 2007,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "sad",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 250.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/fbb7091694.m4a",
+   "cover": "library/covers/fbb7091694.jpg",
+   "color": "#7d7766",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:11:24Z",
+   "mime": "audio/mp4",
+   "size": 4059648,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:8uctXNYrDg0",
+   "story": "library/stories/fbb7091694.jpg"
+  },
+  {
+   "id": "a4a1a302db",
+   "title": "Under The Influence",
+   "artist": "Chris Brown",
+   "artists": [
+    "Chris Brown"
+   ],
+   "album": "Indigo (Extended)",
+   "year": 2019,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "party",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 184.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a4a1a302db.m4a",
+   "cover": "library/covers/a4a1a302db.jpg",
+   "color": "#151f79",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:11:11Z",
+   "mime": "audio/mp4",
+   "size": 2987566,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:BLFGsxijRHg",
+   "story": "library/stories/a4a1a302db.jpg"
+  },
+  {
+   "id": "eeb6f9e615",
+   "title": "Loyal",
+   "artist": "Chris Brown, Lil Wayne, Tyga",
+   "artists": [
+    "Chris Brown",
+    "Lil Wayne",
+    "Tyga"
+   ],
+   "album": "X (Expanded Edition)",
+   "year": 2014,
+   "genre": "R&B",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 264.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/eeb6f9e615.m4a",
+   "cover": "library/covers/eeb6f9e615.jpg",
+   "color": "#887048",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:11:02Z",
+   "mime": "audio/mp4",
+   "size": 4286707,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:6wR9LbdrPiA",
+   "story": "library/stories/eeb6f9e615.jpg"
+  },
+  {
+   "id": "ed44f6241d",
+   "title": "No Guidance",
+   "artist": "Chris Brown, Drake",
+   "artists": [
+    "Chris Brown",
+    "Drake"
+   ],
+   "album": "Indigo",
+   "year": 2019,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 260.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ed44f6241d.m4a",
+   "cover": "library/covers/ed44f6241d.jpg",
+   "color": "#781631",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:10:47Z",
+   "mime": "audio/mp4",
+   "size": 4216969,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:B9AmEHvCA0c",
+   "story": "library/stories/ed44f6241d.jpg"
+  },
+  {
+   "id": "7752a9bddd",
+   "title": "Forever",
+   "artist": "Chris Brown",
+   "artists": [
+    "Chris Brown"
+   ],
+   "album": "Músicas Pop para Malhar | Academia 2022",
+   "year": 2007,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 278.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7752a9bddd.m4a",
+   "cover": "library/covers/7752a9bddd.jpg",
+   "color": "#c60202",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:10:36Z",
+   "mime": "audio/mp4",
+   "size": 4506897,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:w_gK0chm8MA",
+   "story": "library/stories/7752a9bddd.jpg"
+  },
+  {
+   "id": "3bacbbaa45",
+   "title": "Run It!",
+   "artist": "Chris Brown, Juelz Santana",
+   "artists": [
+    "Chris Brown",
+    "Juelz Santana"
+   ],
+   "album": "Chris Brown (Expanded Edition)",
+   "year": 2005,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "party",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 101,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/3bacbbaa45.m4a",
+   "cover": "library/covers/3bacbbaa45.jpg",
+   "color": "#6f5951",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:10:24Z",
+   "mime": "audio/mp4",
+   "size": 3719680,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:RVjIcgmKTic",
+   "story": "library/stories/3bacbbaa45.jpg"
+  },
+  {
+   "id": "46dd95c468",
+   "title": "With You",
+   "artist": "Chris Brown",
+   "artists": [
+    "Chris Brown"
+   ],
+   "album": "Exclusive (Expanded Edition)",
+   "year": 2007,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "party",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 172,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 252.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/46dd95c468.m4a",
+   "cover": "library/covers/46dd95c468.jpg",
+   "color": "#7d7766",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:10:10Z",
+   "mime": "audio/mp4",
+   "size": 4079814,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:5HsztKF4-yg",
+   "story": "library/stories/46dd95c468.jpg"
+  },
+  {
+   "id": "59231fb101",
+   "title": "Nice & Slow (Radio Version)",
+   "artist": "Usher",
+   "artists": [
+    "Usher"
+   ],
+   "album": "My Way (25th Anniversary Edition)",
+   "year": 1997,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 122,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 227.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/59231fb101.m4a",
+   "cover": "library/covers/59231fb101.jpg",
+   "color": "#675256",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:09:58Z",
+   "mime": "audio/mp4",
+   "size": 3687803,
+   "storage": "release",
+   "lufs": -14.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:XGY56c367jQ",
+   "story": "library/stories/59231fb101.jpg"
+  },
+  {
+   "id": "7aa7c62c6f",
+   "title": "You Make Me Wanna...",
+   "artist": "Usher",
+   "artists": [
+    "Usher"
+   ],
+   "album": "My Way",
+   "year": 1997,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7aa7c62c6f.m4a",
+   "cover": "library/covers/7aa7c62c6f.jpg",
+   "color": "#6c5c6d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:09:45Z",
+   "mime": "audio/mp4",
+   "size": 3545859,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:Hd1O4YDhLng",
+   "story": "library/stories/7aa7c62c6f.jpg"
+  },
+  {
+   "id": "6c7c522a48",
+   "title": "Confessions Part II",
+   "artist": "Usher",
+   "artists": [
+    "Usher"
+   ],
+   "album": "Confessions (Expanded Edition)",
+   "year": 2004,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 138,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6c7c522a48.m4a",
+   "cover": "library/covers/6c7c522a48.jpg",
+   "color": "#00478f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:09:36Z",
+   "mime": "audio/mp4",
+   "size": 3417623,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:aiSLYMluvCg",
+   "story": "library/stories/6c7c522a48.jpg"
+  },
+  {
+   "id": "cc6486b783",
+   "title": "Climax",
+   "artist": "Usher",
+   "artists": [
+    "Usher"
+   ],
+   "album": "Looking 4 Myself (Expanded Edition)",
+   "year": 2012,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/cc6486b783.m4a",
+   "cover": "library/covers/cc6486b783.jpg",
+   "color": "#836c61",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:09:24Z",
+   "mime": "audio/mp4",
+   "size": 3768586,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:Cm1XOsl34OA",
+   "story": "library/stories/cc6486b783.jpg"
+  },
+  {
+   "id": "215abcf205",
+   "title": "OMG",
+   "artist": "Usher, will.i.am",
+   "artists": [
+    "Usher",
+    "will.i.am"
+   ],
+   "album": "Raymond v Raymond (Expanded Edition)",
+   "year": 2010,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "party",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/215abcf205.m4a",
+   "cover": "library/covers/215abcf205.jpg",
+   "color": "#4b427d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:09:14Z",
+   "mime": "audio/mp4",
+   "size": 4360318,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:LwRESsl132c",
+   "story": "library/stories/215abcf205.jpg"
+  },
+  {
+   "id": "7b237d06d0",
+   "title": "Love in This Club",
+   "artist": "Usher, Young Jeezy, Jeezy",
+   "artists": [
+    "Usher",
+    "Young Jeezy",
+    "Jeezy"
+   ],
+   "album": "Here I Stand",
+   "year": 2008,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "party",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 259.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7b237d06d0.m4a",
+   "cover": "library/covers/7b237d06d0.jpg",
+   "color": "#876c67",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:09:01Z",
+   "mime": "audio/mp4",
+   "size": 4202296,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:qH1wbp-FASo",
+   "story": "library/stories/7b237d06d0.jpg"
+  },
+  {
+   "id": "b685439422",
+   "title": "DJ Got Us Fallin' In Love",
+   "artist": "Usher, Pitbull",
+   "artists": [
+    "Usher",
+    "Pitbull"
+   ],
+   "album": "Raymond v Raymond (Expanded Edition)",
+   "year": 2010,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b685439422.m4a",
+   "cover": "library/covers/b685439422.jpg",
+   "color": "#4b427d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:08:50Z",
+   "mime": "audio/mp4",
+   "size": 3572937,
+   "storage": "release",
+   "lufs": -6.8,
+   "gain": -7.2,
+   "via": "audio",
+   "fileKey": "yt:yqsJsO8H-oA",
+   "story": "library/stories/b685439422.jpg"
+  },
+  {
+   "id": "c159c22ea8",
+   "title": "U Got It Bad",
+   "artist": "Usher",
+   "artists": [
+    "Usher"
+   ],
+   "album": "8701",
+   "year": 2001,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "sad",
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 247.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c159c22ea8.m4a",
+   "cover": "library/covers/c159c22ea8.jpg",
+   "color": "#b65c2f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:08:40Z",
+   "mime": "audio/mp4",
+   "size": 4010165,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:E1IMhBJw_uk",
+   "story": "library/stories/c159c22ea8.jpg"
+  },
+  {
+   "id": "ec4a057a72",
+   "title": "Burn",
+   "artist": "Usher",
+   "artists": [
+    "Usher"
+   ],
+   "album": "Confessions (20th Anniversary Edition)",
+   "year": 2004,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "party",
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ec4a057a72.m4a",
+   "cover": "library/covers/ec4a057a72.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:08:28Z",
+   "mime": "audio/mp4",
+   "size": 3752840,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:bk8kpHGsXDY",
+   "story": "library/stories/ec4a057a72.jpg"
+  },
+  {
+   "id": "0abb14257a",
+   "title": "Yeah!",
+   "artist": "Usher, Lil Jon, Ludacris",
+   "artists": [
+    "Usher",
+    "Lil Jon",
+    "Ludacris"
+   ],
+   "album": "Confessions (Expanded Edition)",
+   "year": 2004,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 250.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0abb14257a.m4a",
+   "cover": "library/covers/0abb14257a.jpg",
+   "color": "#00478f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:08:16Z",
+   "mime": "audio/mp4",
+   "size": 4051249,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:XGXZOQ8yTU4",
+   "story": "library/stories/0abb14257a.jpg"
+  },
+  {
+   "id": "899a25dd14",
+   "title": "Angel",
+   "artist": "Akon",
+   "artists": [
+    "Akon"
+   ],
+   "album": "Angel",
+   "year": 2010,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/899a25dd14.m4a",
+   "cover": "library/covers/899a25dd14.jpg",
+   "color": "#31a7ce",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:08:03Z",
+   "mime": "audio/mp4",
+   "size": 3482701,
+   "storage": "release",
+   "lufs": -5.7,
+   "gain": -8.3,
+   "via": "audio",
+   "fileKey": "yt:hpbPjRVK5OE",
+   "story": "library/stories/899a25dd14.jpg"
+  },
+  {
+   "id": "eba2fd6599",
+   "title": "Bananza (Belly Dancer) (12\" Version)",
+   "artist": "Akon",
+   "artists": [
+    "Akon"
+   ],
+   "album": "Trouble",
+   "year": 2005,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "party",
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/eba2fd6599.m4a",
+   "cover": "library/covers/eba2fd6599.jpg",
+   "color": "#7b1414",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:07:53Z",
+   "mime": "audio/mp4",
+   "size": 3858736,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:PaUNsr4gX7s",
+   "story": "library/stories/eba2fd6599.jpg"
+  },
+  {
+   "id": "1093291d66",
+   "title": "Locked Up",
+   "artist": "Akon",
+   "artists": [
+    "Akon"
+   ],
+   "album": "Trouble",
+   "year": 2004,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/1093291d66.m4a",
+   "cover": "library/covers/1093291d66.jpg",
+   "color": "#890607",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:07:41Z",
+   "mime": "audio/mp4",
+   "size": 3803520,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:QcMEmuPFlwM",
+   "story": "library/stories/1093291d66.jpg"
+  },
+  {
+   "id": "4f0d08f295",
+   "title": "I Wanna Love You",
+   "artist": "Akon, Snoop Dogg",
+   "artists": [
+    "Akon",
+    "Snoop Dogg"
+   ],
+   "album": "Konvicted",
+   "year": 2006,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 247.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/4f0d08f295.m4a",
+   "cover": "library/covers/4f0d08f295.jpg",
+   "color": "#e7ac18",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:07:29Z",
+   "mime": "audio/mp4",
+   "size": 3997664,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:Tpcpl44bIbY",
+   "story": "library/stories/4f0d08f295.jpg"
+  },
+  {
+   "id": "d1bf3f73aa",
+   "title": "Sorry, Blame It On Me",
+   "artist": "Akon",
+   "artists": [
+    "Akon"
+   ],
+   "album": "Sorry, Blame It On Me",
+   "year": 2006,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "sad",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 323.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d1bf3f73aa.mp3",
+   "cover": "library/covers/d1bf3f73aa.jpg",
+   "color": "#82675d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:07:16Z",
+   "mime": "audio/mpeg",
+   "size": 7776737,
+   "storage": "release",
+   "lufs": -17.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:MzWDq2p2Byo",
+   "story": "library/stories/d1bf3f73aa.jpg"
+  },
+  {
+   "id": "2b826afcae",
+   "title": "Beautiful",
+   "artist": "Akon, Colby O'Donis, Kardinal Offishall",
+   "artists": [
+    "Akon",
+    "Colby O'Donis",
+    "Kardinal Offishall"
+   ],
+   "album": "Freedom",
+   "year": 2008,
+   "genre": "R&B",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "motivational",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/2b826afcae.m4a",
+   "cover": "library/covers/2b826afcae.jpg",
+   "color": "#246485",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:06:41Z",
+   "mime": "audio/mp4",
+   "size": 3690891,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:1_2uhaug3BQ",
+   "story": "library/stories/2b826afcae.jpg"
+  },
+  {
+   "id": "3443f99314",
+   "title": "Don't Matter",
+   "artist": "Akon",
+   "artists": [
+    "Akon"
+   ],
+   "album": "Konvicted",
+   "year": 2006,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 293.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/3443f99314.m4a",
+   "cover": "library/covers/3443f99314.jpg",
+   "color": "#e7ac18",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:06:29Z",
+   "mime": "audio/mp4",
+   "size": 4741442,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:oadfmOPGjOY",
+   "story": "library/stories/3443f99314.jpg"
+  },
+  {
+   "id": "34c65a17ae",
+   "title": "Right Now (Na Na Na)",
+   "artist": "Akon",
+   "artists": [
+    "Akon"
+   ],
+   "album": "Freedom",
+   "year": 2008,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 138,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 300.7,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/34c65a17ae.m4a",
+   "cover": "library/covers/34c65a17ae.jpg",
+   "color": "#246485",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:06:16Z",
+   "mime": "audio/mp4",
+   "size": 4863981,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:A4Ht3QurVx4",
+   "story": "library/stories/34c65a17ae.jpg"
+  },
+  {
+   "id": "8c9bdcf6a4",
+   "title": "Smack That",
+   "artist": "Akon, Eminem",
+   "artists": [
+    "Akon",
+    "Eminem"
+   ],
+   "album": "Konvicted",
+   "year": 2006,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "party",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 119,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8c9bdcf6a4.m4a",
+   "cover": "library/covers/8c9bdcf6a4.jpg",
+   "color": "#e7ac18",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:06:06Z",
+   "mime": "audio/mp4",
+   "size": 3436763,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:5HZ7QBnMX34",
+   "story": "library/stories/8c9bdcf6a4.jpg"
+  },
+  {
+   "id": "a1ebbca9b3",
+   "title": "Beautiful Monster",
+   "artist": "Ne-Yo",
+   "artists": [
+    "Ne-Yo"
+   ],
+   "album": "Libra Scale (Deluxe Edition)",
+   "year": 2010,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 251.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a1ebbca9b3.m4a",
+   "cover": "library/covers/a1ebbca9b3.jpg",
+   "color": "#862a1d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:05:52Z",
+   "mime": "audio/mp4",
+   "size": 4070156,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:UR4YRCYJzJc",
+   "story": "library/stories/a1ebbca9b3.jpg"
+  },
+  {
+   "id": "b2dbc612a6",
+   "title": "One In A Million",
+   "artist": "Ne-Yo",
+   "artists": [
+    "Ne-Yo"
+   ],
+   "album": "Libra Scale (Deluxe Edition)",
+   "year": 2010,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b2dbc612a6.m4a",
+   "cover": "library/covers/b2dbc612a6.jpg",
+   "color": "#862a1d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:05:44Z",
+   "mime": "audio/mp4",
+   "size": 3935344,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:vcPabhBp8BU",
+   "story": "library/stories/b2dbc612a6.jpg"
+  },
+  {
+   "id": "4fa9dd4e9b",
+   "title": "Let Me Love You (Until You Learn To Love Yourself)",
+   "artist": "Ne-Yo",
+   "artists": [
+    "Ne-Yo"
+   ],
+   "album": "Let Me Love You (Until You Learn to Love Yourself)",
+   "year": 2012,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 251.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/4fa9dd4e9b.m4a",
+   "cover": "library/covers/4fa9dd4e9b.jpg",
+   "color": "#0f427f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:05:26Z",
+   "mime": "audio/mp4",
+   "size": 4071710,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:nyjWKvIvpB8",
+   "story": "library/stories/4fa9dd4e9b.jpg"
+  },
+  {
+   "id": "1157980346",
+   "title": "Sexy Love",
+   "artist": "Ne-Yo",
+   "artists": [
+    "Ne-Yo"
+   ],
+   "album": "In My Own Words",
+   "year": 2006,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 188,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/1157980346.mp3",
+   "cover": "library/covers/1157980346.jpg",
+   "color": "#00308f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:05:17Z",
+   "mime": "audio/mpeg",
+   "size": 5302220,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:b5UQ-pz16Nk",
+   "story": "library/stories/1157980346.jpg"
+  },
+  {
+   "id": "41aca0708e",
+   "title": "Mad",
+   "artist": "Ne-Yo",
+   "artists": [
+    "Ne-Yo"
+   ],
+   "album": "Year of the Gentleman (Deluxe Edition)",
+   "year": 2008,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "calm",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 279.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/41aca0708e.m4a",
+   "cover": "library/covers/41aca0708e.jpg",
+   "color": "#715a3e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:05:02Z",
+   "mime": "audio/mp4",
+   "size": 4514388,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:eoTh9nsjgeU",
+   "story": "library/stories/41aca0708e.jpg"
+  },
+  {
+   "id": "d8b9f150f4",
+   "title": "Miss Independent",
+   "artist": "Ne-Yo",
+   "artists": [
+    "Ne-Yo"
+   ],
+   "album": "Year of the Gentleman (Deluxe Edition)",
+   "year": 2008,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "sad",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 277.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d8b9f150f4.m4a",
+   "cover": "library/covers/d8b9f150f4.jpg",
+   "color": "#715a3e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:04:50Z",
+   "mime": "audio/mp4",
+   "size": 4487751,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:qXIIoN5X3YU",
+   "story": "library/stories/d8b9f150f4.jpg"
+  },
+  {
+   "id": "5210883fde",
+   "title": "Closer",
+   "artist": "Ne-Yo",
+   "artists": [
+    "Ne-Yo"
+   ],
+   "album": "Year of the Gentleman (Deluxe Edition)",
+   "year": 2008,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5210883fde.m4a",
+   "cover": "library/covers/5210883fde.jpg",
+   "color": "#715a3e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:04:38Z",
+   "mime": "audio/mp4",
+   "size": 3798271,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:DIWMD0-DdsE",
+   "story": "library/stories/5210883fde.jpg"
+  },
+  {
+   "id": "22c7a1aeec",
+   "title": "Because Of You",
+   "artist": "Ne-Yo",
+   "artists": [
+    "Ne-Yo"
+   ],
+   "album": "Because of You",
+   "year": 2007,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 266.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/22c7a1aeec.m4a",
+   "cover": "library/covers/22c7a1aeec.jpg",
+   "color": "#b0954f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:04:28Z",
+   "mime": "audio/mp4",
+   "size": 4317235,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:-r85WmKI9Uo",
+   "story": "library/stories/22c7a1aeec.jpg"
+  },
+  {
+   "id": "752dd26248",
+   "title": "So Sick",
+   "artist": "Ne-Yo",
+   "artists": [
+    "Ne-Yo"
+   ],
+   "album": "In My Own Words",
+   "year": 2005,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "sad",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 209.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/752dd26248.m4a",
+   "cover": "library/covers/752dd26248.jpg",
+   "color": "#00308f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:04:17Z",
+   "mime": "audio/mp4",
+   "size": 3388558,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:c610JhPElxc",
+   "story": "library/stories/752dd26248.jpg"
+  },
+  {
+   "id": "3f059184d6",
+   "title": "Take You Dancing",
+   "artist": "Jason Derulo",
+   "artists": [
+    "Jason Derulo"
+   ],
+   "album": "Take You Dancing",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/3f059184d6.m4a",
+   "cover": "library/covers/3f059184d6.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:04:04Z",
+   "mime": "audio/mp4",
+   "size": 3079833,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:WE4wn-PEDYc",
+   "story": "library/stories/3f059184d6.jpg"
+  },
+  {
+   "id": "73095262bf",
+   "title": "It Girl",
+   "artist": "Jason Derulo",
+   "artists": [
+    "Jason Derulo"
+   ],
+   "album": "Future History",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 92,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.86,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/73095262bf.m4a",
+   "cover": "library/covers/73095262bf.jpg",
+   "color": "#2e4d61",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:03:55Z",
+   "mime": "audio/mp4",
+   "size": 3459537,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:6a0PrVZUoI4",
+   "story": "library/stories/73095262bf.jpg"
+  },
+  {
+   "id": "88928a1e79",
+   "title": "Trumpets",
+   "artist": "Jason Derulo",
+   "artists": [
+    "Jason Derulo"
+   ],
+   "album": "Talk Dirty",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 164,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/88928a1e79.m4a",
+   "cover": "library/covers/88928a1e79.jpg",
+   "color": "#6c2d25",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:03:45Z",
+   "mime": "audio/mp4",
+   "size": 3839184,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:ZQe0gUVIkg4",
+   "story": "library/stories/88928a1e79.jpg"
+  },
+  {
+   "id": "082cde34bb",
+   "title": "Ridin' Solo",
+   "artist": "Jason Derulo",
+   "artists": [
+    "Jason Derulo"
+   ],
+   "album": "Jason Derulo",
+   "year": 2010,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 180,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 240.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/082cde34bb.m4a",
+   "cover": "library/covers/082cde34bb.jpg",
+   "color": "#4c7db3",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:03:36Z",
+   "mime": "audio/mp4",
+   "size": 3887631,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:KdQMg6ojo3I",
+   "story": "library/stories/082cde34bb.jpg"
+  },
+  {
+   "id": "4f05fe8598",
+   "title": "In My Head",
+   "artist": "Jason Derulo",
+   "artists": [
+    "Jason Derulo"
+   ],
+   "album": "Jason Derulo",
+   "year": 2009,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/4f05fe8598.m4a",
+   "cover": "library/covers/4f05fe8598.jpg",
+   "color": "#4c7db3",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:03:24Z",
+   "mime": "audio/mp4",
+   "size": 3429121,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:n0qKGsrJ8ho",
+   "story": "library/stories/4f05fe8598.jpg"
+  },
+  {
+   "id": "cc16c13499",
+   "title": "Savage Love (Laxed - Siren Beat)",
+   "artist": "Jawsh 685, Jason Derulo",
+   "artists": [
+    "Jawsh 685",
+    "Jason Derulo"
+   ],
+   "album": "Savage Love (Laxed - Siren Beat)",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 171.38,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/cc16c13499.m4a",
+   "cover": "library/covers/cc16c13499.jpg",
+   "color": "#595959",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:03:15Z",
+   "mime": "audio/mp4",
+   "size": 2773521,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:zfvfxA166eQ",
+   "story": "library/stories/cc16c13499.jpg"
+  },
+  {
+   "id": "7baf38e43d",
+   "title": "Wiggle",
+   "artist": "Jason Derulo, Snoop Dogg",
+   "artists": [
+    "Jason Derulo",
+    "Snoop Dogg"
+   ],
+   "album": "Talk Dirty",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 164,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.86,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7baf38e43d.m4a",
+   "cover": "library/covers/7baf38e43d.jpg",
+   "color": "#6c2d25",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:03:05Z",
+   "mime": "audio/mp4",
+   "size": 3621405,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:-9oc6c_5oR4",
+   "story": "library/stories/7baf38e43d.jpg"
+  },
+  {
+   "id": "fc2fa799fb",
+   "title": "Swalla",
+   "artist": "Jason Derulo, Nicki Minaj, Ty Dolla $ign",
+   "artists": [
+    "Jason Derulo",
+    "Nicki Minaj",
+    "Ty Dolla $ign"
+   ],
+   "album": "Swalla (feat. Nicki Minaj & Ty Dolla $ign)",
+   "year": 2017,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 216.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/fc2fa799fb.m4a",
+   "cover": "library/covers/fc2fa799fb.jpg",
+   "color": "#ca6035",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:02:55Z",
+   "mime": "audio/mp4",
+   "size": 3501658,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:ycQqiLpEbZI",
+   "story": "library/stories/fc2fa799fb.jpg"
+  },
+  {
+   "id": "5cafe2abc5",
+   "title": "Want to Want Me",
+   "artist": "Jason Derulo",
+   "artists": [
+    "Jason Derulo"
+   ],
+   "album": "Everything Is 4",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 114,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 207.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5cafe2abc5.m4a",
+   "cover": "library/covers/5cafe2abc5.jpg",
+   "color": "#655956",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:02:43Z",
+   "mime": "audio/mp4",
+   "size": 3361272,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:yO_w_2n2Pm4",
+   "story": "library/stories/5cafe2abc5.jpg"
+  },
+  {
+   "id": "0512e97585",
+   "title": "Talk Dirty",
+   "artist": "Jason Derulo, 2 Chainz",
+   "artists": [
+    "Jason Derulo",
+    "2 Chainz"
+   ],
+   "album": "Talk Dirty",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 187.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0512e97585.m4a",
+   "cover": "library/covers/0512e97585.jpg",
+   "color": "#6c2d25",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:02:34Z",
+   "mime": "audio/mp4",
+   "size": 3026568,
+   "storage": "release",
+   "lufs": -21.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:CfmuAVNdYx8",
+   "story": "library/stories/0512e97585.jpg"
+  },
+  {
+   "id": "9246e58aa8",
+   "title": "Vibez",
+   "artist": "ZAYN",
+   "artists": [
+    "ZAYN"
+   ],
+   "album": "Nobody Is Listening",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "calm",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 163.35,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9246e58aa8.m4a",
+   "cover": "library/covers/9246e58aa8.jpg",
+   "color": "#cb2f1e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:02:24Z",
+   "mime": "audio/mp4",
+   "size": 2643735,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:qAv1c4O0xJ4",
+   "story": "library/stories/9246e58aa8.jpg"
+  },
+  {
+   "id": "320998efcf",
+   "title": "Entertainer",
+   "artist": "ZAYN",
+   "artists": [
+    "ZAYN"
+   ],
+   "album": "Icarus Falls",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 202.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/320998efcf.m4a",
+   "cover": "library/covers/320998efcf.jpg",
+   "color": "#31365e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:02:15Z",
+   "mime": "audio/mp4",
+   "size": 3278175,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:T9ANU0S-p8k",
+   "story": "library/stories/320998efcf.jpg"
+  },
+  {
+   "id": "db5839ffbf",
+   "title": "Sour Diesel",
+   "artist": "ZAYN",
+   "artists": [
+    "ZAYN"
+   ],
+   "album": "Icarus Falls",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/db5839ffbf.m4a",
+   "cover": "library/covers/db5839ffbf.jpg",
+   "color": "#31365e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:02:05Z",
+   "mime": "audio/mp4",
+   "size": 3946963,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:1W5KtY9zIr8",
+   "story": "library/stories/db5839ffbf.jpg"
+  },
+  {
+   "id": "1a40347773",
+   "title": "There You Are",
+   "artist": "ZAYN",
+   "artists": [
+    "ZAYN"
+   ],
+   "album": "Icarus Falls",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 154,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/1a40347773.m4a",
+   "cover": "library/covers/1a40347773.jpg",
+   "color": "#31365e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:01:55Z",
+   "mime": "audio/mp4",
+   "size": 3229855,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:p6tLfZgL4xc",
+   "story": "library/stories/1a40347773.jpg"
+  },
+  {
+   "id": "e7c58711f5",
+   "title": "Better",
+   "artist": "ZAYN",
+   "artists": [
+    "ZAYN"
+   ],
+   "album": "Better",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 174.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e7c58711f5.m4a",
+   "cover": "library/covers/e7c58711f5.jpg",
+   "color": "#6d6666",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:01:46Z",
+   "mime": "audio/mp4",
+   "size": 2824436,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:sFjGqioF6FY",
+   "story": "library/stories/e7c58711f5.jpg"
+  },
+  {
+   "id": "3254cbbeb0",
+   "title": "LIKE I WOULD",
+   "artist": "ZAYN",
+   "artists": [
+    "ZAYN"
+   ],
+   "album": "Mind Of Mine (Deluxe Edition)",
+   "year": 2016,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 113,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/3254cbbeb0.m4a",
+   "cover": "library/covers/3254cbbeb0.jpg",
+   "color": "#8c644b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:01:35Z",
+   "mime": "audio/mp4",
+   "size": 3109548,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:JA4zIjGpq5s",
+   "story": "library/stories/3254cbbeb0.jpg"
+  },
+  {
+   "id": "d1aa4276e0",
+   "title": "Let Me",
+   "artist": "ZAYN",
+   "artists": [
+    "ZAYN"
+   ],
+   "album": "Icarus Falls",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 185.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d1aa4276e0.m4a",
+   "cover": "library/covers/d1aa4276e0.jpg",
+   "color": "#31365e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:01:26Z",
+   "mime": "audio/mp4",
+   "size": 2999882,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:LcBTGTzlD9I",
+   "story": "library/stories/d1aa4276e0.jpg"
+  },
+  {
+   "id": "2c52cf9089",
+   "title": "I Don’t Wanna Live Forever (Fifty Shades Darker)",
+   "artist": "ZAYN, Taylor Swift",
+   "artists": [
+    "ZAYN",
+    "Taylor Swift"
+   ],
+   "album": "Fifty Shades Darker (Original Motion Picture Soundtrack)",
+   "year": 2016,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 245.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/2c52cf9089.m4a",
+   "cover": "library/covers/2c52cf9089.jpg",
+   "color": "#595b67",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:01:17Z",
+   "mime": "audio/mp4",
+   "size": 3974480,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:J2dqEK7pdBQ",
+   "story": "library/stories/2c52cf9089.jpg"
+  },
+  {
+   "id": "16ed39d7d3",
+   "title": "PILLOWTALK",
+   "artist": "ZAYN",
+   "artists": [
+    "ZAYN"
+   ],
+   "album": "Mind Of Mine (Deluxe Edition)",
+   "year": 2016,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 202.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/16ed39d7d3.m4a",
+   "cover": "library/covers/16ed39d7d3.jpg",
+   "color": "#8c644b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:01:07Z",
+   "mime": "audio/mp4",
+   "size": 3281171,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:fSKtPBRV1gE",
+   "story": "library/stories/16ed39d7d3.jpg"
+  },
+  {
+   "id": "8844aca3d9",
+   "title": "I LUV IT",
+   "artist": "Camila Cabello, Playboi Carti",
+   "artists": [
+    "Camila Cabello",
+    "Playboi Carti"
+   ],
+   "album": "C,XOXO",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 181.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8844aca3d9.m4a",
+   "cover": "library/covers/8844aca3d9.jpg",
+   "color": "#8d7260",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:00:58Z",
+   "mime": "audio/mp4",
+   "size": 2931563,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:-G8_cs2X3NQ",
+   "story": "library/stories/8844aca3d9.jpg"
+  },
+  {
+   "id": "9180e37df3",
+   "title": "Consequences",
+   "artist": "Camila Cabello",
+   "artists": [
+    "Camila Cabello"
+   ],
+   "album": "Camila",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 178.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9180e37df3.m4a",
+   "cover": "library/covers/9180e37df3.jpg",
+   "color": "#150d82",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:00:46Z",
+   "mime": "audio/mp4",
+   "size": 2888000,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:joRS7KMba4I",
+   "story": "library/stories/9180e37df3.jpg"
+  },
+  {
+   "id": "80f695e800",
+   "title": "My Oh My",
+   "artist": "Camila Cabello, DaBaby",
+   "artists": [
+    "Camila Cabello",
+    "DaBaby"
+   ],
+   "album": "Romance",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 170.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/80f695e800.m4a",
+   "cover": "library/covers/80f695e800.jpg",
+   "color": "#911a11",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:00:37Z",
+   "mime": "audio/mp4",
+   "size": 2762937,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:PpLDVtASHWg",
+   "story": "library/stories/80f695e800.jpg"
+  },
+  {
+   "id": "1bafa2a56b",
+   "title": "Don't Go Yet",
+   "artist": "Camila Cabello",
+   "artists": [
+    "Camila Cabello"
+   ],
+   "album": "Don't Go Yet",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 182.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/1bafa2a56b.m4a",
+   "cover": "library/covers/1bafa2a56b.jpg",
+   "color": "#fb1204",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:00:28Z",
+   "mime": "audio/mp4",
+   "size": 2945440,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:nFcvj3mU6dc",
+   "story": "library/stories/1bafa2a56b.jpg"
+  },
+  {
+   "id": "3e708bef53",
+   "title": "Liar",
+   "artist": "Camila Cabello",
+   "artists": [
+    "Camila Cabello"
+   ],
+   "album": "Liar",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 98,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 207.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/3e708bef53.m4a",
+   "cover": "library/covers/3e708bef53.jpg",
+   "color": "#713e29",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:00:18Z",
+   "mime": "audio/mp4",
+   "size": 3350259,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:2E3vQq781FM",
+   "story": "library/stories/3e708bef53.jpg"
+  },
+  {
+   "id": "3b10e462bc",
+   "title": "Crying in the Club",
+   "artist": "Camila Cabello",
+   "artists": [
+    "Camila Cabello"
+   ],
+   "album": "Crying in the Club",
+   "year": 2017,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 86,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 216.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/3b10e462bc.m4a",
+   "cover": "library/covers/3b10e462bc.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:00:09Z",
+   "mime": "audio/mp4",
+   "size": 3501245,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:N4HWTqcvMMY",
+   "story": "library/stories/3b10e462bc.jpg"
+  },
+  {
+   "id": "6f8f69e0f3",
+   "title": "Bam Bam",
+   "artist": "Camila Cabello, Ed Sheeran",
+   "artists": [
+    "Camila Cabello",
+    "Ed Sheeran"
+   ],
+   "album": "Familia",
+   "year": 2022,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.14,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6f8f69e0f3.m4a",
+   "cover": "library/covers/6f8f69e0f3.jpg",
+   "color": "#256a26",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:00:00Z",
+   "mime": "audio/mp4",
+   "size": 4143365,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:z54b7qAB7p0",
+   "story": "library/stories/6f8f69e0f3.jpg"
+  },
+  {
+   "id": "6bc0f140df",
+   "title": "Never Be the Same",
+   "artist": "Camila Cabello",
+   "artists": [
+    "Camila Cabello"
+   ],
+   "album": "Camila",
+   "year": 2017,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6bc0f140df.m4a",
+   "cover": "library/covers/6bc0f140df.jpg",
+   "color": "#150d82",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:59:47Z",
+   "mime": "audio/mp4",
+   "size": 3672792,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:ImDyCpr9CK4",
+   "story": "library/stories/6bc0f140df.jpg"
+  },
+  {
+   "id": "dd5cabe698",
+   "title": "Havana",
+   "artist": "Camila Cabello, Young Thug",
+   "artists": [
+    "Camila Cabello",
+    "Young Thug"
+   ],
+   "album": "Camila",
+   "year": 2017,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/dd5cabe698.m4a",
+   "cover": "library/covers/dd5cabe698.jpg",
+   "color": "#150d82",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:59:38Z",
+   "mime": "audio/mp4",
+   "size": 3516253,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:mJLDjIWuPXU",
+   "story": "library/stories/dd5cabe698.jpg"
+  },
+  {
+   "id": "a6592bc0b1",
+   "title": "Cuatro Babys",
+   "artist": "Maluma, Trap Capos, Noriel, Bryant Myers, Juhn",
+   "artists": [
+    "Maluma",
+    "Trap Capos",
+    "Noriel",
+    "Bryant Myers",
+    "Juhn"
+   ],
+   "album": "Cuatro Babys (feat. Trap Capos, Noriel, Bryant Myers & Juhn)",
+   "year": 2016,
+   "genre": "Electronic",
+   "subgenre": "Electro",
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 278.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a6592bc0b1.m4a",
+   "cover": "library/covers/a6592bc0b1.jpg",
+   "color": "#c30101",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:59:26Z",
+   "mime": "audio/mp4",
+   "size": 4499630,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:r5zprEcpnb0",
+   "story": "library/stories/a6592bc0b1.jpg"
+  },
+  {
+   "id": "d9cd478684",
+   "title": "Mala Mía",
+   "artist": "Maluma",
+   "artists": [
+    "Maluma"
+   ],
+   "album": "Mala Mía",
+   "year": 2018,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 180,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 183.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d9cd478684.m4a",
+   "cover": "library/covers/d9cd478684.jpg",
+   "color": "#9b7055",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:59:13Z",
+   "mime": "audio/mp4",
+   "size": 2973656,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:OrmRm8Weyzg",
+   "story": "library/stories/d9cd478684.jpg"
+  },
+  {
+   "id": "3e8b8f094d",
+   "title": "ADMV",
+   "artist": "Maluma",
+   "artists": [
+    "Maluma"
+   ],
+   "album": "Papi Juancho",
+   "year": 2020,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.7,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/3e8b8f094d.m4a",
+   "cover": "library/covers/3e8b8f094d.jpg",
+   "color": "#0b76f4",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:59:04Z",
+   "mime": "audio/mp4",
+   "size": 3134590,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:Oe2u0QqauRw",
+   "story": "library/stories/3e8b8f094d.jpg"
+  },
+  {
+   "id": "ed93da8038",
+   "title": "11 PM",
+   "artist": "Maluma",
+   "artists": [
+    "Maluma"
+   ],
+   "album": "11:11",
+   "year": 2019,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 190,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 175.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ed93da8038.m4a",
+   "cover": "library/covers/ed93da8038.jpg",
+   "color": "#122d7d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:58:55Z",
+   "mime": "audio/mp4",
+   "size": 2843920,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:8dZo9HNfjGo",
+   "story": "library/stories/ed93da8038.jpg"
+  },
+  {
+   "id": "98f8bc60a1",
+   "title": "HP",
+   "artist": "Maluma",
+   "artists": [
+    "Maluma"
+   ],
+   "album": "11:11",
+   "year": 2019,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 184,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 184.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/98f8bc60a1.m4a",
+   "cover": "library/covers/98f8bc60a1.jpg",
+   "color": "#122d7d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:58:47Z",
+   "mime": "audio/mp4",
+   "size": 2984742,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:yQMfh-rTuHw",
+   "story": "library/stories/98f8bc60a1.jpg"
+  },
+  {
+   "id": "9011cf3d93",
+   "title": "Sobrio",
+   "artist": "Maluma",
+   "artists": [
+    "Maluma"
+   ],
+   "album": "Sobrio",
+   "year": 2021,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9011cf3d93.m4a",
+   "cover": "library/covers/9011cf3d93.jpg",
+   "color": "#bb7d44",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:58:37Z",
+   "mime": "audio/mp4",
+   "size": 3814390,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:oL-q0BNF6Ro",
+   "story": "library/stories/9011cf3d93.jpg"
+  },
+  {
+   "id": "fda931cc47",
+   "title": "Borro Cassette",
+   "artist": "Maluma",
+   "artists": [
+    "Maluma"
+   ],
+   "album": "Pretty Boy, Dirty Boy",
+   "year": 2015,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 176,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 207.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/fda931cc47.m4a",
+   "cover": "library/covers/fda931cc47.jpg",
+   "color": "#8d8472",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:58:27Z",
+   "mime": "audio/mp4",
+   "size": 3354704,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:JtosGq7bsTA",
+   "story": "library/stories/fda931cc47.jpg"
+  },
+  {
+   "id": "a6f5fee8d9",
+   "title": "Corazón",
+   "artist": "Maluma, Nego do Borel",
+   "artists": [
+    "Maluma",
+    "Nego do Borel"
+   ],
+   "album": "F.A.M.E.",
+   "year": 2017,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "romantic",
+    "sad",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 99,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 184.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a6f5fee8d9.m4a",
+   "cover": "library/covers/a6f5fee8d9.jpg",
+   "color": "#6a696a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:58:15Z",
+   "mime": "audio/mp4",
+   "size": 2989021,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:hFjCphQtaZM",
+   "story": "library/stories/a6f5fee8d9.jpg"
+  },
+  {
+   "id": "c95e846baa",
+   "title": "Felices los 4",
+   "artist": "Maluma",
+   "artists": [
+    "Maluma"
+   ],
+   "album": "Felices los 4 (4 Versiones)",
+   "year": 2017,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 188,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c95e846baa.m4a",
+   "cover": "library/covers/c95e846baa.jpg",
+   "color": "#025b8d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:58:05Z",
+   "mime": "audio/mp4",
+   "size": 3719044,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:9rp10tWxZnk",
+   "story": "library/stories/c95e846baa.jpg"
+  },
+  {
+   "id": "b1a74e3ea6",
+   "title": "Hawái",
+   "artist": "Maluma",
+   "artists": [
+    "Maluma"
+   ],
+   "album": "Hawái",
+   "year": 2020,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b1a74e3ea6.m4a",
+   "cover": "library/covers/b1a74e3ea6.jpg",
+   "color": "#6b3f3e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:57:55Z",
+   "mime": "audio/mp4",
+   "size": 3222061,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:n_2ZYU72BYQ",
+   "story": "library/stories/b1a74e3ea6.jpg"
+  },
+  {
+   "id": "29dd93a4c7",
+   "title": "Qué Más Pues?",
+   "artist": "J Balvin, Maria Becerra",
+   "artists": [
+    "J Balvin",
+    "Maria Becerra"
+   ],
+   "album": "Qué Más Pues?",
+   "year": 2021,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/29dd93a4c7.m4a",
+   "cover": "library/covers/29dd93a4c7.jpg",
+   "color": "#a36d57",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:57:46Z",
+   "mime": "audio/mp4",
+   "size": 3517293,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:lTK-9-I_fRM",
+   "story": "library/stories/29dd93a4c7.jpg"
+  },
+  {
+   "id": "d2c1d57373",
+   "title": "Loco Contigo",
+   "artist": "DJ Snake, J Balvin, Tyga",
+   "artists": [
+    "DJ Snake",
+    "J Balvin",
+    "Tyga"
+   ],
+   "album": "Carte Blanche (Deluxe)",
+   "year": 2019,
+   "genre": "Latin",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 96,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 185.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d2c1d57373.m4a",
+   "cover": "library/covers/d2c1d57373.jpg",
+   "color": "#aa652e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:57:34Z",
+   "mime": "audio/mp4",
+   "size": 2996928,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:lRaV4sK4Gp4",
+   "story": "library/stories/d2c1d57373.jpg"
+  },
+  {
+   "id": "4b2f66f118",
+   "title": "Ambiente",
+   "artist": "J Balvin",
+   "artists": [
+    "J Balvin"
+   ],
+   "album": "Vibras",
+   "year": 2018,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 162,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 248.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/4b2f66f118.m4a",
+   "cover": "library/covers/4b2f66f118.jpg",
+   "color": "#f04b0f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:57:22Z",
+   "mime": "audio/mp4",
+   "size": 4026215,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:Oq4qZ0BtsnI",
+   "story": "library/stories/4b2f66f118.jpg"
+  },
+  {
+   "id": "e6903e430d",
+   "title": "Blanco",
+   "artist": "J Balvin",
+   "artists": [
+    "J Balvin"
+   ],
+   "album": "Colores",
+   "year": 2019,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 145.68,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e6903e430d.m4a",
+   "cover": "library/covers/e6903e430d.jpg",
+   "color": "#e01f40",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:57:14Z",
+   "mime": "audio/mp4",
+   "size": 2358012,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:zW68qbO7TTo",
+   "story": "library/stories/e6903e430d.jpg"
+  },
+  {
+   "id": "d82744c92e",
+   "title": "Rojo",
+   "artist": "J Balvin",
+   "artists": [
+    "J Balvin"
+   ],
+   "album": "Colores",
+   "year": 2020,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 172,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 150.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d82744c92e.m4a",
+   "cover": "library/covers/d82744c92e.jpg",
+   "color": "#e01f40",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:57:05Z",
+   "mime": "audio/mp4",
+   "size": 2439539,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:r0aQlz7L29Y",
+   "story": "library/stories/d82744c92e.jpg"
+  },
+  {
+   "id": "de10b1ceaa",
+   "title": "Morado",
+   "artist": "J Balvin",
+   "artists": [
+    "J Balvin"
+   ],
+   "album": "Colores",
+   "year": 2020,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 97,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/de10b1ceaa.m4a",
+   "cover": "library/covers/de10b1ceaa.jpg",
+   "color": "#e01f40",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:56:56Z",
+   "mime": "audio/mp4",
+   "size": 3240983,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:fXkrWt3Ij44",
+   "story": "library/stories/de10b1ceaa.jpg"
+  },
+  {
+   "id": "289c0b05c5",
+   "title": "Ay Vamos",
+   "artist": "J Balvin",
+   "artists": [
+    "J Balvin"
+   ],
+   "album": "La Familia B Sides",
+   "year": 2014,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/289c0b05c5.m4a",
+   "cover": "library/covers/289c0b05c5.jpg",
+   "color": "#81817e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:56:45Z",
+   "mime": "audio/mp4",
+   "size": 3663455,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:6B76JriqgSY",
+   "story": "library/stories/289c0b05c5.jpg"
+  },
+  {
+   "id": "146f984312",
+   "title": "Safari",
+   "artist": "J Balvin, Pharrell Williams, BIA, Sky",
+   "artists": [
+    "J Balvin",
+    "Pharrell Williams",
+    "BIA",
+    "Sky"
+   ],
+   "album": "Energía",
+   "year": 2016,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 180,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 205.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/146f984312.m4a",
+   "cover": "library/covers/146f984312.jpg",
+   "color": "#5f5a51",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:56:35Z",
+   "mime": "audio/mp4",
+   "size": 3327007,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:ZdIQ0Zv0DcY",
+   "story": "library/stories/146f984312.jpg"
+  },
+  {
+   "id": "a6ff2606ef",
+   "title": "Ginza",
+   "artist": "J Balvin",
+   "artists": [
+    "J Balvin"
+   ],
+   "album": "Energía",
+   "year": 2016,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 102,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 171.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a6ff2606ef.m4a",
+   "cover": "library/covers/a6ff2606ef.jpg",
+   "color": "#5f5a51",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:56:26Z",
+   "mime": "audio/mp4",
+   "size": 2768564,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:T2eguXvbV7s",
+   "story": "library/stories/a6ff2606ef.jpg"
+  },
+  {
+   "id": "a1f522e99d",
+   "title": "Mi Gente",
+   "artist": "J Balvin, Willy William",
+   "artists": [
+    "J Balvin",
+    "Willy William"
+   ],
+   "album": "Vibras",
+   "year": 2017,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 185.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a1f522e99d.m4a",
+   "cover": "library/covers/a1f522e99d.jpg",
+   "color": "#f04b0f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:56:17Z",
+   "mime": "audio/mp4",
+   "size": 2994530,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:uFuAHzHOGYQ",
+   "story": "library/stories/a1f522e99d.jpg"
+  },
+  {
+   "id": "6cd8ae1cfe",
+   "title": "LA CANCIÓN",
+   "artist": "J Balvin, Bad Bunny",
+   "artists": [
+    "J Balvin",
+    "Bad Bunny"
+   ],
+   "album": "OASIS",
+   "year": 2019,
+   "genre": "Latin",
+   "subgenre": "Urbano latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 242.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6cd8ae1cfe.m4a",
+   "cover": "library/covers/6cd8ae1cfe.jpg",
+   "color": "#00308f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:56:08Z",
+   "mime": "audio/mp4",
+   "size": 3925180,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:WsGnCt-gT44",
+   "story": "library/stories/6cd8ae1cfe.jpg"
+  },
+  {
+   "id": "714246c77a",
+   "title": "Neverita",
+   "artist": "Bad Bunny",
+   "artists": [
+    "Bad Bunny"
+   ],
+   "album": "Un Verano Sin Ti",
+   "year": 2022,
+   "genre": "Latin",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 183.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/714246c77a.m4a",
+   "cover": "library/covers/714246c77a.jpg",
+   "color": "#e63116",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:55:57Z",
+   "mime": "audio/mp4",
+   "size": 2971360,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:j97HJYmDdQg",
+   "story": "library/stories/714246c77a.jpg"
+  },
+  {
+   "id": "158df983d2",
+   "title": "WHERE SHE GOES",
+   "artist": "Bad Bunny",
+   "artists": [
+    "Bad Bunny"
+   ],
+   "album": "WHERE SHE GOES",
+   "year": 2023,
+   "genre": "Latin",
+   "subgenre": "Latin Music",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 271.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/158df983d2.m4a",
+   "cover": "library/covers/158df983d2.jpg",
+   "color": "#0b4c84",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:55:48Z",
+   "mime": "audio/mp4",
+   "size": 4398721,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:OmiyTUk-tgQ",
+   "story": "library/stories/158df983d2.jpg"
+  },
+  {
+   "id": "e6b316a785",
+   "title": "Ojitos Lindos",
+   "artist": "Bad Bunny, Bomba Estéreo",
+   "artists": [
+    "Bad Bunny",
+    "Bomba Estéreo"
+   ],
+   "album": "Un Verano Sin Ti",
+   "year": 2022,
+   "genre": "Latin",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 273.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e6b316a785.m4a",
+   "cover": "library/covers/e6b316a785.jpg",
+   "color": "#e63116",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:55:38Z",
+   "mime": "audio/mp4",
+   "size": 4421269,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:7GDp7S1HgSk",
+   "story": "library/stories/e6b316a785.jpg"
+  },
+  {
+   "id": "2c30162c49",
+   "title": "Yonaguni",
+   "artist": "Bad Bunny",
+   "artists": [
+    "Bad Bunny"
+   ],
+   "album": "Yonaguni",
+   "year": 2021,
+   "genre": "Latin",
+   "subgenre": "Reggaeton",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 211.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/2c30162c49.m4a",
+   "cover": "library/covers/2c30162c49.jpg",
+   "color": "#727972",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:55:21Z",
+   "mime": "audio/mp4",
+   "size": 3414481,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:4ANS5JbqEiI",
+   "story": "library/stories/2c30162c49.jpg"
+  },
+  {
+   "id": "60c3c09ad0",
+   "title": "Callaita",
+   "artist": "Bad Bunny, Tainy",
+   "artists": [
+    "Bad Bunny",
+    "Tainy"
+   ],
+   "album": "Callaita",
+   "year": 2019,
+   "genre": "Latin",
+   "subgenre": "Reggaeton",
+   "moods": [
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 176,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 250.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/60c3c09ad0.m4a",
+   "cover": "library/covers/60c3c09ad0.jpg",
+   "color": "#a4735b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:55:06Z",
+   "mime": "audio/mp4",
+   "size": 4054159,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:g5dLe5VPAAo",
+   "story": "library/stories/60c3c09ad0.jpg"
+  },
+  {
+   "id": "17fd1b672c",
+   "title": "Moscow Mule",
+   "artist": "Bad Bunny",
+   "artists": [
+    "Bad Bunny"
+   ],
+   "album": "Un Verano Sin Ti",
+   "year": 2022,
+   "genre": "Latin",
+   "subgenre": "Latin Music",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 246.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/17fd1b672c.m4a",
+   "cover": "library/covers/17fd1b672c.jpg",
+   "color": "#e63116",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:54:57Z",
+   "mime": "audio/mp4",
+   "size": 3981514,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:NBghhjuMNKM",
+   "story": "library/stories/17fd1b672c.jpg"
+  },
+  {
+   "id": "59be5f3093",
+   "title": "DÁKITI",
+   "artist": "Bad Bunny, Jhayco",
+   "artists": [
+    "Bad Bunny",
+    "Jhayco"
+   ],
+   "album": "DÁKITI",
+   "year": 2020,
+   "genre": "Latin",
+   "subgenre": "Latin Music",
+   "moods": [
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 213.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/59be5f3093.m4a",
+   "cover": "library/covers/59be5f3093.jpg",
+   "color": "#bc6343",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:54:34Z",
+   "mime": "audio/mp4",
+   "size": 3461415,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:2x9aY0QJR04",
+   "story": "library/stories/59be5f3093.jpg"
+  },
+  {
+   "id": "8db9627937",
+   "title": "Me Porto Bonito",
+   "artist": "Bad Bunny, Chencho Corleone",
+   "artists": [
+    "Bad Bunny",
+    "Chencho Corleone"
+   ],
+   "album": "Un Verano Sin Ti",
+   "year": 2022,
+   "genre": "Latin",
+   "subgenre": "Latin Music",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 191.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8db9627937.m4a",
+   "cover": "library/covers/8db9627937.jpg",
+   "color": "#e63116",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:54:22Z",
+   "mime": "audio/mp4",
+   "size": 3091927,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:K0vXF7lJcWY",
+   "story": "library/stories/8db9627937.jpg"
+  },
+  {
+   "id": "a1b1ae77e8",
+   "title": "Tití Me Preguntó",
+   "artist": "Bad Bunny",
+   "artists": [
+    "Bad Bunny"
+   ],
+   "album": "Un Verano Sin Ti",
+   "year": 2022,
+   "genre": "Latin",
+   "subgenre": "Latin Music",
+   "moods": [
+    "sad",
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 290.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a1b1ae77e8.m4a",
+   "cover": "library/covers/a1b1ae77e8.jpg",
+   "color": "#e63116",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:54:11Z",
+   "mime": "audio/mp4",
+   "size": 4692730,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:juRFjpB5Ppg",
+   "story": "library/stories/a1b1ae77e8.jpg"
+  },
+  {
+   "id": "c69be3f219",
+   "title": "Are You There?",
+   "artist": "Rema",
+   "artists": [
+    "Rema"
+   ],
+   "album": "Rave & Roses",
+   "year": 2022,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 195.35,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c69be3f219.m4a",
+   "cover": "library/covers/c69be3f219.jpg",
+   "color": "#d5be2a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:53:52Z",
+   "mime": "audio/mp4",
+   "size": 3160243,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:pVLyZeIGciQ",
+   "story": "library/stories/c69be3f219.jpg"
+  },
+  {
+   "id": "db735a8627",
+   "title": "Dirty",
+   "artist": "Rema",
+   "artists": [
+    "Rema"
+   ],
+   "album": "Rave & Roses",
+   "year": 2022,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 527.7,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/db735a8627.m4a",
+   "cover": "library/covers/db735a8627.jpg",
+   "color": "#d5be2a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:53:40Z",
+   "mime": "audio/mp4",
+   "size": 8535078,
+   "storage": "release",
+   "lufs": -16.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:iLA5CB94dxk",
+   "story": "library/stories/db735a8627.jpg"
+  },
+  {
+   "id": "26bca240f1",
+   "title": "Bounce",
+   "artist": "Rema",
+   "artists": [
+    "Rema"
+   ],
+   "album": "Bounce",
+   "year": 2021,
+   "genre": "Other",
+   "subgenre": "Afrobeats",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.78,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/26bca240f1.m4a",
+   "cover": "library/covers/26bca240f1.jpg",
+   "color": "#a5561f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:53:23Z",
+   "mime": "audio/mp4",
+   "size": 3038815,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:dRhGnQZIkKI",
+   "story": "library/stories/26bca240f1.jpg"
+  },
   {
    "id": "2dd67142cb",
    "title": "Ginger Me",
