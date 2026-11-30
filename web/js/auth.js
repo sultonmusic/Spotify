@@ -5,7 +5,7 @@ import {
   getAuth, onAuthStateChanged, signOut, createUserWithEmailAndPassword, signInWithEmailAndPassword,
   sendPasswordResetEmail, GoogleAuthProvider, signInWithPopup, RecaptchaVerifier, signInWithPhoneNumber,
 } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js";
-import { getFirestore, doc, getDoc, setDoc } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
+import { getFirestore, doc, getDoc, runTransaction } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
 import { exportUser, importUser, setRemoteSync } from "./store.js";
 
 const firebaseConfig = {
@@ -39,29 +39,41 @@ export function accountLabel(u = current) {
 
 const ref = (uid) => doc(db, "users", uid);
 const SYNC_FLAG = "ms.fb.uid";
+let pulledUid = null; // the account whose document this device has read (nothing is written before that)
+let retryTimer = null;
 
 async function pull(user) {
+  clearTimeout(retryTimer);
   try {
     const snap = await getDoc(ref(user.uid));
-    let first = true;
-    try { first = localStorage.getItem(SYNC_FLAG) !== user.uid; } catch { /* ignore */ }
-    // First time this device meets this account: keep favourites from both sides instead of letting one win.
-    importUser(snap.exists() ? snap.data() : null, { union: first });
+    if (current?.uid !== user.uid) return;
+    // favourites are merged song by song (see store.js), so both this device's and the account's are kept
+    importUser(snap.exists() ? snap.data() : null);
     try { localStorage.setItem(SYNC_FLAG, user.uid); } catch { /* ignore */ }
+    pulledUid = user.uid;
     await push();
   } catch (e) {
-    console.warn("account pull failed", e);
+    console.warn("account pull failed, retrying", e);
+    retryTimer = setTimeout(() => { if (current?.uid === user.uid) pull(user); }, 15_000);
   }
 }
 
+/** Writes this device's data into the account: read, merge, write in one transaction, so a device with an
+ *  older or emptier copy can never overwrite what another device saved. */
 async function push() {
-  if (!current) return;
-  try { await setDoc(ref(current.uid), { ...exportUser(), updatedAt: Date.now() }); }
-  catch (e) { console.warn("account push failed", e); }
+  if (!current || pulledUid !== current.uid) return;
+  const uid = current.uid;
+  try {
+    await runTransaction(db, async (tx) => {
+      const snap = await tx.get(ref(uid));
+      if (snap.exists()) importUser(snap.data());
+      tx.set(ref(uid), { ...exportUser(), updatedAt: Date.now() });
+    });
+  } catch (e) { console.warn("account push failed", e); }
 }
 
 function pushSoon() {
-  if (!current) return;
+  if (!current || pulledUid !== current.uid) return;
   clearTimeout(pushTimer);
   pushTimer = setTimeout(push, 2500);
 }
@@ -69,6 +81,7 @@ function pushSoon() {
 setRemoteSync(pushSoon);
 
 onAuthStateChanged(auth, (u) => {
+  if (u?.uid !== current?.uid) pulledUid = null;
   current = u;
   ready = true;
   notify();
@@ -84,7 +97,7 @@ export const signUp = (email, pass) => createUserWithEmailAndPassword(auth, emai
 export const signIn = (email, pass) => signInWithEmailAndPassword(auth, email, pass);
 export const resetPassword = (email) => sendPasswordResetEmail(auth, email);
 export const signInGoogle = () => signInWithPopup(auth, new GoogleAuthProvider());
-export async function logout() { await push(); try { localStorage.removeItem(SYNC_FLAG); } catch { /* ignore */ } await signOut(auth); }
+export async function logout() { await push(); pulledUid = null; try { localStorage.removeItem(SYNC_FLAG); } catch { /* ignore */ } await signOut(auth); }
 
 let verifier = null;
 /** Sends an SMS code. `host` is an element that stays in the page for the invisible reCAPTCHA. */

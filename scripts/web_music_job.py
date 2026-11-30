@@ -268,7 +268,27 @@ def wait_for_helper(job_id: str, minutes: int = 12) -> dict:
         if result:
             return result
         time.sleep(5)
+    if not helper_online():
+        raise RuntimeError("Yuklovchi qurilma o'chiq")
     raise RuntimeError("Yuklovchi qurilma vaqtida javob bermadi")
+
+
+def helper_online() -> bool:
+    try:
+        response = requests.get(f"{api_base()}/api/helper/status", timeout=20)
+        return bool(response.ok and response.json().get("online"))
+    except (requests.RequestException, ValueError):
+        return True  # can't tell: don't pause on a hiccup of our own
+
+
+def pause_batch(job_id: str) -> bool:
+    """The relay starts this list again as soon as the phone reconnects."""
+    try:
+        response = requests.post(f"{api_base()}/internal/dl/pause", headers={"X-Relay-Key": dl_key()},
+                                 json={"job_id": job_id}, timeout=20)
+        return response.ok
+    except requests.RequestException:
+        return False
 
 
 def process_dj_query(job_id: str, result_path: Path, query: str) -> None:
@@ -302,13 +322,13 @@ def process_dj_query(job_id: str, result_path: Path, query: str) -> None:
         chosen = used
 
         with tempfile.TemporaryDirectory(prefix="cavi-dj-yt-") as temp_dir:
-            source = Path(temp_dir) / "song.mp3"
+            source = Path(temp_dir) / f"song.{got.get('ext') or 'mp3'}"
             update_status(job_id, "PROCESSING", f"{name}: saytga qo'shilmoqda…", {"title": title, "artist": artist})
             station.bot.download(got["file_id"], source)
             if got.get("message_id"):
                 station.bot.safe("deleteMessage", chat_id=got.get("chat_id") or owner, message_id=got["message_id"])
             unique = "yt:" + chosen["id"]
-            media = {"file_name": f"{name}.mp3", "file_unique_id": unique, "file_size": source.stat().st_size,
+            media = {"file_name": f"{name}.{source.suffix[1:]}", "file_unique_id": unique, "file_size": source.stat().st_size,
                      "performer": artist, "title": title}
             last = [0.0]
 
@@ -336,7 +356,9 @@ def process_dj_query(job_id: str, result_path: Path, query: str) -> None:
     update_status(job_id, state, message, result)
 
 
-BATCH_BUDGET_SECONDS = 16 * 60  # one run; the rest continues in the next run of this workflow
+BATCH_BUDGET_SECONDS = 26 * 60  # one run; the rest continues in the next run of this workflow
+BATCH_MAX = 1000
+PREFETCH = 3  # songs the phone works on ahead, so it never waits for the station
 
 
 def batch_progress(job_id: str) -> list:
@@ -418,7 +440,7 @@ def process_dj_batch(job_id: str, result_path: Path, queries: list[str]) -> None
                                  json={"mode": "site", "job_id": helper_id, "chat_id": owner,
                                        "video_id": chosen["id"], "line": name[:200]})
         response.raise_for_status()
-        if not response.json().get("helperOnline"):
+        if not response.json().get("helperOnline") and not helper_online():
             raise RuntimeError("Yuklovchi qurilma o'chiq")
         prepared[k] = ("q", (candidates, artist, title, name, helper_id))
 
@@ -428,12 +450,12 @@ def process_dj_batch(job_id: str, result_path: Path, queries: list[str]) -> None
         if not chosen:
             return "f", None
         with tempfile.TemporaryDirectory(prefix="cavi-dj-batch-") as temp_dir:
-            source = Path(temp_dir) / "song.mp3"
+            source = Path(temp_dir) / f"song.{got.get('ext') or 'mp3'}"
             station.bot.download(got["file_id"], source)
             if got.get("message_id"):
                 station.bot.safe("deleteMessage", chat_id=got.get("chat_id") or owner, message_id=got["message_id"])
             unique = "yt:" + chosen["id"]
-            media = {"file_name": f"{name}.mp3", "file_unique_id": unique, "file_size": source.stat().st_size,
+            media = {"file_name": f"{name}.{source.suffix[1:]}", "file_unique_id": unique, "file_size": source.stat().st_size,
                      "performer": artist, "title": title}
             song, outcome = station.import_song(
                 {"message_id": 0, "caption": ""}, "audio", media, unique, lambda _m: None,
@@ -442,26 +464,41 @@ def process_dj_batch(job_id: str, result_path: Path, queries: list[str]) -> None
         return ("d" if outcome == "duplicate" else "a"), song.get("id")
 
     stopped = ""
+    paused = False
     k = len(items)
     report(f"{k}/{total} tayyor. Davom etmoqda…")
+    net_errors = 0
     while k < total:
         if time.monotonic() - started > BATCH_BUDGET_SECONDS:
             break
         try:
             prepare(k)
             if time.monotonic() - started < BATCH_BUDGET_SECONDS - 180:
-                try:
-                    prepare(k + 1)  # the phone makes the next MP3 while this one is being added
-                except Exception as exc:
-                    print(f"[web-music] prefetch {k + 1} failed: {exc}")
+                for ahead in range(k + 1, min(total, k + 1 + PREFETCH)):
+                    try:
+                        prepare(ahead)  # the phone makes the next MP3s while this one is being added
+                    except Exception as exc:
+                        print(f"[web-music] prefetch {ahead} failed: {exc}")
+                        break
             kind, data = prepared.pop(k)
             items.append([kind, data] if kind != "q" else list(add_prepared(data)))
+            net_errors = 0
         except RuntimeError as exc:
-            if "o'chiq" in str(exc):
-                stopped = str(exc)
+            if "o'chiq" in str(exc):  # the phone is off or asleep: wait for it instead of failing the rest
+                prepared.pop(k, None)
+                paused = True
                 break
             print(f"[web-music] batch item {k} failed: {exc}")
             items.append(["f", None])
+        except requests.RequestException as exc:  # internet/relay hiccup: the same song again a bit later
+            prepared.pop(k, None)
+            net_errors += 1
+            print(f"[web-music] network error on item {k} ({net_errors}): {exc}")
+            if net_errors >= 4:
+                paused = True
+                break
+            time.sleep(20 * net_errors)
+            continue
         except Exception as exc:
             print(f"[web-music] batch item {k} failed: {exc}")
             items.append(["f", None])
@@ -471,14 +508,20 @@ def process_dj_batch(job_id: str, result_path: Path, queries: list[str]) -> None
     added = sum(1 for code, _ in items if code == "a")
     result = {"origin": "dj-batch", "total": total, "items": items, "outcome": "added",
               "telegramChatId": owner}
-    if stopped:
+    if paused:
+        result["paused"] = True
+        if not pause_batch(job_id):  # the relay can't keep it: try again in a new run
+            result["continued"] = continue_batch(job_id)
+    elif stopped:
         result["stopped"] = stopped
     elif k < total:
         result["continued"] = continue_batch(job_id)
         if not result["continued"]:
             result["stopped"] = "Davom ettirib bo'lmadi"
     result_path.write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
-    report(f"{k}/{total} tayyor ({added} ta qo'shildi)" + (" — davom etadi…" if result.get("continued") else ""))
+    report(f"{k}/{total} tayyor ({added} ta qo'shildi)" + (
+        " — ⏸ yuklovchi telefon o'chiq, ulanishi bilan o'zi davom etadi" if paused
+        else " — davom etadi…" if result.get("continued") else ""))
 
 
 def process(job_id: str, result_path: Path) -> None:
@@ -495,7 +538,7 @@ def process(job_id: str, result_path: Path) -> None:
             process_dj_query(job_id, result_path, str(request.get("query") or "").strip()[:120])
             return
         if isinstance(request, dict) and request.get("origin") == "dj-batch":
-            queries = [str(q).strip()[:120] for q in request.get("queries") or [] if str(q).strip()][:300]
+            queries = [str(q).strip()[:120] for q in request.get("queries") or [] if str(q).strip()][:BATCH_MAX]
             process_dj_batch(job_id, result_path, queries)
             return
         process_recognition(job_id, result_path, data, meta)
@@ -544,6 +587,10 @@ def finalize(job_id: str, result_path: Path, workflow_outcome: str) -> None:
             items = result.get("items") or []
             done = len(items)
             added = sum(1 for code, _ in items if code == "a")
+            if result.get("paused"):
+                update_status(job_id, "PROCESSING", f"⏸ {done}/{result.get('total')} tayyor. Yuklovchi telefon o'chiq — "
+                              "ulanishi bilan o'zi davom etadi.", result)
+                return
             if result.get("continued"):
                 update_status(job_id, "PROCESSING", f"{done}/{result.get('total')} tayyor — davom etadi…", result)
                 return

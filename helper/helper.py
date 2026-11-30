@@ -81,7 +81,28 @@ def remember(video_id: str, file_id: str) -> None:
     CACHE_FILE.write_text(json.dumps(cache), encoding="utf-8")
 
 
-def to_mp3(video_id: str, folder: Path) -> dict:
+def to_mp3(video_id: str, folder: Path, original: bool = False) -> dict:
+    """original: YouTube's own AAC (m4a) file as it is, without re-encoding (the station encodes it anyway),
+    which saves the phone most of the work. Otherwise (or when there is no m4a) an MP3 for the chat."""
+    if original:
+        opts = {"format": "bestaudio[ext=m4a]/bestaudio[acodec^=mp4a]", "outtmpl": str(folder / "%(id)s.%(ext)s"),
+                "noplaylist": True, "quiet": True, "no_warnings": True, "noprogress": True}
+        try:
+            with yt_dlp.YoutubeDL(opts) as ydl:
+                info = ydl.extract_info(f"https://www.youtube.com/watch?v={video_id}", download=True)
+            path = next((p for p in folder.glob(f"{info['id']}.*") if p.suffix in (".m4a", ".mp4")), None)
+            if path and path.stat().st_size <= MAX_UPLOAD:
+                if path.suffix != ".m4a":
+                    path = path.rename(path.with_suffix(".m4a"))
+                return {"path": path, "ext": "m4a", "title": info.get("title") or video_id,
+                        "performer": (info.get("artist") or info.get("uploader") or "").strip(),
+                        "duration": int(info.get("duration") or 0)}
+        except Exception as exc:
+            if "available" in str(exc).lower() or "blocked" in str(exc).lower():
+                raise
+            log("m4a bo'lmadi, MP3 qilinadi:", str(exc)[:120])
+        for p in folder.glob("*"):
+            p.unlink(missing_ok=True)
     opts = {
         "format": "bestaudio/best",
         "outtmpl": str(folder / "%(id)s.%(ext)s"),
@@ -96,7 +117,7 @@ def to_mp3(video_id: str, folder: Path) -> dict:
     path = folder / f"{info['id']}.mp3"
     if path.stat().st_size > MAX_UPLOAD:
         raise ValueError(f"Audio juda katta ({path.stat().st_size // (1024 * 1024)} MB). Chegara: 50 MB.")
-    return {"path": path, "title": info.get("title") or video_id,
+    return {"path": path, "ext": "mp3", "title": info.get("title") or video_id,
             "performer": (info.get("artist") or info.get("uploader") or "").strip(),
             "duration": int(info.get("duration") or 0)}
 
@@ -112,13 +133,13 @@ def split_line(line: str):
 def upload_mp3(chat_id, video_id: str, line: str, silent: bool = False) -> dict:
     """MP3 tayyorlab Telegram'ga yuboradi; Telegram javobidagi xabarni qaytaradi."""
     with tempfile.TemporaryDirectory() as tmp:
-        a = to_mp3(video_id, Path(tmp))
+        a = to_mp3(video_id, Path(tmp), original=silent)
         artist, title = split_line(line or "")
         data = {"chat_id": chat_id, "title": title or a["title"], "performer": artist or a["performer"],
                 "duration": a["duration"], "disable_notification": "true" if silent else None}
         with open(a["path"], "rb") as fh:
             r = session.post(API + "sendAudio", data={k: str(v) for k, v in data.items() if v},
-                             files={"audio": (f"{(artist + ' - ' + title) if artist else a['title']}.mp3", fh)},
+                             files={"audio": (f"{(artist + ' - ' + title) if artist else a['title']}.{a['ext']}", fh)},
                              timeout=300)
         res = r.json()
     if not res.get("ok"):
@@ -126,6 +147,7 @@ def upload_mp3(chat_id, video_id: str, line: str, silent: bool = False) -> dict:
     file_id = (res["result"].get("audio") or {}).get("file_id")
     if file_id:
         remember(video_id, file_id)
+    res["result"]["_ext"] = a["ext"]
     return res["result"]
 
 
@@ -199,7 +221,7 @@ def handle_site(job: dict) -> None:
             if msg is None:
                 raise
         report(job_id, file_id=(msg.get("audio") or {}).get("file_id"), message_id=msg.get("message_id"),
-               chat_id=job["chat_id"])
+               chat_id=job["chat_id"], ext=msg.get("_ext") or "mp3")
         log("sayt uchun tayyor:", video_id)
     except Exception as exc:
         reason = re.sub(r"\x1b\[[0-9;]*m", "", str(exc)).strip().split("\n")[0][:250]

@@ -12,7 +12,7 @@ import { reelUrl, runReel, reelCard, resumeReels } from "./reel.js";
 
 const KEY = "ms.addchat.v1";
 const FILE_LINES = 5; // more lines than this → sent as a .txt file
-const MAX_LINES = 300;
+const MAX_LINES = 1000;
 const SHOWN = 8;
 
 let chat = load();
@@ -63,13 +63,34 @@ async function start(entry) {
     if (!res.jobId) throw new Error(res.error || "no job");
     entry.jobId = res.jobId;
     entry.status = "running";
+    entry.tries = 0;
   } catch (error) {
-    entry.status = error.helperOffline ? "offline" : "failed";
-    entry.message = error.helperOffline ? "" : String(error.message || "");
+    // no internet, the relay or the phone unreachable: the list is sent again by itself (see autoRetry)
+    entry.status = "retrying";
+    entry.tries = (entry.tries || 0) + 1;
+    entry.nextTry = Date.now() + Math.min(5 * 60_000, 15_000 * 2 ** Math.min(entry.tries, 5));
+    entry.message = String(error.message || "");
   }
   save(); redraw();
   ensurePolling();
 }
+
+// Lists that couldn't start or stopped because the phone/internet was down continue by themselves.
+const RESUMABLE = /o'chiq|offline|Davom ettirib|network|fetch|Failed|HTTP 5/i;
+function autoRetry() {
+  if (navigator.onLine === false) return;
+  for (const entry of chat) {
+    if (entry.me || entry.kind === "reel" || !entry.queries) continue;
+    const stuck = entry.status === "retrying" || entry.status === "offline" ||
+      (entry.status === "failed" && (!entry.jobId || RESUMABLE.test(entry.message || "")));
+    if (stuck && Date.now() >= (entry.nextTry || 0)) {
+      entry.jobId = null;
+      start(entry);
+    }
+  }
+}
+window.addEventListener("online", () => { chat.forEach((e) => { e.nextTry = 0; }); autoRetry(); });
+setInterval(autoRetry, 20_000);
 
 let lastReload = 0;
 async function pollOnce() {
@@ -89,7 +110,10 @@ async function pollOnce() {
       }
     });
     if (job.status === "COMPLETED" || job.status === "DUPLICATE") { entry.status = "done"; finished = changed = true; }
-    else if (job.status === "FAILED") { entry.status = "failed"; entry.message = job.message || ""; finished = changed = true; }
+    else if (job.status === "FAILED") {
+      entry.status = "failed"; entry.message = job.message || ""; finished = changed = true;
+      entry.nextTry = Date.now() + 60_000; // resumable failures (phone off) start again by themselves
+    }
     else if (entry.message !== (job.message || "")) { entry.message = job.message || ""; changed = true; }
   }
   // added songs appear on the site after it redeploys: refresh the catalog now and then
@@ -179,6 +203,7 @@ function botBubble(entry) {
     running: t("addchat.running", { done, total }),
     done: t("addchat.done"),
     offline: t("addchat.offline"),
+    retrying: t("addchat.retrying"),
     failed: t("addchat.failed"),
   }[entry.status] || "";
   const box = h("div", { class: "dj-msg ac-reply" }, h("div", { class: "dj-text" }, head));
@@ -189,7 +214,7 @@ function botBubble(entry) {
   if (c.f) parts.push(`❌ ${t("addchat.errors", { n: c.f })}`);
   if (c.wait && entry.status === "running") parts.push(`⏳ ${t("addchat.waiting", { n: c.wait })}`);
   if (parts.length) box.append(h("div", { class: "ac-counts" }, parts.join(" · ")));
-  if (entry.status === "running" || entry.status === "sending") {
+  if (entry.status === "running" || entry.status === "sending" || entry.status === "retrying") {
     box.append(h("div", { class: "ac-bar" }, h("i", { style: { width: `${Math.round((done / total) * 100)}%` } })));
   }
   if (entry.message && entry.status !== "done") box.append(h("div", { class: "dj-catalog-status" }, entry.message));

@@ -83,13 +83,13 @@ export function artistColor(name) {
 const LS_KEY = "ms.user.v1";
 
 function blankUser() {
-  return { plays: {}, last: {}, skips: {}, favs: {}, favOrder: [], favTs: 0, history: [], listen: 0, since: Date.now() };
+  return { plays: {}, last: {}, skips: {}, favs: {}, favDel: {}, favOrder: [], favTs: 0, history: [], listen: 0, since: Date.now() };
 }
 
 function loadUser() {
   try {
     const raw = localStorage.getItem(LS_KEY);
-    if (raw) return { ...blankUser(), ...JSON.parse(raw) };
+    if (raw) { const u = { ...blankUser(), ...JSON.parse(raw) }; u.favDel = u.favDel || {}; return u; }
   } catch { /* storage unavailable */ }
   return blankUser();
 }
@@ -113,26 +113,38 @@ export function setRemoteSync(fn) { remoteSync = fn; }
 /** Personal data as a plain object for the account document. */
 export function exportUser() {
   return {
-    plays: user.plays, last: user.last, skips: user.skips, favs: user.favs, favOrder: user.favOrder || [],
+    plays: user.plays, last: user.last, skips: user.skips, favs: user.favs, favDel: user.favDel || {}, favOrder: user.favOrder || [],
     favTs: user.favTs || 0, history: user.history.slice(0, 120), listen: Math.round(user.listen || 0), since: user.since,
   };
 }
 
-/** Merges the account document into this device. union: favourites from both sides are kept (first sign-in on a device). */
-export function importUser(r, { union = false } = {}) {
+/** Favourites from another copy (account document or Telegram cloud) merged song by song: each song keeps
+ *  its latest action (liked at / removed at), so no device can wipe the list by writing an older or empty copy. */
+function mergeFavs(rFavs = {}, rDel = {}, rOrder = [], rTs = 0) {
+  user.favDel = user.favDel || {};
+  for (const [id, t] of Object.entries(rDel || {})) if (+t > (user.favDel[id] || 0)) user.favDel[id] = +t;
+  for (const [id, t] of Object.entries(rFavs || {})) {
+    const at = typeof t === "number" ? t : 1;
+    if (at > (user.favs[id] || 0)) user.favs[id] = at;
+  }
+  for (const id of Object.keys(user.favs)) if ((user.favDel[id] || 0) >= user.favs[id]) delete user.favs[id];
+  for (const id of Object.keys(user.favDel)) if (user.favs[id]) delete user.favDel[id];
+  const old = Date.now() - 365 * 86400_000;
+  for (const [id, t] of Object.entries(user.favDel)) if (t < old) delete user.favDel[id];
+  // the order: the copy that was rearranged last leads, songs only the other one has follow
+  const [first, second] = (rTs || 0) > (user.favTs || 0) ? [rOrder || [], user.favOrder || []] : [user.favOrder || [], rOrder || []];
+  const seen = new Set();
+  user.favOrder = [...first, ...second].filter((id) => user.favs[id] && !seen.has(id) && seen.add(id));
+  user.favTs = Math.max(user.favTs || 0, rTs || 0);
+}
+
+/** Merges the account document into this device (nothing on either side is lost). */
+export function importUser(r) {
   if (!r) return;
   for (const [id, n] of Object.entries(r.plays || {})) user.plays[id] = Math.max(user.plays[id] || 0, n);
   for (const [id, n] of Object.entries(r.last || {})) user.last[id] = Math.max(user.last[id] || 0, n);
   for (const [id, n] of Object.entries(r.skips || {})) user.skips[id] = Math.max(user.skips[id] || 0, n);
-  if (union) {
-    for (const [id, t] of Object.entries(r.favs || {})) if (!user.favs[id]) user.favs[id] = t;
-    user.favOrder = [...(user.favOrder || []).filter((id) => user.favs[id]), ...(r.favOrder || []).filter((id) => user.favs[id] && !(user.favOrder || []).includes(id))];
-    user.favTs = Math.max(user.favTs || 0, r.favTs || 0, Date.now());
-  } else if ((r.favTs || 0) > (user.favTs || 0)) {
-    user.favs = { ...(r.favs || {}) };
-    user.favOrder = [...(r.favOrder || [])];
-    user.favTs = r.favTs;
-  }
+  mergeFavs(r.favs, r.favDel, r.favOrder, r.favTs);
   const seen = new Set(user.history.map((h) => `${h.id}:${Math.floor(h.t / 1000)}`));
   for (const h of r.history || []) {
     const k = `${h.id}:${Math.floor(h.t / 1000)}`;
@@ -153,9 +165,11 @@ export const plays = (id) => user.plays[id] || 0;
 
 export function toggleFav(id) {
   const fav = !user.favs[id];
-  if (fav) user.favs[id] = Date.now();
+  user.favDel = user.favDel || {};
+  if (fav) { user.favs[id] = Date.now(); delete user.favDel[id]; }
   else {
     delete user.favs[id];
+    user.favDel[id] = Date.now();
     user.favOrder = (user.favOrder || []).filter((x) => x !== id);
   }
   user.favTs = Date.now();
@@ -248,6 +262,7 @@ function snapshot() {
   chunk("s", Object.entries(user.skips).map(([id, n]) => `${id}:${b36(n)}`), out);
   chunk("f", Object.entries(user.favs).map(([id, t]) => `${id}:${b36(t / 1000)}`), out);
   chunk("o", (user.favOrder || []).filter((id) => user.favs[id]), out);
+  chunk("d", Object.entries(user.favDel || {}).map(([id, t]) => `${id}:${b36(t / 1000)}`), out);
   chunk("h", user.history.slice(0, 120).map((h) => `${h.id}:${b36(h.t / 1000)}`), out);
   return out;
 }
@@ -261,7 +276,7 @@ function entries(data, prefix) {
 async function pull() {
   if (!cloudAvailable()) return;
   try {
-    const keys = (await cloud.keys()).filter((k) => /^(m|[psfho]\d+)$/.test(k));
+    const keys = (await cloud.keys()).filter((k) => /^(m|[psfhod]\d+)$/.test(k));
     const data = await cloud.getMany(keys);
     const meta = data.m ? JSON.parse(data.m) : {};
     for (const [id, n, t] of entries(data, "p")) {
@@ -269,12 +284,9 @@ async function pull() {
       user.last[id] = Math.max(user.last[id] || 0, unb36(t) * 1000);
     }
     for (const [id, n] of entries(data, "s")) user.skips[id] = Math.max(user.skips[id] || 0, unb36(n));
-    if ((meta.ft || 0) > (user.favTs || 0)) {
-      user.favs = {};
-      for (const [id, t] of entries(data, "f")) user.favs[id] = unb36(t) * 1000;
-      user.favOrder = entries(data, "o").map(([id]) => id);
-      user.favTs = meta.ft;
-    }
+    mergeFavs(Object.fromEntries(entries(data, "f").map(([id, t]) => [id, unb36(t) * 1000])),
+      Object.fromEntries(entries(data, "d").map(([id, t]) => [id, unb36(t) * 1000])),
+      entries(data, "o").map(([id]) => id), meta.ft || 0);
     const seen = new Set(user.history.map((h) => `${h.id}:${Math.floor(h.t / 1000)}`));
     for (const [id, t] of entries(data, "h")) {
       const k = `${id}:${unb36(t)}`;
@@ -289,10 +301,12 @@ async function pull() {
     for (const s of lib.songs) s._plays = user.plays[s.id] || 0;
     try { localStorage.setItem(LS_KEY, JSON.stringify(user)); } catch { /* ignore */ }
     emit("user", {});
+    emit("favs", { sync: true });
     pushSoon();
   } catch (e) {
+    // never write over the cloud copy without having read it: try again later
     console.warn("cloud pull failed", e);
-    pulled = true;
+    setTimeout(pull, 30_000);
   }
 }
 

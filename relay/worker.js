@@ -418,6 +418,25 @@ export class TelegramInbox extends DurableObject {
     this.sql.exec("CREATE TABLE IF NOT EXISTS dl_jobs (id INTEGER PRIMARY KEY AUTOINCREMENT, body TEXT NOT NULL, created_at INTEGER NOT NULL)");
     // What the helper reports back for website (DJ) downloads: the Telegram file_id of the MP3, or an error.
     this.sql.exec("CREATE TABLE IF NOT EXISTS dl_results (job TEXT PRIMARY KEY, body TEXT NOT NULL, created_at INTEGER NOT NULL)");
+    // «Qo'shiq qo'shish» lists waiting for the phone: started again as soon as it reconnects
+    this.sql.exec("CREATE TABLE IF NOT EXISTS dl_paused (job TEXT PRIMARY KEY, created_at INTEGER NOT NULL)");
+  }
+
+  /** The phone is back: lists that waited for it continue (a new run of the website music workflow). */
+  async resumePaused() {
+    if (this.resuming) return; // one at a time: claims arrive every few seconds
+    this.resuming = true;
+    try { await this.dispatchPaused(); } finally { this.resuming = false; }
+  }
+  async dispatchPaused() {
+    const rows = this.sql.exec("SELECT job FROM dl_paused ORDER BY created_at").toArray();
+    for (const { job } of rows) {
+      const res = await github(this.env, "/actions/workflows/web-music.yml/dispatches", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ref: this.env.BRANCH, inputs: { job_id: job } }),
+      }).catch(() => null);
+      if (res?.ok) this.sql.exec("DELETE FROM dl_paused WHERE job = ?", job);
+    }
   }
 
   helperOnline() {
@@ -437,6 +456,15 @@ export class TelegramInbox extends DurableObject {
       this.sql.exec("DELETE FROM dl_jobs WHERE created_at < ?", now - 12 * 60 * 60_000);
       this.sql.exec("INSERT INTO dl_jobs (body, created_at) VALUES (?, ?)", body, now);
       return Response.json({ ok: true, helperOnline: this.helperOnline() });
+    }
+    if (url.pathname === "/dl/pause" && request.method === "POST") {
+      let job;
+      try { job = String((await request.json())?.job_id || ""); } catch { job = ""; }
+      if (!/^[a-f0-9-]{36}$/i.test(job)) return Response.json({ error: "invalid job" }, { status: 400 });
+      this.sql.exec("INSERT OR REPLACE INTO dl_paused VALUES (?, ?)", job, Date.now());
+      this.sql.exec("DELETE FROM dl_paused WHERE created_at < ?", Date.now() - 14 * 86400_000);
+      if (this.helperOnline()) this.ctx.waitUntil(this.resumePaused()); // it came back in the meantime
+      return Response.json({ ok: true });
     }
     if (url.pathname === "/dl/online" && request.method === "GET") {
       return Response.json({ online: this.helperOnline() });
@@ -462,6 +490,7 @@ export class TelegramInbox extends DurableObject {
     if (url.pathname === "/dl/claim" && request.method === "GET") {
       const timeout = Math.max(0, Math.min(25, Number(url.searchParams.get("timeout") || 0)));
       const until = Date.now() + timeout * 1000;
+      if (this.sql.exec("SELECT COUNT(*) AS n FROM dl_paused").toArray()[0].n) this.ctx.waitUntil(this.resumePaused());
       for (;;) {
         this.sql.exec("INSERT OR REPLACE INTO meta VALUES ('helperSeen', ?)", Date.now());
         const row = this.sql.exec("SELECT id, body FROM dl_jobs ORDER BY id LIMIT 1").toArray()[0];
@@ -634,7 +663,7 @@ export class WebMusicJobs extends DurableObject {
       let result = null;
       if (update.result && typeof update.result === "object") {
         result = JSON.stringify(update.result);
-        if (result.length > 24_000) return Response.json({ error: "result is too large" }, { status: 413 });
+        if (result.length > 64_000) return Response.json({ error: "result is too large" }, { status: 413 });
       }
       const message = String(update.message || "").slice(0, 240);
       this.sql.exec("UPDATE jobs SET status = ?, message = ?, result = COALESCE(?, result), updated_at = ? WHERE id = ?",
@@ -850,7 +879,7 @@ async function queueDjQuery(request, env, rawQuery) {
 
 // "Qo'shiq qo'shish" chat: one message (or a .txt list) with up to 300 songs/artists. They go into ONE job
 // that the station works through one by one (continuing in follow-up runs), skipping songs it already has.
-const DJ_BATCH_MAX = 300;
+const DJ_BATCH_MAX = 1000;
 async function queueDjBatch(request, env) {
   if (!musicCors(request)["Access-Control-Allow-Origin"]) return musicJson(request, { error: "origin not allowed" }, 403);
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
@@ -866,7 +895,6 @@ async function queueDjBatch(request, env) {
   if (!queries.length) return musicJson(request, { error: "empty list" }, 400);
   if (queries.length > DJ_BATCH_MAX) return musicJson(request, { error: `at most ${DJ_BATCH_MAX} songs at once` }, 413);
   const online = await telegramInbox(env).fetch("https://telegram-inbox/dl/online").then((r) => r.json()).catch(() => ({}));
-  if (!online.online) return musicJson(request, { error: "download helper is offline", helperOffline: true }, 503);
   const id = crypto.randomUUID();
   const payload = new TextEncoder().encode(JSON.stringify({ origin: "dj-batch", queries }));
   const meta = { id, uid: DJ_PUBLIC_UID, fileName: "dj-batch.json", mime: "application/json",
@@ -875,6 +903,14 @@ async function queueDjBatch(request, env) {
   const saved = await stub.fetch("https://music-jobs/create", { method: "POST",
     headers: { "Content-Type": "application/octet-stream", "X-Music-Meta": encodeJsonHeader(meta) }, body: payload });
   if (!saved.ok) return musicJson(request, await saved.json().catch(() => ({ error: "could not queue this list" })), saved.status);
+  if (!online.online) { // the phone is off: the list waits and starts by itself when it reconnects
+    await telegramInbox(env).fetch("https://telegram-inbox/dl/pause", { method: "POST",
+      headers: { "Content-Type": "application/json" }, body: JSON.stringify({ job_id: id }) });
+    await stub.fetch(`https://music-jobs/status/${id}`, { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ uid: DJ_PUBLIC_UID, status: "PROCESSING",
+        message: "⏸ Yuklovchi telefon o'chiq — ulanishi bilan ro'yxat o'zi boshlanadi." }) });
+    return musicJson(request, { jobId: id, status: "QUEUED", count: queries.length, waiting: true }, 202);
+  }
   const dispatch = await github(env, "/actions/workflows/web-music.yml/dispatches", {
     method: "POST", headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ ref: env.BRANCH, inputs: { job_id: id } }),
@@ -964,7 +1000,7 @@ async function handle(request, env, ctx) {
   const url = new URL(request.url);
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
   if (url.pathname === "/telegram-webhook" && request.method === "POST") return telegramWebhook(request, env, ctx);
-  if (["/internal/dl/enqueue", "/internal/dl/claim", "/internal/dl/result"].includes(url.pathname)) {
+  if (["/internal/dl/enqueue", "/internal/dl/claim", "/internal/dl/result", "/internal/dl/pause"].includes(url.pathname)) {
     // Station and the owner's download helper both hold the bot token; the key is derived from it.
     if (!env.TELEGRAM_BOT_TOKEN || request.headers.get("X-Relay-Key") !== await sha256(`cavi-dl:${env.TELEGRAM_BOT_TOKEN}`)) {
       return new Response("forbidden", { status: 403 });
