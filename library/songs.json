@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T13:49:40Z",
- "count": 1230,
+ "updatedAt": "2026-11-30T14:15:00Z",
+ "count": 1290,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -8761,7 +8761,9 @@
    "verified": false
   },
   "Sevara Nazarkhan": {
-   "aliases": [],
+   "aliases": [
+    "Sevara Nazarxon"
+   ],
    "verified": true,
    "deezerId": 240585,
    "itunesId": 4221631,
@@ -9136,9 +9138,2963 @@
    "verified": false,
    "checked": "2026-11-30T13:46:25Z",
    "ytPhotoChecked": "2026-11-30T13:46:26Z"
+  },
+  "Shohrux Ummon": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 68840902,
+   "itunesId": 1471172932,
+   "deezer": "https://www.deezer.com/artist/68840902",
+   "apple": "https://music.apple.com/us/artist/shohrux-ummon/1471172932",
+   "image": "library/artists/shohrux-ummon.jpg",
+   "color": "#1a4175",
+   "checked": "2026-11-30T13:51:32Z",
+   "verifiedAt": "2026-11-30T13:51:32Z",
+   "fans": 64,
+   "albums": 27
+  },
+  "Jasur Ummon": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 190837197,
+   "deezer": "https://www.deezer.com/artist/190837197",
+   "image": "library/artists/jasur-ummon.jpg",
+   "color": "#337082",
+   "checked": "2026-11-30T13:51:33Z",
+   "verifiedAt": "2026-11-30T13:51:33Z",
+   "fans": 1,
+   "albums": 4
+  },
+  "ILYOR ORIPOV": {
+   "aliases": [],
+   "verified": false
+  },
+  "Ummon": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5251360,
+   "itunesId": 598034416,
+   "deezer": "https://www.deezer.com/artist/5251360",
+   "apple": "https://music.apple.com/us/artist/ummon/598034416",
+   "image": "library/artists/ummon.jpg",
+   "color": "#6d2131",
+   "checked": "2026-11-30T13:51:54Z",
+   "verifiedAt": "2026-11-30T13:51:54Z",
+   "fans": 675,
+   "albums": 13
+  },
+  "Mohira Tillayeva": {
+   "aliases": [],
+   "verified": false
+  },
+  "Ummon Yoshlari": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 109607292,
+   "itunesId": 1535142091,
+   "deezer": "https://www.deezer.com/artist/109607292",
+   "apple": "https://music.apple.com/us/artist/ummon-yoshlari/1535142091",
+   "image": "library/artists/ummon-yoshlari.jpg",
+   "color": "#00008f",
+   "checked": "2026-11-30T13:52:32Z",
+   "verifiedAt": "2026-11-30T13:52:32Z",
+   "fans": 27,
+   "albums": 4
+  },
+  "RizaNovaUZ": {
+   "aliases": [],
+   "verified": false
+  },
+  "Benom guruhi": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 13505311,
+   "itunesId": 1308957061,
+   "deezer": "https://www.deezer.com/artist/13505311",
+   "apple": "https://music.apple.com/us/artist/benom-guruhi/1308957061",
+   "image": "library/artists/benom-guruhi.jpg",
+   "color": "#92716d",
+   "checked": "2026-11-30T13:52:51Z",
+   "verifiedAt": "2026-11-30T13:52:51Z",
+   "fans": 532,
+   "albums": 53
+  },
+  "UZ Report tv": {
+   "aliases": [],
+   "verified": false
+  },
+  "Rashid Holiqov": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 8977412,
+   "itunesId": 1040483949,
+   "deezer": "https://www.deezer.com/artist/8977412",
+   "apple": "https://music.apple.com/us/artist/rashid-holiqov/1040483949",
+   "image": "library/artists/rashid-holiqov.jpg",
+   "color": "#21639b",
+   "checked": "2026-11-30T13:54:07Z",
+   "verifiedAt": "2026-11-30T13:54:07Z",
+   "fans": 17,
+   "albums": 7
+  },
+  "Manzura": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5125528,
+   "itunesId": 588460881,
+   "deezer": "https://www.deezer.com/artist/5125528",
+   "apple": "https://music.apple.com/us/artist/manzura/588460881",
+   "image": "library/artists/manzura.jpg",
+   "color": "#61433f",
+   "checked": "2026-11-30T14:01:14Z",
+   "verifiedAt": "2026-11-30T14:01:14Z",
+   "fans": 393,
+   "albums": 70
+  },
+  "Ali Niyazimbetov": {
+   "aliases": [
+    "Ali Niyozimbetov"
+   ],
+   "verified": true,
+   "deezerId": 89167442,
+   "deezer": "https://www.deezer.com/artist/89167442",
+   "image": "library/artists/ali-niyazimbetov.jpg",
+   "color": "#5a3838",
+   "checked": "2026-11-30T14:01:49Z",
+   "verifiedAt": "2026-11-30T14:01:49Z",
+   "fans": 0,
+   "albums": 2
+  },
+  "Feruza Jumaniyozova": {
+   "aliases": [
+    "Feruza Jumaniyazova"
+   ],
+   "verified": true,
+   "deezerId": 5125525,
+   "itunesId": 519951917,
+   "deezer": "https://www.deezer.com/artist/5125525",
+   "apple": "https://music.apple.com/us/artist/feruza-jumaniyozova/519951917",
+   "image": "library/artists/feruza-jumaniyozova.jpg",
+   "color": "#7a1515",
+   "checked": "2026-11-30T14:02:12Z",
+   "verifiedAt": "2026-11-30T14:02:12Z",
+   "fans": 433,
+   "albums": 27
+  },
+  "flucher": {
+   "aliases": [],
+   "verified": false
+  },
+  "Dj Piligrim": {
+   "aliases": [
+    "DJ Piligrim"
+   ],
+   "verified": true,
+   "deezerId": 9471066,
+   "itunesId": 598034411,
+   "deezer": "https://www.deezer.com/artist/9471066",
+   "apple": "https://music.apple.com/us/artist/dj-piligrim/598034411",
+   "image": "library/artists/dj-piligrim.jpg",
+   "color": "#952c2b",
+   "checked": "2026-11-30T14:03:24Z",
+   "verifiedAt": "2026-11-30T14:03:24Z",
+   "fans": 707,
+   "albums": 60
+  },
+  "Uzbek O": {
+   "aliases": [],
+   "verified": false
+  },
+  "O": {
+   "aliases": [],
+   "verified": false
+  },
+  "Shams": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 52354972,
+   "deezer": "https://www.deezer.com/artist/52354972",
+   "image": "library/artists/shams.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T14:03:42Z",
+   "verifiedAt": "2026-11-30T14:03:42Z",
+   "fans": 27,
+   "albums": 140
+  },
+  "Yana Yana": {
+   "aliases": [],
+   "verified": false
+  },
+  "CLAY 967 Millions": {
+   "aliases": [],
+   "verified": false
+  },
+  "Burakyildizizm": {
+   "aliases": [],
+   "verified": false
+  },
+  "Туби Ру": {
+   "aliases": [],
+   "verified": false
+  },
+  "NourHan OkasHa": {
+   "aliases": [],
+   "verified": false
+  },
+  "Hard Musik": {
+   "aliases": [],
+   "verified": false
+  },
+  "ВИД ВИДНЫЙ": {
+   "aliases": [],
+   "verified": false
+  },
+  "Müzik ve Estetik": {
+   "aliases": [],
+   "verified": false
+  },
+  "TUDOR R": {
+   "aliases": [],
+   "verified": false
+  },
+  "Jah Khalib": {
+   "aliases": [
+    "11. Jah Khalib"
+   ],
+   "verified": true,
+   "deezerId": 7448696,
+   "itunesId": 948029024,
+   "deezer": "https://www.deezer.com/artist/7448696",
+   "apple": "https://music.apple.com/us/artist/jah-khalib/948029024",
+   "image": "library/artists/jah-xalib.jpg",
+   "color": "#8f5200",
+   "checked": "2026-11-30T14:11:31Z",
+   "verifiedAt": "2026-11-30T14:11:31Z",
+   "fans": 221593,
+   "albums": 39
+  },
+  "Aman Future": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 407129242,
+   "itunesId": 6796303294,
+   "deezer": "https://www.deezer.com/artist/407129242",
+   "apple": "https://music.apple.com/us/artist/aman-future/6796303294",
+   "image": "library/artists/aman-future.jpg",
+   "color": "#cc8633",
+   "checked": "2026-11-30T14:12:27Z",
+   "verifiedAt": "2026-11-30T14:12:27Z",
+   "fans": 0,
+   "albums": 57
+  },
+  "Miyagi": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 71676102,
+   "deezer": "https://www.deezer.com/artist/71676102",
+   "image": "library/artists/miyagi.jpg",
+   "color": "#80807f",
+   "checked": "2026-11-30T14:12:34Z",
+   "verifiedAt": "2026-11-30T14:12:34Z",
+   "fans": 234293,
+   "albums": 22,
+   "itunesId": 1408882613,
+   "apple": "https://music.apple.com/us/artist/miyagi-%D1%8D%D0%BD%D0%B4%D1%88%D0%BF%D0%B8%D0%BB%D1%8C/1408882613"
+  },
+  "Miyagi & Andy Panda": {
+   "aliases": [],
+   "verified": false
+  },
+  "Эндшпиль": {
+   "aliases": [],
+   "verified": false
+  },
+  "Рем Дигга": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4327283,
+   "deezer": "https://www.deezer.com/artist/4327283",
+   "image": "library/artists/rem-digga.jpg",
+   "color": "#7f7f7f",
+   "checked": "2026-11-30T14:12:53Z",
+   "verifiedAt": "2026-11-30T14:12:53Z",
+   "fans": 44350,
+   "albums": 28
+  },
+  "MiyaGi & Эндшпиль": {
+   "aliases": [],
+   "verified": false
+  },
+  "Andy Panda": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4831136,
+   "deezer": "https://www.deezer.com/artist/4831136",
+   "image": "library/artists/andy-panda.jpg",
+   "color": "#5b4e46",
+   "checked": "2026-11-30T14:14:35Z",
+   "verifiedAt": "2026-11-30T14:14:35Z",
+   "fans": 78270,
+   "albums": 10,
+   "itunesId": 252533,
+   "apple": "https://music.apple.com/us/artist/andy-panda/252533"
+  },
+  "TumaniYO": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 11067918,
+   "deezer": "https://www.deezer.com/artist/11067918",
+   "image": "library/artists/tumaniyo.jpg",
+   "color": "#808080",
+   "checked": "2026-11-30T14:13:16Z",
+   "verifiedAt": "2026-11-30T14:13:16Z",
+   "fans": 16084,
+   "albums": 15
+  },
+  "Mav-d": {
+   "aliases": [
+    "MAV-D"
+   ],
+   "verified": true,
+   "deezerId": 65767502,
+   "deezer": "https://www.deezer.com/artist/65767502",
+   "image": "library/artists/mav-d.jpg",
+   "color": "#7b523a",
+   "checked": "2026-11-30T14:13:36Z",
+   "verifiedAt": "2026-11-30T14:13:36Z",
+   "fans": 423,
+   "albums": 26
+  },
+  "Bombastic _": {
+   "aliases": [],
+   "verified": false
+  },
+  "Andy Panda Привычка😍( музыка для души": {
+   "aliases": [],
+   "verified": false
+  },
+  "Castle": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 395673121,
+   "deezer": "https://www.deezer.com/artist/395673121",
+   "image": "library/artists/castle.jpg",
+   "color": "#776756",
+   "checked": "2026-11-30T14:14:55Z",
+   "verifiedAt": "2026-11-30T14:14:55Z",
+   "fans": 15,
+   "albums": 11
   }
  },
  "songs": [
+  {
+   "id": "ce9accaaa4",
+   "title": "I Wanna Feel the Love",
+   "artist": "Andy Panda, Castle",
+   "artists": [
+    "Andy Panda",
+    "Castle"
+   ],
+   "album": "I Wanna Feel the Love",
+   "year": 2019,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 183.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ce9accaaa4.m4a",
+   "cover": "library/covers/ce9accaaa4.jpg",
+   "color": "#a81e3e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:15:00Z",
+   "mime": "audio/mp4",
+   "size": 2961256,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:Pcx7UeqAIlQ",
+   "story": "library/stories/ce9accaaa4.jpg"
+  },
+  {
+   "id": "ca7b038fe0",
+   "title": "Rude Mantras",
+   "artist": "Andy Panda",
+   "artists": [
+    "Andy Panda"
+   ],
+   "album": "King Kong",
+   "year": 2019,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 163.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ca7b038fe0.m4a",
+   "cover": "library/covers/ca7b038fe0.jpg",
+   "color": "#5b4e46",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:14:40Z",
+   "mime": "audio/mp4",
+   "size": 2640903,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:nrR8KL744V8",
+   "story": "library/stories/ca7b038fe0.jpg"
+  },
+  {
+   "id": "d1a3aeb3ea",
+   "title": "Скриптонит",
+   "artist": "Bombastic _, Andy Panda Привычка😍( музыка для души",
+   "artists": [
+    "Bombastic _",
+    "Andy Panda Привычка😍( музыка для души"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 185.46,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d1a3aeb3ea.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:14:20Z",
+   "mime": "audio/mp4",
+   "size": 3000284,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:hE8NCYMoQx4",
+   "story": "library/stories/d1a3aeb3ea.jpg"
+  },
+  {
+   "id": "e67c77d2cf",
+   "title": "Utopia",
+   "artist": "Miyagi, Miyagi & Andy Panda",
+   "artists": [
+    "Miyagi",
+    "Miyagi & Andy Panda"
+   ],
+   "album": "Utopia",
+   "year": 2020,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 209.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e67c77d2cf.m4a",
+   "cover": "library/covers/e67c77d2cf.jpg",
+   "color": "#a91b22",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:14:14Z",
+   "mime": "audio/mp4",
+   "size": 3386329,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:KLQJHMpKdv8",
+   "story": "library/stories/e67c77d2cf.jpg"
+  },
+  {
+   "id": "fa96bf606b",
+   "title": "Патрон",
+   "artist": "Miyagi, Andy Panda, Miyagi & Andy Panda",
+   "artists": [
+    "Miyagi",
+    "Andy Panda",
+    "Miyagi & Andy Panda"
+   ],
+   "album": "Патрон",
+   "year": 2021,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/fa96bf606b.m4a",
+   "cover": "library/covers/fa96bf606b.jpg",
+   "color": "#7f7e73",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:14:03Z",
+   "mime": "audio/mp4",
+   "size": 3640813,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:0m_sA6RIcdc",
+   "story": "library/stories/fa96bf606b.jpg"
+  },
+  {
+   "id": "9885f46ddc",
+   "title": "Yamakasi",
+   "artist": "Miyagi, Miyagi & Andy Panda",
+   "artists": [
+    "Miyagi",
+    "Miyagi & Andy Panda"
+   ],
+   "album": "YAMAKASI",
+   "year": 2020,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 263.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9885f46ddc.m4a",
+   "cover": "library/covers/9885f46ddc.jpg",
+   "color": "#6a6a6a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:13:54Z",
+   "mime": "audio/mp4",
+   "size": 4264676,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:-vcDRHa_nSY",
+   "story": "library/stories/9885f46ddc.jpg"
+  },
+  {
+   "id": "06c845b01f",
+   "title": "Marmalade",
+   "artist": "Miyagi, Andy Panda, Mav-d, Miyagi & Andy Panda",
+   "artists": [
+    "Miyagi",
+    "Andy Panda",
+    "Mav-d",
+    "Miyagi & Andy Panda"
+   ],
+   "album": "Marmalade (feat. Mav-d)",
+   "year": 2021,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/06c845b01f.m4a",
+   "cover": "library/covers/06c845b01f.jpg",
+   "color": "#d5532a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:13:41Z",
+   "mime": "audio/mp4",
+   "size": 3565863,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:rqCDMUcMXZM",
+   "story": "library/stories/06c845b01f.jpg"
+  },
+  {
+   "id": "051652779d",
+   "title": "Freeman",
+   "artist": "Miyagi, Andy Panda, Miyagi & Andy Panda",
+   "artists": [
+    "Miyagi",
+    "Andy Panda",
+    "Miyagi & Andy Panda"
+   ],
+   "album": "Freeman",
+   "year": 2019,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "party",
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 230.22,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/051652779d.m4a",
+   "cover": "library/covers/051652779d.jpg",
+   "color": "#b13f12",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:13:31Z",
+   "mime": "audio/mp4",
+   "size": 3725330,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:nVbLXPBaH9s",
+   "story": "library/stories/051652779d.jpg"
+  },
+  {
+   "id": "4965309232",
+   "title": "Brooklyn",
+   "artist": "Miyagi, Andy Panda, TumaniYO, Miyagi & Andy Panda",
+   "artists": [
+    "Miyagi",
+    "Andy Panda",
+    "TumaniYO",
+    "Miyagi & Andy Panda"
+   ],
+   "album": "Brooklyn",
+   "year": 2020,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "ru",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 193.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4965309232.m4a",
+   "cover": "library/covers/4965309232.jpg",
+   "color": "#7f7f7f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:13:20Z",
+   "mime": "audio/mp4",
+   "size": 3125365,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:X8baUX_vXLE",
+   "story": "library/stories/4965309232.jpg"
+  },
+  {
+   "id": "75faf1d2b5",
+   "title": "Kosandra",
+   "artist": "Miyagi, Andy Panda, Miyagi & Andy Panda",
+   "artists": [
+    "Miyagi",
+    "Andy Panda",
+    "Miyagi & Andy Panda"
+   ],
+   "album": "Kosandra",
+   "year": 2020,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "sad",
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 221.38,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/75faf1d2b5.m4a",
+   "cover": "library/covers/75faf1d2b5.jpg",
+   "color": "#44464b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:13:11Z",
+   "mime": "audio/mp4",
+   "size": 3582304,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:HbkC9qHA6wU",
+   "story": "library/stories/75faf1d2b5.jpg"
+  },
+  {
+   "id": "ad0973a38a",
+   "title": "I Got Love",
+   "artist": "Miyagi, Эндшпиль, Рем Дигга, MiyaGi & Эндшпиль",
+   "artists": [
+    "Miyagi",
+    "Эндшпиль",
+    "Рем Дигга",
+    "MiyaGi & Эндшпиль"
+   ],
+   "album": "I Got Love (feat. Рем Дигга)",
+   "year": 2016,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "party",
+    "energetic"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 276.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ad0973a38a.m4a",
+   "cover": "library/covers/ad0973a38a.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:13:01Z",
+   "mime": "audio/mp4",
+   "size": 4476542,
+   "storage": "release",
+   "lufs": -6.5,
+   "gain": -7.5,
+   "via": "audio",
+   "fileKey": "yt:YkY4X_OaF6o",
+   "story": "library/stories/ad0973a38a.jpg"
+  },
+  {
+   "id": "62d573aa4b",
+   "title": "Minor",
+   "artist": "Miyagi, Miyagi & Andy Panda",
+   "artists": [
+    "Miyagi",
+    "Miyagi & Andy Panda"
+   ],
+   "album": "YAMAKASI",
+   "year": 2020,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 175.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/62d573aa4b.m4a",
+   "cover": "library/covers/62d573aa4b.jpg",
+   "color": "#6a6a6a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:12:48Z",
+   "mime": "audio/mp4",
+   "size": 2845095,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:Dy-Fq28-9fc",
+   "story": "library/stories/62d573aa4b.jpg"
+  },
+  {
+   "id": "a1608b6fac",
+   "title": "Captain",
+   "artist": "Miyagi",
+   "artists": [
+    "Miyagi"
+   ],
+   "album": "Captain",
+   "year": 2018,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 214.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a1608b6fac.m4a",
+   "cover": "library/covers/a1608b6fac.jpg",
+   "color": "#80807f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:12:38Z",
+   "mime": "audio/mp4",
+   "size": 3467344,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:5-MahtpxqBQ",
+   "story": "library/stories/a1608b6fac.jpg"
+  },
+  {
+   "id": "6d66ec99cf",
+   "title": "Jah Khalib – Искал-Нашёл",
+   "artist": "Aman Future",
+   "artists": [
+    "Aman Future"
+   ],
+   "album": "Jah Khalib – Искал-Нашёл",
+   "year": 2026,
+   "genre": "Other",
+   "subgenre": "Afro-Beat",
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6d66ec99cf.m4a",
+   "cover": "library/covers/6d66ec99cf.jpg",
+   "color": "#65482e",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:12:29Z",
+   "mime": "audio/mp4",
+   "size": 3087048,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:0TtFLdNDudc",
+   "story": "library/stories/6d66ec99cf.jpg"
+  },
+  {
+   "id": "b2369916a3",
+   "title": "Панда",
+   "artist": "Jah Khalib",
+   "artists": [
+    "Jah Khalib"
+   ],
+   "album": "Панда",
+   "year": 2023,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 156.14,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b2369916a3.m4a",
+   "cover": "library/covers/b2369916a3.jpg",
+   "color": "#8f0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:12:21Z",
+   "mime": "audio/mp4",
+   "size": 2527128,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:mWs38YOSttM",
+   "story": "library/stories/b2369916a3.jpg"
+  },
+  {
+   "id": "8c5d57f996",
+   "title": "Jah Khalib – Твои сонные глаза",
+   "artist": "Jah Khalib",
+   "artists": [
+    "Jah Khalib"
+   ],
+   "album": "Всё что мы любим",
+   "year": 2015,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8c5d57f996.m4a",
+   "cover": "library/covers/8c5d57f996.jpg",
+   "color": "#1e4d71",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:12:12Z",
+   "mime": "audio/mp4",
+   "size": 3551221,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:xpNGb2dD3nY",
+   "story": "library/stories/8c5d57f996.jpg"
+  },
+  {
+   "id": "7968eb24c9",
+   "title": "А я её | E.G.O. | ПРЕМЬЕРА АЛЬБОМА",
+   "artist": "Jah Khalib",
+   "artists": [
+    "Jah Khalib"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 165.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7968eb24c9.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:12:00Z",
+   "mime": "audio/mp4",
+   "size": 2670923,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:7AbrZMepp08",
+   "story": "library/stories/7968eb24c9.jpg"
+  },
+  {
+   "id": "07eb082976",
+   "title": "Доча",
+   "artist": "Jah Khalib",
+   "artists": [
+    "Jah Khalib"
+   ],
+   "album": "Доча",
+   "year": 2022,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 148.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/07eb082976.m4a",
+   "cover": "library/covers/07eb082976.jpg",
+   "color": "#8f0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:11:53Z",
+   "mime": "audio/mp4",
+   "size": 2408363,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:I33-1No4xsg",
+   "story": "library/stories/07eb082976.jpg"
+  },
+  {
+   "id": "653941b076",
+   "title": "Мамасита",
+   "artist": "Jah Khalib",
+   "artists": [
+    "Jah Khalib"
+   ],
+   "album": "Мамасита",
+   "year": 2017,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "energetic",
+    "motivational"
+   ],
+   "language": "uz",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 186.62,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/653941b076.m4a",
+   "cover": "library/covers/653941b076.jpg",
+   "color": "#ae231c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:11:45Z",
+   "mime": "audio/mp4",
+   "size": 3019062,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:3OIe2g0fRoY",
+   "story": "library/stories/653941b076.jpg"
+  },
+  {
+   "id": "79b0400723",
+   "title": "Если чё, я Баха",
+   "artist": "Jah Khalib",
+   "artists": [
+    "Jah Khalib"
+   ],
+   "album": "Если Че Я Баха",
+   "year": 2016,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 96,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 167.62,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/79b0400723.m4a",
+   "cover": "library/covers/79b0400723.jpg",
+   "color": "#4d7987",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:11:36Z",
+   "mime": "audio/mp4",
+   "size": 2711894,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:0qgocuzJ4tk",
+   "story": "library/stories/79b0400723.jpg"
+  },
+  {
+   "id": "4f3349652c",
+   "title": "Jah Khalib - Созвездие Ангела",
+   "artist": "TUDOR R",
+   "artists": [
+    "TUDOR R"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 316.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4f3349652c.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:11:26Z",
+   "mime": "audio/mp4",
+   "size": 5119316,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:mK_Hry4G9y8",
+   "story": "library/stories/4f3349652c.jpg"
+  },
+  {
+   "id": "6c99517030",
+   "title": "Jah Khalib -Лейла Bass",
+   "artist": "Müzik ve Estetik",
+   "artists": [
+    "Müzik ve Estetik"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 224.3,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6c99517030.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:11:18Z",
+   "mime": "audio/mp4",
+   "size": 3628616,
+   "storage": "release",
+   "lufs": -2.3,
+   "gain": -11.7,
+   "via": "audio",
+   "fileKey": "yt:x0nA4-7XCPI",
+   "story": "library/stories/6c99517030.jpg"
+  },
+  {
+   "id": "8bd3203498",
+   "title": "РЕАКЦИЯ МАМЫ НА [Rauf Faik - мама]",
+   "artist": "ВИД ВИДНЫЙ",
+   "artists": [
+    "ВИД ВИДНЫЙ"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 430.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8bd3203498.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:04:59Z",
+   "mime": "audio/mp4",
+   "size": 6966559,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:Yr3DEV0_6iQ",
+   "story": "library/stories/8bd3203498.jpg"
+  },
+  {
+   "id": "03dc356ac9",
+   "title": "Rauf & Faik это ли счастье",
+   "artist": "Hard Musik",
+   "artists": [
+    "Hard Musik"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/03dc356ac9.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:04:46Z",
+   "mime": "audio/mp4",
+   "size": 3315678,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:wbIkVDY8Kx8",
+   "story": "library/stories/03dc356ac9.jpg"
+  },
+  {
+   "id": "0fbac531c0",
+   "title": "Rauf & Faik - вечера مترجمة",
+   "artist": "NourHan OkasHa",
+   "artists": [
+    "NourHan OkasHa"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 153.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0fbac531c0.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:04:34Z",
+   "mime": "audio/mp4",
+   "size": 2476769,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:aQcYqv86Wj4",
+   "story": "library/stories/0fbac531c0.jpg"
+  },
+  {
+   "id": "72af47beac",
+   "title": "Rauf & Faik - Колыбельная / Клип [от ТуБи Ру]",
+   "artist": "Туби Ру",
+   "artists": [
+    "Туби Ру"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 198.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/72af47beac.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:04:28Z",
+   "mime": "audio/mp4",
+   "size": 3214696,
+   "storage": "release",
+   "lufs": -22.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Kgik0EupGy0",
+   "story": "library/stories/72af47beac.jpg"
+  },
+  {
+   "id": "bf8840d5a1",
+   "title": "Rauf Faik Детство (detstvo) Kolay Okunuşu",
+   "artist": "Burakyildizizm",
+   "artists": [
+    "Burakyildizizm"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 179.26,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/bf8840d5a1.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:04:15Z",
+   "mime": "audio/mp4",
+   "size": 2899989,
+   "storage": "release",
+   "lufs": -14.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ZSDsxrs11MQ",
+   "story": "library/stories/bf8840d5a1.jpg"
+  },
+  {
+   "id": "822aac06a8",
+   "title": "Rauf Faik - я люблю тебя | История первой любви 14+",
+   "artist": "CLAY 967 Millions",
+   "artists": [
+    "CLAY 967 Millions"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 294.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/822aac06a8.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:04:08Z",
+   "mime": "audio/mp4",
+   "size": 4762318,
+   "storage": "release",
+   "lufs": -16.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:kwTN__InG1o",
+   "story": "library/stories/822aac06a8.jpg"
+  },
+  {
+   "id": "d7c2e9cc18",
+   "title": "DJ Piligrim - Synergy",
+   "artist": "Yana Yana",
+   "artists": [
+    "Yana Yana"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 254.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d7c2e9cc18.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:03:56Z",
+   "mime": "audio/mp4",
+   "size": 4111761,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:ZC5Zi2sikOI",
+   "story": "library/stories/d7c2e9cc18.jpg"
+  },
+  {
+   "id": "5b8e8dffcb",
+   "title": "His Ekan Sevgi",
+   "artist": "Dj Piligrim, Shams",
+   "artists": [
+    "Dj Piligrim",
+    "Shams"
+   ],
+   "album": "His Ekan Sevgi",
+   "year": 2025,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "uz",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5b8e8dffcb.m4a",
+   "cover": "library/covers/5b8e8dffcb.jpg",
+   "color": "#785145",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:03:44Z",
+   "mime": "audio/mp4",
+   "size": 3434405,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:FxQc_BV2w5Y",
+   "story": "library/stories/5b8e8dffcb.jpg"
+  },
+  {
+   "id": "3a7359488e",
+   "title": "DJ Piligrim - Sog'indim Jonli Ijro 2018 new",
+   "artist": "Uzbek O, O",
+   "artists": [
+    "Uzbek O",
+    "O"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "uz",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 172.94,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3a7359488e.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:03:37Z",
+   "mime": "audio/mp4",
+   "size": 2797838,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:6zS4GosLWXM",
+   "story": "library/stories/3a7359488e.jpg"
+  },
+  {
+   "id": "3e68f5e380",
+   "title": "Sen Yonimda Yon",
+   "artist": "Dj Piligrim",
+   "artists": [
+    "Dj Piligrim"
+   ],
+   "album": "Sen Yonimda Yon",
+   "year": 2021,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "uz",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 185.18,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3e68f5e380.m4a",
+   "cover": "library/covers/3e68f5e380.jpg",
+   "color": "#8f0047",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:03:26Z",
+   "mime": "audio/mp4",
+   "size": 2995777,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:V5_cXcerQco",
+   "story": "library/stories/3e68f5e380.jpg"
+  },
+  {
+   "id": "c0ee888eda",
+   "title": "Dubeasta-ole+we love you — 1080p.mov",
+   "artist": "Dj Piligrim",
+   "artists": [
+    "Dj Piligrim"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 165.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c0ee888eda.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:03:13Z",
+   "mime": "audio/mp4",
+   "size": 2679170,
+   "storage": "release",
+   "lufs": -15.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:CUm-oHPNV3M",
+   "story": "library/stories/c0ee888eda.jpg"
+  },
+  {
+   "id": "e08e4f9327",
+   "title": "Ko'zlaring aldadi",
+   "artist": "Feruza Jumaniyozova",
+   "artists": [
+    "Feruza Jumaniyozova"
+   ],
+   "album": "Voy-voy lazgi",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e08e4f9327.m4a",
+   "cover": "library/covers/e08e4f9327.jpg",
+   "color": "#826658",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:02:57Z",
+   "mime": "audio/mp4",
+   "size": 3858146,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:1i1x8rpy3WA",
+   "story": "library/stories/e08e4f9327.jpg"
+  },
+  {
+   "id": "89cf2b51f8",
+   "title": "Ona",
+   "artist": "Feruza Jumaniyozova",
+   "artists": [
+    "Feruza Jumaniyozova"
+   ],
+   "album": "Voy-voy lazgi",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/89cf2b51f8.m4a",
+   "cover": "library/covers/89cf2b51f8.jpg",
+   "color": "#826658",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:02:45Z",
+   "mime": "audio/mp4",
+   "size": 3793670,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:Qak4qH0Rzq4",
+   "story": "library/stories/89cf2b51f8.jpg"
+  },
+  {
+   "id": "b0ab094cc7",
+   "title": "SEVGI - Asl Wayne",
+   "artist": "flucher, Feruza Jumaniyozova",
+   "artists": [
+    "flucher",
+    "Feruza Jumaniyozova"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "uz",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 254.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b0ab094cc7.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:02:33Z",
+   "mime": "audio/mp4",
+   "size": 4109523,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ApWFbFVBVyU",
+   "story": "library/stories/b0ab094cc7.jpg"
+  },
+  {
+   "id": "b30cb76ff8",
+   "title": "O'zbegim",
+   "artist": "Feruza Jumaniyozova",
+   "artists": [
+    "Feruza Jumaniyozova"
+   ],
+   "album": "Zang-Zangi",
+   "year": 2006,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "uz",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b30cb76ff8.m4a",
+   "cover": "library/covers/b30cb76ff8.jpg",
+   "color": "#167d39",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:02:21Z",
+   "mime": "audio/mp4",
+   "size": 3794005,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:TF4SqruL2xc",
+   "story": "library/stories/b30cb76ff8.jpg"
+  },
+  {
+   "id": "9396a748a9",
+   "title": "Galmadi yor",
+   "artist": "Feruza Jumaniyozova",
+   "artists": [
+    "Feruza Jumaniyozova"
+   ],
+   "album": "Kel azizim",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 192,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 243.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9396a748a9.m4a",
+   "cover": "library/covers/9396a748a9.jpg",
+   "color": "#3c2965",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:02:14Z",
+   "mime": "audio/mp4",
+   "size": 3942470,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:Tc0p2-OjSR0",
+   "story": "library/stories/9396a748a9.jpg"
+  },
+  {
+   "id": "aa7208beb8",
+   "title": "Sen yolg'iz emassan",
+   "artist": "Manzura, Ali Niyazimbetov",
+   "artists": [
+    "Manzura",
+    "Ali Niyazimbetov"
+   ],
+   "album": "Sen Yolg'iz Emassan",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 251.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/aa7208beb8.m4a",
+   "cover": "library/covers/aa7208beb8.jpg",
+   "color": "#5b4234",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:02:04Z",
+   "mime": "audio/mp4",
+   "size": 4071296,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:pUmK_N1aQYA",
+   "story": "library/stories/aa7208beb8.jpg"
+  },
+  {
+   "id": "e7faa42525",
+   "title": "Sensiz",
+   "artist": "Manzura, Ali Niyazimbetov",
+   "artists": [
+    "Manzura",
+    "Ali Niyazimbetov"
+   ],
+   "album": "Sensan",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e7faa42525.m4a",
+   "cover": "library/covers/e7faa42525.jpg",
+   "color": "#8c6d4d",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:01:51Z",
+   "mime": "audio/mp4",
+   "size": 3665709,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:co2QbidM1sg",
+   "story": "library/stories/e7faa42525.jpg"
+  },
+  {
+   "id": "d13220383c",
+   "title": "Ona bo'ldim",
+   "artist": "Manzura",
+   "artists": [
+    "Manzura"
+   ],
+   "album": "Ona Bo'ldim",
+   "year": 2023,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d13220383c.m4a",
+   "cover": "library/covers/d13220383c.jpg",
+   "color": "#a12251",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:01:44Z",
+   "mime": "audio/mp4",
+   "size": 3804031,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:WrSr9K1AxVs",
+   "story": "library/stories/d13220383c.jpg"
+  },
+  {
+   "id": "a620aba744",
+   "title": "Sevgi-sinov",
+   "artist": "Manzura",
+   "artists": [
+    "Manzura"
+   ],
+   "album": "To'plam",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a620aba744.m4a",
+   "cover": "library/covers/a620aba744.jpg",
+   "color": "#b62d36",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:01:25Z",
+   "mime": "audio/mp4",
+   "size": 3083638,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:kkKHWBag4ns",
+   "story": "library/stories/a620aba744.jpg"
+  },
+  {
+   "id": "93d39835c2",
+   "title": "Judayam sog'indim",
+   "artist": "Manzura",
+   "artists": [
+    "Manzura"
+   ],
+   "album": "Judayam sog'indim",
+   "year": 2026,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 163.54,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/93d39835c2.m4a",
+   "cover": "library/covers/93d39835c2.jpg",
+   "color": "#0c6293",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:01:18Z",
+   "mime": "audio/mp4",
+   "size": 2646874,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:qotZBQyg_cU",
+   "story": "library/stories/93d39835c2.jpg"
+  },
+  {
+   "id": "c888385187",
+   "title": "Bir kam dunyo",
+   "artist": "Rashid Holiqov, Sevara Nazarkhan",
+   "artists": [
+    "Rashid Holiqov",
+    "Sevara Nazarkhan"
+   ],
+   "album": "Сборник 2",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.26,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c888385187.m4a",
+   "cover": "library/covers/c888385187.jpg",
+   "color": "#005c8f",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:54:47Z",
+   "mime": "audio/mp4",
+   "size": 4179027,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:-56F8h2Cpyk",
+   "story": "library/stories/c888385187.jpg"
+  },
+  {
+   "id": "0cff3a770a",
+   "title": "Birinchi sevgim",
+   "artist": "Rashid Holiqov",
+   "artists": [
+    "Rashid Holiqov"
+   ],
+   "album": "Сборник 3",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 291.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0cff3a770a.m4a",
+   "cover": "library/covers/0cff3a770a.jpg",
+   "color": "#5b4934",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:54:24Z",
+   "mime": "audio/mp4",
+   "size": 4708163,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:9zQhHvBrH8I",
+   "story": "library/stories/0cff3a770a.jpg"
+  },
+  {
+   "id": "199e322f0d",
+   "title": "Yuragim",
+   "artist": "Rashid Holiqov",
+   "artists": [
+    "Rashid Holiqov"
+   ],
+   "album": "Сборник 3",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 253.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/199e322f0d.m4a",
+   "cover": "library/covers/199e322f0d.jpg",
+   "color": "#5b4934",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:54:09Z",
+   "mime": "audio/mp4",
+   "size": 4102438,
+   "storage": "release",
+   "lufs": -11.5,
+   "gain": -2.5,
+   "via": "audio",
+   "fileKey": "yt:jcTUFm5V8fE",
+   "story": "library/stories/199e322f0d.jpg"
+  },
+  {
+   "id": "7f0dc82b86",
+   "title": "Benom guruhi Ayriliq 2019",
+   "artist": "UZ Report tv",
+   "artists": [
+    "UZ Report tv"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 249.34,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7f0dc82b86.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:53:35Z",
+   "mime": "audio/mp4",
+   "size": 4033284,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:jEN0gUWklQE",
+   "story": "library/stories/7f0dc82b86.jpg"
+  },
+  {
+   "id": "e4a548ee2e",
+   "title": "Yog'adi yomg'ir",
+   "artist": "Benom guruhi",
+   "artists": [
+    "Benom guruhi"
+   ],
+   "album": "Bir Muhabbat Qissasi",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "calm",
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.79,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e4a548ee2e.m4a",
+   "cover": "library/covers/e4a548ee2e.jpg",
+   "color": "#315b5e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:53:26Z",
+   "mime": "audio/mp4",
+   "size": 3443432,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:Ov7uKo0IuCA",
+   "story": "library/stories/e4a548ee2e.jpg"
+  },
+  {
+   "id": "30a17d93ac",
+   "title": "Sevgi dard",
+   "artist": "Benom guruhi",
+   "artists": [
+    "Benom guruhi"
+   ],
+   "album": "Sevgi Dard",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/30a17d93ac.m4a",
+   "cover": "library/covers/30a17d93ac.jpg",
+   "color": "#5f4030",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:53:17Z",
+   "mime": "audio/mp4",
+   "size": 3220860,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:9HYc-ak_3XY",
+   "story": "library/stories/30a17d93ac.jpg"
+  },
+  {
+   "id": "e1ef4fa60d",
+   "title": "Og'riydi yurak",
+   "artist": "Benom guruhi",
+   "artists": [
+    "Benom guruhi"
+   ],
+   "album": "Og'riydi Yurak",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 247.54,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e1ef4fa60d.m4a",
+   "cover": "library/covers/e1ef4fa60d.jpg",
+   "color": "#61362e",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:53:08Z",
+   "mime": "audio/mp4",
+   "size": 4005182,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:1VR1UTFZptc",
+   "story": "library/stories/e1ef4fa60d.jpg"
+  },
+  {
+   "id": "30c30e12fa",
+   "title": "Xazon",
+   "artist": "Benom guruhi",
+   "artists": [
+    "Benom guruhi"
+   ],
+   "album": "Bir Muhabbat Qissasi",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/30c30e12fa.m4a",
+   "cover": "library/covers/30c30e12fa.jpg",
+   "color": "#315b5e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:52:55Z",
+   "mime": "audio/mp4",
+   "size": 3243297,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:PidCsjVai14",
+   "story": "library/stories/30c30e12fa.jpg"
+  },
+  {
+   "id": "4b8392eb45",
+   "title": "Ummon - Sensiz | Уммон - Сенсиз",
+   "artist": "RizaNovaUZ",
+   "artists": [
+    "RizaNovaUZ"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.35,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4b8392eb45.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:52:41Z",
+   "mime": "audio/mp4",
+   "size": 3596946,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:sa2cWSqMfOU",
+   "story": "library/stories/4b8392eb45.jpg"
+  },
+  {
+   "id": "5513a0af16",
+   "title": "Kechir yorim",
+   "artist": "Ummon Yoshlari",
+   "artists": [
+    "Ummon Yoshlari"
+   ],
+   "album": "Gulim",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 182.74,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5513a0af16.m4a",
+   "cover": "library/covers/5513a0af16.jpg",
+   "color": "#008f8f",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:52:34Z",
+   "mime": "audio/mp4",
+   "size": 2957234,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:cvpR70Ar9BU",
+   "story": "library/stories/5513a0af16.jpg"
+  },
+  {
+   "id": "173a23873e",
+   "title": "Yomg'ir",
+   "artist": "Ummon",
+   "artists": [
+    "Ummon"
+   ],
+   "album": "Qo'shiqlar to'plami",
+   "year": 2026,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 224.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/173a23873e.m4a",
+   "cover": "library/covers/173a23873e.jpg",
+   "color": "#6a544e",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:52:21Z",
+   "mime": "audio/mp4",
+   "size": 3637539,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:Tp029fhKM8E",
+   "story": "library/stories/173a23873e.jpg"
+  },
+  {
+   "id": "bd880bca10",
+   "title": "Ummon (Zohid) style – Sevmagansan | Qaytib kelmaydigan sevgi haqida",
+   "artist": "Mohira Tillayeva",
+   "artists": [
+    "Mohira Tillayeva"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "uz",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 208.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/bd880bca10.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:52:15Z",
+   "mime": "audio/mp4",
+   "size": 3374684,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:xJM5jLybtf8",
+   "story": "library/stories/bd880bca10.jpg"
+  },
+  {
+   "id": "221e3f94b7",
+   "title": "Unday aldama",
+   "artist": "Shohrux Ummon, Jasur, Zohid",
+   "artists": [
+    "Shohrux Ummon",
+    "Jasur",
+    "Zohid"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/221e3f94b7.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:52:03Z",
+   "mime": "audio/mp4",
+   "size": 3951423,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:N1_TjwgbXHQ",
+   "story": "library/stories/221e3f94b7.jpg"
+  },
+  {
+   "id": "972bed47e1",
+   "title": "Qayta olmaymiz",
+   "artist": "Ummon",
+   "artists": [
+    "Ummon"
+   ],
+   "album": "Qo'shiqlar to'plami",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 180.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/972bed47e1.m4a",
+   "cover": "library/covers/972bed47e1.jpg",
+   "color": "#6a544e",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:51:56Z",
+   "mime": "audio/mp4",
+   "size": 2914668,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:NhlOcAb1lD0",
+   "story": "library/stories/972bed47e1.jpg"
+  },
+  {
+   "id": "54aebe8977",
+   "title": "UMMON SOGINDIM",
+   "artist": "ILYOR ORIPOV",
+   "artists": [
+    "ILYOR ORIPOV"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "uz",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 208.26,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/54aebe8977.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:51:42Z",
+   "mime": "audio/mp4",
+   "size": 3368980,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:VHKiWFMoI4g",
+   "story": "library/stories/54aebe8977.jpg"
+  },
+  {
+   "id": "ff8c9c4667",
+   "title": "Yig'lama Yurak",
+   "artist": "Shohrux Ummon, Jasur Ummon",
+   "artists": [
+    "Shohrux Ummon",
+    "Jasur Ummon"
+   ],
+   "album": "Yig'lama Yurak",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 277.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ff8c9c4667.m4a",
+   "cover": "library/covers/ff8c9c4667.jpg",
+   "color": "#b46c4b",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:51:35Z",
+   "mime": "audio/mp4",
+   "size": 4491865,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:Jxi59IG0S6s",
+   "story": "library/stories/ff8c9c4667.jpg"
+  },
+  {
+   "id": "3299e4336a",
+   "title": "Mayli",
+   "artist": "Shohrux Ummon, Jasur, Zohid",
+   "artists": [
+    "Shohrux Ummon",
+    "Jasur",
+    "Zohid"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3299e4336a.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:51:27Z",
+   "mime": "audio/mp4",
+   "size": 3584909,
+   "storage": "release",
+   "lufs": -12.3,
+   "gain": -1.7,
+   "via": "audio",
+   "fileKey": "yt:6CAh9UdIgLU",
+   "story": "library/stories/3299e4336a.jpg"
+  },
   {
    "id": "db8c794763",
    "title": "Dunyo",
