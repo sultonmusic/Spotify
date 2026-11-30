@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T10:17:59Z",
- "count": 814,
+ "updatedAt": "2026-11-30T10:48:30Z",
+ "count": 930,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -5552,7 +5552,9 @@
    "youtubeMusic": "https://music.youtube.com/channel/UCl5p1gD46TZVsoQmM8VZ2gQ"
   },
   "JAŸ-Z": {
-   "aliases": [],
+   "aliases": [
+    "Jay-Z"
+   ],
    "verified": true,
    "deezerId": 1309,
    "deezer": "https://www.deezer.com/artist/1309",
@@ -5564,7 +5566,9 @@
    "albums": 73,
    "ytPhotoChecked": "2026-11-27T03:17:44Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCbJG1HvzgzaMe_15xfiUyWw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCbJG1HvzgzaMe_15xfiUyWw",
+   "itunesId": 1352449404,
+   "apple": "https://music.apple.com/us/artist/ja%C3%BF-z/1352449404"
   },
   "Kanye West": {
    "aliases": [],
@@ -5579,7 +5583,9 @@
    "albums": 73,
    "ytPhotoChecked": "2026-11-27T03:17:45Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCRY5dYsbIN5TylSbd7gVnZg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCRY5dYsbIN5TylSbd7gVnZg",
+   "itunesId": 2715720,
+   "apple": "https://music.apple.com/us/artist/kanye-west/2715720"
   },
   "Paul McCartney": {
    "aliases": [],
@@ -5801,7 +5807,9 @@
    "albums": 87,
    "ytPhotoChecked": "2026-11-27T08:19:52Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC9vrvNSL3xcWGSkV86REBSg"
+   "youtubeMusic": "https://music.youtube.com/channel/UC9vrvNSL3xcWGSkV86REBSg",
+   "itunesId": 883131348,
+   "apple": "https://music.apple.com/us/artist/bts/883131348"
   },
   "Ludacris": {
    "aliases": [],
@@ -6066,10 +6074,19 @@
    "checked": "2026-11-27T09:21:56Z"
   },
   "Pharrell Williams": {
-   "aliases": [],
-   "verified": false,
+   "aliases": [
+    "Pharrell"
+   ],
+   "verified": true,
    "ytPhotoChecked": "2026-11-27T08:20:16Z",
-   "checked": "2026-11-27T09:21:57Z"
+   "checked": "2026-11-30T10:25:08Z",
+   "deezerId": 103,
+   "deezer": "https://www.deezer.com/artist/103",
+   "image": "library/artists/pharrell-williams.jpg",
+   "color": "#62412c",
+   "verifiedAt": "2026-11-30T10:25:08Z",
+   "fans": 3237821,
+   "albums": 46
   },
   "Ellie Goulding": {
    "aliases": [],
@@ -7174,7 +7191,17 @@
   },
   "Dr. Dre": {
    "aliases": [],
-   "verified": false
+   "verified": true,
+   "deezerId": 763,
+   "itunesId": 35315,
+   "deezer": "https://www.deezer.com/artist/763",
+   "apple": "https://music.apple.com/us/artist/dr-dre/35315",
+   "image": "library/artists/dr-dre.jpg",
+   "color": "#772120",
+   "checked": "2026-11-30T10:22:53Z",
+   "verifiedAt": "2026-11-30T10:22:53Z",
+   "fans": 4505849,
+   "albums": 22
   },
   "Outlawz": {
    "aliases": [],
@@ -7203,9 +7230,5655 @@
    "verifiedAt": "2026-11-30T10:17:46Z",
    "fans": 2709,
    "albums": 9
+  },
+  "Snoop Dogg": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 3,
+   "deezer": "https://www.deezer.com/artist/3",
+   "image": "library/artists/snoop-dogg.jpg",
+   "color": "#00ffbf",
+   "checked": "2026-11-30T10:22:53Z",
+   "verifiedAt": "2026-11-30T10:22:53Z",
+   "fans": 8006647,
+   "albums": 207,
+   "itunesId": 21769,
+   "apple": "https://music.apple.com/us/artist/snoop-dogg/21769"
+  },
+  "Skylar Grey": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1352674,
+   "deezer": "https://www.deezer.com/artist/1352674",
+   "image": "library/artists/skylar-grey.jpg",
+   "color": "#706d49",
+   "checked": "2026-11-30T10:24:10Z",
+   "verifiedAt": "2026-11-30T10:24:10Z",
+   "fans": 165582,
+   "albums": 54
+  },
+  "RBX": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 9794,
+   "deezer": "https://www.deezer.com/artist/9794",
+   "image": "library/artists/rbx.jpg",
+   "color": "#d5ea15",
+   "checked": "2026-11-30T10:24:41Z",
+   "verifiedAt": "2026-11-30T10:24:41Z",
+   "fans": 2214,
+   "albums": 91
+  },
+  "Jewell": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 13386,
+   "deezer": "https://www.deezer.com/artist/13386",
+   "image": "library/artists/jewell.jpg",
+   "color": "#00ffff",
+   "checked": "2026-11-30T10:24:41Z",
+   "verifiedAt": "2026-11-30T10:24:41Z",
+   "fans": 463,
+   "albums": 23
+  },
+  "Hittman": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 13307,
+   "deezer": "https://www.deezer.com/artist/13307",
+   "image": "library/artists/hittman.jpg",
+   "color": "#163678",
+   "checked": "2026-11-30T10:24:57Z",
+   "verifiedAt": "2026-11-30T10:24:57Z",
+   "fans": 950,
+   "albums": 30
+  },
+  "Six-Two": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4960801,
+   "deezer": "https://www.deezer.com/artist/4960801",
+   "image": "library/artists/six-two.jpg",
+   "color": "#833b34",
+   "checked": "2026-11-30T10:24:57Z",
+   "verifiedAt": "2026-11-30T10:24:57Z",
+   "fans": 82,
+   "albums": 1
+  },
+  "Kurupt": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 9142,
+   "deezer": "https://www.deezer.com/artist/9142",
+   "image": "library/artists/kurupt.jpg",
+   "color": "#0a2885",
+   "checked": "2026-11-30T10:24:58Z",
+   "verifiedAt": "2026-11-30T10:24:58Z",
+   "fans": 86603,
+   "albums": 97
+  },
+  "Uncle Charlie Wilson": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4674960,
+   "deezer": "https://www.deezer.com/artist/4674960",
+   "image": "library/artists/uncle-charlie-wilson.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T10:25:35Z",
+   "verifiedAt": "2026-11-30T10:25:35Z",
+   "fans": 169
+  },
+  "Charlie Wilson": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 297,
+   "deezer": "https://www.deezer.com/artist/297",
+   "image": "library/artists/charlie-wilson.jpg",
+   "color": "#654140",
+   "checked": "2026-11-30T10:26:21Z",
+   "verifiedAt": "2026-11-30T10:26:21Z",
+   "fans": 90821,
+   "albums": 25
+  },
+  "Jamie Foxx": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 3505,
+   "deezer": "https://www.deezer.com/artist/3505",
+   "image": "library/artists/jamie-foxx.jpg",
+   "color": "#c11c23",
+   "checked": "2026-11-30T10:27:37Z",
+   "verifiedAt": "2026-11-30T10:27:37Z",
+   "fans": 441230,
+   "albums": 27
+  },
+  "Pusha T": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1371731,
+   "deezer": "https://www.deezer.com/artist/1371731",
+   "image": "library/artists/pusha-t.jpg",
+   "color": "#524f4d",
+   "checked": "2026-11-30T10:27:51Z",
+   "verifiedAt": "2026-11-30T10:27:51Z",
+   "fans": 309815,
+   "albums": 34
+  },
+  "Dwele": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4062,
+   "deezer": "https://www.deezer.com/artist/4062",
+   "image": "library/artists/dwele.jpg",
+   "color": "#00008f",
+   "checked": "2026-11-30T10:28:31Z",
+   "verifiedAt": "2026-11-30T10:28:31Z",
+   "fans": 18137,
+   "albums": 12
+  },
+  "T-Pain": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 323,
+   "deezer": "https://www.deezer.com/artist/323",
+   "image": "library/artists/t-pain.jpg",
+   "color": "#01a9cd",
+   "checked": "2026-11-30T10:28:43Z",
+   "verifiedAt": "2026-11-30T10:28:43Z",
+   "fans": 1939764,
+   "albums": 93
+  },
+  "New Tribute Kings": {
+   "aliases": [],
+   "verified": false
+  },
+  "Future Pop Stars": {
+   "aliases": [],
+   "verified": false
+  },
+  "UGK": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 71154,
+   "deezer": "https://www.deezer.com/artist/71154",
+   "image": "library/artists/ugk.jpg",
+   "color": "#872423",
+   "checked": "2026-11-30T10:30:18Z",
+   "verifiedAt": "2026-11-30T10:30:18Z",
+   "fans": 70380,
+   "albums": 15
+  },
+  "Super Hot All-Stars": {
+   "aliases": [],
+   "verified": false
+  },
+  "Mr. Hudson": {
+   "aliases": [],
+   "verified": false
+  },
+  "Kacy Hill": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 282336161,
+   "deezer": "https://www.deezer.com/artist/282336161",
+   "image": "library/artists/kacy-hill.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T10:32:26Z",
+   "verifiedAt": "2026-11-30T10:32:26Z",
+   "fans": 4,
+   "albums": 1
+  },
+  "Swae Lee": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 7627172,
+   "deezer": "https://www.deezer.com/artist/7627172",
+   "image": "library/artists/swae-lee.jpg",
+   "color": "#86677a",
+   "checked": "2026-11-30T10:33:05Z",
+   "verifiedAt": "2026-11-30T10:33:05Z",
+   "fans": 487975,
+   "albums": 30
+  },
+  "21 Savage": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 6853403,
+   "deezer": "https://www.deezer.com/artist/6853403",
+   "image": "library/artists/21-savage.jpg",
+   "color": "#80ff00",
+   "checked": "2026-11-30T10:33:16Z",
+   "verifiedAt": "2026-11-30T10:33:16Z",
+   "fans": 1541064,
+   "albums": 55
+  },
+  "Quavo": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5059044,
+   "deezer": "https://www.deezer.com/artist/5059044",
+   "image": "library/artists/quavo.jpg",
+   "color": "#296266",
+   "checked": "2026-11-30T10:33:29Z",
+   "verifiedAt": "2026-11-30T10:33:29Z",
+   "fans": 772439,
+   "albums": 92
+  },
+  "Young Thug": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1590752,
+   "deezer": "https://www.deezer.com/artist/1590752",
+   "image": "library/artists/young-thug.jpg",
+   "color": "#696969",
+   "checked": "2026-11-30T10:34:40Z",
+   "verifiedAt": "2026-11-30T10:34:40Z",
+   "fans": 1564719,
+   "albums": 144
+  },
+  "Doja Cat": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5578942,
+   "itunesId": 830588310,
+   "deezer": "https://www.deezer.com/artist/5578942",
+   "apple": "https://music.apple.com/us/artist/doja-cat/830588310",
+   "image": "library/artists/doja-cat.jpg",
+   "color": "#a8282f",
+   "checked": "2026-11-30T10:34:53Z",
+   "verifiedAt": "2026-11-30T10:34:53Z",
+   "fans": 2531448,
+   "albums": 56
+  },
+  "Tyga": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 304545,
+   "deezer": "https://www.deezer.com/artist/304545",
+   "image": "library/artists/tyga.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T10:36:30Z",
+   "verifiedAt": "2026-11-30T10:36:30Z",
+   "fans": 3530565,
+   "albums": 166
+  },
+  "Jacques Berman Webster": {
+   "aliases": [],
+   "verified": false
+  },
+  "RookieSubs": {
+   "aliases": [],
+   "verified": false
+  },
+  "December Rose": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 6040688,
+   "itunesId": 494095260,
+   "deezer": "https://www.deezer.com/artist/6040688",
+   "apple": "https://music.apple.com/us/artist/december-rose/494095260",
+   "image": "library/artists/december-rose.jpg",
+   "color": "#d22d67",
+   "checked": "2026-11-30T10:39:42Z",
+   "verifiedAt": "2026-11-30T10:39:42Z",
+   "fans": 49,
+   "albums": 30
+  },
+  "BLACKPINK": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 10803980,
+   "itunesId": 1141774019,
+   "deezer": "https://www.deezer.com/artist/10803980",
+   "apple": "https://music.apple.com/us/artist/blackpink/1141774019",
+   "image": "library/artists/blackpink.jpg",
+   "color": "#434c5f",
+   "checked": "2026-11-30T10:40:14Z",
+   "verifiedAt": "2026-11-30T10:40:14Z",
+   "fans": 2668959,
+   "albums": 21
+  },
+  "PSY": {
+   "aliases": [
+    "Psy"
+   ],
+   "verified": true,
+   "deezerId": 398073,
+   "itunesId": 554290495,
+   "deezer": "https://www.deezer.com/artist/398073",
+   "apple": "https://music.apple.com/us/artist/psy/554290495",
+   "image": "library/artists/psy.jpg",
+   "color": "#073887",
+   "checked": "2026-11-30T10:44:16Z",
+   "verifiedAt": "2026-11-30T10:44:16Z",
+   "fans": 895505,
+   "albums": 14
+  },
+  "SUGA": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1101816,
+   "deezer": "https://www.deezer.com/artist/1101816",
+   "image": "library/artists/suga.jpg",
+   "color": "#071d88",
+   "checked": "2026-11-30T10:44:41Z",
+   "verifiedAt": "2026-11-30T10:44:41Z",
+   "fans": 80211,
+   "albums": 1
+  },
+  "CL": {
+   "aliases": [],
+   "verified": false
+  },
+  "PSYVideos": {
+   "aliases": [],
+   "verified": false
   }
  },
  "songs": [
+  {
+   "id": "2dd67142cb",
+   "title": "Ginger Me",
+   "artist": "Rema",
+   "artists": [
+    "Rema"
+   ],
+   "album": "Ginger Me",
+   "year": 2020,
+   "genre": "Other",
+   "subgenre": "Afrobeats",
+   "moods": [
+    "romantic",
+    "motivational",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 205.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/2dd67142cb.m4a",
+   "cover": "library/covers/2dd67142cb.jpg",
+   "color": "#b9a446",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:48:30Z",
+   "mime": "audio/mp4",
+   "size": 3331766,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:iM2wKHW1eVs",
+   "story": "library/stories/2dd67142cb.jpg"
+  },
+  {
+   "id": "60ba733a61",
+   "title": "Holiday",
+   "artist": "Rema",
+   "artists": [
+    "Rema"
+   ],
+   "album": "Holiday / Reason You",
+   "year": 2022,
+   "genre": "Other",
+   "subgenre": "Afrobeats",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 156.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/60ba733a61.m4a",
+   "cover": "library/covers/60ba733a61.jpg",
+   "color": "#b5784a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:48:09Z",
+   "mime": "audio/mp4",
+   "size": 2525605,
+   "storage": "release",
+   "lufs": -13.9,
+   "gain": -0.1,
+   "via": "audio",
+   "fileKey": "yt:Lx5ojYu8r3Y",
+   "story": "library/stories/60ba733a61.jpg"
+  },
+  {
+   "id": "74cc2e7538",
+   "title": "Charm",
+   "artist": "Rema",
+   "artists": [
+    "Rema"
+   ],
+   "album": "Rave & Roses Ultra",
+   "year": 2023,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 201.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/74cc2e7538.m4a",
+   "cover": "library/covers/74cc2e7538.jpg",
+   "color": "#d8be27",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:47:42Z",
+   "mime": "audio/mp4",
+   "size": 3257504,
+   "storage": "release",
+   "lufs": -11.5,
+   "gain": -2.5,
+   "via": "audio",
+   "fileKey": "yt:1iC_qB1pBbE",
+   "story": "library/stories/74cc2e7538.jpg"
+  },
+  {
+   "id": "e6ecfc9d3f",
+   "title": "Woman",
+   "artist": "Rema",
+   "artists": [
+    "Rema"
+   ],
+   "album": "Woman",
+   "year": 2020,
+   "genre": "Other",
+   "subgenre": "Afrobeats",
+   "moods": [
+    "romantic",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e6ecfc9d3f.m4a",
+   "cover": "library/covers/e6ecfc9d3f.jpg",
+   "color": "#b9384d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:47:16Z",
+   "mime": "audio/mp4",
+   "size": 3865747,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:jt8d-4IMAXs",
+   "story": "library/stories/e6ecfc9d3f.jpg"
+  },
+  {
+   "id": "644b2ea67f",
+   "title": "Dumebi",
+   "artist": "Rema",
+   "artists": [
+    "Rema"
+   ],
+   "album": "Rema",
+   "year": 2019,
+   "genre": "Other",
+   "subgenre": "Afrobeats",
+   "moods": [
+    "party",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 170.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/644b2ea67f.m4a",
+   "cover": "library/covers/644b2ea67f.jpg",
+   "color": "#fb8504",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:46:54Z",
+   "mime": "audio/mp4",
+   "size": 2765556,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:z9SZjbHmp10",
+   "story": "library/stories/644b2ea67f.jpg"
+  },
+  {
+   "id": "63b48ce2d1",
+   "title": "Celeb",
+   "artist": "PSY",
+   "artists": [
+    "PSY"
+   ],
+   "album": "PSY 9th",
+   "year": 2022,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/63b48ce2d1.m4a",
+   "cover": "library/covers/63b48ce2d1.jpg",
+   "color": "#fac005",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:46:20Z",
+   "mime": "audio/mp4",
+   "size": 3232340,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:XV5AdElgExs",
+   "story": "library/stories/63b48ce2d1.jpg"
+  },
+  {
+   "id": "652c003d71",
+   "title": "I Luv It",
+   "artist": "PSY",
+   "artists": [
+    "PSY"
+   ],
+   "album": "PSY 8th 4X2=8",
+   "year": 2017,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/652c003d71.m4a",
+   "cover": "library/covers/652c003d71.jpg",
+   "color": "#fe9e01",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:45:58Z",
+   "mime": "audio/mp4",
+   "size": 3059230,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:ItKj2VyxXmE",
+   "story": "library/stories/652c003d71.jpg"
+  },
+  {
+   "id": "aa4138e6b8",
+   "title": "Right Now",
+   "artist": "PSY",
+   "artists": [
+    "PSY"
+   ],
+   "album": "Psyfive",
+   "year": 2010,
+   "genre": "Hip-Hop",
+   "subgenre": "Korean Hip-Hop",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ko",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 203.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/aa4138e6b8.m4a",
+   "cover": "library/covers/aa4138e6b8.jpg",
+   "color": "#f96d06",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:45:48Z",
+   "mime": "audio/mp4",
+   "size": 3297686,
+   "storage": "release",
+   "lufs": -5.8,
+   "gain": -8.2,
+   "via": "audio",
+   "fileKey": "yt:Z8-LXJ3dm1s",
+   "story": "library/stories/aa4138e6b8.jpg"
+  },
+  {
+   "id": "b3300722ed",
+   "title": "PSY (싸이) - 챔피언 (Champion)  music video",
+   "artist": "PSYVideos",
+   "artists": [
+    "PSYVideos"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ko",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b3300722ed.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:45:37Z",
+   "mime": "audio/mp4",
+   "size": 3039520,
+   "storage": "release",
+   "lufs": -16.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:5vVzNrjrx9Q",
+   "story": "library/stories/b3300722ed.jpg"
+  },
+  {
+   "id": "ca98c6abf2",
+   "title": "HANGOVER",
+   "artist": "PSY, Snoop Dogg",
+   "artists": [
+    "PSY",
+    "Snoop Dogg"
+   ],
+   "album": "Hangover (feat. Snoop Dogg)",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "ko",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 308.62,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ca98c6abf2.m4a",
+   "cover": "library/covers/ca98c6abf2.jpg",
+   "color": "#70271f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:45:30Z",
+   "mime": "audio/mp4",
+   "size": 4992811,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:aANrsUDQ7Sw",
+   "story": "library/stories/ca98c6abf2.jpg"
+  },
+  {
+   "id": "712ffce075",
+   "title": "New Face",
+   "artist": "PSY",
+   "artists": [
+    "PSY"
+   ],
+   "album": "PSY 8th 4X2=8",
+   "year": 2017,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.3,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/712ffce075.m4a",
+   "cover": "library/covers/712ffce075.jpg",
+   "color": "#fe9e01",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:45:12Z",
+   "mime": "audio/mp4",
+   "size": 3079509,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:yPFmf_bY1vw",
+   "story": "library/stories/712ffce075.jpg"
+  },
+  {
+   "id": "fd6c33f3d4",
+   "title": "DADDY",
+   "artist": "PSY, CL",
+   "artists": [
+    "PSY",
+    "CL"
+   ],
+   "album": "PSY 7TH ALBUM",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "motivational",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/fd6c33f3d4.m4a",
+   "cover": "library/covers/fd6c33f3d4.jpg",
+   "color": "#1b8345",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:44:59Z",
+   "mime": "audio/mp4",
+   "size": 3732915,
+   "storage": "release",
+   "lufs": -6.5,
+   "gain": -7.5,
+   "via": "audio",
+   "fileKey": "yt:rlQ0NdDsaw8",
+   "story": "library/stories/fd6c33f3d4.jpg"
+  },
+  {
+   "id": "0578d76491",
+   "title": "That That",
+   "artist": "PSY, SUGA",
+   "artists": [
+    "PSY",
+    "SUGA"
+   ],
+   "album": "PSY 9th",
+   "year": 2022,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 174.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0578d76491.m4a",
+   "cover": "library/covers/0578d76491.jpg",
+   "color": "#fac005",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:44:47Z",
+   "mime": "audio/mp4",
+   "size": 2826283,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:5oOnPzfBck4",
+   "story": "library/stories/0578d76491.jpg"
+  },
+  {
+   "id": "24e96626a3",
+   "title": "GENTLEMAN",
+   "artist": "PSY",
+   "artists": [
+    "PSY"
+   ],
+   "album": "Gentleman",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ko",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/24e96626a3.m4a",
+   "cover": "library/covers/24e96626a3.jpg",
+   "color": "#0079c2",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:44:35Z",
+   "mime": "audio/mp4",
+   "size": 3772191,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:Y7n5JX0zxSw",
+   "story": "library/stories/24e96626a3.jpg"
+  },
+  {
+   "id": "90f7aedadb",
+   "title": "Gangnam Style",
+   "artist": "PSY",
+   "artists": [
+    "PSY"
+   ],
+   "album": "Gangnam Style",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 132,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/90f7aedadb.m4a",
+   "cover": "library/covers/90f7aedadb.jpg",
+   "color": "#c0b03f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:44:23Z",
+   "mime": "audio/mp4",
+   "size": 3548915,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:4AgDYTuZWOw",
+   "story": "library/stories/90f7aedadb.jpg"
+  },
+  {
+   "id": "25369ad503",
+   "title": "Life Goes On",
+   "artist": "BTS",
+   "artists": [
+    "BTS"
+   ],
+   "album": "BE",
+   "year": 2020,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 207.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/25369ad503.m4a",
+   "cover": "library/covers/25369ad503.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:44:10Z",
+   "mime": "audio/mp4",
+   "size": 3357390,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:Q6CRKXKpdSM",
+   "story": "library/stories/25369ad503.jpg"
+  },
+  {
+   "id": "c61dcd6295",
+   "title": "Permission to Dance",
+   "artist": "BTS",
+   "artists": [
+    "BTS"
+   ],
+   "album": "Permission to Dance",
+   "year": 2021,
+   "genre": "Folk",
+   "subgenre": "Asian Music",
+   "moods": [
+    "party",
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c61dcd6295.m4a",
+   "cover": "library/covers/c61dcd6295.jpg",
+   "color": "#ff6a00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:43:58Z",
+   "mime": "audio/mp4",
+   "size": 3035589,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:LCpjdohpuEE",
+   "story": "library/stories/c61dcd6295.jpg"
+  },
+  {
+   "id": "63f29bb61e",
+   "title": "Blood Sweat & Tears",
+   "artist": "BTS",
+   "artists": [
+    "BTS"
+   ],
+   "album": "Wings",
+   "year": 2016,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/63f29bb61e.m4a",
+   "cover": "library/covers/63f29bb61e.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:43:44Z",
+   "mime": "audio/mp4",
+   "size": 3512114,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:tuEZ_8HdnwQ",
+   "story": "library/stories/63f29bb61e.jpg"
+  },
+  {
+   "id": "243c142cef",
+   "title": "MIC Drop",
+   "artist": "BTS",
+   "artists": [
+    "BTS"
+   ],
+   "album": "Love Yourself 結 'Answer'",
+   "year": 2017,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/243c142cef.m4a",
+   "cover": "library/covers/243c142cef.jpg",
+   "color": "#d92670",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:43:32Z",
+   "mime": "audio/mp4",
+   "size": 3853846,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:e95-Gaj2iXM",
+   "story": "library/stories/243c142cef.jpg"
+  },
+  {
+   "id": "383b910543",
+   "title": "Spring Day",
+   "artist": "BTS",
+   "artists": [
+    "BTS"
+   ],
+   "album": "YOU NEVER WALK ALONE",
+   "year": 2017,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 274.1,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/383b910543.m4a",
+   "cover": "library/covers/383b910543.jpg",
+   "color": "#49b6a5",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:43:21Z",
+   "mime": "audio/mp4",
+   "size": 4434664,
+   "storage": "release",
+   "lufs": -6.4,
+   "gain": -7.6,
+   "via": "audio",
+   "fileKey": "yt:ZO1xdXOXarc",
+   "story": "library/stories/383b910543.jpg"
+  },
+  {
+   "id": "7e7708a65e",
+   "title": "DNA",
+   "artist": "BTS",
+   "artists": [
+    "BTS"
+   ],
+   "album": "Love Yourself 結 'Answer'",
+   "year": 2017,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7e7708a65e.m4a",
+   "cover": "library/covers/7e7708a65e.jpg",
+   "color": "#d92670",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:43:10Z",
+   "mime": "audio/mp4",
+   "size": 3610129,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:IfemyZEhfpY",
+   "story": "library/stories/7e7708a65e.jpg"
+  },
+  {
+   "id": "cb84bd63bd",
+   "title": "FAKE LOVE",
+   "artist": "BTS",
+   "artists": [
+    "BTS"
+   ],
+   "album": "Love Yourself 結 'Answer'",
+   "year": 2018,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 242.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/cb84bd63bd.m4a",
+   "cover": "library/covers/cb84bd63bd.jpg",
+   "color": "#d92670",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:42:58Z",
+   "mime": "audio/mp4",
+   "size": 3920702,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:NT8ePWlgx_Y",
+   "story": "library/stories/cb84bd63bd.jpg"
+  },
+  {
+   "id": "c2ae1ed3cc",
+   "title": "Boy with Luv",
+   "artist": "BTS, Halsey",
+   "artists": [
+    "BTS",
+    "Halsey"
+   ],
+   "album": "MAP OF THE SOUL : PERSONA",
+   "year": 2019,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c2ae1ed3cc.m4a",
+   "cover": "library/covers/c2ae1ed3cc.jpg",
+   "color": "#fd0248",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:42:47Z",
+   "mime": "audio/mp4",
+   "size": 3717919,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:Q-erYa8cwnc",
+   "story": "library/stories/c2ae1ed3cc.jpg"
+  },
+  {
+   "id": "c0e75e0b71",
+   "title": "Butter",
+   "artist": "BTS",
+   "artists": [
+    "BTS"
+   ],
+   "album": "Proof",
+   "year": 2021,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 164.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c0e75e0b71.m4a",
+   "cover": "library/covers/c0e75e0b71.jpg",
+   "color": "#474747",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:42:36Z",
+   "mime": "audio/mp4",
+   "size": 2661170,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:NNCBq0JHXsU",
+   "story": "library/stories/c0e75e0b71.jpg"
+  },
+  {
+   "id": "a287d5be0d",
+   "title": "Dynamite",
+   "artist": "BTS",
+   "artists": [
+    "BTS"
+   ],
+   "album": "BE",
+   "year": 2020,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a287d5be0d.m4a",
+   "cover": "library/covers/a287d5be0d.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:42:25Z",
+   "mime": "audio/mp4",
+   "size": 3221072,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:HaEYUJ2aRHs",
+   "story": "library/stories/a287d5be0d.jpg"
+  },
+  {
+   "id": "affba32228",
+   "title": "휘파람(Whistle)",
+   "artist": "BLACKPINK",
+   "artists": [
+    "BLACKPINK"
+   ],
+   "album": "SQUARE ONE",
+   "year": 2016,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/affba32228.m4a",
+   "cover": "library/covers/affba32228.jpg",
+   "color": "#e51a4b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:42:11Z",
+   "mime": "audio/mp4",
+   "size": 3424252,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:x0-q6-PBpPU",
+   "story": "library/stories/affba32228.jpg"
+  },
+  {
+   "id": "886961c766",
+   "title": "불장난(Playing With Fire)",
+   "artist": "BLACKPINK",
+   "artists": [
+    "BLACKPINK"
+   ],
+   "album": "SQUARE TWO",
+   "year": 2016,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 97,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 197.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/886961c766.m4a",
+   "cover": "library/covers/886961c766.jpg",
+   "color": "#cd3258",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:41:59Z",
+   "mime": "audio/mp4",
+   "size": 3193330,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:ei0k_1Uro-U",
+   "story": "library/stories/886961c766.jpg"
+  },
+  {
+   "id": "8823b8651f",
+   "title": "Lovesick Girls",
+   "artist": "BLACKPINK",
+   "artists": [
+    "BLACKPINK"
+   ],
+   "album": "THE ALBUM",
+   "year": 2020,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8823b8651f.m4a",
+   "cover": "library/covers/8823b8651f.jpg",
+   "color": "#622c40",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:41:47Z",
+   "mime": "audio/mp4",
+   "size": 3119322,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:D8RZbI1jfQ0",
+   "story": "library/stories/8823b8651f.jpg"
+  },
+  {
+   "id": "26ec8e9d20",
+   "title": "마지막처럼(As If It's Your Last)",
+   "artist": "BLACKPINK",
+   "artists": [
+    "BLACKPINK"
+   ],
+   "album": "AS IF IT'S YOUR LAST",
+   "year": 2017,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.26,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/26ec8e9d20.m4a",
+   "cover": "library/covers/26ec8e9d20.jpg",
+   "color": "#e6199d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:41:36Z",
+   "mime": "audio/mp4",
+   "size": 3450943,
+   "storage": "release",
+   "lufs": -6.3,
+   "gain": -7.7,
+   "via": "audio",
+   "fileKey": "yt:9MbXeqCbS4Q",
+   "story": "library/stories/26ec8e9d20.jpg"
+  },
+  {
+   "id": "99d2a07106",
+   "title": "붐바야(Boombayah)",
+   "artist": "BLACKPINK",
+   "artists": [
+    "BLACKPINK"
+   ],
+   "album": "SQUARE ONE",
+   "year": 2016,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 240.79,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/99d2a07106.m4a",
+   "cover": "library/covers/99d2a07106.jpg",
+   "color": "#e51a4b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:41:23Z",
+   "mime": "audio/mp4",
+   "size": 3895906,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:18nDrsoii5M",
+   "story": "library/stories/99d2a07106.jpg"
+  },
+  {
+   "id": "42c342ca69",
+   "title": "Shut Down",
+   "artist": "BLACKPINK",
+   "artists": [
+    "BLACKPINK"
+   ],
+   "album": "BORN PINK",
+   "year": 2022,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 175.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/42c342ca69.m4a",
+   "cover": "library/covers/42c342ca69.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:41:11Z",
+   "mime": "audio/mp4",
+   "size": 2846314,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:950BdJKBhGo",
+   "story": "library/stories/42c342ca69.jpg"
+  },
+  {
+   "id": "a1c09b5cb7",
+   "title": "Pink Venom",
+   "artist": "BLACKPINK",
+   "artists": [
+    "BLACKPINK"
+   ],
+   "album": "Pink Venom",
+   "year": 2022,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "sad",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 186.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a1c09b5cb7.m4a",
+   "cover": "library/covers/a1c09b5cb7.jpg",
+   "color": "#8f0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:40:59Z",
+   "mime": "audio/mp4",
+   "size": 3025703,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:4N15045PHEA",
+   "story": "library/stories/a1c09b5cb7.jpg"
+  },
+  {
+   "id": "21e15b100e",
+   "title": "Kill This Love",
+   "artist": "BLACKPINK",
+   "artists": [
+    "BLACKPINK"
+   ],
+   "album": "KILL THIS LOVE",
+   "year": 2019,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 132,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/21e15b100e.m4a",
+   "cover": "library/covers/21e15b100e.jpg",
+   "color": "#dd2248",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:40:48Z",
+   "mime": "audio/mp4",
+   "size": 3059243,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:z7e54L8usac",
+   "story": "library/stories/21e15b100e.jpg"
+  },
+  {
+   "id": "792d8c4595",
+   "title": "뚜두뚜두(DDU-DU DDU-DU)",
+   "artist": "BLACKPINK",
+   "artists": [
+    "BLACKPINK"
+   ],
+   "album": "SQUARE UP",
+   "year": 2019,
+   "genre": "Folk",
+   "subgenre": "Asian Music",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ko",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 209.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/792d8c4595.m4a",
+   "cover": "library/covers/792d8c4595.jpg",
+   "color": "#fa0536",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:40:38Z",
+   "mime": "audio/mp4",
+   "size": 3388585,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:IPzouyj7FLA",
+   "story": "library/stories/792d8c4595.jpg"
+  },
+  {
+   "id": "cf832ec17f",
+   "title": "How You Like That",
+   "artist": "BLACKPINK",
+   "artists": [
+    "BLACKPINK"
+   ],
+   "album": "THE ALBUM",
+   "year": 2020,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "motivational"
+   ],
+   "language": "ko",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 181.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/cf832ec17f.m4a",
+   "cover": "library/covers/cf832ec17f.jpg",
+   "color": "#622c40",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:40:25Z",
+   "mime": "audio/mp4",
+   "size": 2934194,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:8mA6jIeojnk",
+   "story": "library/stories/cf832ec17f.jpg"
+  },
+  {
+   "id": "78e6b9a613",
+   "title": "two years",
+   "artist": "ROSÉ",
+   "artists": [
+    "ROSÉ"
+   ],
+   "album": "rosie",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 178.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/78e6b9a613.m4a",
+   "cover": "library/covers/78e6b9a613.jpg",
+   "color": "#9a0b17",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:40:08Z",
+   "mime": "audio/mp4",
+   "size": 2893477,
+   "storage": "release",
+   "lufs": -25.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:W7wn8Xh2tKs",
+   "story": "library/stories/78e6b9a613.jpg"
+  },
+  {
+   "id": "fd2ddc4fea",
+   "title": "Messy",
+   "artist": "ROSÉ",
+   "artists": [
+    "ROSÉ"
+   ],
+   "album": "F1 The Album",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 445.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/fd2ddc4fea.m4a",
+   "cover": "library/covers/fd2ddc4fea.jpg",
+   "color": "#e88e17",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:39:56Z",
+   "mime": "audio/mp4",
+   "size": 7207595,
+   "storage": "release",
+   "lufs": -26.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:QVTIWWNhaYE",
+   "story": "library/stories/fd2ddc4fea.jpg"
+  },
+  {
+   "id": "2913944828",
+   "title": "Without You",
+   "artist": "December Rose",
+   "artists": [
+    "December Rose"
+   ],
+   "album": "December Rose",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 197.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/2913944828.m4a",
+   "cover": "library/covers/2913944828.jpg",
+   "color": "#b2714d",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:39:44Z",
+   "mime": "audio/mp4",
+   "size": 3201192,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:ORdc_g3y_UA",
+   "story": "library/stories/2913944828.jpg"
+  },
+  {
+   "id": "011a7eef91",
+   "title": "Gone (Live)",
+   "artist": "ROSÉ",
+   "artists": [
+    "ROSÉ"
+   ],
+   "album": "BLACKPINK 2021 'THE SHOW' LIVE",
+   "year": 2021,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 99.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/011a7eef91.m4a",
+   "cover": "library/covers/011a7eef91.jpg",
+   "color": "#1a3e75",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:39:34Z",
+   "mime": "audio/mp4",
+   "size": 1607103,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:Hti1yRyOcQA",
+   "variant": "live",
+   "story": "library/stories/011a7eef91.jpg"
+  },
+  {
+   "id": "03c30620fc",
+   "title": "BLACKPINK (ROSÉ) - Hard To Love (Traducida al Español)",
+   "artist": "RookieSubs",
+   "artists": [
+    "RookieSubs"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 163.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/03c30620fc.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:39:24Z",
+   "mime": "audio/mp4",
+   "size": 2637868,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:1nkOi1XT5ME",
+   "story": "library/stories/03c30620fc.jpg"
+  },
+  {
+   "id": "c39a7b37f5",
+   "title": "toxic till the end",
+   "artist": "ROSÉ",
+   "artists": [
+    "ROSÉ"
+   ],
+   "album": "rosie",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c39a7b37f5.m4a",
+   "cover": "library/covers/c39a7b37f5.jpg",
+   "color": "#9a0b17",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:39:15Z",
+   "mime": "audio/mp4",
+   "size": 3783230,
+   "storage": "release",
+   "lufs": -18.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:f73laCUMUW0",
+   "story": "library/stories/c39a7b37f5.jpg"
+  },
+  {
+   "id": "b0ae34d0e9",
+   "title": "number one girl",
+   "artist": "ROSÉ",
+   "artists": [
+    "ROSÉ"
+   ],
+   "album": "rosie",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 216.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b0ae34d0e9.m4a",
+   "cover": "library/covers/b0ae34d0e9.jpg",
+   "color": "#9a0b17",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:39:05Z",
+   "mime": "audio/mp4",
+   "size": 3503465,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:u1iBReO1T9k",
+   "story": "library/stories/b0ae34d0e9.jpg"
+  },
+  {
+   "id": "1e0e96bbc6",
+   "title": "Gone",
+   "artist": "ROSÉ",
+   "artists": [
+    "ROSÉ"
+   ],
+   "album": "R",
+   "year": 2021,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 207.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/1e0e96bbc6.m4a",
+   "cover": "library/covers/1e0e96bbc6.jpg",
+   "color": "#774e8a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:38:54Z",
+   "mime": "audio/mp4",
+   "size": 3352138,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:FbMomcNHj18",
+   "story": "library/stories/1e0e96bbc6.jpg"
+  },
+  {
+   "id": "10c4eb32f1",
+   "title": "On The Ground",
+   "artist": "ROSÉ",
+   "artists": [
+    "ROSÉ"
+   ],
+   "album": "R",
+   "year": 2021,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 168.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/10c4eb32f1.m4a",
+   "cover": "library/covers/10c4eb32f1.jpg",
+   "color": "#774e8a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:38:43Z",
+   "mime": "audio/mp4",
+   "size": 2720132,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:EvLfnrHaDm0",
+   "story": "library/stories/10c4eb32f1.jpg"
+  },
+  {
+   "id": "9a770dd298",
+   "title": "Saturn",
+   "artist": "SZA",
+   "artists": [
+    "SZA"
+   ],
+   "album": "Saturn",
+   "year": 2024,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 185.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9a770dd298.m4a",
+   "cover": "library/covers/9a770dd298.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:38:33Z",
+   "mime": "audio/mp4",
+   "size": 3008892,
+   "storage": "release",
+   "lufs": -17.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:i4YmKvw6mCY",
+   "story": "library/stories/9a770dd298.jpg"
+  },
+  {
+   "id": "6b1fc19b8c",
+   "title": "Broken Clocks",
+   "artist": "SZA",
+   "artists": [
+    "SZA"
+   ],
+   "album": "Ctrl",
+   "year": 2017,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 231.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6b1fc19b8c.m4a",
+   "cover": "library/covers/6b1fc19b8c.jpg",
+   "color": "#857e66",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:38:23Z",
+   "mime": "audio/mp4",
+   "size": 3741838,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:qJ7wOEz6OUE",
+   "story": "library/stories/6b1fc19b8c.jpg"
+  },
+  {
+   "id": "37a54977c4",
+   "title": "Shirt",
+   "artist": "SZA",
+   "artists": [
+    "SZA"
+   ],
+   "album": "SOS",
+   "year": 2022,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 181.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/37a54977c4.m4a",
+   "cover": "library/covers/37a54977c4.jpg",
+   "color": "#0b3e84",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:38:09Z",
+   "mime": "audio/mp4",
+   "size": 2942796,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:ea5w1VqzVIY",
+   "story": "library/stories/37a54977c4.jpg"
+  },
+  {
+   "id": "8fda7f9937",
+   "title": "Nobody Gets Me",
+   "artist": "SZA",
+   "artists": [
+    "SZA"
+   ],
+   "album": "SOS",
+   "year": 2022,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 178.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8fda7f9937.m4a",
+   "cover": "library/covers/8fda7f9937.jpg",
+   "color": "#0b3e84",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:37:59Z",
+   "mime": "audio/mp4",
+   "size": 2884610,
+   "storage": "release",
+   "lufs": -11.0,
+   "gain": -3.0,
+   "via": "audio",
+   "fileKey": "yt:2NyIupIueAY",
+   "story": "library/stories/8fda7f9937.jpg"
+  },
+  {
+   "id": "83eb147440",
+   "title": "I Hate U",
+   "artist": "SZA",
+   "artists": [
+    "SZA"
+   ],
+   "album": "SOS",
+   "year": 2021,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 199.02,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/83eb147440.m4a",
+   "cover": "library/covers/83eb147440.jpg",
+   "color": "#0b3e84",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:37:48Z",
+   "mime": "audio/mp4",
+   "size": 3219573,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:yPMa4PxuxSU",
+   "story": "library/stories/83eb147440.jpg"
+  },
+  {
+   "id": "6b1d9a0621",
+   "title": "Love Galore",
+   "artist": "SZA, Jacques Berman Webster, Travis Scott",
+   "artists": [
+    "SZA",
+    "Jacques Berman Webster",
+    "Travis Scott"
+   ],
+   "album": "Ctrl",
+   "year": 2017,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 275.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6b1d9a0621.m4a",
+   "cover": "library/covers/6b1d9a0621.jpg",
+   "color": "#857e66",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:37:37Z",
+   "mime": "audio/mp4",
+   "size": 4450735,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:wku2PjKQcA4",
+   "story": "library/stories/6b1d9a0621.jpg"
+  },
+  {
+   "id": "35fa18dade",
+   "title": "The Weekend",
+   "artist": "SZA",
+   "artists": [
+    "SZA"
+   ],
+   "album": "Ctrl",
+   "year": 2017,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 272.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/35fa18dade.m4a",
+   "cover": "library/covers/35fa18dade.jpg",
+   "color": "#857e66",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:37:25Z",
+   "mime": "audio/mp4",
+   "size": 4403944,
+   "storage": "release",
+   "lufs": -11.0,
+   "gain": -3.0,
+   "via": "audio",
+   "fileKey": "yt:gAX8Xan7BDw",
+   "story": "library/stories/35fa18dade.jpg"
+  },
+  {
+   "id": "cf79c87145",
+   "title": "Snooze",
+   "artist": "SZA",
+   "artists": [
+    "SZA"
+   ],
+   "album": "SOS",
+   "year": 2022,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "sad",
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 199.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/cf79c87145.m4a",
+   "cover": "library/covers/cf79c87145.jpg",
+   "color": "#0b3e84",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:37:13Z",
+   "mime": "audio/mp4",
+   "size": 3235594,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:ZqSlV5LmrTg",
+   "story": "library/stories/cf79c87145.jpg"
+  },
+  {
+   "id": "8c1152018a",
+   "title": "Good Days",
+   "artist": "SZA",
+   "artists": [
+    "SZA"
+   ],
+   "album": "SOS",
+   "year": 2020,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 339.1,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8c1152018a.m4a",
+   "cover": "library/covers/8c1152018a.jpg",
+   "color": "#0b3e84",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:37:02Z",
+   "mime": "audio/mp4",
+   "size": 5485078,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:-JIazHCRk9A",
+   "story": "library/stories/8c1152018a.jpg"
+  },
+  {
+   "id": "b674b2f511",
+   "title": "You Right",
+   "artist": "Doja Cat, The Weeknd",
+   "artists": [
+    "Doja Cat",
+    "The Weeknd"
+   ],
+   "album": "Planet Her (Deluxe)",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 186.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b674b2f511.m4a",
+   "cover": "library/covers/b674b2f511.jpg",
+   "color": "#133c7c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:36:48Z",
+   "mime": "audio/mp4",
+   "size": 3012841,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:fdrjPRnTYC0",
+   "story": "library/stories/b674b2f511.jpg"
+  },
+  {
+   "id": "f22bacde6c",
+   "title": "Juicy",
+   "artist": "Doja Cat, Tyga",
+   "artists": [
+    "Doja Cat",
+    "Tyga"
+   ],
+   "album": "Amala (Deluxe Version)",
+   "year": 2019,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "party",
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 203.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/f22bacde6c.m4a",
+   "cover": "library/covers/f22bacde6c.jpg",
+   "color": "#b3694c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:36:38Z",
+   "mime": "audio/mp4",
+   "size": 3286451,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:CPETPGPVW8s",
+   "story": "library/stories/f22bacde6c.jpg"
+  },
+  {
+   "id": "841807e149",
+   "title": "Agora Hills",
+   "artist": "Doja Cat",
+   "artists": [
+    "Doja Cat"
+   ],
+   "album": "Scarlet 2 CLAUDE",
+   "year": 2023,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap",
+   "moods": [
+    "romantic",
+    "motivational",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 265.5,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/841807e149.m4a",
+   "cover": "library/covers/841807e149.jpg",
+   "color": "#9f8060",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:36:24Z",
+   "mime": "audio/mp4",
+   "size": 4294892,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:0QO5_QGS5ds",
+   "story": "library/stories/841807e149.jpg"
+  },
+  {
+   "id": "0c3e82b89c",
+   "title": "Get Into It (Yuh)",
+   "artist": "Doja Cat",
+   "artists": [
+    "Doja Cat"
+   ],
+   "album": "Planet Her (Deluxe)",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 138.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0c3e82b89c.m4a",
+   "cover": "library/covers/0c3e82b89c.jpg",
+   "color": "#133c7c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:36:10Z",
+   "mime": "audio/mp4",
+   "size": 2238429,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:crOwX85s_po",
+   "story": "library/stories/0c3e82b89c.jpg"
+  },
+  {
+   "id": "12f9f25b5b",
+   "title": "Streets",
+   "artist": "Doja Cat",
+   "artists": [
+    "Doja Cat"
+   ],
+   "album": "Hot Pink",
+   "year": 2019,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "calm",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 226.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/12f9f25b5b.m4a",
+   "cover": "library/covers/12f9f25b5b.jpg",
+   "color": "#fd027e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:35:58Z",
+   "mime": "audio/mp4",
+   "size": 3672842,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:yCkLC9vQ_Fg",
+   "story": "library/stories/12f9f25b5b.jpg"
+  },
+  {
+   "id": "5d1d554a4f",
+   "title": "Need to Know",
+   "artist": "Doja Cat",
+   "artists": [
+    "Doja Cat"
+   ],
+   "album": "Planet Her",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 210.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5d1d554a4f.m4a",
+   "cover": "library/covers/5d1d554a4f.jpg",
+   "color": "#133c7c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:35:44Z",
+   "mime": "audio/mp4",
+   "size": 3407270,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:USb5JBhZed0",
+   "story": "library/stories/5d1d554a4f.jpg"
+  },
+  {
+   "id": "5c3799964e",
+   "title": "Paint The Town Red",
+   "artist": "Doja Cat",
+   "artists": [
+    "Doja Cat"
+   ],
+   "album": "Paint The Town Red",
+   "year": 2023,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 231.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5c3799964e.m4a",
+   "cover": "library/covers/5c3799964e.jpg",
+   "color": "#a90b1c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:35:32Z",
+   "mime": "audio/mp4",
+   "size": 3750579,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:TfOsGnWy8qA",
+   "story": "library/stories/5c3799964e.jpg"
+  },
+  {
+   "id": "13c4495136",
+   "title": "Woman",
+   "artist": "Doja Cat",
+   "artists": [
+    "Doja Cat"
+   ],
+   "album": "Planet Her",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 172.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/13c4495136.m4a",
+   "cover": "library/covers/13c4495136.jpg",
+   "color": "#133c7c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:35:20Z",
+   "mime": "audio/mp4",
+   "size": 2793620,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:GnmoJaTWiQE",
+   "story": "library/stories/13c4495136.jpg"
+  },
+  {
+   "id": "9c01cc409b",
+   "title": "Kiss Me More",
+   "artist": "Doja Cat, SZA",
+   "artists": [
+    "Doja Cat",
+    "SZA"
+   ],
+   "album": "Planet Her (Deluxe)",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 208.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9c01cc409b.m4a",
+   "cover": "library/covers/9c01cc409b.jpg",
+   "color": "#133c7c",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:35:06Z",
+   "mime": "audio/mp4",
+   "size": 3376566,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:ui7M7j7caHA",
+   "story": "library/stories/9c01cc409b.jpg"
+  },
+  {
+   "id": "6f8d0f30de",
+   "title": "Say So",
+   "artist": "Doja Cat",
+   "artists": [
+    "Doja Cat"
+   ],
+   "album": "Hot Pink",
+   "year": 2019,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 111,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 237.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6f8d0f30de.m4a",
+   "cover": "library/covers/6f8d0f30de.jpg",
+   "color": "#fd027e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:34:58Z",
+   "mime": "audio/mp4",
+   "size": 3849256,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:mEhYtnHQAUw",
+   "story": "library/stories/6f8d0f30de.jpg"
+  },
+  {
+   "id": "3afb6cf088",
+   "title": "Goodbyes",
+   "artist": "Post Malone, Young Thug",
+   "artists": [
+    "Post Malone",
+    "Young Thug"
+   ],
+   "album": "Hollywood's Bleeding",
+   "year": 2019,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "sad",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 174.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/3afb6cf088.m4a",
+   "cover": "library/covers/3afb6cf088.jpg",
+   "color": "#32515d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:34:48Z",
+   "mime": "audio/mp4",
+   "size": 2829796,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:YgKDE5eYNqc",
+   "story": "library/stories/3afb6cf088.jpg"
+  },
+  {
+   "id": "739198ce3f",
+   "title": "I Fall Apart",
+   "artist": "Post Malone",
+   "artists": [
+    "Post Malone"
+   ],
+   "album": "Stoney (Deluxe)",
+   "year": 2016,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "sad",
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 223.35,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/739198ce3f.m4a",
+   "cover": "library/covers/739198ce3f.jpg",
+   "color": "#e64919",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:34:34Z",
+   "mime": "audio/mp4",
+   "size": 3614202,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:gk0nB9vvYfU",
+   "story": "library/stories/739198ce3f.jpg"
+  },
+  {
+   "id": "8b5e7ef961",
+   "title": "Chemical",
+   "artist": "Post Malone",
+   "artists": [
+    "Post Malone"
+   ],
+   "album": "AUSTIN",
+   "year": 2023,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 180.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8b5e7ef961.m4a",
+   "cover": "library/covers/8b5e7ef961.jpg",
+   "color": "#1fbbe0",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:34:24Z",
+   "mime": "audio/mp4",
+   "size": 2927473,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:cEGG77nmrTI",
+   "story": "library/stories/8b5e7ef961.jpg"
+  },
+  {
+   "id": "6e08fb869a",
+   "title": "Wow.",
+   "artist": "Post Malone",
+   "artists": [
+    "Post Malone"
+   ],
+   "album": "Hollywood's Bleeding",
+   "year": 2018,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "sad",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 149.55,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6e08fb869a.m4a",
+   "cover": "library/covers/6e08fb869a.jpg",
+   "color": "#32515d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:34:14Z",
+   "mime": "audio/mp4",
+   "size": 2420371,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:plm-JYVw7Mw",
+   "story": "library/stories/6e08fb869a.jpg"
+  },
+  {
+   "id": "f044ae701a",
+   "title": "White Iverson",
+   "artist": "Post Malone",
+   "artists": [
+    "Post Malone"
+   ],
+   "album": "Stoney (Deluxe)",
+   "year": 2015,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 256.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/f044ae701a.m4a",
+   "cover": "library/covers/f044ae701a.jpg",
+   "color": "#e64919",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:34:01Z",
+   "mime": "audio/mp4",
+   "size": 4150758,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:9KvCJi7t2DE",
+   "story": "library/stories/f044ae701a.jpg"
+  },
+  {
+   "id": "6d30ba1454",
+   "title": "Better Now",
+   "artist": "Post Malone",
+   "artists": [
+    "Post Malone"
+   ],
+   "album": "beerbongs & bentleys",
+   "year": 2018,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 145,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 231.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6d30ba1454.m4a",
+   "cover": "library/covers/6d30ba1454.jpg",
+   "color": "#cdc40c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:33:48Z",
+   "mime": "audio/mp4",
+   "size": 3742218,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:0tTn95TLIaw",
+   "story": "library/stories/6d30ba1454.jpg"
+  },
+  {
+   "id": "b51a2663f4",
+   "title": "Congratulations",
+   "artist": "Post Malone, Quavo",
+   "artists": [
+    "Post Malone",
+    "Quavo"
+   ],
+   "album": "Stoney",
+   "year": 2016,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 123,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 220.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b51a2663f4.m4a",
+   "cover": "library/covers/b51a2663f4.jpg",
+   "color": "#e64919",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:33:38Z",
+   "mime": "audio/mp4",
+   "size": 3564593,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:FFhGqNa-Waw",
+   "story": "library/stories/b51a2663f4.jpg"
+  },
+  {
+   "id": "15cbfb61fd",
+   "title": "rockstar",
+   "artist": "Post Malone, 21 Savage",
+   "artists": [
+    "Post Malone",
+    "21 Savage"
+   ],
+   "album": "beerbongs & bentleys",
+   "year": 2017,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 218.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/15cbfb61fd.m4a",
+   "cover": "library/covers/15cbfb61fd.jpg",
+   "color": "#cdc40c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:33:23Z",
+   "mime": "audio/mp4",
+   "size": 3530044,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:AaxFIY-cWH0",
+   "story": "library/stories/15cbfb61fd.jpg"
+  },
+  {
+   "id": "8cd89a0f7a",
+   "title": "Sunflower (Spider-Man: Into the Spider-Verse)",
+   "artist": "Post Malone, Swae Lee",
+   "artists": [
+    "Post Malone",
+    "Swae Lee"
+   ],
+   "album": "Spider-Man: Into the Spider-Verse (Soundtrack From & Inspired by the Motion Picture)",
+   "year": 2018,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 180,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 158.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8cd89a0f7a.m4a",
+   "cover": "library/covers/8cd89a0f7a.jpg",
+   "color": "#8d0927",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:33:10Z",
+   "mime": "audio/mp4",
+   "size": 2557904,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:r7Rn4ryE_w8",
+   "story": "library/stories/8cd89a0f7a.jpg"
+  },
+  {
+   "id": "61abbfced2",
+   "title": "MY EYES",
+   "artist": "Travis Scott",
+   "artists": [
+    "Travis Scott"
+   ],
+   "album": "UTOPIA",
+   "year": 2023,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 247.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/61abbfced2.m4a",
+   "cover": "library/covers/61abbfced2.jpg",
+   "color": "#4c3956",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:32:59Z",
+   "mime": "audio/mp4",
+   "size": 4006677,
+   "storage": "release",
+   "lufs": -13.6,
+   "gain": -0.4,
+   "via": "audio",
+   "fileKey": "yt:yhohHPdPczQ",
+   "story": "library/stories/61abbfced2.jpg"
+  },
+  {
+   "id": "b9df536092",
+   "title": "STARGAZING",
+   "artist": "Travis Scott",
+   "artists": [
+    "Travis Scott"
+   ],
+   "album": "ASTROWORLD",
+   "year": 2018,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 270.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b9df536092.m4a",
+   "cover": "library/covers/b9df536092.jpg",
+   "color": "#874821",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:32:47Z",
+   "mime": "audio/mp4",
+   "size": 4380586,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:9i8etMz0BdE",
+   "story": "library/stories/b9df536092.jpg"
+  },
+  {
+   "id": "390cf789a1",
+   "title": "90210",
+   "artist": "Travis Scott, Kacy Hill",
+   "artists": [
+    "Travis Scott",
+    "Kacy Hill"
+   ],
+   "album": "Rodeo",
+   "year": 2015,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap",
+   "moods": [
+    "romantic",
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 339.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/390cf789a1.m4a",
+   "cover": "library/covers/390cf789a1.jpg",
+   "color": "#765648",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:32:33Z",
+   "mime": "audio/mp4",
+   "size": 5485490,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:tBfWb5IrbOI",
+   "story": "library/stories/390cf789a1.jpg"
+  },
+  {
+   "id": "fb0fbe0cfe",
+   "title": "BUTTERFLY EFFECT",
+   "artist": "Travis Scott",
+   "artists": [
+    "Travis Scott"
+   ],
+   "album": "ASTROWORLD",
+   "year": 2017,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/fb0fbe0cfe.m4a",
+   "cover": "library/covers/fb0fbe0cfe.jpg",
+   "color": "#864822",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:32:20Z",
+   "mime": "audio/mp4",
+   "size": 3084352,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:k2pwvr8p4vM",
+   "story": "library/stories/fb0fbe0cfe.jpg"
+  },
+  {
+   "id": "3c5529ce81",
+   "title": "Antidote",
+   "artist": "Travis Scott",
+   "artists": [
+    "Travis Scott"
+   ],
+   "album": "Rodeo",
+   "year": 2015,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 262.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/3c5529ce81.m4a",
+   "cover": "library/covers/3c5529ce81.jpg",
+   "color": "#765648",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:32:06Z",
+   "mime": "audio/mp4",
+   "size": 4250375,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:w3LGyvzv7yg",
+   "story": "library/stories/3c5529ce81.jpg"
+  },
+  {
+   "id": "ee70daeb59",
+   "title": "FE!N",
+   "artist": "Travis Scott, Playboi Carti",
+   "artists": [
+    "Travis Scott",
+    "Playboi Carti"
+   ],
+   "album": "UTOPIA",
+   "year": 2023,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 191.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ee70daeb59.m4a",
+   "cover": "library/covers/ee70daeb59.jpg",
+   "color": "#4c3956",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:31:52Z",
+   "mime": "audio/mp4",
+   "size": 3102422,
+   "storage": "release",
+   "lufs": -6.8,
+   "gain": -7.2,
+   "via": "audio",
+   "fileKey": "yt:2nR1zrNzgcY",
+   "story": "library/stories/ee70daeb59.jpg"
+  },
+  {
+   "id": "a1d7d4d9e9",
+   "title": "HIGHEST IN THE ROOM",
+   "artist": "Travis Scott",
+   "artists": [
+    "Travis Scott"
+   ],
+   "album": "HIGHEST IN THE ROOM",
+   "year": 2019,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 153,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 175.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a1d7d4d9e9.m4a",
+   "cover": "library/covers/a1d7d4d9e9.jpg",
+   "color": "#3b6098",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:31:38Z",
+   "mime": "audio/mp4",
+   "size": 2844025,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:Gs5WlUzk_Ec",
+   "story": "library/stories/a1d7d4d9e9.jpg"
+  },
+  {
+   "id": "43ee3ed31d",
+   "title": "SICKO MODE",
+   "artist": "Travis Scott",
+   "artists": [
+    "Travis Scott"
+   ],
+   "album": "ASTROWORLD",
+   "year": 2018,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 312.82,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/43ee3ed31d.m4a",
+   "cover": "library/covers/43ee3ed31d.jpg",
+   "color": "#874821",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:31:25Z",
+   "mime": "audio/mp4",
+   "size": 5061295,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:NQbkGDoD7B0",
+   "story": "library/stories/43ee3ed31d.jpg"
+  },
+  {
+   "id": "eba28797eb",
+   "title": "Izzo (H.O.V.A.)",
+   "artist": "JAŸ-Z",
+   "artists": [
+    "JAŸ-Z"
+   ],
+   "album": "The Blueprint",
+   "year": 2001,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 240.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/eba28797eb.m4a",
+   "cover": "library/covers/eba28797eb.jpg",
+   "color": "#5c6f87",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:31:07Z",
+   "mime": "audio/mp4",
+   "size": 3893567,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:N-raz0TUEvo",
+   "story": "library/stories/eba28797eb.jpg"
+  },
+  {
+   "id": "9e78c61924",
+   "title": "Young Forever (Made Famous by Jay-Z Feat. Mr. Hudson)",
+   "artist": "Super Hot All-Stars, Mr. Hudson",
+   "artists": [
+    "Super Hot All-Stars",
+    "Mr. Hudson"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 253.62,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9e78c61924.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:30:53Z",
+   "mime": "audio/mp4",
+   "size": 4103562,
+   "storage": "release",
+   "lufs": -13.9,
+   "gain": -0.1,
+   "via": "audio",
+   "fileKey": "yt:Jsy15ggGGNE",
+   "story": "library/stories/9e78c61924.jpg"
+  },
+  {
+   "id": "a4b287c4fd",
+   "title": "Dirt Off Your Shoulder / Lying From You",
+   "artist": "JAŸ-Z, Linkin Park",
+   "artists": [
+    "JAŸ-Z",
+    "Linkin Park"
+   ],
+   "album": "Collision Course (Bonus Video Version)",
+   "year": 2004,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "motivational",
+    "romantic",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 244.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a4b287c4fd.m4a",
+   "cover": "library/covers/a4b287c4fd.jpg",
+   "color": "#9a7d62",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:30:43Z",
+   "mime": "audio/mp4",
+   "size": 3959251,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:z7rOS9rd4sY",
+   "story": "library/stories/a4b287c4fd.jpg"
+  },
+  {
+   "id": "15f166fe1d",
+   "title": "Big Pimpin'",
+   "artist": "JAŸ-Z, UGK",
+   "artists": [
+    "JAŸ-Z",
+    "UGK"
+   ],
+   "album": "The Hits Collection Volume One (Edited Version)",
+   "year": 2010,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 283.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/15f166fe1d.m4a",
+   "cover": "library/covers/15f166fe1d.jpg",
+   "color": "#8b8574",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:30:28Z",
+   "mime": "audio/mp4",
+   "size": 4580117,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:z_RwpvKbZxA",
+   "story": "library/stories/15f166fe1d.jpg"
+  },
+  {
+   "id": "34579554e0",
+   "title": "Hard Knock Life (Ghetto Anthem)",
+   "artist": "JAŸ-Z",
+   "artists": [
+    "JAŸ-Z"
+   ],
+   "album": "Vol.2... Hard Knock Life",
+   "year": 1998,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 238.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/34579554e0.m4a",
+   "cover": "library/covers/34579554e0.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:30:12Z",
+   "mime": "audio/mp4",
+   "size": 3858680,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:3iiC_tQk2nE",
+   "story": "library/stories/34579554e0.jpg"
+  },
+  {
+   "id": "bf10c1ad97",
+   "title": "Holy Grail",
+   "artist": "JAŸ-Z, Justin Timberlake",
+   "artists": [
+    "JAŸ-Z",
+    "Justin Timberlake"
+   ],
+   "album": "Magna Carta... Holy Grail",
+   "year": 2013,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 309.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/bf10c1ad97.m4a",
+   "cover": "library/covers/bf10c1ad97.jpg",
+   "color": "#7f7f7f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:29:58Z",
+   "mime": "audio/mp4",
+   "size": 5002205,
+   "storage": "release",
+   "lufs": -18.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:3amXiwe6Bus",
+   "story": "library/stories/bf10c1ad97.jpg"
+  },
+  {
+   "id": "d91113e3b7",
+   "title": "Run This Town (Made Famous by Jay Z & Rihanna)",
+   "artist": "Future Pop Stars",
+   "artists": [
+    "Future Pop Stars"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 276.68,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d91113e3b7.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:29:39Z",
+   "mime": "audio/mp4",
+   "size": 4476458,
+   "storage": "release",
+   "lufs": -13.6,
+   "gain": -0.4,
+   "via": "audio",
+   "fileKey": "yt:DMm6uinU0Bo",
+   "story": "library/stories/d91113e3b7.jpg"
+  },
+  {
+   "id": "cf0170b4aa",
+   "title": "Empire State Of Mind (Originally Performed By Jay-Z) (Tribute Version)",
+   "artist": "New Tribute Kings",
+   "artists": [
+    "New Tribute Kings"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 275.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/cf0170b4aa.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:29:27Z",
+   "mime": "audio/mp4",
+   "size": 4454196,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:7S_J07GfN0s",
+   "story": "library/stories/cf0170b4aa.jpg"
+  },
+  {
+   "id": "301f7a0183",
+   "title": "Bound 2",
+   "artist": "Kanye West",
+   "artists": [
+    "Kanye West"
+   ],
+   "album": "Yeezus",
+   "year": 2013,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "romantic",
+    "party",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 229.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/301f7a0183.m4a",
+   "cover": "library/covers/301f7a0183.jpg",
+   "color": "#b11b14",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:29:18Z",
+   "mime": "audio/mp4",
+   "size": 3707757,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:5gjKuISTMRE",
+   "story": "library/stories/301f7a0183.jpg"
+  },
+  {
+   "id": "33f84a2358",
+   "title": "Jesus Walks",
+   "artist": "Kanye West",
+   "artists": [
+    "Kanye West"
+   ],
+   "album": "The College Dropout",
+   "year": 2004,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "party",
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 87,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 193.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/33f84a2358.m4a",
+   "cover": "library/covers/33f84a2358.jpg",
+   "color": "#c17529",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:29:05Z",
+   "mime": "audio/mp4",
+   "size": 3135226,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:1fpkdSfPzio",
+   "story": "library/stories/33f84a2358.jpg"
+  },
+  {
+   "id": "ed79a97b42",
+   "title": "Good Life",
+   "artist": "Kanye West, T-Pain",
+   "artists": [
+    "Kanye West",
+    "T-Pain"
+   ],
+   "album": "Graduation",
+   "year": 2007,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 85,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 207.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ed79a97b42.m4a",
+   "cover": "library/covers/ed79a97b42.jpg",
+   "color": "#9c2b7f",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:28:52Z",
+   "mime": "audio/mp4",
+   "size": 3349526,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:GTmbyuTKT_c",
+   "story": "library/stories/ed79a97b42.jpg"
+  },
+  {
+   "id": "0cd160e1ff",
+   "title": "Flashing Lights",
+   "artist": "Kanye West, Dwele",
+   "artists": [
+    "Kanye West",
+    "Dwele"
+   ],
+   "album": "Graduation",
+   "year": 2007,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 90,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 237.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0cd160e1ff.m4a",
+   "cover": "library/covers/0cd160e1ff.jpg",
+   "color": "#9c2b7f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:28:38Z",
+   "mime": "audio/mp4",
+   "size": 3843228,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:cxKs2b5lRsA",
+   "story": "library/stories/0cd160e1ff.jpg"
+  },
+  {
+   "id": "b31d434b26",
+   "title": "All Of The Lights",
+   "artist": "Kanye West",
+   "artists": [
+    "Kanye West"
+   ],
+   "album": "My Beautiful Dark Twisted Fantasy",
+   "year": 2010,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 299.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b31d434b26.m4a",
+   "cover": "library/covers/b31d434b26.jpg",
+   "color": "#ed1231",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:28:25Z",
+   "mime": "audio/mp4",
+   "size": 4847381,
+   "storage": "release",
+   "lufs": -5.4,
+   "gain": -8.6,
+   "via": "audio",
+   "fileKey": "yt:DTq4XEliPag",
+   "story": "library/stories/b31d434b26.jpg"
+  },
+  {
+   "id": "1cb75dc313",
+   "title": "POWER",
+   "artist": "Kanye West",
+   "artists": [
+    "Kanye West"
+   ],
+   "album": "My Beautiful Dark Twisted Fantasy",
+   "year": 2010,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 292.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/1cb75dc313.m4a",
+   "cover": "library/covers/1cb75dc313.jpg",
+   "color": "#ed1231",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:28:13Z",
+   "mime": "audio/mp4",
+   "size": 4725744,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:k8JflBNovLE",
+   "story": "library/stories/1cb75dc313.jpg"
+  },
+  {
+   "id": "c8dadda53a",
+   "title": "Runaway",
+   "artist": "Kanye West, Pusha T",
+   "artists": [
+    "Kanye West",
+    "Pusha T"
+   ],
+   "album": "My Beautiful Dark Twisted Fantasy",
+   "year": 2010,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 547.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c8dadda53a.m4a",
+   "cover": "library/covers/c8dadda53a.jpg",
+   "color": "#ed1231",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:27:59Z",
+   "mime": "audio/mp4",
+   "size": 8860214,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:VhEoCOWUtcU",
+   "story": "library/stories/c8dadda53a.jpg"
+  },
+  {
+   "id": "c24e38a99c",
+   "title": "Gold Digger",
+   "artist": "Kanye West, Jamie Foxx",
+   "artists": [
+    "Kanye West",
+    "Jamie Foxx"
+   ],
+   "album": "Late Registration",
+   "year": 2005,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 207.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c24e38a99c.m4a",
+   "cover": "library/covers/c24e38a99c.jpg",
+   "color": "#003d8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:27:45Z",
+   "mime": "audio/mp4",
+   "size": 3359678,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:uVL4d8P44eM",
+   "story": "library/stories/c24e38a99c.jpg"
+  },
+  {
+   "id": "9886449237",
+   "title": "Heartless",
+   "artist": "Kanye West",
+   "artists": [
+    "Kanye West"
+   ],
+   "album": "808s & Heartbreak",
+   "year": 2008,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 88,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9886449237.m4a",
+   "cover": "library/covers/9886449237.jpg",
+   "color": "#b8423d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:27:31Z",
+   "mime": "audio/mp4",
+   "size": 3414411,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:s40BTpfAELs",
+   "story": "library/stories/9886449237.jpg"
+  },
+  {
+   "id": "2e9d981111",
+   "title": "Stronger",
+   "artist": "Kanye West",
+   "artists": [
+    "Kanye West"
+   ],
+   "album": "Graduation",
+   "year": 2007,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "party",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 311.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/2e9d981111.m4a",
+   "cover": "library/covers/2e9d981111.jpg",
+   "color": "#9c2b7f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:27:16Z",
+   "mime": "audio/mp4",
+   "size": 5045633,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:2ulp_AMut14",
+   "story": "library/stories/2e9d981111.jpg"
+  },
+  {
+   "id": "f88431bdce",
+   "title": "Murder Was The Case",
+   "artist": "Snoop Dogg",
+   "artists": [
+    "Snoop Dogg"
+   ],
+   "album": "Doggystyle",
+   "year": 1993,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 218.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/f88431bdce.m4a",
+   "cover": "library/covers/f88431bdce.jpg",
+   "color": "#c03d46",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:26:59Z",
+   "mime": "audio/mp4",
+   "size": 3530955,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:HnVDpKnz0WA",
+   "story": "library/stories/f88431bdce.jpg"
+  },
+  {
+   "id": "972daa8d59",
+   "title": "Sensual Seduction",
+   "artist": "Snoop Dogg",
+   "artists": [
+    "Snoop Dogg"
+   ],
+   "album": "Sensual Seduction - Single (Hit Pack)",
+   "year": 2007,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "calm",
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 245.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/972daa8d59.m4a",
+   "cover": "library/covers/972daa8d59.jpg",
+   "color": "#72461d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:26:42Z",
+   "mime": "audio/mp4",
+   "size": 3972539,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:a1Vunyag-w0",
+   "story": "library/stories/972daa8d59.jpg"
+  },
+  {
+   "id": "f6de06daff",
+   "title": "Signs",
+   "artist": "Snoop Dogg, Charlie Wilson, Justin Timberlake",
+   "artists": [
+    "Snoop Dogg",
+    "Charlie Wilson",
+    "Justin Timberlake"
+   ],
+   "album": "R&G (Rhythm & Gangsta) - The Masterpiece",
+   "year": 2004,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "sad",
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/f6de06daff.m4a",
+   "cover": "library/covers/f6de06daff.jpg",
+   "color": "#008f8f",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:26:29Z",
+   "mime": "audio/mp4",
+   "size": 3826399,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:Cs2d7qrVbB8",
+   "story": "library/stories/f6de06daff.jpg"
+  },
+  {
+   "id": "ef05f5c990",
+   "title": "Young, Wild & Free",
+   "artist": "Snoop Dogg, Wiz Khalifa, Bruno Mars",
+   "artists": [
+    "Snoop Dogg",
+    "Wiz Khalifa",
+    "Bruno Mars"
+   ],
+   "album": "Mac and Devin Go to High School (Music from and Inspired By the Movie) [Deluxe Version]",
+   "year": 2011,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 257.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ef05f5c990.m4a",
+   "cover": "library/covers/ef05f5c990.jpg",
+   "color": "#9a7665",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:26:15Z",
+   "mime": "audio/mp4",
+   "size": 4165264,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:tdwDYpWsktc",
+   "story": "library/stories/ef05f5c990.jpg"
+  },
+  {
+   "id": "e31a48420a",
+   "title": "Who Am I (What’s My Name)?",
+   "artist": "Snoop Dogg",
+   "artists": [
+    "Snoop Dogg"
+   ],
+   "album": "The Very Best of Death Row",
+   "year": 1993,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 246.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e31a48420a.m4a",
+   "cover": "library/covers/e31a48420a.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:26:00Z",
+   "mime": "audio/mp4",
+   "size": 3983811,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:TZANG4iI2pY",
+   "story": "library/stories/e31a48420a.jpg"
+  },
+  {
+   "id": "c3bb3941e6",
+   "title": "Beautiful",
+   "artist": "Snoop Dogg, Pharrell Williams, Uncle Charlie Wilson",
+   "artists": [
+    "Snoop Dogg",
+    "Pharrell Williams",
+    "Uncle Charlie Wilson"
+   ],
+   "album": "Paid Tha Cost to Be Da Bo$$",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 101,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 298.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c3bb3941e6.m4a",
+   "cover": "library/covers/c3bb3941e6.jpg",
+   "color": "#ff0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:25:44Z",
+   "mime": "audio/mp4",
+   "size": 4826514,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:nI6jSRgvfjI",
+   "story": "library/stories/c3bb3941e6.jpg"
+  },
+  {
+   "id": "62ed5b0849",
+   "title": "Gin and Juice",
+   "artist": "Snoop Dogg",
+   "artists": [
+    "Snoop Dogg"
+   ],
+   "album": "The Very Best of Death Row",
+   "year": 1993,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 211.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/62ed5b0849.m4a",
+   "cover": "library/covers/62ed5b0849.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:25:29Z",
+   "mime": "audio/mp4",
+   "size": 3428464,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:1TqQvCdGSPk",
+   "story": "library/stories/62ed5b0849.jpg"
+  },
+  {
+   "id": "f31a997912",
+   "title": "Drop It Like It's Hot",
+   "artist": "Snoop Dogg, Pharrell Williams",
+   "artists": [
+    "Snoop Dogg",
+    "Pharrell Williams"
+   ],
+   "album": "R&G (Rhythm & Gangsta) - The Masterpiece",
+   "year": 2004,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 92,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 263.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/f31a997912.m4a",
+   "cover": "library/covers/f31a997912.jpg",
+   "color": "#008f8f",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:25:16Z",
+   "mime": "audio/mp4",
+   "size": 4268095,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:e0eDtEnNL9w",
+   "story": "library/stories/f31a997912.jpg"
+  },
+  {
+   "id": "df3f06ddc3",
+   "title": "Xxplosive",
+   "artist": "Dr. Dre, Hittman, Six-Two, Nate Dogg, Kurupt",
+   "artists": [
+    "Dr. Dre",
+    "Hittman",
+    "Six-Two",
+    "Nate Dogg",
+    "Kurupt"
+   ],
+   "album": "2001",
+   "year": 2008,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 169,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 215.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/df3f06ddc3.m4a",
+   "cover": "library/covers/df3f06ddc3.jpg",
+   "color": "#474747",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:25:00Z",
+   "mime": "audio/mp4",
+   "size": 3482474,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:WdlyIH2DX60",
+   "story": "library/stories/df3f06ddc3.jpg"
+  },
+  {
+   "id": "db578ff1f7",
+   "title": "Let Me Ride",
+   "artist": "Dr. Dre, Snoop Dogg, RBX, Jewell",
+   "artists": [
+    "Dr. Dre",
+    "Snoop Dogg",
+    "RBX",
+    "Jewell"
+   ],
+   "album": "The Very Best of Death Row",
+   "year": 1992,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 261.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/db578ff1f7.m4a",
+   "cover": "library/covers/db578ff1f7.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:24:52Z",
+   "mime": "audio/mp4",
+   "size": 4232932,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:fGeHu6f_4qc",
+   "story": "library/stories/db578ff1f7.jpg"
+  },
+  {
+   "id": "4f8d6e3982",
+   "title": "Kush",
+   "artist": "Dr. Dre, Snoop Dogg, Akon",
+   "artists": [
+    "Dr. Dre",
+    "Snoop Dogg",
+    "Akon"
+   ],
+   "album": "Kush",
+   "year": 2010,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "motivational",
+    "calm",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 235.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/4f8d6e3982.m4a",
+   "cover": "library/covers/4f8d6e3982.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:24:35Z",
+   "mime": "audio/mp4",
+   "size": 3804276,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:dEYk0fK63Yg",
+   "story": "library/stories/4f8d6e3982.jpg"
+  },
+  {
+   "id": "e5b80996b4",
+   "title": "I Need A Doctor",
+   "artist": "Dr. Dre, Eminem, Skylar Grey",
+   "artists": [
+    "Dr. Dre",
+    "Eminem",
+    "Skylar Grey"
+   ],
+   "album": "I Need a Doctor (feat. Eminem & Skylar Grey)",
+   "year": 2010,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "nostalgic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 156,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 283.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e5b80996b4.m4a",
+   "cover": "library/covers/e5b80996b4.jpg",
+   "color": "#3e701f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:24:21Z",
+   "mime": "audio/mp4",
+   "size": 4590296,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:HvpWP6Y7WDo",
+   "story": "library/stories/e5b80996b4.jpg"
+  },
+  {
+   "id": "7ca0709f64",
+   "title": "Keep Their Heads Ringin'",
+   "artist": "Dr. Dre",
+   "artists": [
+    "Dr. Dre"
+   ],
+   "album": "Friday (Original Motion Picture Soundtrack)",
+   "year": 2015,
+   "genre": "Soundtrack",
+   "subgenre": "Films/Games",
+   "moods": [
+    "motivational",
+    "party",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 90,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 305.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7ca0709f64.m4a",
+   "cover": "library/covers/7ca0709f64.jpg",
+   "color": "#efb910",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:24:04Z",
+   "mime": "audio/mp4",
+   "size": 4944012,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:VQAtYyKK9fw",
+   "story": "library/stories/7ca0709f64.jpg"
+  },
+  {
+   "id": "d6481f250d",
+   "title": "Nuthin' But A \"G\" Thang",
+   "artist": "Dr. Dre, Snoop Dogg",
+   "artists": [
+    "Dr. Dre",
+    "Snoop Dogg"
+   ],
+   "album": "The Very Best of Death Row",
+   "year": 1992,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 68.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d6481f250d.m4a",
+   "cover": "library/covers/d6481f250d.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:23:48Z",
+   "mime": "audio/mp4",
+   "size": 1102797,
+   "storage": "release",
+   "lufs": -22.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:i4B5VcoaS9s",
+   "story": "library/stories/d6481f250d.jpg"
+  },
+  {
+   "id": "da421307d7",
+   "title": "Forgot About Dre",
+   "artist": "Dr. Dre, Eminem",
+   "artists": [
+    "Dr. Dre",
+    "Eminem"
+   ],
+   "album": "2001",
+   "year": 1999,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "party",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 134,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 222.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/da421307d7.m4a",
+   "cover": "library/covers/da421307d7.jpg",
+   "color": "#303f5f",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:23:32Z",
+   "mime": "audio/mp4",
+   "size": 3597034,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:SqTSgCdDaaM",
+   "story": "library/stories/da421307d7.jpg"
+  },
+  {
+   "id": "d95fa1b44c",
+   "title": "The Next Episode",
+   "artist": "Dr. Dre, Snoop Dogg",
+   "artists": [
+    "Dr. Dre",
+    "Snoop Dogg"
+   ],
+   "album": "2001",
+   "year": 1999,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "party",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 161.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d95fa1b44c.m4a",
+   "cover": "library/covers/d95fa1b44c.jpg",
+   "color": "#303f5f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:23:16Z",
+   "mime": "audio/mp4",
+   "size": 2614189,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:nL2HPPHdPAA",
+   "story": "library/stories/d95fa1b44c.jpg"
+  },
+  {
+   "id": "526819c4db",
+   "title": "Still D.R.E.",
+   "artist": "Dr. Dre, Snoop Dogg",
+   "artists": [
+    "Dr. Dre",
+    "Snoop Dogg"
+   ],
+   "album": "2001",
+   "year": 1999,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 93,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 270.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/526819c4db.m4a",
+   "cover": "library/covers/526819c4db.jpg",
+   "color": "#303f5f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:23:02Z",
+   "mime": "audio/mp4",
+   "size": 4378007,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:Qeem6ZVr8Ic",
+   "story": "library/stories/526819c4db.jpg"
+  },
+  {
+   "id": "174ad6528a",
+   "title": "Do For Love",
+   "artist": "2Pac",
+   "artists": [
+    "2Pac"
+   ],
+   "album": "R U Still Down? [Remember Me]",
+   "year": 2011,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "romantic",
+    "motivational",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 281.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/174ad6528a.m4a",
+   "cover": "library/covers/174ad6528a.jpg",
+   "color": "#c6a839",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:22:48Z",
+   "mime": "audio/mp4",
+   "size": 4556080,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:Y2cWHiKaFjc",
+   "story": "library/stories/174ad6528a.jpg"
+  },
   {
    "id": "ab62ec03e2",
    "title": "All Eyez On Me",
