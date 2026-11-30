@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T05:20:12Z",
- "count": 615,
+ "updatedAt": "2026-11-30T05:21:55Z",
+ "count": 640,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -6849,9 +6849,1154 @@
    "ytPhotoChecked": "2026-11-28T14:17:27Z",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCCI-BD-LAIMQ3QGwm_1x2VQ"
+  },
+  "Alice Merton": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 6067766,
+   "deezer": "https://www.deezer.com/artist/6067766",
+   "image": "library/artists/alice-merton.jpg",
+   "color": "#bb5e2d",
+   "checked": "2026-11-30T05:21:13Z",
+   "verifiedAt": "2026-11-30T05:21:13Z",
+   "fans": 46611,
+   "albums": 27
   }
  },
  "songs": [
+  {
+   "id": "1fa6c867c1",
+   "title": "If You Wanna Love Somebody (Single Version)",
+   "artist": "Tom Odell",
+   "artists": [
+    "Tom Odell"
+   ],
+   "album": "If You Wanna Love Somebody (Single Version)",
+   "year": 2018,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "sad",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 234.7,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/1fa6c867c1.mp3",
+   "cover": "library/covers/1fa6c867c1.jpg",
+   "color": "#84400b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:21:55Z",
+   "mime": "audio/mpeg",
+   "size": 5634640,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:AY9D9OHKRic",
+   "story": "library/stories/1fa6c867c1.jpg"
+  },
+  {
+   "id": "e4df5304df",
+   "title": "Half As Good As You",
+   "artist": "Tom Odell, Alice Merton",
+   "artists": [
+    "Tom Odell",
+    "Alice Merton"
+   ],
+   "album": "Jubilee Road (Deluxe)",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.53,
+   "danceability": 0.58,
+   "bpm": 83,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 210.86,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e4df5304df.mp3",
+   "cover": "library/covers/e4df5304df.jpg",
+   "color": "#6a3825",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:21:18Z",
+   "mime": "audio/mpeg",
+   "size": 5062062,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:QJxvo0ChT7Q",
+   "story": "library/stories/e4df5304df.jpg"
+  },
+  {
+   "id": "53553b1fb4",
+   "title": "Magnetised",
+   "artist": "Tom Odell",
+   "artists": [
+    "Tom Odell"
+   ],
+   "album": "Wrong Crowd (Expanded Edition)",
+   "year": 2016,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/53553b1fb4.mp3",
+   "cover": "library/covers/53553b1fb4.jpg",
+   "color": "#9d535d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:20:42Z",
+   "mime": "audio/mpeg",
+   "size": 5712352,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:6O7NmkNasnM",
+   "story": "library/stories/53553b1fb4.jpg"
+  },
+  {
+   "id": "1119f4d907",
+   "title": "Grow Old with Me",
+   "artist": "Tom Odell",
+   "artists": [
+    "Tom Odell"
+   ],
+   "album": "Grow Old with Me",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 146,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 182.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/1119f4d907.mp3",
+   "cover": "library/covers/1119f4d907.jpg",
+   "color": "#767676",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:20:07Z",
+   "mime": "audio/mpeg",
+   "size": 4386968,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:gxcgrzRByYc",
+   "story": "library/stories/1119f4d907.jpg"
+  },
+  {
+   "id": "ecacfab541",
+   "title": "Real Love (From the John Lewis Christmas Advert 2014)",
+   "artist": "Tom Odell",
+   "artists": [
+    "Tom Odell"
+   ],
+   "album": "Real Love (from the John Lewis Christmas Advert 2014)",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 164,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 138.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ecacfab541.mp3",
+   "cover": "library/covers/ecacfab541.jpg",
+   "color": "#00ff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:19:31Z",
+   "mime": "audio/mpeg",
+   "size": 3319138,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:dMxQ8lXvFgs",
+   "story": "library/stories/ecacfab541.jpg"
+  },
+  {
+   "id": "104de4f25b",
+   "title": "Can't Pretend",
+   "artist": "Tom Odell",
+   "artists": [
+    "Tom Odell"
+   ],
+   "album": "Songs From Another Love",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/104de4f25b.mp3",
+   "cover": "library/covers/104de4f25b.jpg",
+   "color": "#797674",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:19:13Z",
+   "mime": "audio/mpeg",
+   "size": 5337948,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:b30k4pfUvPk",
+   "story": "library/stories/104de4f25b.jpg"
+  },
+  {
+   "id": "20575a1452",
+   "title": "Heal",
+   "artist": "Tom Odell",
+   "artists": [
+    "Tom Odell"
+   ],
+   "album": "Long Way Down",
+   "year": 2013,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 132,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/20575a1452.mp3",
+   "cover": "library/covers/20575a1452.jpg",
+   "color": "#24576b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:18:43Z",
+   "mime": "audio/mpeg",
+   "size": 4635211,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:7mMx198hMDk",
+   "story": "library/stories/20575a1452.jpg"
+  },
+  {
+   "id": "ec4ed67315",
+   "title": "Say Yes To Heaven",
+   "artist": "Lana Del Rey",
+   "artists": [
+    "Lana Del Rey"
+   ],
+   "album": "Say Yes To Heaven",
+   "year": 2023,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "party",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 264.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ec4ed67315.mp3",
+   "cover": "library/covers/ec4ed67315.jpg",
+   "color": "#9c6352",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:18:07Z",
+   "mime": "audio/mpeg",
+   "size": 6344223,
+   "storage": "release",
+   "lufs": -17.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:6ksOgOnX8q4",
+   "story": "library/stories/ec4ed67315.jpg"
+  },
+  {
+   "id": "eb4ba910a7",
+   "title": "Doin' Time",
+   "artist": "Lana Del Rey",
+   "artists": [
+    "Lana Del Rey"
+   ],
+   "album": "Doin' Time",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 145,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 202.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/eb4ba910a7.mp3",
+   "cover": "library/covers/eb4ba910a7.jpg",
+   "color": "#d86527",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:14:55Z",
+   "mime": "audio/mpeg",
+   "size": 4854095,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:5NAlXos329A",
+   "story": "library/stories/eb4ba910a7.jpg"
+  },
+  {
+   "id": "24aed42bac",
+   "title": "West Coast",
+   "artist": "Lana Del Rey",
+   "artists": [
+    "Lana Del Rey"
+   ],
+   "album": "Ultraviolence (Deluxe)",
+   "year": 2014,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 123,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 265.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/24aed42bac.mp3",
+   "cover": "library/covers/24aed42bac.jpg",
+   "color": "#6a696e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:14:18Z",
+   "mime": "audio/mpeg",
+   "size": 6381661,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:SNiInqEFdQk",
+   "story": "library/stories/24aed42bac.jpg"
+  },
+  {
+   "id": "a2601fa711",
+   "title": "Blue Jeans",
+   "artist": "Lana Del Rey",
+   "artists": [
+    "Lana Del Rey"
+   ],
+   "album": "Born To Die",
+   "year": 2012,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 260.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a2601fa711.mp3",
+   "cover": "library/covers/a2601fa711.jpg",
+   "color": "#5070af",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:13:48Z",
+   "mime": "audio/mpeg",
+   "size": 6261842,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:nE28Z_0yzGw",
+   "story": "library/stories/a2601fa711.jpg"
+  },
+  {
+   "id": "ea7fd03577",
+   "title": "Video Games",
+   "artist": "Lana Del Rey",
+   "artists": [
+    "Lana Del Rey"
+   ],
+   "album": "Born To Die",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 122,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 281.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ea7fd03577.mp3",
+   "cover": "library/covers/ea7fd03577.jpg",
+   "color": "#5070af",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:13:06Z",
+   "mime": "audio/mpeg",
+   "size": 6768145,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:mhr4YecSV_Y",
+   "story": "library/stories/ea7fd03577.jpg"
+  },
+  {
+   "id": "7713d7a319",
+   "title": "Pistol",
+   "artist": "Cigarettes After Sex",
+   "artists": [
+    "Cigarettes After Sex"
+   ],
+   "album": "Pistol",
+   "year": 2022,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "party",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7713d7a319.mp3",
+   "cover": "library/covers/7713d7a319.jpg",
+   "color": "#737373",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:12:35Z",
+   "mime": "audio/mpeg",
+   "size": 5621905,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:ucFQlQ9kjl4",
+   "story": "library/stories/7713d7a319.jpg"
+  },
+  {
+   "id": "76ede86cb0",
+   "title": "Affection",
+   "artist": "Cigarettes After Sex",
+   "artists": [
+    "Cigarettes After Sex"
+   ],
+   "album": "Affection",
+   "year": 2015,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 91,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 311.02,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/76ede86cb0.mp3",
+   "cover": "library/covers/76ede86cb0.jpg",
+   "color": "#6b6b6b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:12:09Z",
+   "mime": "audio/mpeg",
+   "size": 7466363,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:DxHm8S219sI",
+   "story": "library/stories/76ede86cb0.jpg"
+  },
+  {
+   "id": "9fc75b9dc2",
+   "title": "Each Time You Fall in Love",
+   "artist": "Cigarettes After Sex",
+   "artists": [
+    "Cigarettes After Sex"
+   ],
+   "album": "Cigarettes After Sex",
+   "year": 2017,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 152,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 290.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9fc75b9dc2.mp3",
+   "cover": "library/covers/9fc75b9dc2.jpg",
+   "color": "#444b47",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:11:39Z",
+   "mime": "audio/mpeg",
+   "size": 6965171,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:U10hkvisIsI",
+   "story": "library/stories/9fc75b9dc2.jpg"
+  },
+  {
+   "id": "d1e40d2356",
+   "title": "Cry",
+   "artist": "Cigarettes After Sex",
+   "artists": [
+    "Cigarettes After Sex"
+   ],
+   "album": "Cry",
+   "year": 2019,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "sad",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d1e40d2356.mp3",
+   "cover": "library/covers/d1e40d2356.jpg",
+   "color": "#747474",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:11:29Z",
+   "mime": "audio/mpeg",
+   "size": 6164491,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:ENZZOh12tZ8",
+   "story": "library/stories/d1e40d2356.jpg"
+  },
+  {
+   "id": "3c2f8c78f9",
+   "title": "Sunsetz",
+   "artist": "Cigarettes After Sex",
+   "artists": [
+    "Cigarettes After Sex"
+   ],
+   "album": "Cigarettes After Sex",
+   "year": 2017,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 151,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 214.68,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/3c2f8c78f9.mp3",
+   "cover": "library/covers/3c2f8c78f9.jpg",
+   "color": "#444b47",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:11:04Z",
+   "mime": "audio/mpeg",
+   "size": 5153632,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:eVRbaYq5Aw4",
+   "story": "library/stories/3c2f8c78f9.jpg"
+  },
+  {
+   "id": "212e3c22f7",
+   "title": "Nothing's Gonna Hurt You Baby",
+   "artist": "Cigarettes After Sex",
+   "artists": [
+    "Cigarettes After Sex"
+   ],
+   "album": "I.",
+   "year": 2012,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "sad",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 96,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 286.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/212e3c22f7.mp3",
+   "cover": "library/covers/212e3c22f7.jpg",
+   "color": "#7f807f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:10:39Z",
+   "mime": "audio/mpeg",
+   "size": 6873292,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:FFbjd7COTHI",
+   "story": "library/stories/212e3c22f7.jpg"
+  },
+  {
+   "id": "aa73ed908a",
+   "title": "Pretty Boy",
+   "artist": "The Neighbourhood",
+   "artists": [
+    "The Neighbourhood"
+   ],
+   "album": "Chip Chrome & The Mono-Tones",
+   "year": 2020,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/aa73ed908a.mp3",
+   "cover": "library/covers/aa73ed908a.jpg",
+   "color": "#2ad4bf",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:10:10Z",
+   "mime": "audio/mpeg",
+   "size": 5619624,
+   "storage": "release",
+   "lufs": -11.5,
+   "gain": -2.5,
+   "via": "audio",
+   "fileKey": "yt:gWuBfqQYOAE",
+   "story": "library/stories/aa73ed908a.jpg"
+  },
+  {
+   "id": "f0c1c53b66",
+   "title": "Fade To Black",
+   "artist": "Metallica",
+   "artists": [
+    "Metallica"
+   ],
+   "album": "Ride the Lightning (Remastered) [2016 Remastered Version]",
+   "year": 1984,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 417.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/f0c1c53b66.mp3",
+   "cover": "library/covers/f0c1c53b66.jpg",
+   "color": "#483b85",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:09:44Z",
+   "mime": "audio/mpeg",
+   "size": 10015104,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:9HZ_tx8aWuA",
+   "story": "library/stories/f0c1c53b66.jpg"
+  },
+  {
+   "id": "ccb5fa0c47",
+   "title": "The Power Of Love (By Celine Dion)",
+   "artist": "ZZang KARAOKE",
+   "artists": [
+    "ZZang KARAOKE"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 353.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ccb5fa0c47.mp3",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:08:51Z",
+   "mime": "audio/mpeg",
+   "size": 8475396,
+   "storage": "release",
+   "lufs": -16.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:s1c0yCYcEVQ",
+   "story": "library/stories/ccb5fa0c47.jpg"
+  },
+  {
+   "id": "fc5cb598d4",
+   "title": "How Will I Know",
+   "artist": "Whitney Houston",
+   "artists": [
+    "Whitney Houston"
+   ],
+   "album": "I Will Always Love You: The Best Of Whitney Houston",
+   "year": 1985,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 273.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/fc5cb598d4.mp3",
+   "cover": "library/covers/fc5cb598d4.jpg",
+   "color": "#403d52",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:08:12Z",
+   "mime": "audio/mpeg",
+   "size": 6576384,
+   "storage": "release",
+   "lufs": -11.8,
+   "gain": -2.2,
+   "via": "audio",
+   "fileKey": "yt:d9sf4SE4wJE",
+   "story": "library/stories/fc5cb598d4.jpg"
+  },
+  {
+   "id": "ad34ee85c2",
+   "title": "Rocket Man (I Think It's Going To Be A Long, Long Time)",
+   "artist": "Elton John",
+   "artists": [
+    "Elton John"
+   ],
+   "album": "Honky Château (Bonus Track Version)",
+   "year": 1972,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 281.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ad34ee85c2.mp3",
+   "cover": "library/covers/ad34ee85c2.jpg",
+   "color": "#cd9232",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:07:41Z",
+   "mime": "audio/mpeg",
+   "size": 6760185,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:BdEe5SpdIuo",
+   "story": "library/stories/ad34ee85c2.jpg"
+  },
+  {
+   "id": "6f792503c1",
+   "title": "Gimme More",
+   "artist": "Britney Spears",
+   "artists": [
+    "Britney Spears"
+   ],
+   "album": "O Melhor do Pop Internacional",
+   "year": 2007,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 113,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 251.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6f792503c1.mp3",
+   "cover": "library/covers/6f792503c1.jpg",
+   "color": "#6a01fe",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:07:03Z",
+   "mime": "audio/mpeg",
+   "size": 6031460,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:_tnyHbiuQAc",
+   "story": "library/stories/6f792503c1.jpg"
+  },
+  {
+   "id": "d15520725e",
+   "title": "...Baby One More Time",
+   "artist": "Britney Spears",
+   "artists": [
+    "Britney Spears"
+   ],
+   "album": "...Baby One More Time (Deluxe Version)",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d15520725e.mp3",
+   "cover": "library/covers/d15520725e.jpg",
+   "color": "#a45c38",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:06:35Z",
+   "mime": "audio/mpeg",
+   "size": 5067256,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:91Niv2q4gvc",
+   "story": "library/stories/d15520725e.jpg"
+  },
   {
    "id": "b069a7ac5c",
    "title": "ما تيسر من سورة العنكبوت ١",
