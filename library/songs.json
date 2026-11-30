@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T12:28:24Z",
- "count": 1107,
+ "updatedAt": "2026-11-30T13:18:46Z",
+ "count": 1118,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -8594,9 +8594,549 @@
    "ytPhotoChecked": "2026-11-30T12:25:04Z",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCVR9bXK4dTfX-UbBO05Lwlw"
+  },
+  "The Game": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 393,
+   "itunesId": 261727947,
+   "deezer": "https://www.deezer.com/artist/393",
+   "apple": "https://music.apple.com/us/artist/the-game/261727947",
+   "image": "library/artists/the-game.jpg",
+   "color": "#9f7460",
+   "checked": "2026-11-30T13:18:15Z",
+   "verifiedAt": "2026-11-30T13:18:15Z",
+   "fans": 1935652,
+   "albums": 79
+  },
+  "Knoc 'Turn 'Al": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4675189,
+   "deezer": "https://www.deezer.com/artist/4675189",
+   "image": "library/artists/knoc-turn-al.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T13:18:27Z",
+   "verifiedAt": "2026-11-30T13:18:27Z",
+   "fans": 28
+  },
+  "Cover Love": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4317550,
+   "deezer": "https://www.deezer.com/artist/4317550",
+   "image": "library/artists/cover-love.jpg",
+   "color": "#00008f",
+   "checked": "2026-11-30T13:18:44Z",
+   "verifiedAt": "2026-11-30T13:18:44Z",
+   "fans": 138,
+   "albums": 26
   }
  },
  "songs": [
+  {
+   "id": "abd94186b5",
+   "title": "Get The Party Started (Originally Performed By Pink)",
+   "artist": "Cover Love",
+   "artists": [
+    "Cover Love"
+   ],
+   "album": "Party Playlists: Covers of the 00s Vol. 13",
+   "year": 2014,
+   "genre": "Children",
+   "subgenre": "Kids",
+   "moods": [
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 188.5,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/abd94186b5.m4a",
+   "cover": "library/covers/abd94186b5.jpg",
+   "color": "#1d723d",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:18:46Z",
+   "mime": "audio/mp4",
+   "size": 3050664,
+   "storage": "release",
+   "lufs": -5.8,
+   "gain": -8.2,
+   "via": "audio",
+   "fileKey": "yt:BMia3KrbeXo",
+   "story": "library/stories/abd94186b5.jpg"
+  },
+  {
+   "id": "795e4c58ea",
+   "title": "The Watcher",
+   "artist": "Dr. Dre, Eminem, Knoc 'Turn 'Al",
+   "artists": [
+    "Dr. Dre",
+    "Eminem",
+    "Knoc 'Turn 'Al"
+   ],
+   "album": "2001",
+   "year": 1999,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 98,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 206.55,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/795e4c58ea.m4a",
+   "cover": "library/covers/795e4c58ea.jpg",
+   "color": "#303f5f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:18:35Z",
+   "mime": "audio/mp4",
+   "size": 3342517,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:erJQha5ur_U",
+   "story": "library/stories/795e4c58ea.jpg"
+  },
+  {
+   "id": "43d5c03d27",
+   "title": "Hate It Or Love It",
+   "artist": "The Game, 50 Cent",
+   "artists": [
+    "The Game",
+    "50 Cent"
+   ],
+   "album": "The Documentary (Edited Version)",
+   "year": 2005,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 206.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/43d5c03d27.m4a",
+   "cover": "library/covers/43d5c03d27.jpg",
+   "color": "#9c6f5e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:18:23Z",
+   "mime": "audio/mp4",
+   "size": 3339792,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:B_1moEBS4TE",
+   "story": "library/stories/43d5c03d27.jpg"
+  },
+  {
+   "id": "1dc09dcb59",
+   "title": "Window Shopper",
+   "artist": "50 Cent",
+   "artists": [
+    "50 Cent"
+   ],
+   "album": "Get Rich or Die Tryin' (Music from and Inspired By the Motion Picture)",
+   "year": 2005,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 87,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 191.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1dc09dcb59.m4a",
+   "cover": "library/covers/1dc09dcb59.jpg",
+   "color": "#6a2530",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:18:11Z",
+   "mime": "audio/mp4",
+   "size": 3104327,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:80pb-Ta6wJg",
+   "story": "library/stories/1dc09dcb59.jpg"
+  },
+  {
+   "id": "c9b22b2910",
+   "title": "Disco Inferno",
+   "artist": "50 Cent",
+   "artists": [
+    "50 Cent"
+   ],
+   "album": "The Massacre",
+   "year": 2004,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "party",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 97,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 214.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c9b22b2910.m4a",
+   "cover": "library/covers/c9b22b2910.jpg",
+   "color": "#a38b5c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:18:00Z",
+   "mime": "audio/mp4",
+   "size": 3466562,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:-l11ymCeU0Q",
+   "story": "library/stories/c9b22b2910.jpg"
+  },
+  {
+   "id": "6b7f3c239f",
+   "title": "Just A Lil Bit",
+   "artist": "50 Cent",
+   "artists": [
+    "50 Cent"
+   ],
+   "album": "The Massacre",
+   "year": 2005,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 97,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 237.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6b7f3c239f.m4a",
+   "cover": "library/covers/6b7f3c239f.jpg",
+   "color": "#a38b5c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:17:48Z",
+   "mime": "audio/mp4",
+   "size": 3846654,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:JlR6Isnf6Z8",
+   "story": "library/stories/6b7f3c239f.jpg"
+  },
+  {
+   "id": "be8af4c87b",
+   "title": "All I Have to Give",
+   "artist": "Backstreet Boys",
+   "artists": [
+    "Backstreet Boys"
+   ],
+   "album": "Backstreet Boys",
+   "year": 1997,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 96,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 274.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/be8af4c87b.m4a",
+   "cover": "library/covers/be8af4c87b.jpg",
+   "color": "#877883",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:17:37Z",
+   "mime": "audio/mp4",
+   "size": 4443362,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:BbJ_K053UZI",
+   "story": "library/stories/be8af4c87b.jpg"
+  },
+  {
+   "id": "f4532b8f72",
+   "title": "Alone",
+   "artist": "Bee Gees",
+   "artists": [
+    "Bee Gees"
+   ],
+   "album": "Still Waters",
+   "year": 1997,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 290.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f4532b8f72.m4a",
+   "cover": "library/covers/f4532b8f72.jpg",
+   "color": "#978163",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:17:28Z",
+   "mime": "audio/mp4",
+   "size": 4693052,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:Whah5gU7G2I",
+   "story": "library/stories/f4532b8f72.jpg"
+  },
+  {
+   "id": "704cd843ac",
+   "title": "Massachusetts",
+   "artist": "Bee Gees",
+   "artists": [
+    "Bee Gees"
+   ],
+   "album": "The Ultimate Bee Gees",
+   "year": 1967,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 141.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/704cd843ac.m4a",
+   "cover": "library/covers/704cd843ac.jpg",
+   "color": "#582d67",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:17:18Z",
+   "mime": "audio/mp4",
+   "size": 2282297,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:ZZR23dPiVMs",
+   "story": "library/stories/704cd843ac.jpg"
+  },
+  {
+   "id": "2ba7cc2289",
+   "title": "You Win Again",
+   "artist": "Bee Gees",
+   "artists": [
+    "Bee Gees"
+   ],
+   "album": "The Ultimate Bee Gees",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 169,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/2ba7cc2289.m4a",
+   "cover": "library/covers/2ba7cc2289.jpg",
+   "color": "#582d67",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:17:10Z",
+   "mime": "audio/mp4",
+   "size": 3905971,
+   "storage": "release",
+   "lufs": -14.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:x0lRLqIeEBA",
+   "story": "library/stories/2ba7cc2289.jpg"
+  },
+  {
+   "id": "131e3824d4",
+   "title": "Jive Talkin'",
+   "artist": "Bee Gees",
+   "artists": [
+    "Bee Gees"
+   ],
+   "album": "Main Course",
+   "year": 1975,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 106,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/131e3824d4.m4a",
+   "cover": "library/covers/131e3824d4.jpg",
+   "color": "#73975c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T13:17:01Z",
+   "mime": "audio/mp4",
+   "size": 3596232,
+   "storage": "release",
+   "lufs": -16.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:SYVT-FMeFts",
+   "story": "library/stories/131e3824d4.jpg"
+  },
   {
    "id": "1951d1836f",
    "title": "Before You Go",
