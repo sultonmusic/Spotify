@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T11:18:58Z",
- "count": 1061,
+ "updatedAt": "2026-11-30T11:33:11Z",
+ "count": 1107,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -6017,7 +6017,9 @@
    "albums": 29,
    "ytPhotoChecked": "2026-11-27T08:20:07Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCuRNYM6vrIAL-e4RUX26cPg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCuRNYM6vrIAL-e4RUX26cPg",
+   "itunesId": 259398,
+   "apple": "https://music.apple.com/us/artist/christina-aguilera/259398"
   },
   "Cardi B": {
    "aliases": [],
@@ -8016,9 +8018,2270 @@
   "Curtain Calls by Andrew": {
    "aliases": [],
    "verified": false
+  },
+  "Sky One Silver": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 230448365,
+   "itunesId": 1707358861,
+   "deezer": "https://www.deezer.com/artist/230448365",
+   "apple": "https://music.apple.com/us/artist/sky-one-silver/1707358861",
+   "image": "library/artists/sky-one-silver.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T11:24:11Z",
+   "verifiedAt": "2026-11-30T11:24:11Z",
+   "fans": 0,
+   "albums": 1
+  },
+  "Future Hitmakers": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 323538,
+   "deezer": "https://www.deezer.com/artist/323538",
+   "image": "library/artists/future-hitmakers.jpg",
+   "color": "#d8d013",
+   "checked": "2026-11-30T11:24:24Z",
+   "verifiedAt": "2026-11-30T11:24:24Z",
+   "fans": 2191,
+   "albums": 156
+  },
+  "Kira Sakura": {
+   "aliases": [],
+   "verified": false
+  },
+  "Karaoke - Ameritz": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 94005,
+   "deezer": "https://www.deezer.com/artist/94005",
+   "image": "library/artists/karaoke-ameritz.jpg",
+   "color": "#061788",
+   "checked": "2026-11-30T11:25:05Z",
+   "verifiedAt": "2026-11-30T11:25:05Z",
+   "fans": 1184,
+   "albums": 493
+  },
+  "Chill Machine": {
+   "aliases": [],
+   "verified": true,
+   "itunesId": 1219211309,
+   "apple": "https://music.apple.com/us/artist/chill-machine/1219211309",
+   "checked": "2026-11-30T11:25:15Z",
+   "verifiedAt": "2026-11-30T11:25:15Z"
+  },
+  "Redman": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 86508912,
+   "deezer": "https://www.deezer.com/artist/86508912",
+   "image": "library/artists/redman.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T11:26:47Z",
+   "verifiedAt": "2026-11-30T11:26:47Z",
+   "fans": 8,
+   "albums": 3
+  },
+  "Lil' Kim": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 794,
+   "deezer": "https://www.deezer.com/artist/794",
+   "image": "library/artists/lil-kim.jpg",
+   "color": "#ad6752",
+   "checked": "2026-11-30T11:27:22Z",
+   "verifiedAt": "2026-11-30T11:27:22Z",
+   "fans": 210297,
+   "albums": 22
+  },
+  "Mya": {
+   "aliases": [
+    "Mýa"
+   ],
+   "verified": true,
+   "deezerId": 546,
+   "deezer": "https://www.deezer.com/artist/546",
+   "image": "library/artists/mya.jpg",
+   "color": "#2d7dd2",
+   "checked": "2026-11-30T11:27:22Z",
+   "verifiedAt": "2026-11-30T11:27:22Z",
+   "fans": 120838,
+   "albums": 63
+  },
+  "P!nk": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 69925,
+   "deezer": "https://www.deezer.com/artist/69925",
+   "image": "library/artists/p-nk.jpg",
+   "color": "#064a89",
+   "checked": "2026-11-30T11:27:23Z",
+   "verifiedAt": "2026-11-30T11:27:23Z",
+   "fans": 4689237,
+   "albums": 61
+  },
+  "Norah Jones": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 810,
+   "itunesId": 1001750,
+   "deezer": "https://www.deezer.com/artist/810",
+   "apple": "https://music.apple.com/us/artist/norah-jones/1001750",
+   "image": "library/artists/norah-jones.jpg",
+   "color": "#0a4e85",
+   "checked": "2026-11-30T11:27:47Z",
+   "verifiedAt": "2026-11-30T11:27:47Z",
+   "fans": 2397268,
+   "albums": 77
+  },
+  "Jason Mraz": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4011,
+   "itunesId": 156987,
+   "deezer": "https://www.deezer.com/artist/4011",
+   "apple": "https://music.apple.com/us/artist/jason-mraz/156987",
+   "image": "library/artists/jason-mraz.jpg",
+   "color": "#366e74",
+   "checked": "2026-11-30T11:29:38Z",
+   "verifiedAt": "2026-11-30T11:29:38Z",
+   "fans": 2419322,
+   "albums": 71
+  },
+  "Colbie Caillat": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 14894,
+   "deezer": "https://www.deezer.com/artist/14894",
+   "image": "library/artists/colbie-caillat.jpg",
+   "color": "#e06f1f",
+   "checked": "2026-11-30T11:29:49Z",
+   "verifiedAt": "2026-11-30T11:29:49Z",
+   "fans": 667315,
+   "albums": 39
+  },
+  "John Legend": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 313,
+   "itunesId": 16586443,
+   "deezer": "https://www.deezer.com/artist/313",
+   "apple": "https://music.apple.com/us/artist/john-legend/16586443",
+   "image": "library/artists/john-legend.jpg",
+   "color": "#007fff",
+   "checked": "2026-11-30T11:31:21Z",
+   "verifiedAt": "2026-11-30T11:31:21Z",
+   "fans": 3560492,
+   "albums": 94
+  },
+  "André 3000": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 519775,
+   "deezer": "https://www.deezer.com/artist/519775",
+   "image": "library/artists/andre-3000.jpg",
+   "color": "#6f6f6f",
+   "checked": "2026-11-30T11:32:17Z",
+   "verifiedAt": "2026-11-30T11:32:17Z",
+   "fans": 29462,
+   "albums": 8
+  },
+  "Gary Clark Jr.": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 265266762,
+   "deezer": "https://www.deezer.com/artist/265266762",
+   "image": "library/artists/gary-clark-jr.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T11:32:57Z",
+   "verifiedAt": "2026-11-30T11:32:57Z",
+   "fans": 20,
+   "albums": 2
   }
  },
  "songs": [
+  {
+   "id": "1951d1836f",
+   "title": "Before You Go",
+   "artist": "Lewis Capaldi",
+   "artists": [
+    "Lewis Capaldi"
+   ],
+   "album": "Divinely Uninspired To a Hellish Extent (Extended Edition)",
+   "year": 2019,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 112,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1951d1836f.m4a",
+   "cover": "library/covers/1951d1836f.jpg",
+   "color": "#81170d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:33:11Z",
+   "mime": "audio/mp4",
+   "size": 3480627,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:QQVa4xCf8JY",
+   "story": "library/stories/1951d1836f.jpg"
+  },
+  {
+   "id": "ad799525fe",
+   "title": "Wild",
+   "artist": "John Legend, Gary Clark Jr.",
+   "artists": [
+    "John Legend",
+    "Gary Clark Jr."
+   ],
+   "album": "Bigger Love",
+   "year": 2020,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 196.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ad799525fe.m4a",
+   "cover": "library/covers/ad799525fe.jpg",
+   "color": "#39c6b5",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:33:02Z",
+   "mime": "audio/mp4",
+   "size": 3186496,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:mlXNWf4G7BY",
+   "story": "library/stories/ad799525fe.jpg"
+  },
+  {
+   "id": "28e77d6972",
+   "title": "Conversations in the Dark",
+   "artist": "John Legend",
+   "artists": [
+    "John Legend"
+   ],
+   "album": "Conversations in the Dark",
+   "year": 2020,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "sad",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/28e77d6972.m4a",
+   "cover": "library/covers/28e77d6972.jpg",
+   "color": "#748971",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:32:53Z",
+   "mime": "audio/mp4",
+   "size": 3841718,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:TExtt0aFX7Y",
+   "story": "library/stories/28e77d6972.jpg"
+  },
+  {
+   "id": "a1613cea5d",
+   "title": "Beauty and the Beast",
+   "artist": "Ariana Grande, John Legend",
+   "artists": [
+    "Ariana Grande",
+    "John Legend"
+   ],
+   "album": "Beauty and the Beast (Original Motion Picture Soundtrack / Korean Edition)",
+   "year": 2017,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 163,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 240.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a1613cea5d.m4a",
+   "cover": "library/covers/a1613cea5d.jpg",
+   "color": "#264569",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:32:40Z",
+   "mime": "audio/mp4",
+   "size": 3890352,
+   "storage": "release",
+   "lufs": -16.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:5vETwZfmRgM",
+   "story": "library/stories/a1613cea5d.jpg"
+  },
+  {
+   "id": "7da16ab7a4",
+   "title": "Love Me Now",
+   "artist": "John Legend",
+   "artists": [
+    "John Legend"
+   ],
+   "album": "Darkness and Light",
+   "year": 2016,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 210.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7da16ab7a4.m4a",
+   "cover": "library/covers/7da16ab7a4.jpg",
+   "color": "#666666",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:32:30Z",
+   "mime": "audio/mp4",
+   "size": 3403069,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:yc_j6GLwtMU",
+   "story": "library/stories/7da16ab7a4.jpg"
+  },
+  {
+   "id": "762ae3452c",
+   "title": "Green Light",
+   "artist": "John Legend, André 3000",
+   "artists": [
+    "John Legend",
+    "André 3000"
+   ],
+   "album": "Evolver",
+   "year": 2008,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 155,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 284.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/762ae3452c.m4a",
+   "cover": "library/covers/762ae3452c.jpg",
+   "color": "#871517",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:32:20Z",
+   "mime": "audio/mp4",
+   "size": 4598119,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:L0fRceg1E6w",
+   "story": "library/stories/762ae3452c.jpg"
+  },
+  {
+   "id": "764ae261bc",
+   "title": "Save Room",
+   "artist": "John Legend",
+   "artists": [
+    "John Legend"
+   ],
+   "album": "Once Again",
+   "year": 2006,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "party",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 112,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/764ae261bc.m4a",
+   "cover": "library/covers/764ae261bc.jpg",
+   "color": "#93776c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:32:11Z",
+   "mime": "audio/mp4",
+   "size": 3813285,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:4jOxhdELxHQ",
+   "story": "library/stories/764ae261bc.jpg"
+  },
+  {
+   "id": "e67a877354",
+   "title": "You & I (Nobody in the World)",
+   "artist": "John Legend",
+   "artists": [
+    "John Legend"
+   ],
+   "album": "Love in the Future (Expanded Edition)",
+   "year": 2013,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "party",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 252.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e67a877354.m4a",
+   "cover": "library/covers/e67a877354.jpg",
+   "color": "#6d2121",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:32:00Z",
+   "mime": "audio/mp4",
+   "size": 4088116,
+   "storage": "release",
+   "lufs": -11.0,
+   "gain": -3.0,
+   "via": "audio",
+   "fileKey": "yt:ir0XDw1xHX4",
+   "story": "library/stories/e67a877354.jpg"
+  },
+  {
+   "id": "fe21fe182f",
+   "title": "Tonight (Best You Ever Had)",
+   "artist": "John Legend, Ludacris",
+   "artists": [
+    "John Legend",
+    "Ludacris"
+   ],
+   "album": "Think Like a Man (Music from & Inspired By the Film)",
+   "year": 2012,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 90,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 239.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/fe21fe182f.m4a",
+   "cover": "library/covers/fe21fe182f.jpg",
+   "color": "#b2784d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:31:49Z",
+   "mime": "audio/mp4",
+   "size": 3874437,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:DH7wr34rd8w",
+   "story": "library/stories/fe21fe182f.jpg"
+  },
+  {
+   "id": "c986de65fa",
+   "title": "Ordinary People",
+   "artist": "John Legend",
+   "artists": [
+    "John Legend"
+   ],
+   "album": "Get Lifted",
+   "year": 2004,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "calm",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 281.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c986de65fa.m4a",
+   "cover": "library/covers/c986de65fa.jpg",
+   "color": "#a88a57",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:31:38Z",
+   "mime": "audio/mp4",
+   "size": 4553827,
+   "storage": "release",
+   "lufs": -16.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:1qOFNXUpqC8",
+   "story": "library/stories/c986de65fa.jpg"
+  },
+  {
+   "id": "885aebf6aa",
+   "title": "All of Me",
+   "artist": "John Legend",
+   "artists": [
+    "John Legend"
+   ],
+   "album": "Love in the Future (Expanded Edition)",
+   "year": 2013,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/885aebf6aa.m4a",
+   "cover": "library/covers/885aebf6aa.jpg",
+   "color": "#6d2121",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:31:26Z",
+   "mime": "audio/mp4",
+   "size": 4361549,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:sQtnhwU2R9Y",
+   "story": "library/stories/885aebf6aa.jpg"
+  },
+  {
+   "id": "00643fcd96",
+   "title": "Make It Mine",
+   "artist": "Jason Mraz",
+   "artists": [
+    "Jason Mraz"
+   ],
+   "album": "We Sing. We Dance. We Steal Things",
+   "year": 2008,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/00643fcd96.m4a",
+   "cover": "library/covers/00643fcd96.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:31:15Z",
+   "mime": "audio/mp4",
+   "size": 3038607,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:aTso2qhq5NA",
+   "story": "library/stories/00643fcd96.jpg"
+  },
+  {
+   "id": "6742213b15",
+   "title": "Butterfly",
+   "artist": "Jason Mraz",
+   "artists": [
+    "Jason Mraz"
+   ],
+   "album": "We Sing. We Dance. We Steal Things (Bonus Track Version)",
+   "year": 2008,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 108,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 299.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6742213b15.m4a",
+   "cover": "library/covers/6742213b15.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:31:04Z",
+   "mime": "audio/mp4",
+   "size": 4838498,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:_4-0dnvknOY",
+   "story": "library/stories/6742213b15.jpg"
+  },
+  {
+   "id": "2c9fee2714",
+   "title": "You and I Both",
+   "artist": "Jason Mraz",
+   "artists": [
+    "Jason Mraz"
+   ],
+   "album": "Waiting for My Rocket to Come",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 218.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/2c9fee2714.m4a",
+   "cover": "library/covers/2c9fee2714.jpg",
+   "color": "#8e7960",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:30:50Z",
+   "mime": "audio/mp4",
+   "size": 3531301,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:-WP0v8g_X1k",
+   "story": "library/stories/2c9fee2714.jpg"
+  },
+  {
+   "id": "9be8bf4f73",
+   "title": "Love Someone",
+   "artist": "Jason Mraz",
+   "artists": [
+    "Jason Mraz"
+   ],
+   "album": "Yes!",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 98,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9be8bf4f73.m4a",
+   "cover": "library/covers/9be8bf4f73.jpg",
+   "color": "#609991",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:30:40Z",
+   "mime": "audio/mp4",
+   "size": 3861711,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:J74Y6kDDTkM",
+   "story": "library/stories/9be8bf4f73.jpg"
+  },
+  {
+   "id": "9b5102b091",
+   "title": "93 Million Miles",
+   "artist": "Jason Mraz",
+   "artists": [
+    "Jason Mraz"
+   ],
+   "album": "Love Is a Four Letter Word (Deluxe Version)",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 216.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9b5102b091.m4a",
+   "cover": "library/covers/9b5102b091.jpg",
+   "color": "#674659",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:30:31Z",
+   "mime": "audio/mp4",
+   "size": 3501546,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:-qH_mbAIN3o",
+   "story": "library/stories/9b5102b091.jpg"
+  },
+  {
+   "id": "22a3be6391",
+   "title": "Have It All",
+   "artist": "Jason Mraz",
+   "artists": [
+    "Jason Mraz"
+   ],
+   "album": "Know.",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 164,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/22a3be6391.m4a",
+   "cover": "library/covers/22a3be6391.jpg",
+   "color": "#be3c41",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:30:20Z",
+   "mime": "audio/mp4",
+   "size": 3658563,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:8l1UJgElyBU",
+   "story": "library/stories/22a3be6391.jpg"
+  },
+  {
+   "id": "84438167d1",
+   "title": "The Remedy (I Won't Worry)",
+   "artist": "Jason Mraz",
+   "artists": [
+    "Jason Mraz"
+   ],
+   "album": "Waiting for My Rocket to Come",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 189,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/84438167d1.m4a",
+   "cover": "library/covers/84438167d1.jpg",
+   "color": "#8e7960",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:30:07Z",
+   "mime": "audio/mp4",
+   "size": 4149030,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:R7EYYL4Q0Ao",
+   "story": "library/stories/84438167d1.jpg"
+  },
+  {
+   "id": "8a38cc7b72",
+   "title": "Lucky",
+   "artist": "Jason Mraz, Colbie Caillat",
+   "artists": [
+    "Jason Mraz",
+    "Colbie Caillat"
+   ],
+   "album": "We Sing. We Dance. We Steal Things",
+   "year": 2008,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8a38cc7b72.m4a",
+   "cover": "library/covers/8a38cc7b72.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:29:55Z",
+   "mime": "audio/mp4",
+   "size": 3068282,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:ezVbN7e-L7Y",
+   "story": "library/stories/8a38cc7b72.jpg"
+  },
+  {
+   "id": "75d9752bb0",
+   "title": "I Won't Give Up",
+   "artist": "Jason Mraz",
+   "artists": [
+    "Jason Mraz"
+   ],
+   "album": "Love Is a Four Letter Word (Deluxe Version)",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 240.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/75d9752bb0.m4a",
+   "cover": "library/covers/75d9752bb0.jpg",
+   "color": "#674659",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:29:44Z",
+   "mime": "audio/mp4",
+   "size": 3885954,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:bvQiXNnf78M",
+   "story": "library/stories/75d9752bb0.jpg"
+  },
+  {
+   "id": "94f4ee4c35",
+   "title": "I'm Yours (Originally Perfomed By Jason Mraz)",
+   "artist": "ZZang KARAOKE",
+   "artists": [
+    "ZZang KARAOKE"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 248.06,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/94f4ee4c35.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:29:31Z",
+   "mime": "audio/mp4",
+   "size": 4013423,
+   "storage": "release",
+   "lufs": -15.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:MYHx-TpHewA",
+   "story": "library/stories/94f4ee4c35.jpg"
+  },
+  {
+   "id": "65ec8707fc",
+   "title": "Those Sweet Words",
+   "artist": "Norah Jones",
+   "artists": [
+    "Norah Jones"
+   ],
+   "album": "Feels Like Home (Deluxe Edition)",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 202.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/65ec8707fc.m4a",
+   "cover": "library/covers/65ec8707fc.jpg",
+   "color": "#e88917",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:29:22Z",
+   "mime": "audio/mp4",
+   "size": 3278947,
+   "storage": "release",
+   "lufs": -11.0,
+   "gain": -3.0,
+   "via": "audio",
+   "fileKey": "yt:PMQtB3qjoh8",
+   "story": "library/stories/65ec8707fc.jpg"
+  },
+  {
+   "id": "cbf14e400e",
+   "title": "Carry On",
+   "artist": "Norah Jones",
+   "artists": [
+    "Norah Jones"
+   ],
+   "album": "Day Breaks",
+   "year": 2016,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "calm",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.43,
+   "danceability": 0.48,
+   "bpm": 80,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 168.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/cbf14e400e.m4a",
+   "cover": "library/covers/cbf14e400e.jpg",
+   "color": "#d88527",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:29:12Z",
+   "mime": "audio/mp4",
+   "size": 2720733,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:XsV2Sprytys",
+   "story": "library/stories/cbf14e400e.jpg"
+  },
+  {
+   "id": "a5a0f2f19a",
+   "title": "Happy Pills",
+   "artist": "Norah Jones",
+   "artists": [
+    "Norah Jones"
+   ],
+   "album": "...Little Broken Hearts",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 89,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 214.68,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a5a0f2f19a.m4a",
+   "cover": "library/covers/a5a0f2f19a.jpg",
+   "color": "#a66159",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:29:02Z",
+   "mime": "audio/mp4",
+   "size": 3473868,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:6nB9vWL53Ps",
+   "story": "library/stories/a5a0f2f19a.jpg"
+  },
+  {
+   "id": "a359401698",
+   "title": "Thinking About You",
+   "artist": "Norah Jones",
+   "artists": [
+    "Norah Jones"
+   ],
+   "album": "Alles Is Liefde (Original Motion Picture Soundtrack)",
+   "year": 2006,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 197.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a359401698.m4a",
+   "cover": "library/covers/a359401698.jpg",
+   "color": "#00ff80",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:28:52Z",
+   "mime": "audio/mp4",
+   "size": 3192536,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:s-aMqp2vV_0",
+   "story": "library/stories/a359401698.jpg"
+  },
+  {
+   "id": "6ab05b62e9",
+   "title": "Chasing Pirates",
+   "artist": "Norah Jones",
+   "artists": [
+    "Norah Jones"
+   ],
+   "album": "Chasing Pirates (Remix)",
+   "year": 2009,
+   "genre": "Jazz",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "calm",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 160.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6ab05b62e9.m4a",
+   "cover": "library/covers/6ab05b62e9.jpg",
+   "color": "#725740",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:28:42Z",
+   "mime": "audio/mp4",
+   "size": 2604125,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:nSABeBkDynM",
+   "story": "library/stories/6ab05b62e9.jpg"
+  },
+  {
+   "id": "6edce54d94",
+   "title": "What Am I To You?",
+   "artist": "Norah Jones",
+   "artists": [
+    "Norah Jones"
+   ],
+   "album": "Feels Like Home",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 151,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 210.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6edce54d94.m4a",
+   "cover": "library/covers/6edce54d94.jpg",
+   "color": "#e88917",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:28:33Z",
+   "mime": "audio/mp4",
+   "size": 3397970,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:6uktc-zlWQo",
+   "story": "library/stories/6edce54d94.jpg"
+  },
+  {
+   "id": "633cd55734",
+   "title": "Turn Me On",
+   "artist": "Norah Jones",
+   "artists": [
+    "Norah Jones"
+   ],
+   "album": "Come Away with Me (Remastered)",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 154.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/633cd55734.m4a",
+   "cover": "library/covers/633cd55734.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:28:23Z",
+   "mime": "audio/mp4",
+   "size": 2502800,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:kwUtA8bUS30",
+   "story": "library/stories/633cd55734.jpg"
+  },
+  {
+   "id": "6d46228bd8",
+   "title": "Sunrise",
+   "artist": "Norah Jones",
+   "artists": [
+    "Norah Jones"
+   ],
+   "album": "Feels Like Home",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 157,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6d46228bd8.m4a",
+   "cover": "library/covers/6d46228bd8.jpg",
+   "color": "#e88917",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:28:12Z",
+   "mime": "audio/mp4",
+   "size": 3246250,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:cpqBhRymiEU",
+   "story": "library/stories/6d46228bd8.jpg"
+  },
+  {
+   "id": "5b7283d480",
+   "title": "Come Away With Me",
+   "artist": "Norah Jones",
+   "artists": [
+    "Norah Jones"
+   ],
+   "album": "Come Away With Me (Super Deluxe Edition)",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 198.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5b7283d480.m4a",
+   "cover": "library/covers/5b7283d480.jpg",
+   "color": "#008f47",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:28:02Z",
+   "mime": "audio/mp4",
+   "size": 3206370,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:mvLDrx3YQ4Q",
+   "story": "library/stories/5b7283d480.jpg"
+  },
+  {
+   "id": "c0b2f00c9c",
+   "title": "Don't Know Why",
+   "artist": "Norah Jones",
+   "artists": [
+    "Norah Jones"
+   ],
+   "album": "Come Away With Me (Super Deluxe Edition)",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 177,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 186.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c0b2f00c9c.m4a",
+   "cover": "library/covers/c0b2f00c9c.jpg",
+   "color": "#008f47",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:27:52Z",
+   "mime": "audio/mp4",
+   "size": 3012330,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:GtOcxj3NDBI",
+   "story": "library/stories/c0b2f00c9c.jpg"
+  },
+  {
+   "id": "e7c18bf622",
+   "title": "You Lost Me",
+   "artist": "Christina Aguilera",
+   "artists": [
+    "Christina Aguilera"
+   ],
+   "album": "Bionic (Deluxe Version)",
+   "year": 2010,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 152,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 257.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e7c18bf622.m4a",
+   "cover": "library/covers/e7c18bf622.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:27:41Z",
+   "mime": "audio/mp4",
+   "size": 4162161,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:pq8OtWUtfWc",
+   "story": "library/stories/e7c18bf622.jpg"
+  },
+  {
+   "id": "568f762119",
+   "title": "Lady Marmalade (From \"Moulin Rouge\" Soundtrack)",
+   "artist": "Christina Aguilera, Lil' Kim, Mya, P!nk",
+   "artists": [
+    "Christina Aguilera",
+    "Lil' Kim",
+    "Mya",
+    "P!nk"
+   ],
+   "album": "Music From Baz Luhrmann's Film Moulin Rouge (Original Motion Picture Soundtrack)",
+   "year": 2001,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 272.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/568f762119.m4a",
+   "cover": "library/covers/568f762119.jpg",
+   "color": "#942f21",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:27:30Z",
+   "mime": "audio/mp4",
+   "size": 4399993,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:hGi6dy_ixGk",
+   "story": "library/stories/568f762119.jpg"
+  },
+  {
+   "id": "0428b77893",
+   "title": "The Voice Within",
+   "artist": "Christina Aguilera",
+   "artists": [
+    "Christina Aguilera"
+   ],
+   "album": "Stripped",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 304.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0428b77893.m4a",
+   "cover": "library/covers/0428b77893.jpg",
+   "color": "#ffff00",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:27:14Z",
+   "mime": "audio/mp4",
+   "size": 4918946,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:6PchshcOaDE",
+   "story": "library/stories/0428b77893.jpg"
+  },
+  {
+   "id": "663dc20ba1",
+   "title": "Dirrty",
+   "artist": "Christina Aguilera, Redman",
+   "artists": [
+    "Christina Aguilera",
+    "Redman"
+   ],
+   "album": "Stripped",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 298.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/663dc20ba1.m4a",
+   "cover": "library/covers/663dc20ba1.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:26:58Z",
+   "mime": "audio/mp4",
+   "size": 4835550,
+   "storage": "release",
+   "lufs": -6.0,
+   "gain": -8.0,
+   "via": "audio",
+   "fileKey": "yt:CdP2lLODk-A",
+   "story": "library/stories/663dc20ba1.jpg"
+  },
+  {
+   "id": "d361efee33",
+   "title": "Ain't No Other Man",
+   "artist": "Christina Aguilera",
+   "artists": [
+    "Christina Aguilera"
+   ],
+   "album": "Back to Basics",
+   "year": 2006,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d361efee33.m4a",
+   "cover": "library/covers/d361efee33.jpg",
+   "color": "#c88737",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:26:41Z",
+   "mime": "audio/mp4",
+   "size": 3704003,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:dCdbRKznqrM",
+   "story": "library/stories/d361efee33.jpg"
+  },
+  {
+   "id": "e80be10fc7",
+   "title": "Candyman",
+   "artist": "Christina Aguilera",
+   "artists": [
+    "Christina Aguilera"
+   ],
+   "album": "Back to Basics",
+   "year": 2006,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 194.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e80be10fc7.m4a",
+   "cover": "library/covers/e80be10fc7.jpg",
+   "color": "#c88737",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:26:28Z",
+   "mime": "audio/mp4",
+   "size": 3142610,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:8vfY1Y369OE",
+   "story": "library/stories/e80be10fc7.jpg"
+  },
+  {
+   "id": "7175d767b1",
+   "title": "Hurt",
+   "artist": "Christina Aguilera",
+   "artists": [
+    "Christina Aguilera"
+   ],
+   "album": "Back to Basics",
+   "year": 2006,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7175d767b1.m4a",
+   "cover": "library/covers/7175d767b1.jpg",
+   "color": "#c88737",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:26:14Z",
+   "mime": "audio/mp4",
+   "size": 3937584,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:GaS94yqlZMw",
+   "story": "library/stories/7175d767b1.jpg"
+  },
+  {
+   "id": "811d90dcbe",
+   "title": "Genie In a Bottle",
+   "artist": "Christina Aguilera",
+   "artists": [
+    "Christina Aguilera"
+   ],
+   "album": "Christina Aguilera (Expanded Edition)",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 176,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/811d90dcbe.m4a",
+   "cover": "library/covers/811d90dcbe.jpg",
+   "color": "#8f5a50",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:26:03Z",
+   "mime": "audio/mp4",
+   "size": 3520418,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:yz4me7Vwr1w",
+   "story": "library/stories/811d90dcbe.jpg"
+  },
+  {
+   "id": "2b18585b51",
+   "title": "Fighter",
+   "artist": "Christina Aguilera",
+   "artists": [
+    "Christina Aguilera"
+   ],
+   "album": "Stripped",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 94,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 245.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/2b18585b51.m4a",
+   "cover": "library/covers/2b18585b51.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:25:50Z",
+   "mime": "audio/mp4",
+   "size": 3980012,
+   "storage": "release",
+   "lufs": -5.7,
+   "gain": -8.3,
+   "via": "audio",
+   "fileKey": "yt:nsRls_7T8kE",
+   "story": "library/stories/2b18585b51.jpg"
+  },
+  {
+   "id": "37056bac64",
+   "title": "Beautiful",
+   "artist": "Christina Aguilera",
+   "artists": [
+    "Christina Aguilera"
+   ],
+   "album": "Stripped",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 152,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/37056bac64.m4a",
+   "cover": "library/covers/37056bac64.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:25:30Z",
+   "mime": "audio/mp4",
+   "size": 3860286,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:f1zLSpzCh9E",
+   "story": "library/stories/37056bac64.jpg"
+  },
+  {
+   "id": "6f7ab9b184",
+   "title": "Perfect Pink Noise",
+   "artist": "Chill Machine",
+   "artists": [
+    "Chill Machine"
+   ],
+   "album": "Brainwaves: Help Sleep, Help Calm, Help Focus",
+   "year": 2019,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 120.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6f7ab9b184.m4a",
+   "cover": "library/covers/6f7ab9b184.jpg",
+   "color": "#027796",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:25:18Z",
+   "mime": "audio/mp4",
+   "size": 1942839,
+   "storage": "release",
+   "lufs": -14.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:j6gtEYg7zL4",
+   "story": "library/stories/6f7ab9b184.jpg"
+  },
+  {
+   "id": "7432d4b558",
+   "title": "Just Like A Pill (In The Style Of Pink)",
+   "artist": "Karaoke - Ameritz",
+   "artists": [
+    "Karaoke - Ameritz"
+   ],
+   "album": "Karaoke - Pink",
+   "year": 2008,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 102,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 253.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7432d4b558.m4a",
+   "cover": "library/covers/7432d4b558.jpg",
+   "color": "#8a0805",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:25:08Z",
+   "mime": "audio/mp4",
+   "size": 4107353,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:UCunn-mC__E",
+   "story": "library/stories/7432d4b558.jpg"
+  },
+  {
+   "id": "f69fb9b9eb",
+   "title": "Pink - What about us (432Hz)",
+   "artist": "Kira Sakura",
+   "artists": [
+    "Kira Sakura"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/f69fb9b9eb.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:24:36Z",
+   "mime": "audio/mp4",
+   "size": 4358115,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:tTKO-VJagxk",
+   "story": "library/stories/f69fb9b9eb.jpg"
+  },
+  {
+   "id": "fccd2f876a",
+   "title": "Raise Your Glass (A Tribute To Pink)",
+   "artist": "Future Hitmakers",
+   "artists": [
+    "Future Hitmakers"
+   ],
+   "album": "Top 50 Download Hits Now! - Instrumental Versions",
+   "year": 2011,
+   "genre": "Children",
+   "subgenre": "Kids",
+   "moods": [
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 122,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 206.86,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/fccd2f876a.m4a",
+   "cover": "library/covers/fccd2f876a.jpg",
+   "color": "#fca103",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:24:27Z",
+   "mime": "audio/mp4",
+   "size": 3347338,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:TgZlusaosVk",
+   "story": "library/stories/fccd2f876a.jpg"
+  },
+  {
+   "id": "9f373b15ec",
+   "title": "Dusty pink try",
+   "artist": "Sky One Silver",
+   "artists": [
+    "Sky One Silver"
+   ],
+   "album": "Amont Sky",
+   "year": 2023,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 125.78,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9f373b15ec.m4a",
+   "cover": "library/covers/9f373b15ec.jpg",
+   "color": "#656565",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T11:24:13Z",
+   "mime": "audio/mp4",
+   "size": 2036091,
+   "storage": "release",
+   "lufs": -12.3,
+   "gain": -1.7,
+   "via": "audio",
+   "fileKey": "yt:rdly4tnQk1E",
+   "story": "library/stories/9f373b15ec.jpg"
+  },
   {
    "id": "bd6dd70f13",
    "title": "Pink | So What | Tottenham Stadium London | 16/6/24 | Absolutely Amazing Flying Over The Audience",
