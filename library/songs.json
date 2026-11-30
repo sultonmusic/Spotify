@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T05:45:05Z",
- "count": 741,
+ "updatedAt": "2026-11-30T09:46:51Z",
+ "count": 804,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -3801,7 +3801,9 @@
    ]
   },
   "Ne-Yo": {
-   "aliases": [],
+   "aliases": [
+    "Ne-yo"
+   ],
    "verified": true,
    "deezerId": 104,
    "deezer": "https://www.deezer.com/artist/104",
@@ -6965,9 +6967,3097 @@
    "verifiedAt": "2026-11-30T05:43:03Z",
    "fans": 3216887,
    "albums": 31
+  },
+  "Bee Gees": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1450,
+   "itunesId": 31937250,
+   "deezer": "https://www.deezer.com/artist/1450",
+   "apple": "https://music.apple.com/us/artist/bee-gees/31937250",
+   "image": "library/artists/bee-gees.jpg",
+   "color": "#4c4c4c",
+   "checked": "2026-11-30T09:32:06Z",
+   "verifiedAt": "2026-11-30T09:32:06Z",
+   "fans": 2628305,
+   "albums": 41
+  },
+  "Backstreet Boys": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 330,
+   "itunesId": 217039,
+   "deezer": "https://www.deezer.com/artist/330",
+   "apple": "https://music.apple.com/us/artist/backstreet-boys/217039",
+   "image": "library/artists/backstreet-boys.jpg",
+   "color": "#897972",
+   "checked": "2026-11-30T09:33:07Z",
+   "verifiedAt": "2026-11-30T09:33:07Z",
+   "fans": 1152775,
+   "albums": 31
+  },
+  "*NSYNC": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 520,
+   "itunesId": 398120,
+   "deezer": "https://www.deezer.com/artist/520",
+   "apple": "https://music.apple.com/us/artist/nsync/398120",
+   "image": "library/artists/nsync.jpg",
+   "color": "#21286e",
+   "checked": "2026-11-30T09:34:47Z",
+   "verifiedAt": "2026-11-30T09:34:47Z",
+   "fans": 311697,
+   "albums": 15
+  },
+  "Party Tyme": {
+   "aliases": [],
+   "verified": false
+  },
+  "Gloria Estefan": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5002,
+   "itunesId": 485022,
+   "deezer": "https://www.deezer.com/artist/5002",
+   "apple": "https://music.apple.com/us/artist/gloria-estefan/485022",
+   "image": "library/artists/gloria-estefan.jpg",
+   "color": "#00008f",
+   "checked": "2026-11-30T09:36:57Z",
+   "verifiedAt": "2026-11-30T09:36:57Z",
+   "fans": 298620,
+   "albums": 66
+  },
+  "DJ Frank E": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4604569,
+   "deezer": "https://www.deezer.com/artist/4604569",
+   "image": "library/artists/dj-frank-e.jpg",
+   "color": "#ae0859",
+   "checked": "2026-11-30T09:38:51Z",
+   "verifiedAt": "2026-11-30T09:38:51Z",
+   "fans": 384,
+   "albums": 1
+  },
+  "Wisin": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 15898,
+   "deezer": "https://www.deezer.com/artist/15898",
+   "image": "library/artists/wisin.jpg",
+   "color": "#c1832a",
+   "checked": "2026-11-30T09:39:14Z",
+   "verifiedAt": "2026-11-30T09:39:14Z",
+   "fans": 2116965,
+   "albums": 93
+  },
+  "Nicole Scherzinger": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 16891,
+   "deezer": "https://www.deezer.com/artist/16891",
+   "image": "library/artists/nicole-scherzinger.jpg",
+   "color": "#2199de",
+   "checked": "2026-11-30T09:39:44Z",
+   "verifiedAt": "2026-11-30T09:39:44Z",
+   "fans": 743620,
+   "albums": 27
+  },
+  "Jennifer Lopez": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 45,
+   "itunesId": 463009,
+   "deezer": "https://www.deezer.com/artist/45",
+   "apple": "https://music.apple.com/us/artist/jennifer-lopez/463009",
+   "image": "library/artists/jennifer-lopez.jpg",
+   "color": "#60453a",
+   "checked": "2026-11-30T09:40:09Z",
+   "verifiedAt": "2026-11-30T09:40:09Z",
+   "fans": 6418517,
+   "albums": 107
+  },
+  "Lil Wayne": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 74309,
+   "deezer": "https://www.deezer.com/artist/74309",
+   "image": "library/artists/lil-wayne.jpg",
+   "color": "#6d8792",
+   "checked": "2026-11-30T09:41:32Z",
+   "verifiedAt": "2026-11-30T09:41:32Z",
+   "fans": 5851632,
+   "albums": 122
+  },
+  "Kesha": {
+   "aliases": [],
+   "verified": false
+  },
+  "Ke$ha": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 280627,
+   "deezer": "https://www.deezer.com/artist/280627",
+   "image": "library/artists/ke-ha.jpg",
+   "color": "#9a7c65",
+   "checked": "2026-11-30T09:42:02Z",
+   "verifiedAt": "2026-11-30T09:42:02Z",
+   "fans": 4199497,
+   "albums": 73
+  },
+  "Chris Brown": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 102,
+   "deezer": "https://www.deezer.com/artist/102",
+   "image": "library/artists/chris-brown.jpg",
+   "color": "#786656",
+   "checked": "2026-11-30T09:42:29Z",
+   "verifiedAt": "2026-11-30T09:42:29Z",
+   "fans": 9098146,
+   "albums": 119
+  },
+  "John Ryan": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 300283,
+   "deezer": "https://www.deezer.com/artist/300283",
+   "image": "library/artists/john-ryan.jpg",
+   "color": "#bc5543",
+   "checked": "2026-11-30T09:43:32Z",
+   "verifiedAt": "2026-11-30T09:43:32Z",
+   "fans": 260,
+   "albums": 49
+  },
+  "TJR": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 869216,
+   "deezer": "https://www.deezer.com/artist/869216",
+   "image": "library/artists/tjr.jpg",
+   "color": "#8111ee",
+   "checked": "2026-11-30T09:44:27Z",
+   "verifiedAt": "2026-11-30T09:44:27Z",
+   "fans": 79341,
+   "albums": 38
+  },
+  "Marc Anthony": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 112,
+   "deezer": "https://www.deezer.com/artist/112",
+   "image": "library/artists/marc-anthony.jpg",
+   "color": "#d4682b",
+   "checked": "2026-11-30T09:44:46Z",
+   "verifiedAt": "2026-11-30T09:44:46Z",
+   "fans": 2608363,
+   "albums": 43
+  },
+  "Olivia": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1561,
+   "deezer": "https://www.deezer.com/artist/1561",
+   "image": "library/artists/olivia.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T09:45:22Z",
+   "verifiedAt": "2026-11-30T09:45:22Z",
+   "fans": 5085,
+   "albums": 124
   }
  },
  "songs": [
+  {
+   "id": "132c47cd37",
+   "title": "Many Men (Wish Death)",
+   "artist": "50 Cent",
+   "artists": [
+    "50 Cent"
+   ],
+   "album": "Get Rich or Die Tryin' (Bonus Track Version)",
+   "year": 2003,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "sad",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.53,
+   "danceability": 0.58,
+   "bpm": 81,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 297.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/132c47cd37.m4a",
+   "cover": "library/covers/132c47cd37.jpg",
+   "color": "#ae2a27",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:46:51Z",
+   "mime": "audio/mp4",
+   "size": 4810714,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:rpr_AnXCWus",
+   "story": "library/stories/132c47cd37.jpg"
+  },
+  {
+   "id": "8449df1d04",
+   "title": "P.I.M.P.",
+   "artist": "50 Cent",
+   "artists": [
+    "50 Cent"
+   ],
+   "album": "Get Rich or Die Tryin' (Bonus Track Version)",
+   "year": 2003,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 170,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 249.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8449df1d04.m4a",
+   "cover": "library/covers/8449df1d04.jpg",
+   "color": "#ae2a27",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:46:12Z",
+   "mime": "audio/mp4",
+   "size": 4036597,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:N3xU63cBj0U",
+   "story": "library/stories/8449df1d04.jpg"
+  },
+  {
+   "id": "f3eb0fd09b",
+   "title": "Candy Shop",
+   "artist": "50 Cent, Olivia",
+   "artists": [
+    "50 Cent",
+    "Olivia"
+   ],
+   "album": "The Massacre",
+   "year": 2005,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 98,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 209.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/f3eb0fd09b.m4a",
+   "cover": "library/covers/f3eb0fd09b.jpg",
+   "color": "#a38b5c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:45:30Z",
+   "mime": "audio/mp4",
+   "size": 3383698,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:RWuW6-OE4VY",
+   "story": "library/stories/f3eb0fd09b.jpg"
+  },
+  {
+   "id": "492bd4bdfd",
+   "title": "Rain Over Me",
+   "artist": "Pitbull, Marc Anthony",
+   "artists": [
+    "Pitbull",
+    "Marc Anthony"
+   ],
+   "album": "Planet Pit (Deluxe Version)",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "calm",
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/492bd4bdfd.m4a",
+   "cover": "library/covers/492bd4bdfd.jpg",
+   "color": "#6c3423",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:44:51Z",
+   "mime": "audio/mp4",
+   "size": 3747160,
+   "storage": "release",
+   "lufs": -6.0,
+   "gain": -8.0,
+   "via": "audio",
+   "fileKey": "yt:UMaCueVOCM4",
+   "story": "library/stories/492bd4bdfd.jpg"
+  },
+  {
+   "id": "94003cb8e8",
+   "title": "Don't Stop the Party",
+   "artist": "Pitbull, TJR",
+   "artists": [
+    "Pitbull",
+    "TJR"
+   ],
+   "album": "Global Warming: Meltdown (Deluxe Version)",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 206.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/94003cb8e8.m4a",
+   "cover": "library/covers/94003cb8e8.jpg",
+   "color": "#34548a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:44:32Z",
+   "mime": "audio/mp4",
+   "size": 3335200,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:8dTmPIBNG4M",
+   "story": "library/stories/94003cb8e8.jpg"
+  },
+  {
+   "id": "924d3329a7",
+   "title": "I Know You Want Me (Calle Ocho)",
+   "artist": "Pitbull",
+   "artists": [
+    "Pitbull"
+   ],
+   "album": "Pitbull Starring In: Rebelution (Deluxe Version)",
+   "year": 2009,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/924d3329a7.m4a",
+   "cover": "library/covers/924d3329a7.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:44:07Z",
+   "mime": "audio/mp4",
+   "size": 3837005,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:UcPyNBTkzGE",
+   "story": "library/stories/924d3329a7.jpg"
+  },
+  {
+   "id": "835acf23d0",
+   "title": "Fireball",
+   "artist": "Pitbull, John Ryan",
+   "artists": [
+    "Pitbull",
+    "John Ryan"
+   ],
+   "album": "Globalization",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 123,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/835acf23d0.m4a",
+   "cover": "library/covers/835acf23d0.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:43:37Z",
+   "mime": "audio/mp4",
+   "size": 3802400,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:AN2-czGsblw",
+   "story": "library/stories/835acf23d0.jpg"
+  },
+  {
+   "id": "5e323ed7ab",
+   "title": "Feel This Moment",
+   "artist": "Pitbull, Christina Aguilera",
+   "artists": [
+    "Pitbull",
+    "Christina Aguilera"
+   ],
+   "album": "Global Warming: Meltdown (Deluxe Version)",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5e323ed7ab.m4a",
+   "cover": "library/covers/5e323ed7ab.jpg",
+   "color": "#34548a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:43:26Z",
+   "mime": "audio/mp4",
+   "size": 3713747,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:r90Wwl2MPq0",
+   "story": "library/stories/5e323ed7ab.jpg"
+  },
+  {
+   "id": "724d51bc87",
+   "title": "Time of Our Lives",
+   "artist": "Pitbull, Ne-Yo",
+   "artists": [
+    "Pitbull",
+    "Ne-Yo"
+   ],
+   "album": "Globalization",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 229.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/724d51bc87.m4a",
+   "cover": "library/covers/724d51bc87.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:43:15Z",
+   "mime": "audio/mp4",
+   "size": 3711154,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:Cz_-eTAWr9A",
+   "story": "library/stories/724d51bc87.jpg"
+  },
+  {
+   "id": "6f8a73ebdb",
+   "title": "Hotel Room Service",
+   "artist": "Pitbull",
+   "artists": [
+    "Pitbull"
+   ],
+   "album": "Pitbull Starring In: Rebelution (Deluxe Version)",
+   "year": 2009,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "party",
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6f8a73ebdb.m4a",
+   "cover": "library/covers/6f8a73ebdb.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:42:50Z",
+   "mime": "audio/mp4",
+   "size": 3844768,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:nqWFKms5J_M",
+   "story": "library/stories/6f8a73ebdb.jpg"
+  },
+  {
+   "id": "e4c43ebd6a",
+   "title": "International Love",
+   "artist": "Pitbull, Chris Brown",
+   "artists": [
+    "Pitbull",
+    "Chris Brown"
+   ],
+   "album": "Planet Pit (Deluxe Version)",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 227.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e4c43ebd6a.m4a",
+   "cover": "library/covers/e4c43ebd6a.jpg",
+   "color": "#6c3423",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:42:37Z",
+   "mime": "audio/mp4",
+   "size": 3677675,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:OLqaMYc9LFE",
+   "story": "library/stories/e4c43ebd6a.jpg"
+  },
+  {
+   "id": "184386046d",
+   "title": "Timber",
+   "artist": "Pitbull, Kesha, Ke$ha",
+   "artists": [
+    "Pitbull",
+    "Kesha",
+    "Ke$ha"
+   ],
+   "album": "Global Warming: Meltdown (Deluxe Version)",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "nostalgic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/184386046d.m4a",
+   "cover": "library/covers/184386046d.jpg",
+   "color": "#34548a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:42:07Z",
+   "mime": "audio/mp4",
+   "size": 3303356,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:GcYF1xnmZTI",
+   "story": "library/stories/184386046d.jpg"
+  },
+  {
+   "id": "ab8b05dabd",
+   "title": "Get Right",
+   "artist": "Jennifer Lopez",
+   "artists": [
+    "Jennifer Lopez"
+   ],
+   "album": "Rebirth",
+   "year": 2005,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 97,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ab8b05dabd.m4a",
+   "cover": "library/covers/ab8b05dabd.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:41:56Z",
+   "mime": "audio/mp4",
+   "size": 3649179,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:rHq08TDdldQ",
+   "story": "library/stories/ab8b05dabd.jpg"
+  },
+  {
+   "id": "27cb00bbcd",
+   "title": "I'm Into You",
+   "artist": "Jennifer Lopez, Lil Wayne",
+   "artists": [
+    "Jennifer Lopez",
+    "Lil Wayne"
+   ],
+   "album": "LOVE? (Deluxe Edition)",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/27cb00bbcd.m4a",
+   "cover": "library/covers/27cb00bbcd.jpg",
+   "color": "#174477",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:41:40Z",
+   "mime": "audio/mp4",
+   "size": 3238573,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:_1v-_-JjLnA",
+   "story": "library/stories/27cb00bbcd.jpg"
+  },
+  {
+   "id": "01774f4d3f",
+   "title": "Dance Again",
+   "artist": "Jennifer Lopez, Pitbull",
+   "artists": [
+    "Jennifer Lopez",
+    "Pitbull"
+   ],
+   "album": "Dance Again...The Hits",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/01774f4d3f.m4a",
+   "cover": "library/covers/01774f4d3f.jpg",
+   "color": "#985a2e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:41:27Z",
+   "mime": "audio/mp4",
+   "size": 3838842,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:9NM0hPDWIyg",
+   "story": "library/stories/01774f4d3f.jpg"
+  },
+  {
+   "id": "0463da5495",
+   "title": "Waiting for Tonight",
+   "artist": "Jennifer Lopez",
+   "artists": [
+    "Jennifer Lopez"
+   ],
+   "album": "On The 6",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0463da5495.m4a",
+   "cover": "library/covers/0463da5495.jpg",
+   "color": "#00478f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:41:09Z",
+   "mime": "audio/mp4",
+   "size": 3987170,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:uF4pIp2BPOM",
+   "story": "library/stories/0463da5495.jpg"
+  },
+  {
+   "id": "0d644accb1",
+   "title": "Love Don't Cost a Thing",
+   "artist": "Jennifer Lopez",
+   "artists": [
+    "Jennifer Lopez"
+   ],
+   "album": "J. Lo",
+   "year": 2000,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 195,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0d644accb1.m4a",
+   "cover": "library/covers/0d644accb1.jpg",
+   "color": "#a57151",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:40:59Z",
+   "mime": "audio/mp4",
+   "size": 3579616,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:BdefslZPBns",
+   "story": "library/stories/0d644accb1.jpg"
+  },
+  {
+   "id": "d19e4b77fe",
+   "title": "Ain't It Funny",
+   "artist": "Jennifer Lopez",
+   "artists": [
+    "Jennifer Lopez"
+   ],
+   "album": "J. Lo",
+   "year": 2001,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 245.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d19e4b77fe.m4a",
+   "cover": "library/covers/d19e4b77fe.jpg",
+   "color": "#a57151",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:40:49Z",
+   "mime": "audio/mp4",
+   "size": 3970124,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:U6oRNDGpvjA",
+   "story": "library/stories/d19e4b77fe.jpg"
+  },
+  {
+   "id": "94c4756aad",
+   "title": "Jenny From The Block (Made Popular By Jennifer Lopez) [Vocal Version]",
+   "artist": "Party Tyme Karaoke",
+   "artists": [
+    "Party Tyme Karaoke"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 171.1,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/94c4756aad.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:40:37Z",
+   "mime": "audio/mp4",
+   "size": 2768965,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:xxf8gnywIKo",
+   "story": "library/stories/94c4756aad.jpg"
+  },
+  {
+   "id": "5a689dcc14",
+   "title": "If You Had My Love",
+   "artist": "Jennifer Lopez",
+   "artists": [
+    "Jennifer Lopez"
+   ],
+   "album": "On The 6",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 188,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 266.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5a689dcc14.m4a",
+   "cover": "library/covers/5a689dcc14.jpg",
+   "color": "#00478f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:40:28Z",
+   "mime": "audio/mp4",
+   "size": 4303723,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:tT5g7I-Itc8",
+   "story": "library/stories/5a689dcc14.jpg"
+  },
+  {
+   "id": "8b10891e8d",
+   "title": "Let's Get Loud",
+   "artist": "Jennifer Lopez",
+   "artists": [
+    "Jennifer Lopez"
+   ],
+   "album": "On The 6",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 131,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8b10891e8d.m4a",
+   "cover": "library/covers/8b10891e8d.jpg",
+   "color": "#00478f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:40:18Z",
+   "mime": "audio/mp4",
+   "size": 3873370,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:feYwLT4DSDo",
+   "story": "library/stories/8b10891e8d.jpg"
+  },
+  {
+   "id": "ab7aff3aaa",
+   "title": "Could I Have This Kiss Forever",
+   "artist": "Enrique Iglesias, Whitney Houston",
+   "artists": [
+    "Enrique Iglesias",
+    "Whitney Houston"
+   ],
+   "album": "Enrique",
+   "year": 1999,
+   "genre": "Latin",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 188,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ab7aff3aaa.m4a",
+   "cover": "library/covers/ab7aff3aaa.jpg",
+   "color": "#a77458",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:40:02Z",
+   "mime": "audio/mp4",
+   "size": 3795034,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:w44uKxn0Ov8",
+   "story": "library/stories/ab7aff3aaa.jpg"
+  },
+  {
+   "id": "05acf5f3a2",
+   "title": "Heartbeat",
+   "artist": "Enrique Iglesias, Nicole Scherzinger",
+   "artists": [
+    "Enrique Iglesias",
+    "Nicole Scherzinger"
+   ],
+   "album": "Euphoria (Deluxe Edition)",
+   "year": 2010,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/05acf5f3a2.m4a",
+   "cover": "library/covers/05acf5f3a2.jpg",
+   "color": "#de8021",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:39:49Z",
+   "mime": "audio/mp4",
+   "size": 4143403,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:BL48nsB0RRo",
+   "story": "library/stories/05acf5f3a2.jpg"
+  },
+  {
+   "id": "aa9ad5cb5f",
+   "title": "Be With You",
+   "artist": "Enrique Iglesias",
+   "artists": [
+    "Enrique Iglesias"
+   ],
+   "album": "Enrique",
+   "year": 1999,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "sad",
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": 122,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 208.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/aa9ad5cb5f.m4a",
+   "cover": "library/covers/aa9ad5cb5f.jpg",
+   "color": "#a77458",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:39:38Z",
+   "mime": "audio/mp4",
+   "size": 3374673,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:nGpuLPFSXiA",
+   "story": "library/stories/aa9ad5cb5f.jpg"
+  },
+  {
+   "id": "e6d00ae267",
+   "title": "Tired Of Being Sorry",
+   "artist": "Enrique Iglesias",
+   "artists": [
+    "Enrique Iglesias"
+   ],
+   "album": "Tired of Being Sorry",
+   "year": 2007,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 122,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e6d00ae267.m4a",
+   "cover": "library/covers/e6d00ae267.jpg",
+   "color": "#6a4025",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:39:29Z",
+   "mime": "audio/mp4",
+   "size": 3908711,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:C3ajIk_N0iY",
+   "story": "library/stories/e6d00ae267.jpg"
+  },
+  {
+   "id": "a5d013d3d6",
+   "title": "DUELE EL CORAZON",
+   "artist": "Enrique Iglesias, Wisin",
+   "artists": [
+    "Enrique Iglesias",
+    "Wisin"
+   ],
+   "album": "DUELE EL CORAZÓN (feat. Wisin)",
+   "year": 2016,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a5d013d3d6.m4a",
+   "cover": "library/covers/a5d013d3d6.jpg",
+   "color": "#7b797a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:39:19Z",
+   "mime": "audio/mp4",
+   "size": 3231395,
+   "storage": "release",
+   "lufs": -6.5,
+   "gain": -7.5,
+   "via": "audio",
+   "fileKey": "yt:d6gY61cVgF4",
+   "story": "library/stories/a5d013d3d6.jpg"
+  },
+  {
+   "id": "cb0a6cd82a",
+   "title": "I Like It",
+   "artist": "Enrique Iglesias, Pitbull",
+   "artists": [
+    "Enrique Iglesias",
+    "Pitbull"
+   ],
+   "album": "Euphoria (Deluxe Edition)",
+   "year": 2010,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 129,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/cb0a6cd82a.m4a",
+   "cover": "library/covers/cb0a6cd82a.jpg",
+   "color": "#de8021",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:39:08Z",
+   "mime": "audio/mp4",
+   "size": 3772371,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:FAqhvV1k45E",
+   "story": "library/stories/cb0a6cd82a.jpg"
+  },
+  {
+   "id": "b1e5cd0717",
+   "title": "Tonight (I'm Lovin' You)",
+   "artist": "Enrique Iglesias, Ludacris, DJ Frank E",
+   "artists": [
+    "Enrique Iglesias",
+    "Ludacris",
+    "DJ Frank E"
+   ],
+   "album": "Euphoria (Collector's Edition)",
+   "year": 2010,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b1e5cd0717.m4a",
+   "cover": "library/covers/b1e5cd0717.jpg",
+   "color": "#db7e24",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:38:55Z",
+   "mime": "audio/mp4",
+   "size": 3742372,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:K_l00nL1o8s",
+   "story": "library/stories/b1e5cd0717.jpg"
+  },
+  {
+   "id": "78a9a516d3",
+   "title": "Escape",
+   "artist": "Enrique Iglesias",
+   "artists": [
+    "Enrique Iglesias"
+   ],
+   "album": "Escape",
+   "year": 2001,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 208.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/78a9a516d3.m4a",
+   "cover": "library/covers/78a9a516d3.jpg",
+   "color": "#cb8334",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:38:46Z",
+   "mime": "audio/mp4",
+   "size": 3376110,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:vGRbE2jdipA",
+   "story": "library/stories/78a9a516d3.jpg"
+  },
+  {
+   "id": "d98dcf3412",
+   "title": "Steal My Girl",
+   "artist": "One Direction",
+   "artists": [
+    "One Direction"
+   ],
+   "album": "FOUR (The Ultimate Edition)",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 154,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d98dcf3412.m4a",
+   "cover": "library/covers/d98dcf3412.jpg",
+   "color": "#6b6a6b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:38:36Z",
+   "mime": "audio/mp4",
+   "size": 3691260,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:gnN_jiesIkM",
+   "story": "library/stories/d98dcf3412.jpg"
+  },
+  {
+   "id": "6686be1998",
+   "title": "Little Things",
+   "artist": "One Direction",
+   "artists": [
+    "One Direction"
+   ],
+   "album": "Take Me Home (Yearbook Edition)",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6686be1998.m4a",
+   "cover": "library/covers/6686be1998.jpg",
+   "color": "#725c5b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:38:26Z",
+   "mime": "audio/mp4",
+   "size": 3553824,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:nVuhPizu-YY",
+   "story": "library/stories/6686be1998.jpg"
+  },
+  {
+   "id": "dfd9ff4af3",
+   "title": "Best Song Ever",
+   "artist": "One Direction",
+   "artists": [
+    "One Direction"
+   ],
+   "album": "Midnight Memories (Deluxe Edition)",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 202.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/dfd9ff4af3.m4a",
+   "cover": "library/covers/dfd9ff4af3.jpg",
+   "color": "#8e514e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:38:15Z",
+   "mime": "audio/mp4",
+   "size": 3275557,
+   "storage": "release",
+   "lufs": -5.8,
+   "gain": -8.2,
+   "via": "audio",
+   "fileKey": "yt:UYQ_BH9JGuQ",
+   "story": "library/stories/dfd9ff4af3.jpg"
+  },
+  {
+   "id": "178e6d8d5a",
+   "title": "You & I",
+   "artist": "One Direction",
+   "artists": [
+    "One Direction"
+   ],
+   "album": "Midnight Memories (Deluxe Edition)",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 131,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/178e6d8d5a.m4a",
+   "cover": "library/covers/178e6d8d5a.jpg",
+   "color": "#8e514e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:38:05Z",
+   "mime": "audio/mp4",
+   "size": 3849731,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:uWRwLfWwZe0",
+   "story": "library/stories/178e6d8d5a.jpg"
+  },
+  {
+   "id": "493de749ae",
+   "title": "Live While We're Young",
+   "artist": "One Direction",
+   "artists": [
+    "One Direction"
+   ],
+   "album": "Take Me Home (Yearbook Edition)",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/493de749ae.m4a",
+   "cover": "library/covers/493de749ae.jpg",
+   "color": "#725c5b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:37:54Z",
+   "mime": "audio/mp4",
+   "size": 3239148,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:blCNvso3UDU",
+   "story": "library/stories/493de749ae.jpg"
+  },
+  {
+   "id": "b8f5ad6c54",
+   "title": "Perfect",
+   "artist": "One Direction",
+   "artists": [
+    "One Direction"
+   ],
+   "album": "Made In The A.M. (Deluxe Edition)",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b8f5ad6c54.m4a",
+   "cover": "library/covers/b8f5ad6c54.jpg",
+   "color": "#85483b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:37:44Z",
+   "mime": "audio/mp4",
+   "size": 3727034,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:0L0OD9EhEPE",
+   "story": "library/stories/b8f5ad6c54.jpg"
+  },
+  {
+   "id": "70040dbeba",
+   "title": "Drag Me Down",
+   "artist": "One Direction",
+   "artists": [
+    "One Direction"
+   ],
+   "album": "Made In The A.M. (Deluxe Edition)",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 138,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/70040dbeba.m4a",
+   "cover": "library/covers/70040dbeba.jpg",
+   "color": "#85483b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:37:34Z",
+   "mime": "audio/mp4",
+   "size": 3108831,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:TN5Ye9pQhlM",
+   "story": "library/stories/70040dbeba.jpg"
+  },
+  {
+   "id": "7a5299336f",
+   "title": "Story of My Life",
+   "artist": "One Direction",
+   "artists": [
+    "One Direction"
+   ],
+   "album": "Midnight Memories",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 121,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 245.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7a5299336f.m4a",
+   "cover": "library/covers/7a5299336f.jpg",
+   "color": "#82525f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:37:23Z",
+   "mime": "audio/mp4",
+   "size": 3972142,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:8M3Vlnu_i3c",
+   "story": "library/stories/7a5299336f.jpg"
+  },
+  {
+   "id": "40cc8bfbd9",
+   "title": "What Makes You Beautiful",
+   "artist": "One Direction",
+   "artists": [
+    "One Direction"
+   ],
+   "album": "Up All Night (Deluxe Version)",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/40cc8bfbd9.m4a",
+   "cover": "library/covers/40cc8bfbd9.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:37:13Z",
+   "mime": "audio/mp4",
+   "size": 3236144,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:d57qSDCxVA4",
+   "story": "library/stories/40cc8bfbd9.jpg"
+  },
+  {
+   "id": "ca248fbcd9",
+   "title": "Music of My Heart",
+   "artist": "Gloria Estefan, *NSYNC",
+   "artists": [
+    "Gloria Estefan",
+    "*NSYNC"
+   ],
+   "album": "Music of My Heart (feat. *NSYNC)",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 275.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ca248fbcd9.m4a",
+   "cover": "library/covers/ca248fbcd9.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:37:02Z",
+   "mime": "audio/mp4",
+   "size": 4454330,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:-HnNUE3jwAE",
+   "story": "library/stories/ca248fbcd9.jpg"
+  },
+  {
+   "id": "8b0eb6ed74",
+   "title": "Thinking of You (I Drive Myself Crazy)",
+   "artist": "*NSYNC",
+   "artists": [
+    "*NSYNC"
+   ],
+   "album": "'N Sync (International Edition)",
+   "year": 1997,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8b0eb6ed74.m4a",
+   "cover": "library/covers/8b0eb6ed74.jpg",
+   "color": "#ad7443",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:36:46Z",
+   "mime": "audio/mp4",
+   "size": 3957518,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:Ij0yuYKTOCY",
+   "story": "library/stories/8b0eb6ed74.jpg"
+  },
+  {
+   "id": "06d3f6494a",
+   "title": "I Want You Back (made popular by NSYNC) [vocal version]",
+   "artist": "Party Tyme",
+   "artists": [
+    "Party Tyme"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 205.26,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/06d3f6494a.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:36:31Z",
+   "mime": "audio/mp4",
+   "size": 3321336,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:JOSzs3eN0W4",
+   "story": "library/stories/06d3f6494a.jpg"
+  },
+  {
+   "id": "840d9903ad",
+   "title": "Girlfriend",
+   "artist": "*NSYNC",
+   "artists": [
+    "*NSYNC"
+   ],
+   "album": "Celebrity",
+   "year": 2001,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 188,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.38,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/840d9903ad.m4a",
+   "cover": "library/covers/840d9903ad.jpg",
+   "color": "#9a604f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:36:23Z",
+   "mime": "audio/mp4",
+   "size": 3775341,
+   "storage": "release",
+   "lufs": -12.3,
+   "gain": -1.7,
+   "via": "audio",
+   "fileKey": "yt:mQBrxzoSF8k",
+   "story": "library/stories/840d9903ad.jpg"
+  },
+  {
+   "id": "07227d8083",
+   "title": "Gone",
+   "artist": "*NSYNC",
+   "artists": [
+    "*NSYNC"
+   ],
+   "album": "Celebrity",
+   "year": 2001,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 114,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 306.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/07227d8083.m4a",
+   "cover": "library/covers/07227d8083.jpg",
+   "color": "#9a604f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:36:10Z",
+   "mime": "audio/mp4",
+   "size": 4953718,
+   "storage": "release",
+   "lufs": -16.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:HrxqVVN0Lpo",
+   "story": "library/stories/07227d8083.jpg"
+  },
+  {
+   "id": "fd906076b8",
+   "title": "Pop",
+   "artist": "*NSYNC",
+   "artists": [
+    "*NSYNC"
+   ],
+   "album": "Celebrity",
+   "year": 2001,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/fd906076b8.m4a",
+   "cover": "library/covers/fd906076b8.jpg",
+   "color": "#9a604f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:35:51Z",
+   "mime": "audio/mp4",
+   "size": 3863581,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:rcyqN5D03vA",
+   "story": "library/stories/fd906076b8.jpg"
+  },
+  {
+   "id": "eb9de3b671",
+   "title": "Tearin' Up My Heart (Extended Version)",
+   "artist": "*NSYNC",
+   "artists": [
+    "*NSYNC"
+   ],
+   "album": "*NSYNC",
+   "year": 1997,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 286.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/eb9de3b671.m4a",
+   "cover": "library/covers/eb9de3b671.jpg",
+   "color": "#a87357",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:35:33Z",
+   "mime": "audio/mp4",
+   "size": 4631562,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:18kIUw6IGvw",
+   "story": "library/stories/eb9de3b671.jpg"
+  },
+  {
+   "id": "6dc91f19ed",
+   "title": "This I Promise You",
+   "artist": "*NSYNC",
+   "artists": [
+    "*NSYNC"
+   ],
+   "album": "No Strings Attached",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 166,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 264.82,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6dc91f19ed.m4a",
+   "cover": "library/covers/6dc91f19ed.jpg",
+   "color": "#b05c34",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:35:22Z",
+   "mime": "audio/mp4",
+   "size": 4283840,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:e3vb2EEiriY",
+   "story": "library/stories/6dc91f19ed.jpg"
+  },
+  {
+   "id": "95917aab87",
+   "title": "It's Gonna Be Me",
+   "artist": "*NSYNC",
+   "artists": [
+    "*NSYNC"
+   ],
+   "album": "No Strings Attached",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 165,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/95917aab87.m4a",
+   "cover": "library/covers/95917aab87.jpg",
+   "color": "#b05c34",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:35:06Z",
+   "mime": "audio/mp4",
+   "size": 3302953,
+   "storage": "release",
+   "lufs": -14.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:dyDBxOiR4dc",
+   "story": "library/stories/95917aab87.jpg"
+  },
+  {
+   "id": "9e7d23f90e",
+   "title": "Bye Bye Bye",
+   "artist": "*NSYNC",
+   "artists": [
+    "*NSYNC"
+   ],
+   "album": "No Strings Attached",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 172,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9e7d23f90e.m4a",
+   "cover": "library/covers/9e7d23f90e.jpg",
+   "color": "#b05c34",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:34:51Z",
+   "mime": "audio/mp4",
+   "size": 3861721,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:fxHjlCBHuzA",
+   "story": "library/stories/9e7d23f90e.jpg"
+  },
+  {
+   "id": "e15cfbbd67",
+   "title": "The Call",
+   "artist": "Backstreet Boys",
+   "artists": [
+    "Backstreet Boys"
+   ],
+   "album": "Black & Blue",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e15cfbbd67.m4a",
+   "cover": "library/covers/e15cfbbd67.jpg",
+   "color": "#3c518a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:34:34Z",
+   "mime": "audio/mp4",
+   "size": 3313846,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:9TscNjSU8P4",
+   "story": "library/stories/e15cfbbd67.jpg"
+  },
+  {
+   "id": "653b7349c6",
+   "title": "Incomplete",
+   "artist": "Backstreet Boys",
+   "artists": [
+    "Backstreet Boys"
+   ],
+   "album": "Never Gone",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 134,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/653b7349c6.m4a",
+   "cover": "library/covers/653b7349c6.jpg",
+   "color": "#997848",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:34:25Z",
+   "mime": "audio/mp4",
+   "size": 3876373,
+   "storage": "release",
+   "lufs": -6.4,
+   "gain": -7.6,
+   "via": "audio",
+   "fileKey": "yt:AiWsQrUot6c",
+   "story": "library/stories/653b7349c6.jpg"
+  },
+  {
+   "id": "a295e1b31d",
+   "title": "Shape of My Heart",
+   "artist": "Backstreet Boys",
+   "artists": [
+    "Backstreet Boys"
+   ],
+   "album": "Black & Blue",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 96,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a295e1b31d.m4a",
+   "cover": "library/covers/a295e1b31d.jpg",
+   "color": "#3c518a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:34:16Z",
+   "mime": "audio/mp4",
+   "size": 3722795,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:BLhIcQMaaTI",
+   "story": "library/stories/a295e1b31d.jpg"
+  },
+  {
+   "id": "ad46b6d0d4",
+   "title": "Larger Than Life",
+   "artist": "Backstreet Boys",
+   "artists": [
+    "Backstreet Boys"
+   ],
+   "album": "Millennium",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 108,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ad46b6d0d4.m4a",
+   "cover": "library/covers/ad46b6d0d4.jpg",
+   "color": "#557584",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:34:04Z",
+   "mime": "audio/mp4",
+   "size": 3767103,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:pjvQZzkeI_o",
+   "story": "library/stories/ad46b6d0d4.jpg"
+  },
+  {
+   "id": "5b3e411b3e",
+   "title": "Show Me the Meaning of Being Lonely",
+   "artist": "Backstreet Boys",
+   "artists": [
+    "Backstreet Boys"
+   ],
+   "album": "Millennium",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5b3e411b3e.m4a",
+   "cover": "library/covers/5b3e411b3e.jpg",
+   "color": "#557584",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:33:54Z",
+   "mime": "audio/mp4",
+   "size": 3801670,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:Qgd_TRKSWa8",
+   "story": "library/stories/5b3e411b3e.jpg"
+  },
+  {
+   "id": "441ecdb548",
+   "title": "Quit Playing Games (With My Heart)",
+   "artist": "Backstreet Boys",
+   "artists": [
+    "Backstreet Boys"
+   ],
+   "album": "Backstreet Boys",
+   "year": 1996,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/441ecdb548.m4a",
+   "cover": "library/covers/441ecdb548.jpg",
+   "color": "#877883",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:33:43Z",
+   "mime": "audio/mp4",
+   "size": 3764754,
+   "storage": "release",
+   "lufs": -11.8,
+   "gain": -2.2,
+   "via": "audio",
+   "fileKey": "yt:KJzeFRAbcy8",
+   "story": "library/stories/441ecdb548.jpg"
+  },
+  {
+   "id": "44c242c102",
+   "title": "As Long as You Love Me",
+   "artist": "Backstreet Boys",
+   "artists": [
+    "Backstreet Boys"
+   ],
+   "album": "Backstreet Boys",
+   "year": 1997,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 98,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.9,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/44c242c102.m4a",
+   "cover": "library/covers/44c242c102.jpg",
+   "color": "#877883",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:33:33Z",
+   "mime": "audio/mp4",
+   "size": 3524896,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:0BekWlY9ldg",
+   "story": "library/stories/44c242c102.jpg"
+  },
+  {
+   "id": "41aef7ae72",
+   "title": "Everybody (Backstreet's Back) (Extended Version)",
+   "artist": "Backstreet Boys",
+   "artists": [
+    "Backstreet Boys"
+   ],
+   "album": "Backstreet Boys",
+   "year": 1997,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 108,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 362.35,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/41aef7ae72.m4a",
+   "cover": "library/covers/41aef7ae72.jpg",
+   "color": "#877883",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:33:23Z",
+   "mime": "audio/mp4",
+   "size": 5861036,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:QvK0IqalDX4",
+   "story": "library/stories/41aef7ae72.jpg"
+  },
+  {
+   "id": "35701eae4c",
+   "title": "I Want It That Way",
+   "artist": "Backstreet Boys",
+   "artists": [
+    "Backstreet Boys"
+   ],
+   "album": "Millennium",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 99,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/35701eae4c.m4a",
+   "cover": "library/covers/35701eae4c.jpg",
+   "color": "#557584",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:33:12Z",
+   "mime": "audio/mp4",
+   "size": 3451294,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:LwkrXybZ1uo",
+   "story": "library/stories/35701eae4c.jpg"
+  },
+  {
+   "id": "051a7f7304",
+   "title": "Lonely Days",
+   "artist": "Bee Gees",
+   "artists": [
+    "Bee Gees"
+   ],
+   "album": "2 Years On",
+   "year": 1970,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "nostalgic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.82,
+   "danceability": 0.87,
+   "bpm": 146,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 227.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/051a7f7304.m4a",
+   "cover": "library/covers/051a7f7304.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:33:02Z",
+   "mime": "audio/mp4",
+   "size": 3677215,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:ggdikBPPPSM",
+   "story": "library/stories/051a7f7304.jpg"
+  },
+  {
+   "id": "9d4110be6e",
+   "title": "Run To Me",
+   "artist": "Bee Gees",
+   "artists": [
+    "Bee Gees"
+   ],
+   "album": "To Whom It May Concern",
+   "year": 1972,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 147,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 191.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9d4110be6e.m4a",
+   "cover": "library/covers/9d4110be6e.jpg",
+   "color": "#5598aa",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:32:51Z",
+   "mime": "audio/mp4",
+   "size": 3100552,
+   "storage": "release",
+   "lufs": -15.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:QUEHmN0eXeQ",
+   "story": "library/stories/9d4110be6e.jpg"
+  },
+  {
+   "id": "cfc8021408",
+   "title": "Love You Inside Out",
+   "artist": "Bee Gees",
+   "artists": [
+    "Bee Gees"
+   ],
+   "album": "Spirits Having Flown",
+   "year": 1979,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 250.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/cfc8021408.m4a",
+   "cover": "library/covers/cfc8021408.jpg",
+   "color": "#e41b24",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:32:42Z",
+   "mime": "audio/mp4",
+   "size": 4056259,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:W4Rw2CnX43I",
+   "story": "library/stories/cfc8021408.jpg"
+  },
+  {
+   "id": "861ffe2b23",
+   "title": "To Love Somebody",
+   "artist": "Bee Gees",
+   "artists": [
+    "Bee Gees"
+   ],
+   "album": "Bee Gees' 1st",
+   "year": 1967,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 177,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 182.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/861ffe2b23.m4a",
+   "cover": "library/covers/861ffe2b23.jpg",
+   "color": "#497794",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:32:31Z",
+   "mime": "audio/mp4",
+   "size": 2945367,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:RQCT1f8IHK0",
+   "story": "library/stories/861ffe2b23.jpg"
+  },
+  {
+   "id": "77932dffd0",
+   "title": "How Can You Mend A Broken Heart",
+   "artist": "Bee Gees",
+   "artists": [
+    "Bee Gees"
+   ],
+   "album": "Trafalgar",
+   "year": 1971,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": 101,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/77932dffd0.m4a",
+   "cover": "library/covers/77932dffd0.jpg",
+   "color": "#a08b5e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:32:21Z",
+   "mime": "audio/mp4",
+   "size": 3848139,
+   "storage": "release",
+   "lufs": -16.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:kL9wJAND1WI",
+   "story": "library/stories/77932dffd0.jpg"
+  },
+  {
+   "id": "4325ccc82a",
+   "title": "I Started A Joke",
+   "artist": "Bee Gees",
+   "artists": [
+    "Bee Gees"
+   ],
+   "album": "Best of Bee Gees",
+   "year": 1968,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 145,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 188.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/4325ccc82a.m4a",
+   "cover": "library/covers/4325ccc82a.jpg",
+   "color": "#fead01",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:32:11Z",
+   "mime": "audio/mp4",
+   "size": 3045233,
+   "storage": "release",
+   "lufs": -19.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:4ZWKR2zJESk",
+   "story": "library/stories/4325ccc82a.jpg"
+  },
   {
    "id": "3adc299057",
    "title": "Super Trouper",
