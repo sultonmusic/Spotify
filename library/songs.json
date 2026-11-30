@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T16:55:20Z",
- "count": 1823,
+ "updatedAt": "2026-11-30T17:32:45Z",
+ "count": 1914,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -11786,9 +11786,4263 @@
    "verifiedAt": "2026-11-30T16:54:19Z",
    "fans": 16306,
    "albums": 133
+  },
+  "TWICE": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 161553,
+   "itunesId": 1203816887,
+   "deezer": "https://www.deezer.com/artist/161553",
+   "apple": "https://music.apple.com/us/artist/twice/1203816887",
+   "image": "library/artists/twice.jpg",
+   "color": "#8f7e5a",
+   "checked": "2026-11-30T17:12:00Z",
+   "verifiedAt": "2026-11-30T17:12:00Z",
+   "fans": 1366757,
+   "albums": 93
+  },
+  "BIGBANG": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 65209,
+   "itunesId": 318754656,
+   "deezer": "https://www.deezer.com/artist/65209",
+   "apple": "https://music.apple.com/us/artist/bigbang/318754656",
+   "image": "library/artists/bigbang.jpg",
+   "color": "#7b5b17",
+   "checked": "2026-11-30T17:16:28Z",
+   "verifiedAt": "2026-11-30T17:16:28Z",
+   "fans": 729899,
+   "albums": 34
+  },
+  "EXO": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 88684,
+   "itunesId": 657630070,
+   "deezer": "https://www.deezer.com/artist/88684",
+   "apple": "https://music.apple.com/us/artist/exo/657630070",
+   "image": "library/artists/exo.jpg",
+   "color": "#425773",
+   "checked": "2026-11-30T17:18:30Z",
+   "verifiedAt": "2026-11-30T17:18:30Z",
+   "fans": 444394,
+   "albums": 35
+  },
+  "Stray Kids": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 13923487,
+   "itunesId": 1304823362,
+   "deezer": "https://www.deezer.com/artist/13923487",
+   "apple": "https://music.apple.com/us/artist/stray-kids/1304823362",
+   "image": "library/artists/stray-kids.jpg",
+   "color": "#3e4b56",
+   "checked": "2026-11-30T17:20:36Z",
+   "verifiedAt": "2026-11-30T17:20:36Z",
+   "fans": 1288143,
+   "albums": 90
+  },
+  "NewJeans": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 178008437,
+   "itunesId": 1635469693,
+   "deezer": "https://www.deezer.com/artist/178008437",
+   "apple": "https://music.apple.com/us/artist/newjeans/1635469693",
+   "image": "library/artists/newjeans.jpg",
+   "color": "#d7dd20",
+   "checked": "2026-11-30T17:22:37Z",
+   "verifiedAt": "2026-11-30T17:22:37Z",
+   "fans": 360179,
+   "albums": 13
+  },
+  "IVE": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 153042292,
+   "itunesId": 1594159996,
+   "deezer": "https://www.deezer.com/artist/153042292",
+   "apple": "https://music.apple.com/us/artist/ive/1594159996",
+   "image": "library/artists/ive.jpg",
+   "color": "#4084bf",
+   "checked": "2026-11-30T17:24:38Z",
+   "verifiedAt": "2026-11-30T17:24:38Z",
+   "fans": 276724,
+   "albums": 42
+  },
+  "SEVENTEEN": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 240582,
+   "itunesId": 999644772,
+   "deezer": "https://www.deezer.com/artist/240582",
+   "apple": "https://music.apple.com/us/artist/seventeen/999644772",
+   "image": "library/artists/seventeen.jpg",
+   "color": "#3c6995",
+   "checked": "2026-11-30T17:26:50Z",
+   "verifiedAt": "2026-11-30T17:26:50Z",
+   "fans": 647865,
+   "albums": 46
+  },
+  "Tlhogiiey Seventeen": {
+   "aliases": [],
+   "verified": true,
+   "itunesId": 1697357453,
+   "apple": "https://music.apple.com/us/artist/tlhogiiey-seventeen/1697357453",
+   "checked": "2026-11-30T17:27:13Z",
+   "verifiedAt": "2026-11-30T17:27:13Z"
+  },
+  "Durha King": {
+   "aliases": [],
+   "verified": false
+  },
+  "Super King": {
+   "aliases": [],
+   "verified": false
+  },
+  "SEVENTEEN(세븐틴)": {
+   "aliases": [],
+   "verified": false
+  },
+  "Modern Talking": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 3311,
+   "itunesId": 19109505,
+   "deezer": "https://www.deezer.com/artist/3311",
+   "apple": "https://music.apple.com/us/artist/modern-talking/19109505",
+   "image": "library/artists/modern-talking.jpg",
+   "color": "#805854",
+   "checked": "2026-11-30T17:30:45Z",
+   "verifiedAt": "2026-11-30T17:30:45Z",
+   "fans": 333272,
+   "albums": 54
   }
  },
  "songs": [
+  {
+   "id": "e72aeb392d",
+   "title": "You Can Win If You Want",
+   "artist": "Modern Talking",
+   "artists": [
+    "Modern Talking"
+   ],
+   "album": "The Collection",
+   "year": 1985,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 108,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e72aeb392d.m4a",
+   "cover": "library/covers/e72aeb392d.jpg",
+   "color": "#d95826",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:32:45Z",
+   "mime": "audio/mp4",
+   "size": 3690420,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:1sxwZHFoZ14",
+   "story": "library/stories/e72aeb392d.jpg"
+  },
+  {
+   "id": "b39cf8e735",
+   "title": "Geronimo's Cadillac",
+   "artist": "Modern Talking",
+   "artists": [
+    "Modern Talking"
+   ],
+   "album": "Modern Talking - The Hits",
+   "year": 1986,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 198.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b39cf8e735.m4a",
+   "cover": "library/covers/b39cf8e735.jpg",
+   "color": "#2d3c62",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:32:23Z",
+   "mime": "audio/mp4",
+   "size": 3211727,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:qDQvH0YXONg",
+   "story": "library/stories/b39cf8e735.jpg"
+  },
+  {
+   "id": "473eff4390",
+   "title": "Atlantis Is Calling (S.O.S. for Love)",
+   "artist": "Modern Talking",
+   "artists": [
+    "Modern Talking"
+   ],
+   "album": "Modern Talking - The Hits",
+   "year": 1986,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 114,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/473eff4390.m4a",
+   "cover": "library/covers/473eff4390.jpg",
+   "color": "#2d3c62",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:31:59Z",
+   "mime": "audio/mp4",
+   "size": 3721583,
+   "storage": "release",
+   "lufs": -14.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:iw9jkZyNrvY",
+   "story": "library/stories/473eff4390.jpg"
+  },
+  {
+   "id": "096fd8556d",
+   "title": "Brother Louie",
+   "artist": "Modern Talking",
+   "artists": [
+    "Modern Talking"
+   ],
+   "album": "Ready for Romance",
+   "year": 1986,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 109,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/096fd8556d.m4a",
+   "cover": "library/covers/096fd8556d.jpg",
+   "color": "#95785a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:31:38Z",
+   "mime": "audio/mp4",
+   "size": 3602922,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:b5EZp76Oxhw",
+   "story": "library/stories/096fd8556d.jpg"
+  },
+  {
+   "id": "b967f2a598",
+   "title": "Cheri Cheri Lady",
+   "artist": "Modern Talking",
+   "artists": [
+    "Modern Talking"
+   ],
+   "album": "The Best of Modern Talking",
+   "year": 1988,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 114,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b967f2a598.m4a",
+   "cover": "library/covers/b967f2a598.jpg",
+   "color": "#c49e3b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:31:17Z",
+   "mime": "audio/mp4",
+   "size": 3662278,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:c1ZCYY-4lAM",
+   "story": "library/stories/b967f2a598.jpg"
+  },
+  {
+   "id": "7c84bc78b2",
+   "title": "You're My Heart, You're My Soul",
+   "artist": "Modern Talking",
+   "artists": [
+    "Modern Talking"
+   ],
+   "album": "You're My Heart, You're My Soul",
+   "year": 1984,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 332.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7c84bc78b2.m4a",
+   "cover": "library/covers/7c84bc78b2.jpg",
+   "color": "#c3513c",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:30:50Z",
+   "mime": "audio/mp4",
+   "size": 5377699,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:VR0_hgiDCk0",
+   "story": "library/stories/7c84bc78b2.jpg"
+  },
+  {
+   "id": "09c927e94e",
+   "title": "Zeit",
+   "artist": "Rammstein",
+   "artists": [
+    "Rammstein"
+   ],
+   "album": "Zeit",
+   "year": 2022,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 379.18,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/09c927e94e.m4a",
+   "cover": "library/covers/09c927e94e.jpg",
+   "color": "#6b758f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:30:21Z",
+   "mime": "audio/mp4",
+   "size": 6133227,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:N20ZRxw59gI",
+   "story": "library/stories/09c927e94e.jpg"
+  },
+  {
+   "id": "9066c3963d",
+   "title": "Deutschland",
+   "artist": "Rammstein",
+   "artists": [
+    "Rammstein"
+   ],
+   "album": "Rammstein",
+   "year": 2019,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 322.34,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9066c3963d.m4a",
+   "cover": "library/covers/9066c3963d.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:30:10Z",
+   "mime": "audio/mp4",
+   "size": 5215024,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:vGtaDvhSxaI",
+   "story": "library/stories/9066c3963d.jpg"
+  },
+  {
+   "id": "f38bb786b8",
+   "title": "Keine Lust",
+   "artist": "Rammstein",
+   "artists": [
+    "Rammstein"
+   ],
+   "album": "Reise, Reise",
+   "year": 2004,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 138,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f38bb786b8.m4a",
+   "cover": "library/covers/f38bb786b8.jpg",
+   "color": "#e15a1e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:30:00Z",
+   "mime": "audio/mp4",
+   "size": 3607124,
+   "storage": "release",
+   "lufs": -6.4,
+   "gain": -7.6,
+   "via": "audio",
+   "fileKey": "yt:FK0a6PumJSQ",
+   "story": "library/stories/f38bb786b8.jpg"
+  },
+  {
+   "id": "2e6a8e2ee7",
+   "title": "Mutter",
+   "artist": "Rammstein",
+   "artists": [
+    "Rammstein"
+   ],
+   "album": "Mutter",
+   "year": 2001,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 268.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/2e6a8e2ee7.m4a",
+   "cover": "library/covers/2e6a8e2ee7.jpg",
+   "color": "#827e68",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:29:50Z",
+   "mime": "audio/mp4",
+   "size": 4345765,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:hzZcc611C2A",
+   "story": "library/stories/2e6a8e2ee7.jpg"
+  },
+  {
+   "id": "b722c3998d",
+   "title": "Mein Teil",
+   "artist": "Rammstein",
+   "artists": [
+    "Rammstein"
+   ],
+   "album": "Reise, Reise",
+   "year": 2004,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 272.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b722c3998d.m4a",
+   "cover": "library/covers/b722c3998d.jpg",
+   "color": "#e15a1e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:29:40Z",
+   "mime": "audio/mp4",
+   "size": 4407704,
+   "storage": "release",
+   "lufs": -6.5,
+   "gain": -7.5,
+   "via": "audio",
+   "fileKey": "yt:ITcj8mePex0",
+   "story": "library/stories/b722c3998d.jpg"
+  },
+  {
+   "id": "d17d61a7ec",
+   "title": "Amerika",
+   "artist": "Rammstein",
+   "artists": [
+    "Rammstein"
+   ],
+   "album": "Reise, Reise",
+   "year": 2004,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d17d61a7ec.m4a",
+   "cover": "library/covers/d17d61a7ec.jpg",
+   "color": "#e15a1e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:29:29Z",
+   "mime": "audio/mp4",
+   "size": 3669377,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:zDhThSXVgpU",
+   "story": "library/stories/d17d61a7ec.jpg"
+  },
+  {
+   "id": "8ba0e08a1a",
+   "title": "Engel",
+   "artist": "Rammstein",
+   "artists": [
+    "Rammstein"
+   ],
+   "album": "Sehnsucht",
+   "year": 1997,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "angry",
+    "dark"
+   ],
+   "language": "uz",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 264.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8ba0e08a1a.m4a",
+   "cover": "library/covers/8ba0e08a1a.jpg",
+   "color": "#4b5f30",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:29:18Z",
+   "mime": "audio/mp4",
+   "size": 4275544,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:jQjdEDWDeQ8",
+   "story": "library/stories/8ba0e08a1a.jpg"
+  },
+  {
+   "id": "f691991074",
+   "title": "Ich will",
+   "artist": "Rammstein",
+   "artists": [
+    "Rammstein"
+   ],
+   "album": "Mutter",
+   "year": 2001,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f691991074.m4a",
+   "cover": "library/covers/f691991074.jpg",
+   "color": "#827e68",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:29:07Z",
+   "mime": "audio/mp4",
+   "size": 3512861,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:6BkbHk0iKZc",
+   "story": "library/stories/f691991074.jpg"
+  },
+  {
+   "id": "7a41b317da",
+   "title": "Du hast",
+   "artist": "Rammstein",
+   "artists": [
+    "Rammstein"
+   ],
+   "album": "Sehnsucht",
+   "year": 1997,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7a41b317da.m4a",
+   "cover": "library/covers/7a41b317da.jpg",
+   "color": "#4b5f30",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:28:56Z",
+   "mime": "audio/mp4",
+   "size": 3789620,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:kiw_VxQ2oXo",
+   "story": "library/stories/7a41b317da.jpg"
+  },
+  {
+   "id": "f018665a7a",
+   "title": "_WORLD",
+   "artist": "SEVENTEEN",
+   "artists": [
+    "SEVENTEEN"
+   ],
+   "album": "SECTOR 17",
+   "year": 2022,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 178.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f018665a7a.m4a",
+   "cover": "library/covers/f018665a7a.jpg",
+   "color": "#ffbc00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:28:45Z",
+   "mime": "audio/mp4",
+   "size": 2887928,
+   "storage": "release",
+   "lufs": -6.0,
+   "gain": -8.0,
+   "via": "audio",
+   "fileKey": "yt:waSxahLWSAM",
+   "story": "library/stories/f018665a7a.jpg"
+  },
+  {
+   "id": "84283d354a",
+   "title": "MAESTRO",
+   "artist": "SEVENTEEN",
+   "artists": [
+    "SEVENTEEN"
+   ],
+   "album": "17 IS RIGHT HERE",
+   "year": 2024,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 198.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/84283d354a.m4a",
+   "cover": "library/covers/84283d354a.jpg",
+   "color": "#565b5b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:28:30Z",
+   "mime": "audio/mp4",
+   "size": 3218658,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:dam84VjfvtE",
+   "story": "library/stories/84283d354a.jpg"
+  },
+  {
+   "id": "ed2b8421f5",
+   "title": "CLAP(박수)",
+   "artist": "SEVENTEEN(세븐틴)",
+   "artists": [
+    "SEVENTEEN(세븐틴)"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ko",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 167.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ed2b8421f5.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:28:18Z",
+   "mime": "audio/mp4",
+   "size": 2715465,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:hhq04YRzYr4",
+   "story": "library/stories/ed2b8421f5.jpg"
+  },
+  {
+   "id": "f23bfbc48c",
+   "title": "Ready to Love",
+   "artist": "SEVENTEEN",
+   "artists": [
+    "SEVENTEEN"
+   ],
+   "album": "Your Choice",
+   "year": 2021,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 186.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f23bfbc48c.m4a",
+   "cover": "library/covers/f23bfbc48c.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:28:06Z",
+   "mime": "audio/mp4",
+   "size": 3022063,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:j4ffQuYFfY8",
+   "story": "library/stories/f23bfbc48c.jpg"
+  },
+  {
+   "id": "388946659f",
+   "title": "Rock with you",
+   "artist": "SEVENTEEN",
+   "artists": [
+    "SEVENTEEN"
+   ],
+   "album": "Attacca",
+   "year": 2021,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 180.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/388946659f.m4a",
+   "cover": "library/covers/388946659f.jpg",
+   "color": "#ac1b21",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:27:52Z",
+   "mime": "audio/mp4",
+   "size": 2918791,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:5qqlqhMNG8s",
+   "story": "library/stories/388946659f.jpg"
+  },
+  {
+   "id": "4d3ab823ce",
+   "title": "Left & Right",
+   "artist": "SEVENTEEN",
+   "artists": [
+    "SEVENTEEN"
+   ],
+   "album": "Heng:garæ",
+   "year": 2020,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 201.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4d3ab823ce.m4a",
+   "cover": "library/covers/4d3ab823ce.jpg",
+   "color": "#4f7f10",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:27:40Z",
+   "mime": "audio/mp4",
+   "size": 3265310,
+   "storage": "release",
+   "lufs": -6.5,
+   "gain": -7.5,
+   "via": "audio",
+   "fileKey": "yt:hF6_KeZp2-4",
+   "story": "library/stories/4d3ab823ce.jpg"
+  },
+  {
+   "id": "3b1a0edf44",
+   "title": "HOT",
+   "artist": "SEVENTEEN",
+   "artists": [
+    "SEVENTEEN"
+   ],
+   "album": "Face the Sun",
+   "year": 2022,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 197.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3b1a0edf44.m4a",
+   "cover": "library/covers/3b1a0edf44.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:27:27Z",
+   "mime": "audio/mp4",
+   "size": 3197360,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:jAk2WBAjzlI",
+   "story": "library/stories/3b1a0edf44.jpg"
+  },
+  {
+   "id": "b0515aadb1",
+   "title": "Banjikele",
+   "artist": "Tlhogiiey Seventeen, Durha King, Super King",
+   "artists": [
+    "Tlhogiiey Seventeen",
+    "Durha King",
+    "Super King"
+   ],
+   "album": "Banjikele (feat. Durha King & Super King)",
+   "year": 2023,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 280.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b0515aadb1.m4a",
+   "cover": "library/covers/b0515aadb1.jpg",
+   "color": "#685544",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:27:15Z",
+   "mime": "audio/mp4",
+   "size": 4536624,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:8Mwp54S7yzY",
+   "story": "library/stories/b0515aadb1.jpg"
+  },
+  {
+   "id": "4634360f5b",
+   "title": "Don't Wanna Cry",
+   "artist": "SEVENTEEN",
+   "artists": [
+    "SEVENTEEN"
+   ],
+   "album": "Al1",
+   "year": 2017,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 203.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4634360f5b.m4a",
+   "cover": "library/covers/4634360f5b.jpg",
+   "color": "#9d7662",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:27:06Z",
+   "mime": "audio/mp4",
+   "size": 3292099,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:oZvRDa_metM",
+   "story": "library/stories/4634360f5b.jpg"
+  },
+  {
+   "id": "0ea844e8d1",
+   "title": "VERY NICE",
+   "artist": "SEVENTEEN",
+   "artists": [
+    "SEVENTEEN"
+   ],
+   "album": "Love&Letter",
+   "year": 2016,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0ea844e8d1.m4a",
+   "cover": "library/covers/0ea844e8d1.jpg",
+   "color": "#16b2e9",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:26:55Z",
+   "mime": "audio/mp4",
+   "size": 3108715,
+   "storage": "release",
+   "lufs": -5.9,
+   "gain": -8.1,
+   "via": "audio",
+   "fileKey": "yt:s3CjsNjiKyc",
+   "story": "library/stories/0ea844e8d1.jpg"
+  },
+  {
+   "id": "8325ff9a42",
+   "title": "REBEL HEART",
+   "artist": "IVE",
+   "artists": [
+    "IVE"
+   ],
+   "album": "REBEL HEART",
+   "year": 2025,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.86,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8325ff9a42.m4a",
+   "cover": "library/covers/8325ff9a42.jpg",
+   "color": "#6b4f24",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:26:44Z",
+   "mime": "audio/mp4",
+   "size": 3120058,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:DHrF63n7SFI",
+   "story": "library/stories/8325ff9a42.jpg"
+  },
+  {
+   "id": "48a216f82a",
+   "title": "Accendio",
+   "artist": "IVE",
+   "artists": [
+    "IVE"
+   ],
+   "album": "IVE SWITCH",
+   "year": 2024,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/48a216f82a.m4a",
+   "cover": "library/covers/48a216f82a.jpg",
+   "color": "#0ab0f5",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:26:31Z",
+   "mime": "audio/mp4",
+   "size": 3609359,
+   "storage": "release",
+   "lufs": -6.3,
+   "gain": -7.7,
+   "via": "audio",
+   "fileKey": "yt:Kxf0AFmqVPo",
+   "story": "library/stories/48a216f82a.jpg"
+  },
+  {
+   "id": "de4e11b440",
+   "title": "Either Way",
+   "artist": "IVE",
+   "artists": [
+    "IVE"
+   ],
+   "album": "Either Way",
+   "year": 2023,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/de4e11b440.m4a",
+   "cover": "library/covers/de4e11b440.jpg",
+   "color": "#877878",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:26:14Z",
+   "mime": "audio/mp4",
+   "size": 3835799,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:BideKecT3a0",
+   "story": "library/stories/de4e11b440.jpg"
+  },
+  {
+   "id": "a349cfaf7c",
+   "title": "Off The Record",
+   "artist": "IVE",
+   "artists": [
+    "IVE"
+   ],
+   "album": "Off The Record",
+   "year": 2023,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 191.22,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a349cfaf7c.m4a",
+   "cover": "library/covers/a349cfaf7c.jpg",
+   "color": "#f00f7e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:25:57Z",
+   "mime": "audio/mp4",
+   "size": 3093402,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:VVUvWmHAWDQ",
+   "story": "library/stories/a349cfaf7c.jpg"
+  },
+  {
+   "id": "65ad1fe419",
+   "title": "Baddie",
+   "artist": "IVE",
+   "artists": [
+    "IVE"
+   ],
+   "album": "I'VE MINE",
+   "year": 2023,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 168.55,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/65ad1fe419.m4a",
+   "cover": "library/covers/65ad1fe419.jpg",
+   "color": "#fd023f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:25:45Z",
+   "mime": "audio/mp4",
+   "size": 2726882,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:9Hfyg5BtfnI",
+   "story": "library/stories/65ad1fe419.jpg"
+  },
+  {
+   "id": "d2569ce28c",
+   "title": "Kitsch",
+   "artist": "IVE",
+   "artists": [
+    "IVE"
+   ],
+   "album": "Kitsch",
+   "year": 2023,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 201.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d2569ce28c.m4a",
+   "cover": "library/covers/d2569ce28c.jpg",
+   "color": "#c73873",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:25:32Z",
+   "mime": "audio/mp4",
+   "size": 3257879,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:khq6T9aHcI8",
+   "story": "library/stories/d2569ce28c.jpg"
+  },
+  {
+   "id": "ae18c64ea9",
+   "title": "ELEVEN",
+   "artist": "IVE",
+   "artists": [
+    "IVE"
+   ],
+   "album": "ELEVEN",
+   "year": 2021,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 178.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ae18c64ea9.m4a",
+   "cover": "library/covers/ae18c64ea9.jpg",
+   "color": "#f90549",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:25:20Z",
+   "mime": "audio/mp4",
+   "size": 2887648,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:0EK_M2taRIM",
+   "story": "library/stories/ae18c64ea9.jpg"
+  },
+  {
+   "id": "51b7eb1c48",
+   "title": "I AM",
+   "artist": "IVE",
+   "artists": [
+    "IVE"
+   ],
+   "album": "I've IVE",
+   "year": 2023,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 184.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/51b7eb1c48.m4a",
+   "cover": "library/covers/51b7eb1c48.jpg",
+   "color": "#585858",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:25:07Z",
+   "mime": "audio/mp4",
+   "size": 2984861,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:a0LmdjshiAQ",
+   "story": "library/stories/51b7eb1c48.jpg"
+  },
+  {
+   "id": "f6f9df25ba",
+   "title": "After LIKE",
+   "artist": "IVE",
+   "artists": [
+    "IVE"
+   ],
+   "album": "After LIKE",
+   "year": 2022,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 180.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f6f9df25ba.m4a",
+   "cover": "library/covers/f6f9df25ba.jpg",
+   "color": "#00ff01",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:24:56Z",
+   "mime": "audio/mp4",
+   "size": 2921769,
+   "storage": "release",
+   "lufs": -4.5,
+   "gain": -9.5,
+   "via": "audio",
+   "fileKey": "yt:g92HIac9ufA",
+   "story": "library/stories/f6f9df25ba.jpg"
+  },
+  {
+   "id": "9a4c602f88",
+   "title": "LOVE DIVE",
+   "artist": "IVE",
+   "artists": [
+    "IVE"
+   ],
+   "album": "LOVE DIVE",
+   "year": 2022,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 177.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9a4c602f88.m4a",
+   "cover": "library/covers/9a4c602f88.jpg",
+   "color": "#019bf2",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:24:44Z",
+   "mime": "audio/mp4",
+   "size": 2867517,
+   "storage": "release",
+   "lufs": -5.3,
+   "gain": -8.7,
+   "via": "audio",
+   "fileKey": "yt:hh5GKVa8VtM",
+   "story": "library/stories/9a4c602f88.jpg"
+  },
+  {
+   "id": "97f1994ed1",
+   "title": "Hurt",
+   "artist": "NewJeans",
+   "artists": [
+    "NewJeans"
+   ],
+   "album": "NewJeans 1st EP 'New Jeans'",
+   "year": 2022,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 177.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/97f1994ed1.m4a",
+   "cover": "library/covers/97f1994ed1.jpg",
+   "color": "#39438d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:24:32Z",
+   "mime": "audio/mp4",
+   "size": 2879747,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:8QWtOgBJZNc",
+   "story": "library/stories/97f1994ed1.jpg"
+  },
+  {
+   "id": "89ef09a375",
+   "title": "Bubble Gum",
+   "artist": "NewJeans",
+   "artists": [
+    "NewJeans"
+   ],
+   "album": "How Sweet",
+   "year": 2024,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/89ef09a375.m4a",
+   "cover": "library/covers/89ef09a375.jpg",
+   "color": "#065389",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:24:19Z",
+   "mime": "audio/mp4",
+   "size": 3240613,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:GV_HP7yoIyc",
+   "story": "library/stories/89ef09a375.jpg"
+  },
+  {
+   "id": "59481eb3e4",
+   "title": "How Sweet",
+   "artist": "NewJeans",
+   "artists": [
+    "NewJeans"
+   ],
+   "album": "How Sweet",
+   "year": 2024,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/59481eb3e4.mp3",
+   "cover": "library/covers/59481eb3e4.jpg",
+   "color": "#065389",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:24:09Z",
+   "mime": "audio/mpeg",
+   "size": 5258443,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:vrM2mrI83uk",
+   "story": "library/stories/59481eb3e4.jpg"
+  },
+  {
+   "id": "39fafc5419",
+   "title": "Cool With You",
+   "artist": "NewJeans",
+   "artists": [
+    "NewJeans"
+   ],
+   "album": "NewJeans 2nd EP 'Get Up'",
+   "year": 2023,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 147.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/39fafc5419.m4a",
+   "cover": "library/covers/39fafc5419.jpg",
+   "color": "#37aac8",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:23:52Z",
+   "mime": "audio/mp4",
+   "size": 2393456,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:-jEmhjZr8RE",
+   "story": "library/stories/39fafc5419.jpg"
+  },
+  {
+   "id": "b83a8fed5e",
+   "title": "ETA",
+   "artist": "NewJeans",
+   "artists": [
+    "NewJeans"
+   ],
+   "album": "NewJeans 2nd EP 'Get Up'",
+   "year": 2023,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 151.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b83a8fed5e.m4a",
+   "cover": "library/covers/b83a8fed5e.jpg",
+   "color": "#37aac8",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:23:41Z",
+   "mime": "audio/mp4",
+   "size": 2449774,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:XCkpalH6Ppk",
+   "story": "library/stories/b83a8fed5e.jpg"
+  },
+  {
+   "id": "af25dbceae",
+   "title": "Super Shy",
+   "artist": "NewJeans",
+   "artists": [
+    "NewJeans"
+   ],
+   "album": "NewJeans 'Super Shy'",
+   "year": 2023,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 154.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/af25dbceae.m4a",
+   "cover": "library/covers/af25dbceae.jpg",
+   "color": "#37aac8",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:23:30Z",
+   "mime": "audio/mp4",
+   "size": 2503099,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:0c7zGU2C2mM",
+   "story": "library/stories/af25dbceae.jpg"
+  },
+  {
+   "id": "04cf5d7623",
+   "title": "Attention",
+   "artist": "NewJeans",
+   "artists": [
+    "NewJeans"
+   ],
+   "album": "NewJeans 1st EP 'New Jeans'",
+   "year": 2022,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 180.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/04cf5d7623.m4a",
+   "cover": "library/covers/04cf5d7623.jpg",
+   "color": "#39438d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:23:19Z",
+   "mime": "audio/mp4",
+   "size": 2913913,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:kdOS94IjzzE",
+   "story": "library/stories/04cf5d7623.jpg"
+  },
+  {
+   "id": "945930215c",
+   "title": "OMG",
+   "artist": "NewJeans",
+   "artists": [
+    "NewJeans"
+   ],
+   "album": "NewJeans 'OMG'",
+   "year": 2023,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/945930215c.m4a",
+   "cover": "library/covers/945930215c.jpg",
+   "color": "#4a4a4a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:23:08Z",
+   "mime": "audio/mp4",
+   "size": 3434657,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:2Kff0U8w-aU",
+   "story": "library/stories/945930215c.jpg"
+  },
+  {
+   "id": "45bc25d647",
+   "title": "Ditto",
+   "artist": "NewJeans",
+   "artists": [
+    "NewJeans"
+   ],
+   "album": "Ditto",
+   "year": 2022,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 185.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/45bc25d647.m4a",
+   "cover": "library/covers/45bc25d647.jpg",
+   "color": "#9f2436",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:22:57Z",
+   "mime": "audio/mp4",
+   "size": 3002091,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:V6TEcoNUmc8",
+   "story": "library/stories/45bc25d647.jpg"
+  },
+  {
+   "id": "0e9dbf1ff7",
+   "title": "Hype Boy",
+   "artist": "NewJeans",
+   "artists": [
+    "NewJeans"
+   ],
+   "album": "NewJeans 1st EP 'New Jeans'",
+   "year": 2022,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 179.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0e9dbf1ff7.m4a",
+   "cover": "library/covers/0e9dbf1ff7.jpg",
+   "color": "#39438d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:22:44Z",
+   "mime": "audio/mp4",
+   "size": 2897025,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:ghrlZIMDzbM",
+   "story": "library/stories/0e9dbf1ff7.jpg"
+  },
+  {
+   "id": "fc16f370e6",
+   "title": "My Pace",
+   "artist": "Stray Kids",
+   "artists": [
+    "Stray Kids"
+   ],
+   "album": "I am WHO",
+   "year": 2018,
+   "genre": "Hip-Hop",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ko",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/fc16f370e6.m4a",
+   "cover": "library/covers/fc16f370e6.jpg",
+   "color": "#b5ae4a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:22:31Z",
+   "mime": "audio/mp4",
+   "size": 3063799,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:Pd370NHJ9nI",
+   "story": "library/stories/fc16f370e6.jpg"
+  },
+  {
+   "id": "9a7e6cd2c8",
+   "title": "Hellevator",
+   "artist": "Stray Kids",
+   "artists": [
+    "Stray Kids"
+   ],
+   "album": "Hellevator",
+   "year": 2017,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 240.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9a7e6cd2c8.m4a",
+   "cover": "library/covers/9a7e6cd2c8.jpg",
+   "color": "#807f80",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:22:18Z",
+   "mime": "audio/mp4",
+   "size": 3883446,
+   "storage": "release",
+   "lufs": -5.3,
+   "gain": -8.7,
+   "via": "audio",
+   "fileKey": "yt:hlvxtBjb7co",
+   "story": "library/stories/9a7e6cd2c8.jpg"
+  },
+  {
+   "id": "01c347212b",
+   "title": "MIROH",
+   "artist": "Stray Kids",
+   "artists": [
+    "Stray Kids"
+   ],
+   "album": "Clé 1 : MIROH",
+   "year": 2019,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 207.62,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/01c347212b.m4a",
+   "cover": "library/covers/01c347212b.jpg",
+   "color": "#b73931",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:22:06Z",
+   "mime": "audio/mp4",
+   "size": 3359542,
+   "storage": "release",
+   "lufs": -5.7,
+   "gain": -8.3,
+   "via": "audio",
+   "fileKey": "yt:QJXyBGYUI9o",
+   "story": "library/stories/01c347212b.jpg"
+  },
+  {
+   "id": "b623a34a5a",
+   "title": "락 (樂) LALALALA",
+   "artist": "Stray Kids",
+   "artists": [
+    "Stray Kids"
+   ],
+   "album": "ROCK-STAR",
+   "year": 2023,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 182.22,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b623a34a5a.m4a",
+   "cover": "library/covers/b623a34a5a.jpg",
+   "color": "#ff00a9",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:21:54Z",
+   "mime": "audio/mp4",
+   "size": 2948841,
+   "storage": "release",
+   "lufs": -6.1,
+   "gain": -7.9,
+   "via": "audio",
+   "fileKey": "yt:HNcmCKTWd6w",
+   "story": "library/stories/b623a34a5a.jpg"
+  },
+  {
+   "id": "76472df6f1",
+   "title": "CASE 143",
+   "artist": "Stray Kids",
+   "artists": [
+    "Stray Kids"
+   ],
+   "album": "MAXIDENT",
+   "year": 2022,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 191.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/76472df6f1.m4a",
+   "cover": "library/covers/76472df6f1.jpg",
+   "color": "#707070",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:21:41Z",
+   "mime": "audio/mp4",
+   "size": 3106451,
+   "storage": "release",
+   "lufs": -6.3,
+   "gain": -7.7,
+   "via": "audio",
+   "fileKey": "yt:ZeIneYtQ1rw",
+   "story": "library/stories/76472df6f1.jpg"
+  },
+  {
+   "id": "c49c2d9201",
+   "title": "특 S-Class",
+   "artist": "Stray Kids",
+   "artists": [
+    "Stray Kids"
+   ],
+   "album": "5-STAR",
+   "year": 2023,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 195.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c49c2d9201.m4a",
+   "cover": "library/covers/c49c2d9201.jpg",
+   "color": "#474747",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:21:30Z",
+   "mime": "audio/mp4",
+   "size": 3166632,
+   "storage": "release",
+   "lufs": -5.6,
+   "gain": -8.4,
+   "via": "audio",
+   "fileKey": "yt:_M409k9cOcg",
+   "story": "library/stories/c49c2d9201.jpg"
+  },
+  {
+   "id": "6ca6b1b385",
+   "title": "소리꾼 Thunderous",
+   "artist": "Stray Kids",
+   "artists": [
+    "Stray Kids"
+   ],
+   "album": "NOEASY",
+   "year": 2021,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "party",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 183.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6ca6b1b385.m4a",
+   "cover": "library/covers/6ca6b1b385.jpg",
+   "color": "#1609f6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:21:17Z",
+   "mime": "audio/mp4",
+   "size": 2966015,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:NpCAcSez2BU",
+   "story": "library/stories/6ca6b1b385.jpg"
+  },
+  {
+   "id": "ec55dfba36",
+   "title": "Back Door",
+   "artist": "Stray Kids",
+   "artists": [
+    "Stray Kids"
+   ],
+   "album": "IN LIFE",
+   "year": 2020,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ec55dfba36.m4a",
+   "cover": "library/covers/ec55dfba36.jpg",
+   "color": "#fe3401",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:21:05Z",
+   "mime": "audio/mp4",
+   "size": 3062988,
+   "storage": "release",
+   "lufs": -6.5,
+   "gain": -7.5,
+   "via": "audio",
+   "fileKey": "yt:PYq5hsjigdc",
+   "story": "library/stories/ec55dfba36.jpg"
+  },
+  {
+   "id": "7bc90607fe",
+   "title": "MANIAC",
+   "artist": "Stray Kids",
+   "artists": [
+    "Stray Kids"
+   ],
+   "album": "ODDINARY",
+   "year": 2022,
+   "genre": "Electronic",
+   "subgenre": "Electronica",
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "ko",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 182.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7bc90607fe.m4a",
+   "cover": "library/covers/7bc90607fe.jpg",
+   "color": "#511f70",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:20:54Z",
+   "mime": "audio/mp4",
+   "size": 2957747,
+   "storage": "release",
+   "lufs": -6.3,
+   "gain": -7.7,
+   "via": "audio",
+   "fileKey": "yt:VG4lpTHuytc",
+   "story": "library/stories/7bc90607fe.jpg"
+  },
+  {
+   "id": "628eaaf11c",
+   "title": "神메뉴 God’s Menu",
+   "artist": "Stray Kids",
+   "artists": [
+    "Stray Kids"
+   ],
+   "album": "GO LIVE",
+   "year": 2020,
+   "genre": "Hip-Hop",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ko",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 167.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/628eaaf11c.m4a",
+   "cover": "library/covers/628eaaf11c.jpg",
+   "color": "#642e2a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:20:42Z",
+   "mime": "audio/mp4",
+   "size": 2717805,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:GyCAzYm1zvk",
+   "story": "library/stories/628eaaf11c.jpg"
+  },
+  {
+   "id": "07290a1e1d",
+   "title": "Sing for You",
+   "artist": "EXO",
+   "artists": [
+    "EXO"
+   ],
+   "album": "SING FOR YOU - Winter Special Album, 2015",
+   "year": 2015,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.82,
+   "danceability": 0.87,
+   "bpm": 152,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/07290a1e1d.m4a",
+   "cover": "library/covers/07290a1e1d.jpg",
+   "color": "#636363",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:20:29Z",
+   "mime": "audio/mp4",
+   "size": 3802795,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:_8rXVCM9Efs",
+   "story": "library/stories/07290a1e1d.jpg"
+  },
+  {
+   "id": "6525b5e38f",
+   "title": "12월의 기적 Miracles in December",
+   "artist": "EXO",
+   "artists": [
+    "EXO"
+   ],
+   "album": "Miracles in December",
+   "year": 2013,
+   "genre": "Other",
+   "subgenre": "Holiday",
+   "moods": [
+    "romantic"
+   ],
+   "language": "ko",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 273.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6525b5e38f.m4a",
+   "cover": "library/covers/6525b5e38f.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:20:16Z",
+   "mime": "audio/mp4",
+   "size": 4421657,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:c403-JonC5Y",
+   "story": "library/stories/6525b5e38f.jpg"
+  },
+  {
+   "id": "8b9120a36e",
+   "title": "Universe",
+   "artist": "EXO",
+   "artists": [
+    "EXO"
+   ],
+   "album": "Universe – Winter Special Album, 2017",
+   "year": 2017,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 264.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8b9120a36e.m4a",
+   "cover": "library/covers/8b9120a36e.jpg",
+   "color": "#7d736d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:20:05Z",
+   "mime": "audio/mp4",
+   "size": 4277073,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:0qgcoyFlidE",
+   "story": "library/stories/8b9120a36e.jpg"
+  },
+  {
+   "id": "5664b04922",
+   "title": "Tempo",
+   "artist": "EXO",
+   "artists": [
+    "EXO"
+   ],
+   "album": "DON’T MESS UP MY TEMPO – The 5th Album",
+   "year": 2018,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 224.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5664b04922.m4a",
+   "cover": "library/covers/5664b04922.jpg",
+   "color": "#56393a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:19:53Z",
+   "mime": "audio/mp4",
+   "size": 3632303,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:zJZjiaVPDiM",
+   "story": "library/stories/5664b04922.jpg"
+  },
+  {
+   "id": "55fd40a998",
+   "title": "전야 前夜 The Eve",
+   "artist": "EXO",
+   "artists": [
+    "EXO"
+   ],
+   "album": "THE WAR - The 4th Album",
+   "year": 2017,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 176.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/55fd40a998.m4a",
+   "cover": "library/covers/55fd40a998.jpg",
+   "color": "#00ff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:19:39Z",
+   "mime": "audio/mp4",
+   "size": 2848587,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:gK8YC0nxNe0",
+   "story": "library/stories/55fd40a998.jpg"
+  },
+  {
+   "id": "7bf7f9db0c",
+   "title": "CALL ME BABY",
+   "artist": "EXO",
+   "artists": [
+    "EXO"
+   ],
+   "album": "The 2nd Album ‘EXODUS’",
+   "year": 2015,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7bf7f9db0c.m4a",
+   "cover": "library/covers/7bf7f9db0c.jpg",
+   "color": "#6f6953",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:19:25Z",
+   "mime": "audio/mp4",
+   "size": 3414493,
+   "storage": "release",
+   "lufs": -5.9,
+   "gain": -8.1,
+   "via": "audio",
+   "fileKey": "yt:Wu8halh9DXs",
+   "story": "library/stories/7bf7f9db0c.jpg"
+  },
+  {
+   "id": "91dba1a9fb",
+   "title": "Ko Ko Bop",
+   "artist": "EXO",
+   "artists": [
+    "EXO"
+   ],
+   "album": "THE WAR - The 4th Album",
+   "year": 2017,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 146,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/91dba1a9fb.m4a",
+   "cover": "library/covers/91dba1a9fb.jpg",
+   "color": "#00ff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:19:14Z",
+   "mime": "audio/mp4",
+   "size": 3081647,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:J9HqEvgm3CA",
+   "story": "library/stories/91dba1a9fb.jpg"
+  },
+  {
+   "id": "e774b87590",
+   "title": "으르렁 Growl",
+   "artist": "EXO",
+   "artists": [
+    "EXO"
+   ],
+   "album": "The 1st Album 'XOXO' (Repackage)",
+   "year": 2013,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 90,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 207.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e774b87590.m4a",
+   "cover": "library/covers/e774b87590.jpg",
+   "color": "#1231bf",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:19:02Z",
+   "mime": "audio/mp4",
+   "size": 3350522,
+   "storage": "release",
+   "lufs": -6.1,
+   "gain": -7.9,
+   "via": "audio",
+   "fileKey": "yt:qWvVSBUfLfE",
+   "story": "library/stories/e774b87590.jpg"
+  },
+  {
+   "id": "3378ac1f01",
+   "title": "Monster",
+   "artist": "EXO",
+   "artists": [
+    "EXO"
+   ],
+   "album": "EX’ACT - The 3rd Album",
+   "year": 2016,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.34,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3378ac1f01.m4a",
+   "cover": "library/covers/3378ac1f01.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:18:49Z",
+   "mime": "audio/mp4",
+   "size": 3581216,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:KJevaDSz7Nc",
+   "story": "library/stories/3378ac1f01.jpg"
+  },
+  {
+   "id": "960b45b6a1",
+   "title": "Love Shot",
+   "artist": "EXO",
+   "artists": [
+    "EXO"
+   ],
+   "album": "LOVE SHOT – The 5th Album Repackage",
+   "year": 2018,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 146,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/960b45b6a1.m4a",
+   "cover": "library/covers/960b45b6a1.jpg",
+   "color": "#1d3972",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:18:37Z",
+   "mime": "audio/mp4",
+   "size": 3241386,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:KmRqHwJrTKQ",
+   "story": "library/stories/960b45b6a1.jpg"
+  },
+  {
+   "id": "ef49f5dccb",
+   "title": "IF YOU",
+   "artist": "BIGBANG",
+   "artists": [
+    "BIGBANG"
+   ],
+   "album": "MADE",
+   "year": 2015,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 142,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 264.22,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ef49f5dccb.m4a",
+   "cover": "library/covers/ef49f5dccb.jpg",
+   "color": "#616161",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:18:24Z",
+   "mime": "audio/mp4",
+   "size": 4274811,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:h9hdorPqukU",
+   "story": "library/stories/ef49f5dccb.jpg"
+  },
+  {
+   "id": "2bfa4a490d",
+   "title": "SOBER",
+   "artist": "BIGBANG",
+   "artists": [
+    "BIGBANG"
+   ],
+   "album": "MADE",
+   "year": 2015,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/2bfa4a490d.m4a",
+   "cover": "library/covers/2bfa4a490d.jpg",
+   "color": "#616161",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:18:13Z",
+   "mime": "audio/mp4",
+   "size": 3842935,
+   "storage": "release",
+   "lufs": -5.9,
+   "gain": -8.1,
+   "via": "audio",
+   "fileKey": "yt:zT3VfvAjvtk",
+   "story": "library/stories/2bfa4a490d.jpg"
+  },
+  {
+   "id": "1fad5bc2fc",
+   "title": "Tonight",
+   "artist": "BIGBANG",
+   "artists": [
+    "BIGBANG"
+   ],
+   "album": "BIGBANG (Special Edition)",
+   "year": 2011,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.79,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1fad5bc2fc.m4a",
+   "cover": "library/covers/1fad5bc2fc.jpg",
+   "color": "#5aab34",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:17:59Z",
+   "mime": "audio/mp4",
+   "size": 3621026,
+   "storage": "release",
+   "lufs": -5.8,
+   "gain": -8.2,
+   "via": "audio",
+   "fileKey": "yt:frhcSv3lUTw",
+   "story": "library/stories/1fad5bc2fc.jpg"
+  },
+  {
+   "id": "5e2c62122a",
+   "title": "Bad Boy",
+   "artist": "BIGBANG",
+   "artists": [
+    "BIGBANG"
+   ],
+   "album": "Alive",
+   "year": 2012,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.82,
+   "danceability": 0.87,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5e2c62122a.m4a",
+   "cover": "library/covers/5e2c62122a.jpg",
+   "color": "#314389",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:17:49Z",
+   "mime": "audio/mp4",
+   "size": 3832799,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:4VAMMLzkaaY",
+   "story": "library/stories/5e2c62122a.jpg"
+  },
+  {
+   "id": "14a0153c9b",
+   "title": "Loser",
+   "artist": "BIGBANG",
+   "artists": [
+    "BIGBANG"
+   ],
+   "album": "MADE",
+   "year": 2015,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 90,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/14a0153c9b.m4a",
+   "cover": "library/covers/14a0153c9b.jpg",
+   "color": "#616161",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:17:38Z",
+   "mime": "audio/mp4",
+   "size": 3550418,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:0l_NZphW4dU",
+   "story": "library/stories/14a0153c9b.jpg"
+  },
+  {
+   "id": "88f3a8b732",
+   "title": "Blue",
+   "artist": "BIGBANG",
+   "artists": [
+    "BIGBANG"
+   ],
+   "album": "Alive",
+   "year": 2012,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/88f3a8b732.m4a",
+   "cover": "library/covers/88f3a8b732.jpg",
+   "color": "#314389",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:17:27Z",
+   "mime": "audio/mp4",
+   "size": 3772713,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:k2zDLzfcb3I",
+   "story": "library/stories/88f3a8b732.jpg"
+  },
+  {
+   "id": "9adb629184",
+   "title": "Lies",
+   "artist": "BIGBANG",
+   "artists": [
+    "BIGBANG"
+   ],
+   "album": "Always",
+   "year": 2007,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9adb629184.m4a",
+   "cover": "library/covers/9adb629184.jpg",
+   "color": "#797370",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:17:15Z",
+   "mime": "audio/mp4",
+   "size": 3707749,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:Y4RmVcKav9Q",
+   "story": "library/stories/9adb629184.jpg"
+  },
+  {
+   "id": "19690d7234",
+   "title": "Haru Haru",
+   "artist": "BIGBANG",
+   "artists": [
+    "BIGBANG"
+   ],
+   "album": "Stand Up",
+   "year": 2008,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.82,
+   "danceability": 0.87,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.34,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/19690d7234.m4a",
+   "cover": "library/covers/19690d7234.jpg",
+   "color": "#697684",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:17:00Z",
+   "mime": "audio/mp4",
+   "size": 4147489,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:c84VnpGFbrw",
+   "story": "library/stories/19690d7234.jpg"
+  },
+  {
+   "id": "8913cd95ce",
+   "title": "BANG BANG BANG",
+   "artist": "BIGBANG",
+   "artists": [
+    "BIGBANG"
+   ],
+   "album": "MADE",
+   "year": 2015,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.22,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8913cd95ce.m4a",
+   "cover": "library/covers/8913cd95ce.jpg",
+   "color": "#616161",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:16:46Z",
+   "mime": "audio/mp4",
+   "size": 3563182,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:1bD_2ITkGwU",
+   "story": "library/stories/8913cd95ce.jpg"
+  },
+  {
+   "id": "db87ea4902",
+   "title": "Fantastic Baby",
+   "artist": "BIGBANG",
+   "artists": [
+    "BIGBANG"
+   ],
+   "album": "Alive",
+   "year": 2012,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/db87ea4902.m4a",
+   "cover": "library/covers/db87ea4902.jpg",
+   "color": "#314389",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:16:34Z",
+   "mime": "audio/mp4",
+   "size": 3731791,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:oM4KBLQRCM8",
+   "story": "library/stories/db87ea4902.jpg"
+  },
+  {
+   "id": "1ae93a116d",
+   "title": "LIKEY",
+   "artist": "TWICE",
+   "artists": [
+    "TWICE"
+   ],
+   "album": "Twicetagram",
+   "year": 2017,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 207.82,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1ae93a116d.m4a",
+   "cover": "library/covers/1ae93a116d.jpg",
+   "color": "#655a3c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:16:19Z",
+   "mime": "audio/mp4",
+   "size": 3362892,
+   "storage": "release",
+   "lufs": -5.7,
+   "gain": -8.3,
+   "via": "audio",
+   "fileKey": "yt:5gZl0PYC2Ho",
+   "story": "library/stories/1ae93a116d.jpg"
+  },
+  {
+   "id": "55d22a42ef",
+   "title": "Alcohol-Free",
+   "artist": "TWICE",
+   "artists": [
+    "TWICE"
+   ],
+   "album": "Taste of Love",
+   "year": 2021,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 210.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/55d22a42ef.m4a",
+   "cover": "library/covers/55d22a42ef.jpg",
+   "color": "#e8e817",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:16:07Z",
+   "mime": "audio/mp4",
+   "size": 3407408,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:m8CyyxWgNd8",
+   "story": "library/stories/55d22a42ef.jpg"
+  },
+  {
+   "id": "5ce2cb93e0",
+   "title": "Talk that Talk",
+   "artist": "TWICE",
+   "artists": [
+    "TWICE"
+   ],
+   "album": "BETWEEN 1&2",
+   "year": 2022,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 177.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5ce2cb93e0.m4a",
+   "cover": "library/covers/5ce2cb93e0.jpg",
+   "color": "#df7f20",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:15:53Z",
+   "mime": "audio/mp4",
+   "size": 2872091,
+   "storage": "release",
+   "lufs": -5.0,
+   "gain": -9.0,
+   "via": "audio",
+   "fileKey": "yt:F2Y0Q9blUPk",
+   "story": "library/stories/5ce2cb93e0.jpg"
+  },
+  {
+   "id": "565595de7a",
+   "title": "TT",
+   "artist": "TWICE",
+   "artists": [
+    "TWICE"
+   ],
+   "album": "Twicecoaster: Lane 1",
+   "year": 2016,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/565595de7a.m4a",
+   "cover": "library/covers/565595de7a.jpg",
+   "color": "#f7084c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:15:07Z",
+   "mime": "audio/mp4",
+   "size": 3446737,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:___h2czNhe0",
+   "story": "library/stories/565595de7a.jpg"
+  },
+  {
+   "id": "620b3a1b51",
+   "title": "CHEER UP",
+   "artist": "TWICE",
+   "artists": [
+    "TWICE"
+   ],
+   "album": "Page Two",
+   "year": 2016,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 208.86,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/620b3a1b51.mp3",
+   "cover": "library/covers/620b3a1b51.jpg",
+   "color": "#20cbdf",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:14:23Z",
+   "mime": "audio/mpeg",
+   "size": 5014214,
+   "storage": "release",
+   "lufs": -5.6,
+   "gain": -8.4,
+   "via": "audio",
+   "fileKey": "yt:prWVZFgZ3Zc",
+   "story": "library/stories/620b3a1b51.jpg"
+  },
+  {
+   "id": "5e58b9ce01",
+   "title": "What is Love?",
+   "artist": "TWICE",
+   "artists": [
+    "TWICE"
+   ],
+   "album": "What is Love?",
+   "year": 2018,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 208.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5e58b9ce01.m4a",
+   "cover": "library/covers/5e58b9ce01.jpg",
+   "color": "#d82789",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:13:18Z",
+   "mime": "audio/mp4",
+   "size": 3369736,
+   "storage": "release",
+   "lufs": -4.9,
+   "gain": -9.1,
+   "via": "audio",
+   "fileKey": "yt:w4nihuYVTW0",
+   "story": "library/stories/5e58b9ce01.jpg"
+  },
+  {
+   "id": "1f61873449",
+   "title": "Feel Special",
+   "artist": "TWICE",
+   "artists": [
+    "TWICE"
+   ],
+   "album": "Feel Special",
+   "year": 2019,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 206.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1f61873449.m4a",
+   "cover": "library/covers/1f61873449.jpg",
+   "color": "#9b754a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:12:49Z",
+   "mime": "audio/mp4",
+   "size": 3347263,
+   "storage": "release",
+   "lufs": -5.4,
+   "gain": -8.6,
+   "via": "audio",
+   "fileKey": "yt:2zZxNpzqcAc",
+   "story": "library/stories/1f61873449.jpg"
+  },
+  {
+   "id": "51ab96881d",
+   "title": "FANCY",
+   "artist": "TWICE",
+   "artists": [
+    "TWICE"
+   ],
+   "album": "FANCY YOU",
+   "year": 2019,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/51ab96881d.m4a",
+   "cover": "library/covers/51ab96881d.jpg",
+   "color": "#e64919",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:12:36Z",
+   "mime": "audio/mp4",
+   "size": 3460966,
+   "storage": "release",
+   "lufs": -5.8,
+   "gain": -8.2,
+   "via": "audio",
+   "fileKey": "yt:j4OrZV_GAsI",
+   "story": "library/stories/51ab96881d.jpg"
+  },
+  {
+   "id": "dcf8299461",
+   "title": "The Feels",
+   "artist": "TWICE",
+   "artists": [
+    "TWICE"
+   ],
+   "album": "The Feels",
+   "year": 2021,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 198.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/dcf8299461.m4a",
+   "cover": "library/covers/dcf8299461.jpg",
+   "color": "#cd3246",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:12:08Z",
+   "mime": "audio/mp4",
+   "size": 3204589,
+   "storage": "release",
+   "lufs": -5.8,
+   "gain": -8.2,
+   "via": "audio",
+   "fileKey": "yt:pQBntSH-qFA",
+   "story": "library/stories/dcf8299461.jpg"
+  },
+  {
+   "id": "b2d2f6eea6",
+   "title": "Ruthless",
+   "artist": "Shubh",
+   "artists": [
+    "Shubh"
+   ],
+   "album": "Still Rollin",
+   "year": 2023,
+   "genre": "Hip-Hop",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b2d2f6eea6.m4a",
+   "cover": "library/covers/b2d2f6eea6.jpg",
+   "color": "#5e4130",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:11:28Z",
+   "mime": "audio/mp4",
+   "size": 3313832,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:qeAtl_FJBMA",
+   "story": "library/stories/b2d2f6eea6.jpg"
+  },
+  {
+   "id": "a671cf5bea",
+   "title": "Offshore",
+   "artist": "Shubh",
+   "artists": [
+    "Shubh"
+   ],
+   "album": "Offshore",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": "Punjabi Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 172.06,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a671cf5bea.m4a",
+   "cover": "library/covers/a671cf5bea.jpg",
+   "color": "#5f137c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:10:43Z",
+   "mime": "audio/mp4",
+   "size": 2783586,
+   "storage": "release",
+   "lufs": -13.9,
+   "gain": -0.1,
+   "via": "audio",
+   "fileKey": "yt:_J1GeX1iRWg",
+   "story": "library/stories/a671cf5bea.jpg"
+  },
+  {
+   "id": "06897e512e",
+   "title": "Dior",
+   "artist": "Shubh",
+   "artists": [
+    "Shubh"
+   ],
+   "album": "Still Rollin",
+   "year": 2023,
+   "genre": "Hip-Hop",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "tr",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 148.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/06897e512e.m4a",
+   "cover": "library/covers/06897e512e.jpg",
+   "color": "#5e4130",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:10:11Z",
+   "mime": "audio/mp4",
+   "size": 2402773,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:thS3-dmUvlg",
+   "story": "library/stories/06897e512e.jpg"
+  },
+  {
+   "id": "91e3ce18cb",
+   "title": "One Love",
+   "artist": "Shubh",
+   "artists": [
+    "Shubh"
+   ],
+   "album": "One Love",
+   "year": 2023,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 159.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/91e3ce18cb.m4a",
+   "cover": "library/covers/91e3ce18cb.jpg",
+   "color": "#dfa320",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:09:33Z",
+   "mime": "audio/mp4",
+   "size": 2577051,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:1FdMm_O7it8",
+   "story": "library/stories/91e3ce18cb.jpg"
+  },
+  {
+   "id": "0f17d84fef",
+   "title": "King Shit",
+   "artist": "Shubh",
+   "artists": [
+    "Shubh"
+   ],
+   "album": "Leo",
+   "year": 2024,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "tr",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 227.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0f17d84fef.m4a",
+   "cover": "library/covers/0f17d84fef.jpg",
+   "color": "#938567",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:08:56Z",
+   "mime": "audio/mp4",
+   "size": 3675449,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:1usErKKsNGM",
+   "story": "library/stories/0f17d84fef.jpg"
+  },
+  {
+   "id": "0e7ef80051",
+   "title": "We Rollin",
+   "artist": "Shubh",
+   "artists": [
+    "Shubh"
+   ],
+   "album": "We Rollin",
+   "year": 2021,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 214.34,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0e7ef80051.m4a",
+   "cover": "library/covers/0e7ef80051.jpg",
+   "color": "#85837a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:08:31Z",
+   "mime": "audio/mp4",
+   "size": 3467417,
+   "storage": "release",
+   "lufs": -11.5,
+   "gain": -2.5,
+   "via": "audio",
+   "fileKey": "yt:qRBDz7tCCbk",
+   "story": "library/stories/0e7ef80051.jpg"
+  },
+  {
+   "id": "0f05b57117",
+   "title": "No Love",
+   "artist": "Shubh",
+   "artists": [
+    "Shubh"
+   ],
+   "album": "No Love",
+   "year": 2022,
+   "genre": "Pop",
+   "subgenre": "Punjabi Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 170.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0f05b57117.m4a",
+   "cover": "library/covers/0f05b57117.jpg",
+   "color": "#3a489d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:07:37Z",
+   "mime": "audio/mp4",
+   "size": 2765559,
+   "storage": "release",
+   "lufs": -11.8,
+   "gain": -2.2,
+   "via": "audio",
+   "fileKey": "yt:jNkylY5HycI",
+   "story": "library/stories/0f05b57117.jpg"
+  },
   {
    "id": "c45786a631",
    "title": "Cheques",
