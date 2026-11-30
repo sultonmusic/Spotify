@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T14:51:34Z",
- "count": 1428,
+ "updatedAt": "2026-11-30T15:22:24Z",
+ "count": 1556,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -9961,9 +9961,6082 @@
    "verifiedAt": "2026-11-30T14:48:45Z",
    "fans": 299222,
    "albums": 51
+  },
+  "ОЛЕЖЭ": {
+   "aliases": [],
+   "verified": false
+  },
+  "ARTIK": {
+   "aliases": [],
+   "verified": true,
+   "itunesId": 1073575628,
+   "apple": "https://music.apple.com/us/artist/artik-asti/1073575628",
+   "checked": "2026-11-30T14:56:56Z",
+   "verifiedAt": "2026-11-30T14:56:56Z",
+   "deezerId": 421301502,
+   "deezer": "https://www.deezer.com/artist/421301502",
+   "image": "library/artists/artik.jpg",
+   "color": "#926e5d",
+   "fans": 1,
+   "albums": 11
+  },
+  "ASTI": {
+   "aliases": [],
+   "verified": false
+  },
+  "Artik & Asti": {
+   "aliases": [],
+   "verified": false
+  },
+  "Seville": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 895009,
+   "deezer": "https://www.deezer.com/artist/895009",
+   "image": "library/artists/seville.jpg",
+   "color": "#00008f",
+   "checked": "2026-11-30T14:57:10Z",
+   "verifiedAt": "2026-11-30T14:57:10Z",
+   "fans": 79,
+   "albums": 48
+  },
+  "MG ZEA": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 325151381,
+   "deezer": "https://www.deezer.com/artist/325151381",
+   "image": "library/artists/mg-zea.jpg",
+   "color": "#173c78",
+   "checked": "2026-11-30T14:57:11Z",
+   "verifiedAt": "2026-11-30T14:57:11Z",
+   "fans": 0,
+   "albums": 9
+  },
+  "Selen Orchestra": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 360629522,
+   "deezer": "https://www.deezer.com/artist/360629522",
+   "image": "library/artists/selen-orchestra.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T14:57:11Z",
+   "verifiedAt": "2026-11-30T14:57:11Z",
+   "fans": 0
+  },
+  "Мари Краймбрери": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5810420,
+   "itunesId": 863244534,
+   "deezer": "https://www.deezer.com/artist/5810420",
+   "apple": "https://music.apple.com/us/artist/mari-kraymbreri/863244534",
+   "image": "library/artists/mari-kraymbreri.jpg",
+   "color": "#d22d5a",
+   "checked": "2026-11-30T14:58:11Z",
+   "verifiedAt": "2026-11-30T14:58:11Z",
+   "fans": 114863,
+   "albums": 91
+  },
+  "Клава Кока": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 10155292,
+   "itunesId": 1101147912,
+   "deezer": "https://www.deezer.com/artist/10155292",
+   "apple": "https://music.apple.com/us/artist/klava-koka/1101147912",
+   "image": "library/artists/klava-koka.jpg",
+   "color": "#db8724",
+   "checked": "2026-11-30T14:59:47Z",
+   "verifiedAt": "2026-11-30T14:59:47Z",
+   "fans": 151073,
+   "albums": 96
+  },
+  "NILETTO": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 11967397,
+   "deezer": "https://www.deezer.com/artist/11967397",
+   "image": "library/artists/niletto.jpg",
+   "color": "#997560",
+   "checked": "2026-11-30T14:59:58Z",
+   "verifiedAt": "2026-11-30T14:59:58Z",
+   "fans": 164070,
+   "albums": 68
+  },
+  "MORGENSHTERN": {
+   "aliases": [
+    "Morgenshtern"
+   ],
+   "verified": true,
+   "deezerId": 14468689,
+   "deezer": "https://www.deezer.com/artist/14468689",
+   "image": "library/artists/morgenshtern.jpg",
+   "color": "#5864a7",
+   "checked": "2026-11-30T15:00:21Z",
+   "verifiedAt": "2026-11-30T15:00:21Z",
+   "fans": 278512,
+   "albums": 59
+  },
+  "TEMNEE": {
+   "aliases": [
+    "Temnee"
+   ],
+   "verified": true,
+   "deezerId": 81914262,
+   "itunesId": 1546218952,
+   "deezer": "https://www.deezer.com/artist/81914262",
+   "apple": "https://music.apple.com/us/artist/temnee/1546218952",
+   "image": "library/artists/temnee.jpg",
+   "color": "#92756d",
+   "checked": "2026-11-30T15:01:18Z",
+   "verifiedAt": "2026-11-30T15:01:18Z",
+   "fans": 166,
+   "albums": 41
+  },
+  "JHØNMAKER": {
+   "aliases": [],
+   "verified": false
+  },
+  "Stromae": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 310260,
+   "itunesId": 270954369,
+   "deezer": "https://www.deezer.com/artist/310260",
+   "apple": "https://music.apple.com/us/artist/stromae/270954369",
+   "image": "library/artists/stromae.jpg",
+   "color": "#808080",
+   "checked": "2026-11-30T15:01:39Z",
+   "verifiedAt": "2026-11-30T15:01:39Z",
+   "fans": 3511760,
+   "albums": 18
+  },
+  "Zaz": {
+   "aliases": [
+    "ZAZ"
+   ],
+   "verified": true,
+   "deezerId": 71069,
+   "deezer": "https://www.deezer.com/artist/71069",
+   "image": "library/artists/zaz.jpg",
+   "color": "#ba4556",
+   "checked": "2026-11-30T15:05:03Z",
+   "verifiedAt": "2026-11-30T15:05:03Z",
+   "fans": 889830,
+   "albums": 38,
+   "itunesId": 67103434,
+   "apple": "https://music.apple.com/ru/artist/zaz/67103434"
+  },
+  "Édith Piaf": {
+   "aliases": [
+    "Edith Piaf"
+   ],
+   "verified": true,
+   "deezerId": 2908,
+   "itunesId": 82055,
+   "deezer": "https://www.deezer.com/artist/2908",
+   "apple": "https://music.apple.com/us/artist/edith-piaf/82055",
+   "image": "library/artists/edith-piaf.jpg",
+   "color": "#774617",
+   "checked": "2026-11-30T15:06:47Z",
+   "verifiedAt": "2026-11-30T15:06:47Z",
+   "fans": 662463,
+   "albums": 36
+  },
+  "Legendis Orchestra": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 231071555,
+   "deezer": "https://www.deezer.com/artist/231071555",
+   "image": "library/artists/legendis-orchestra.jpg",
+   "color": "#703f1e",
+   "checked": "2026-11-30T15:07:52Z",
+   "verifiedAt": "2026-11-30T15:07:52Z",
+   "fans": 4610,
+   "albums": 4
+  },
+  "Choir and the Berns Grand Orchestra": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 298485551,
+   "deezer": "https://www.deezer.com/artist/298485551",
+   "image": "library/artists/choir-and-the-berns-grand-orchestra.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T15:08:26Z",
+   "verifiedAt": "2026-11-30T15:08:26Z",
+   "fans": 1
+  },
+  "Robert Chauvigny": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1638991,
+   "deezer": "https://www.deezer.com/artist/1638991",
+   "image": "library/artists/robert-chauvigny.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T15:08:26Z",
+   "verifiedAt": "2026-11-30T15:08:26Z",
+   "fans": 1
+  },
+  "Charles Aznavour": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1001,
+   "itunesId": 3097598,
+   "deezer": "https://www.deezer.com/artist/1001",
+   "apple": "https://music.apple.com/us/artist/charles-aznavour/3097598",
+   "image": "library/artists/charles-aznavour.jpg",
+   "color": "#1a1d75",
+   "checked": "2026-11-30T15:08:38Z",
+   "verifiedAt": "2026-11-30T15:08:38Z",
+   "fans": 1084080,
+   "albums": 239
+  },
+  "Pictomusic Karaoké": {
+   "aliases": [],
+   "verified": true,
+   "itunesId": 290619068,
+   "apple": "https://music.apple.com/ru/artist/pictomusic-karaok%C3%A9/290619068",
+   "checked": "2026-11-30T15:09:38Z",
+   "verifiedAt": "2026-11-30T15:09:38Z"
+  },
+  "Joe Dassin": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2636,
+   "itunesId": 27541729,
+   "deezer": "https://www.deezer.com/artist/2636",
+   "apple": "https://music.apple.com/us/artist/joe-dassin/27541729",
+   "image": "library/artists/joe-dassin.jpg",
+   "color": "#ce313b",
+   "checked": "2026-11-30T15:10:23Z",
+   "verifiedAt": "2026-11-30T15:10:23Z",
+   "fans": 689479,
+   "albums": 33
+  },
+  "The Alexandrov Red Army Chorus": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 100777122,
+   "deezer": "https://www.deezer.com/artist/100777122",
+   "image": "library/artists/the-alexandrov-red-army-chorus.jpg",
+   "color": "#a16f4b",
+   "checked": "2026-11-30T15:10:45Z",
+   "verifiedAt": "2026-11-30T15:10:45Z",
+   "fans": 16988,
+   "albums": 197
+  },
+  "Serge Gainsbourg": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1007,
+   "itunesId": 123390,
+   "deezer": "https://www.deezer.com/artist/1007",
+   "apple": "https://music.apple.com/us/artist/serge-gainsbourg/123390",
+   "image": "library/artists/serge-gainsbourg.jpg",
+   "color": "#797565",
+   "checked": "2026-11-30T15:12:15Z",
+   "verifiedAt": "2026-11-30T15:12:15Z",
+   "fans": 877651,
+   "albums": 63
+  },
+  "Jane Birkin": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1529,
+   "deezer": "https://www.deezer.com/artist/1529",
+   "image": "library/artists/jane-birkin.jpg",
+   "color": "#7a7a7a",
+   "checked": "2026-11-30T15:12:15Z",
+   "verifiedAt": "2026-11-30T15:12:15Z",
+   "fans": 123983,
+   "albums": 33
+  },
+  "Brigitte Bardot": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 6196,
+   "itunesId": 45792,
+   "deezer": "https://www.deezer.com/artist/6196",
+   "apple": "https://music.apple.com/us/artist/brigitte-bardot/45792",
+   "image": "library/artists/brigitte-bardot.jpg",
+   "color": "#707070",
+   "checked": "2026-11-30T15:12:38Z",
+   "verifiedAt": "2026-11-30T15:12:38Z",
+   "fans": 59888,
+   "albums": 15
+  },
+  "Karaoké Playback Français": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 651061,
+   "itunesId": 386217870,
+   "deezer": "https://www.deezer.com/artist/651061",
+   "apple": "https://music.apple.com/us/artist/karaok%C3%A9-playback-fran%C3%A7ais/386217870",
+   "image": "library/artists/karaoke-playback-francais.jpg",
+   "color": "#882255",
+   "checked": "2026-11-30T15:13:35Z",
+   "verifiedAt": "2026-11-30T15:13:35Z",
+   "fans": 13165,
+   "albums": 463
+  },
+  "Jeff Broccia": {
+   "aliases": [],
+   "verified": false
+  },
+  "Amr Diab": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 99345,
+   "itunesId": 15869915,
+   "deezer": "https://www.deezer.com/artist/99345",
+   "apple": "https://music.apple.com/ru/artist/amr-diab/15869915",
+   "image": "library/artists/amr-diab.jpg",
+   "color": "#673a28",
+   "checked": "2026-11-30T15:14:03Z",
+   "verifiedAt": "2026-11-30T15:14:03Z",
+   "fans": 1713042,
+   "albums": 76
+  },
+  "alamfan": {
+   "aliases": [],
+   "verified": false
+  },
+  "Lufashion": {
+   "aliases": [],
+   "verified": false
+  },
+  "Angela Dimitriou": {
+   "aliases": [],
+   "verified": false
+  },
+  "Fairouz": {
+   "aliases": [
+    "Fairuz"
+   ],
+   "verified": true,
+   "deezerId": 211187,
+   "itunesId": 14602059,
+   "deezer": "https://www.deezer.com/artist/211187",
+   "apple": "https://music.apple.com/us/artist/fairouz/14602059",
+   "image": "library/artists/fairouz.jpg",
+   "color": "#008f8f",
+   "checked": "2026-11-30T15:15:52Z",
+   "verifiedAt": "2026-11-30T15:15:52Z",
+   "fans": 521683,
+   "albums": 98
+  },
+  "Ziad Rahbani": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 215618,
+   "deezer": "https://www.deezer.com/artist/215618",
+   "image": "library/artists/ziad-rahbani.jpg",
+   "color": "#696a6a",
+   "checked": "2026-11-30T15:16:39Z",
+   "verifiedAt": "2026-11-30T15:16:39Z",
+   "fans": 18880,
+   "albums": 14
+  },
+  "Lifestyle": {
+   "aliases": [],
+   "verified": false
+  },
+  "Mufid Lewis": {
+   "aliases": [],
+   "verified": false
+  },
+  "Evergreen Ensemble": {
+   "aliases": [],
+   "verified": false
+  },
+  "Haitham Haidar": {
+   "aliases": [],
+   "verified": false
+  },
+  "أرشيف موسيقى فيروزFAIRUZ MUSIC ARCHIVE": {
+   "aliases": [],
+   "verified": false
+  },
+  "Ataraxia Piano Dose | 🎶 دوزنة لاونج": {
+   "aliases": [],
+   "verified": false
+  },
+  "Yakooza": {
+   "aliases": [],
+   "verified": false
+  },
+  "nailissuf": {
+   "aliases": [],
+   "verified": false
+  },
+  "أبو الليل - روائع أغانى الزمن الجميل": {
+   "aliases": [],
+   "verified": false
+  },
+  "عشاق الخيل": {
+   "aliases": [],
+   "verified": false
+  },
+  "Dror Teboul: Daret El Ayam": {
+   "aliases": [],
+   "verified": false
+  },
+  "AlArab Mazika": {
+   "aliases": [],
+   "verified": false
+  },
+  "I love music": {
+   "aliases": [],
+   "verified": false
+  },
+  "Abdel Halim Hafez": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 210960,
+   "itunesId": 14599863,
+   "deezer": "https://www.deezer.com/artist/210960",
+   "apple": "https://music.apple.com/us/artist/abdel-halim-hafez/14599863",
+   "image": "library/artists/abdel-halim-hafez.jpg",
+   "color": "#7d7d7b",
+   "checked": "2026-11-30T15:19:41Z",
+   "verifiedAt": "2026-11-30T15:19:41Z",
+   "fans": 248462,
+   "albums": 23
+  },
+  "wassimelbenny": {
+   "aliases": [],
+   "verified": false
+  },
+  "ihab ismail": {
+   "aliases": [],
+   "verified": false
+  },
+  "ByMB": {
+   "aliases": [],
+   "verified": false
+  },
+  "أغاني القلوب الدافئة": {
+   "aliases": [],
+   "verified": false
   }
  },
  "songs": [
+  {
+   "id": "3ceede1952",
+   "title": "El Hawa Hawaya",
+   "artist": "Abdel Halim Hafez",
+   "artists": [
+    "Abdel Halim Hafez"
+   ],
+   "album": "Aghany Felm Aby Fawk El Shagra",
+   "year": 1996,
+   "genre": "Folk",
+   "subgenre": "Arabic Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 142,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 457.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3ceede1952.m4a",
+   "cover": "library/covers/3ceede1952.jpg",
+   "color": "#d72f28",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:22:24Z",
+   "mime": "audio/mp4",
+   "size": 7406669,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:DxFWQu7cGSI",
+   "story": "library/stories/3ceede1952.jpg"
+  },
+  {
+   "id": "fd41a0e3ba",
+   "title": "عبد الحليم حافظ - على حسب وداد Abdel Halim Hafez - Ala Hesb Wedad",
+   "artist": "أغاني القلوب الدافئة",
+   "artists": [
+    "أغاني القلوب الدافئة"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 620.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/fd41a0e3ba.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:21:54Z",
+   "mime": "audio/mp4",
+   "size": 10029355,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:QxASVT-Cp3Y",
+   "story": "library/stories/fd41a0e3ba.jpg"
+  },
+  {
+   "id": "5f151db5c6",
+   "title": "Mawood - Abdel Halim Hafez (Short Version By MB)",
+   "artist": "ByMB",
+   "artists": [
+    "ByMB"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 796.7,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5f151db5c6.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:21:21Z",
+   "mime": "audio/mp4",
+   "size": 12885499,
+   "storage": "release",
+   "lufs": -20.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:XhemmM0k-3g",
+   "story": "library/stories/5f151db5c6.jpg"
+  },
+  {
+   "id": "ddb13ae358",
+   "title": "عبد الحليم   قارئة الفنجان...Abdel Halim Hafez- Qariat al-fingan .",
+   "artist": "ihab ismail",
+   "artists": [
+    "ihab ismail"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 336.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ddb13ae358.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:20:55Z",
+   "mime": "audio/mp4",
+   "size": 5334364,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:b4UzLUjyUog",
+   "story": "library/stories/ddb13ae358.jpg"
+  },
+  {
+   "id": "ac0e99b910",
+   "title": "Sawah",
+   "artist": "Abdel Halim Hafez",
+   "artists": [
+    "Abdel Halim Hafez"
+   ],
+   "album": "Sahra Maa Abd El Halem Hafez (Live)",
+   "year": 1966,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ar",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 137,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 837.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ac0e99b910.m4a",
+   "cover": "library/covers/ac0e99b910.jpg",
+   "color": "#db2a24",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:20:36Z",
+   "mime": "audio/mp4",
+   "size": 13540456,
+   "storage": "release",
+   "lufs": -16.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:3t9dRg2Sv_c",
+   "story": "library/stories/ac0e99b910.jpg"
+  },
+  {
+   "id": "e92e2581de",
+   "title": "Abdel Halim Hafez Zay El Hawa (1/4)",
+   "artist": "wassimelbenny",
+   "artists": [
+    "wassimelbenny"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 603.74,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e92e2581de.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:20:07Z",
+   "mime": "audio/mp4",
+   "size": 9764942,
+   "storage": "release",
+   "lufs": -14.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ZMN27xwXjdw",
+   "story": "library/stories/e92e2581de.jpg"
+  },
+  {
+   "id": "f6cc67dfac",
+   "title": "Gana El Hawa",
+   "artist": "Abdel Halim Hafez",
+   "artists": [
+    "Abdel Halim Hafez"
+   ],
+   "album": "Aghany Felm Aby Fawk El Shagra",
+   "year": 1996,
+   "genre": "Folk",
+   "subgenre": "Arabic Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 670.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f6cc67dfac.m4a",
+   "cover": "library/covers/f6cc67dfac.jpg",
+   "color": "#d72f28",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:19:59Z",
+   "mime": "audio/mp4",
+   "size": 10850529,
+   "storage": "release",
+   "lufs": -15.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:A4VxDF254sc",
+   "story": "library/stories/f6cc67dfac.jpg"
+  },
+  {
+   "id": "cbaaeb8256",
+   "title": "Ahwak",
+   "artist": "Abdel Halim Hafez",
+   "artists": [
+    "Abdel Halim Hafez"
+   ],
+   "album": "Rawaeaa Abd El Halim 5",
+   "year": 1973,
+   "genre": "Folk",
+   "subgenre": "Arabic Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 87,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 298.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cbaaeb8256.m4a",
+   "cover": "library/covers/cbaaeb8256.jpg",
+   "color": "#d08b2f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:19:47Z",
+   "mime": "audio/mp4",
+   "size": 4825700,
+   "storage": "release",
+   "lufs": -13.8,
+   "gain": -0.2,
+   "via": "audio",
+   "fileKey": "yt:90SSeL82qh0",
+   "story": "library/stories/cbaaeb8256.jpg"
+  },
+  {
+   "id": "31f7886ce7",
+   "title": "أم كلثوم ـ مقطع من أغنية \"أغدًا ألقاك\" 💙 Aghadan Alqak - Umm Kulthum",
+   "artist": "I love music",
+   "artists": [
+    "I love music"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 402.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/31f7886ce7.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:19:04Z",
+   "mime": "audio/mp4",
+   "size": 6502411,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:7Ut4jOaF7GE",
+   "story": "library/stories/31f7886ce7.jpg"
+  },
+  {
+   "id": "15118b0fad",
+   "title": "Umm Kulthum - Hob Eih (60s Motown Soul Version) أم كلثوم - حب إيه | نسخة موتاون",
+   "artist": "AlArab Mazika",
+   "artists": [
+    "AlArab Mazika"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 278.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/15118b0fad.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:18:55Z",
+   "mime": "audio/mp4",
+   "size": 4508022,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:nvSqfbvIWxg",
+   "story": "library/stories/15118b0fad.jpg"
+  },
+  {
+   "id": "6d064600c8",
+   "title": "Umm Kulthum   درور طبول: دارت الابام - ام كلثوم",
+   "artist": "Dror Teboul: Daret El Ayam",
+   "artists": [
+    "Dror Teboul: Daret El Ayam"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 612.54,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6d064600c8.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:18:17Z",
+   "mime": "audio/mp4",
+   "size": 9907266,
+   "storage": "release",
+   "lufs": -18.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ZGvGX45ng54",
+   "story": "library/stories/6d064600c8.jpg"
+  },
+  {
+   "id": "d7e65238b0",
+   "title": "أم كلثوم   امل حياتي المقدمة الموسيقية Umm Kulthum   Amal Hayati",
+   "artist": "عشاق الخيل",
+   "artists": [
+    "عشاق الخيل"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 247.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d7e65238b0.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:18:07Z",
+   "mime": "audio/mp4",
+   "size": 3998367,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:xIen88TvOCE",
+   "story": "library/stories/d7e65238b0.jpg"
+  },
+  {
+   "id": "06b756f3a9",
+   "title": "أم كلثوم - سيرة الحب 1-4 Seret El Hob - Umm Kulthum من روائع أغاني الزمن الجميل",
+   "artist": "أبو الليل - روائع أغانى الزمن الجميل",
+   "artists": [
+    "أبو الليل - روائع أغانى الزمن الجميل"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 520.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/06b756f3a9.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:17:58Z",
+   "mime": "audio/mp4",
+   "size": 8420681,
+   "storage": "release",
+   "lufs": -5.4,
+   "gain": -8.6,
+   "via": "audio",
+   "fileKey": "yt:UVnmbPieWgQ",
+   "story": "library/stories/06b756f3a9.jpg"
+  },
+  {
+   "id": "3cb0e06067",
+   "title": "Fakkarouni - Umm Kulthum | Short Version(فكروني - أم كلثوم | النسخة القصيرة): Indonesian Translation",
+   "artist": "nailissuf",
+   "artists": [
+    "nailissuf"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 424.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3cb0e06067.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:17:47Z",
+   "mime": "audio/mp4",
+   "size": 6864458,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:LJ0xN4ZSv1Q",
+   "story": "library/stories/3cb0e06067.jpg"
+  },
+  {
+   "id": "9b91311753",
+   "title": "Mashup - Alf Leila wa Leila X Slim Shady  | Umm Kulthum x Eminem (Prod By Yakooza)..♥️✨",
+   "artist": "Yakooza",
+   "artists": [
+    "Yakooza"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9b91311753.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:17:38Z",
+   "mime": "audio/mp4",
+   "size": 3414867,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:fyT273OCMf8",
+   "story": "library/stories/9b91311753.jpg"
+  },
+  {
+   "id": "03fdca5772",
+   "title": "إنت عمري | Umm Kulthum Classics Reimagined 🎹🔥 | Enta Omri",
+   "artist": "Ataraxia Piano Dose | 🎶 دوزنة لاونج",
+   "artists": [
+    "Ataraxia Piano Dose | 🎶 دوزنة لاونج"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/03fdca5772.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:17:29Z",
+   "mime": "audio/mp4",
+   "size": 3219240,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:k6T1VFXJYp8",
+   "story": "library/stories/03fdca5772.jpg"
+  },
+  {
+   "id": "4effb47de1",
+   "title": "Bala Wala Chi Fairuz - Heartfelt Tribute to Ziad Rahbani ولا شي فيروز وداعًا زياد الرحباني1956–2025)",
+   "artist": "أرشيف موسيقى فيروزFAIRUZ MUSIC ARCHIVE",
+   "artists": [
+    "أرشيف موسيقى فيروزFAIRUZ MUSIC ARCHIVE"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 210.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4effb47de1.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:17:20Z",
+   "mime": "audio/mp4",
+   "size": 3398804,
+   "storage": "release",
+   "lufs": -18.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:nk42uFaVbmc",
+   "story": "library/stories/4effb47de1.jpg"
+  },
+  {
+   "id": "bd815f14ad",
+   "title": "\"Li Beirut\" by Fairuz",
+   "artist": "Evergreen Ensemble, Haitham Haidar",
+   "artists": [
+    "Evergreen Ensemble",
+    "Haitham Haidar"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 205.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/bd815f14ad.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:17:11Z",
+   "mime": "audio/mp4",
+   "size": 3318314,
+   "storage": "release",
+   "lufs": -26.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:dhvVJhhRr8Y",
+   "story": "library/stories/bd815f14ad.jpg"
+  },
+  {
+   "id": "a4132ca2e3",
+   "title": "Fairuz - Aatini al Nay wa ghanni - فيروز- أعطني الناي وغني",
+   "artist": "Mufid Lewis",
+   "artists": [
+    "Mufid Lewis"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.46,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a4132ca2e3.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:17:00Z",
+   "mime": "audio/mp4",
+   "size": 4180915,
+   "storage": "release",
+   "lufs": -11.8,
+   "gain": -2.2,
+   "via": "audio",
+   "fileKey": "yt:t6J2Ao8fcgQ",
+   "story": "library/stories/a4132ca2e3.jpg"
+  },
+  {
+   "id": "32f5159e2f",
+   "title": "Fairuz - Al Qodos Zahrat El Madaen | فيروز- القدس زهرة المدائن",
+   "artist": "Lifestyle",
+   "artists": [
+    "Lifestyle"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 509.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/32f5159e2f.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:16:52Z",
+   "mime": "audio/mp4",
+   "size": 8236567,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:ZcIEl6WnWU8",
+   "story": "library/stories/32f5159e2f.jpg"
+  },
+  {
+   "id": "f298ded0d3",
+   "title": "Sa'alouni El Nass",
+   "artist": "Ziad Rahbani",
+   "artists": [
+    "Ziad Rahbani"
+   ],
+   "album": "Bil Afrah",
+   "year": 1977,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 309.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f298ded0d3.m4a",
+   "cover": "library/covers/f298ded0d3.jpg",
+   "color": "#9b8064",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:16:42Z",
+   "mime": "audio/mp4",
+   "size": 5001087,
+   "storage": "release",
+   "lufs": -16.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:kHZ-wrF2LCs",
+   "story": "library/stories/f298ded0d3.jpg"
+  },
+  {
+   "id": "b15747bb76",
+   "title": "Kan Endena Tahoun Sahar El Laialy",
+   "artist": "Fairouz",
+   "artists": [
+    "Fairouz"
+   ],
+   "album": "Fairouz World, Pt. 2",
+   "year": 1974,
+   "genre": "Other",
+   "subgenre": "Musicals",
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 169.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b15747bb76.m4a",
+   "cover": "library/covers/b15747bb76.jpg",
+   "color": "#a3675c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:16:32Z",
+   "mime": "audio/mp4",
+   "size": 2749839,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:877K6ohWFKk",
+   "story": "library/stories/b15747bb76.jpg"
+  },
+  {
+   "id": "7218e1257a",
+   "title": "Bektoub Ismak Ya Habibi",
+   "artist": "Fairouz",
+   "artists": [
+    "Fairouz"
+   ],
+   "album": "Bektoub Ismak Ya Habibi (La Tessalouni)",
+   "year": 1964,
+   "genre": "Folk",
+   "subgenre": "Arabic",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 278.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7218e1257a.m4a",
+   "cover": "library/covers/7218e1257a.jpg",
+   "color": "#5390ac",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:16:21Z",
+   "mime": "audio/mp4",
+   "size": 4512191,
+   "storage": "release",
+   "lufs": -15.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ZBZvErKmnyw",
+   "story": "library/stories/7218e1257a.jpg"
+  },
+  {
+   "id": "b1c4bb6422",
+   "title": "Kifak Inta",
+   "artist": "Fairouz",
+   "artists": [
+    "Fairouz"
+   ],
+   "album": "Sings Ziad Rahbani",
+   "year": 1995,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b1c4bb6422.m4a",
+   "cover": "library/covers/b1c4bb6422.jpg",
+   "color": "#987554",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:16:08Z",
+   "mime": "audio/mp4",
+   "size": 3423791,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:RYUsdVmMxxc",
+   "story": "library/stories/b1c4bb6422.jpg"
+  },
+  {
+   "id": "16e3415ef4",
+   "title": "Nassam Alayna El Hawa",
+   "artist": "Fairouz",
+   "artists": [
+    "Fairouz"
+   ],
+   "album": "Bent El Hares",
+   "year": 1967,
+   "genre": "Folk",
+   "subgenre": "Arabic",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 131,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/16e3415ef4.m4a",
+   "cover": "library/covers/16e3415ef4.jpg",
+   "color": "#b25933",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:15:57Z",
+   "mime": "audio/mp4",
+   "size": 3936076,
+   "storage": "release",
+   "lufs": -18.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:YFDW86Sb4nw",
+   "story": "library/stories/16e3415ef4.jpg"
+  },
+  {
+   "id": "3676fc8469",
+   "title": "Bahebak Aktar",
+   "artist": "Angela Dimitriou, Amr Diab",
+   "artists": [
+    "Angela Dimitriou",
+    "Amr Diab"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3676fc8469.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:15:46Z",
+   "mime": "audio/mp4",
+   "size": 3649138,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:kX_JRu0QRGg",
+   "story": "library/stories/3676fc8469.jpg"
+  },
+  {
+   "id": "2751be316f",
+   "title": "Wayah",
+   "artist": "Amr Diab",
+   "artists": [
+    "Amr Diab"
+   ],
+   "album": "Wayah",
+   "year": 2000,
+   "genre": "Folk",
+   "subgenre": "Arabic",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 293.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/2751be316f.m4a",
+   "cover": "library/covers/2751be316f.jpg",
+   "color": "#8f008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:15:36Z",
+   "mime": "audio/mp4",
+   "size": 4752448,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:4hfj4OIWQ-0",
+   "story": "library/stories/2751be316f.jpg"
+  },
+  {
+   "id": "4ee48879f6",
+   "title": "Amr Diab - Osad Einy -  Frente a mis ojos Subtitulos español ❀Lufashion❀",
+   "artist": "Lufashion",
+   "artists": [
+    "Lufashion"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4ee48879f6.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:15:24Z",
+   "mime": "audio/mp4",
+   "size": 3437384,
+   "storage": "release",
+   "lufs": -14.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:oWp0V7uap4s",
+   "story": "library/stories/4ee48879f6.jpg"
+  },
+  {
+   "id": "12fa4f4248",
+   "title": "Ana Ayesh",
+   "artist": "Amr Diab",
+   "artists": [
+    "Amr Diab"
+   ],
+   "album": "Allem Alby",
+   "year": 2003,
+   "genre": "Folk",
+   "subgenre": "Arabic Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 167,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/12fa4f4248.m4a",
+   "cover": "library/covers/12fa4f4248.jpg",
+   "color": "#e94f16",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:15:15Z",
+   "mime": "audio/mp4",
+   "size": 3664877,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:bg7wyDtghxg",
+   "story": "library/stories/12fa4f4248.jpg"
+  },
+  {
+   "id": "9730573c71",
+   "title": "El Alem Allah",
+   "artist": "Amr Diab",
+   "artists": [
+    "Amr Diab"
+   ],
+   "album": "Tamally Maak",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": "Egyptian Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ar",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 108,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9730573c71.m4a",
+   "cover": "library/covers/9730573c71.jpg",
+   "color": "#6b6e82",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:15:04Z",
+   "mime": "audio/mp4",
+   "size": 3989403,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:-9EMiuomtcU",
+   "story": "library/stories/9730573c71.jpg"
+  },
+  {
+   "id": "9a703afb3a",
+   "title": "Amr Diab Lely Nahary",
+   "artist": "alamfan",
+   "artists": [
+    "alamfan"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 273.62,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9a703afb3a.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:14:53Z",
+   "mime": "audio/mp4",
+   "size": 4426072,
+   "storage": "release",
+   "lufs": -20.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:yBJqbzLO8yk",
+   "story": "library/stories/9a703afb3a.jpg"
+  },
+  {
+   "id": "54db1232cd",
+   "title": "We Maloh",
+   "artist": "Amr Diab",
+   "artists": [
+    "Amr Diab"
+   ],
+   "album": "Kammel Kalamak",
+   "year": 2005,
+   "genre": "Folk",
+   "subgenre": "Arabic",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 288.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/54db1232cd.m4a",
+   "cover": "library/covers/54db1232cd.jpg",
+   "color": "#9a5d39",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:14:44Z",
+   "mime": "audio/mp4",
+   "size": 4664588,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:n45XOgKijec",
+   "story": "library/stories/54db1232cd.jpg"
+  },
+  {
+   "id": "5fcd1c360b",
+   "title": "Amarain",
+   "artist": "Amr Diab",
+   "artists": [
+    "Amr Diab"
+   ],
+   "album": "Amarain",
+   "year": 1999,
+   "genre": "Folk",
+   "subgenre": "Arabic Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 268.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5fcd1c360b.m4a",
+   "cover": "library/covers/5fcd1c360b.jpg",
+   "color": "#d28c2d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:14:32Z",
+   "mime": "audio/mp4",
+   "size": 4341258,
+   "storage": "release",
+   "lufs": -13.4,
+   "gain": -0.6,
+   "via": "audio",
+   "fileKey": "yt:P1VVPMwGgPs",
+   "story": "library/stories/5fcd1c360b.jpg"
+  },
+  {
+   "id": "7d0ab184da",
+   "title": "Tamally Maak",
+   "artist": "Amr Diab",
+   "artists": [
+    "Amr Diab"
+   ],
+   "album": "Tamally Maak",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": "Egyptian Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ar",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 271.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7d0ab184da.m4a",
+   "cover": "library/covers/7d0ab184da.jpg",
+   "color": "#6b6e82",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:14:20Z",
+   "mime": "audio/mp4",
+   "size": 4387081,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:UuADYIYRmA8",
+   "story": "library/stories/7d0ab184da.jpg"
+  },
+  {
+   "id": "8312bdcb66",
+   "title": "Nour El Ain",
+   "artist": "Amr Diab",
+   "artists": [
+    "Amr Diab"
+   ],
+   "album": "Tea In Marrakech",
+   "year": 1996,
+   "genre": "Other",
+   "subgenre": "Со всего мира",
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 406.74,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8312bdcb66.m4a",
+   "cover": "library/covers/8312bdcb66.jpg",
+   "color": "#aa6637",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:14:10Z",
+   "mime": "audio/mp4",
+   "size": 6579016,
+   "storage": "release",
+   "lufs": -16.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:KLJA-srM_yM",
+   "story": "library/stories/8312bdcb66.jpg"
+  },
+  {
+   "id": "b40875f0f4",
+   "title": "Serge Gainsbourg - Aux Armes et Cætera",
+   "artist": "Jeff Broccia",
+   "artists": [
+    "Jeff Broccia"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 188.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b40875f0f4.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:13:56Z",
+   "mime": "audio/mp4",
+   "size": 3055818,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:-VbNLaU-X2o",
+   "story": "library/stories/b40875f0f4.jpg"
+  },
+  {
+   "id": "cfe063fdcd",
+   "title": "Couleur café",
+   "artist": "Serge Gainsbourg",
+   "artists": [
+    "Serge Gainsbourg"
+   ],
+   "album": "Gainsbourg percussions",
+   "year": 1964,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 132.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cfe063fdcd.m4a",
+   "cover": "library/covers/cfe063fdcd.jpg",
+   "color": "#c5453a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:13:47Z",
+   "mime": "audio/mp4",
+   "size": 2143250,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:7HHV14uTNCg",
+   "story": "library/stories/cfe063fdcd.jpg"
+  },
+  {
+   "id": "cf74c46d3c",
+   "title": "Requiem Pour Un Con — Karaoké Avec Chant Témoin — Rendu Célèbre Par Serge Gainsbourg",
+   "artist": "Karaoké Playback Français",
+   "artists": [
+    "Karaoké Playback Français"
+   ],
+   "album": "Les succès de Serge Gainsbourg",
+   "year": 2011,
+   "genre": "Other",
+   "subgenre": "Karaoke",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 167.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cf74c46d3c.m4a",
+   "cover": "library/covers/cf74c46d3c.jpg",
+   "color": "#8f008f",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:13:37Z",
+   "mime": "audio/mp4",
+   "size": 2704866,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:TNamrg4bfGw",
+   "story": "library/stories/cf74c46d3c.jpg"
+  },
+  {
+   "id": "3b6c92bc40",
+   "title": "Elisa (Bande originale du film \"L'horizon\")",
+   "artist": "Serge Gainsbourg",
+   "artists": [
+    "Serge Gainsbourg"
+   ],
+   "album": "Comme un boomerang",
+   "year": 1969,
+   "genre": "Jazz",
+   "subgenre": null,
+   "moods": [
+    "calm",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 149.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3b6c92bc40.m4a",
+   "cover": "library/covers/3b6c92bc40.jpg",
+   "color": "#00308f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:13:27Z",
+   "mime": "audio/mp4",
+   "size": 2419773,
+   "storage": "release",
+   "lufs": -11.8,
+   "gain": -2.2,
+   "via": "audio",
+   "fileKey": "yt:iN_rswgQH90",
+   "story": "library/stories/3b6c92bc40.jpg"
+  },
+  {
+   "id": "1eef238578",
+   "title": "L'eau à la bouche",
+   "artist": "Serge Gainsbourg",
+   "artists": [
+    "Serge Gainsbourg"
+   ],
+   "album": "L'eau à la bouche",
+   "year": 1960,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "dreamy",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 109,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 147.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1eef238578.m4a",
+   "cover": "library/covers/1eef238578.jpg",
+   "color": "#2e44d1",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:13:18Z",
+   "mime": "audio/mp4",
+   "size": 2387459,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:c_LFzP7s4co",
+   "story": "library/stories/1eef238578.jpg"
+  },
+  {
+   "id": "b43ffef956",
+   "title": "Comic Strip",
+   "artist": "Serge Gainsbourg, Brigitte Bardot",
+   "artists": [
+    "Serge Gainsbourg",
+    "Brigitte Bardot"
+   ],
+   "album": "Initials B.B.",
+   "year": 1968,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 152.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b43ffef956.m4a",
+   "cover": "library/covers/b43ffef956.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:13:07Z",
+   "mime": "audio/mp4",
+   "size": 2460684,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ZUy6_xuM2i4",
+   "story": "library/stories/b43ffef956.jpg"
+  },
+  {
+   "id": "86cfda97c2",
+   "title": "Initials B.B.",
+   "artist": "Serge Gainsbourg",
+   "artists": [
+    "Serge Gainsbourg"
+   ],
+   "album": "Initials B.B.",
+   "year": 1968,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 102,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/86cfda97c2.m4a",
+   "cover": "library/covers/86cfda97c2.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:12:57Z",
+   "mime": "audio/mp4",
+   "size": 3453546,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:3ZG59SZMJ-I",
+   "story": "library/stories/86cfda97c2.jpg"
+  },
+  {
+   "id": "04c8a18b95",
+   "title": "Bonnie And Clyde",
+   "artist": "Brigitte Bardot, Serge Gainsbourg",
+   "artists": [
+    "Brigitte Bardot",
+    "Serge Gainsbourg"
+   ],
+   "album": "The Best of Bardot",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 98,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 255.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/04c8a18b95.m4a",
+   "cover": "library/covers/04c8a18b95.jpg",
+   "color": "#ea7715",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:12:44Z",
+   "mime": "audio/mp4",
+   "size": 4140020,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:EHnjetkqvWM",
+   "story": "library/stories/04c8a18b95.jpg"
+  },
+  {
+   "id": "b4db23902e",
+   "title": "La Javanaise (Mono Version)",
+   "artist": "Serge Gainsbourg",
+   "artists": [
+    "Serge Gainsbourg"
+   ],
+   "album": "Bonnie And Clyde",
+   "year": 1968,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 149.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b4db23902e.m4a",
+   "cover": "library/covers/b4db23902e.jpg",
+   "color": "#1a94e5",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:12:32Z",
+   "mime": "audio/mp4",
+   "size": 2411766,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:IWwj1Gz96q8",
+   "story": "library/stories/b4db23902e.jpg"
+  },
+  {
+   "id": "f4389c3cc3",
+   "title": "Je t'aime moi non plus",
+   "artist": "Serge Gainsbourg, Jane Birkin",
+   "artists": [
+    "Serge Gainsbourg",
+    "Jane Birkin"
+   ],
+   "album": "The Very Best Of",
+   "year": 1997,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.53,
+   "danceability": 0.58,
+   "bpm": 83,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 261.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f4389c3cc3.m4a",
+   "cover": "library/covers/f4389c3cc3.jpg",
+   "color": "#e3e31c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:12:20Z",
+   "mime": "audio/mp4",
+   "size": 4232773,
+   "storage": "release",
+   "lufs": -14.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:kZ2bXzlh2WM",
+   "story": "library/stories/f4389c3cc3.jpg"
+  },
+  {
+   "id": "fd501b2447",
+   "title": "Il était une fois nous deux",
+   "artist": "Joe Dassin",
+   "artists": [
+    "Joe Dassin"
+   ],
+   "album": "Le Jardin du Luxembourg",
+   "year": 1976,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/fd501b2447.m4a",
+   "cover": "library/covers/fd501b2447.jpg",
+   "color": "#e9ba16",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:12:08Z",
+   "mime": "audio/mp4",
+   "size": 3805426,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:Hzq6OPXydBg",
+   "story": "library/stories/fd501b2447.jpg"
+  },
+  {
+   "id": "f8db671594",
+   "title": "Si tu t'appelles mélancolie",
+   "artist": "Joe Dassin",
+   "artists": [
+    "Joe Dassin"
+   ],
+   "album": "Si tu t'appelles mélancolie",
+   "year": 1974,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 122,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 195.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f8db671594.m4a",
+   "cover": "library/covers/f8db671594.jpg",
+   "color": "#d1b42e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:11:58Z",
+   "mime": "audio/mp4",
+   "size": 3157281,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:VZBoHSRlV18",
+   "story": "library/stories/f8db671594.jpg"
+  },
+  {
+   "id": "b832567ac2",
+   "title": "Le petit pain au chocolat",
+   "artist": "Joe Dassin",
+   "artists": [
+    "Joe Dassin"
+   ],
+   "album": "Les plus belles chansons d'amour de Joe Dassin",
+   "year": 1969,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 203.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b832567ac2.m4a",
+   "cover": "library/covers/b832567ac2.jpg",
+   "color": "#9b8264",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:11:48Z",
+   "mime": "audio/mp4",
+   "size": 3287993,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:lw0fPnciCBg",
+   "story": "library/stories/b832567ac2.jpg"
+  },
+  {
+   "id": "eb70ca6157",
+   "title": "Siffler sur la colline",
+   "artist": "Joe Dassin",
+   "artists": [
+    "Joe Dassin"
+   ],
+   "album": "Les plus belles chansons d'amour de Joe Dassin",
+   "year": 1969,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 157.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/eb70ca6157.m4a",
+   "cover": "library/covers/eb70ca6157.jpg",
+   "color": "#9b8264",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:11:37Z",
+   "mime": "audio/mp4",
+   "size": 2550078,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:GhcRIVn66B8",
+   "story": "library/stories/eb70ca6157.jpg"
+  },
+  {
+   "id": "e701e09735",
+   "title": "Dans les yeux d'Émilie",
+   "artist": "Joe Dassin",
+   "artists": [
+    "Joe Dassin"
+   ],
+   "album": "Les femmes de ma vie",
+   "year": 1977,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 224.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e701e09735.m4a",
+   "cover": "library/covers/e701e09735.jpg",
+   "color": "#be8b41",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:11:25Z",
+   "mime": "audio/mp4",
+   "size": 3625920,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:BE1QtdWFA1E",
+   "story": "library/stories/e701e09735.jpg"
+  },
+  {
+   "id": "b302f41330",
+   "title": "Salut",
+   "artist": "Joe Dassin",
+   "artists": [
+    "Joe Dassin"
+   ],
+   "album": "Joe Dassin",
+   "year": 1975,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b302f41330.m4a",
+   "cover": "library/covers/b302f41330.jpg",
+   "color": "#a47434",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:11:13Z",
+   "mime": "audio/mp4",
+   "size": 3238356,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:TD-wb3drwl4",
+   "story": "library/stories/b302f41330.jpg"
+  },
+  {
+   "id": "2ddc5c91d5",
+   "title": "À toi",
+   "artist": "Joe Dassin",
+   "artists": [
+    "Joe Dassin"
+   ],
+   "album": "Les plus belles chansons d'amour de Joe Dassin",
+   "year": 1976,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 170.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/2ddc5c91d5.m4a",
+   "cover": "library/covers/2ddc5c91d5.jpg",
+   "color": "#9b8264",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:11:01Z",
+   "mime": "audio/mp4",
+   "size": 2765610,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:Ls9FDRLlNs0",
+   "story": "library/stories/2ddc5c91d5.jpg"
+  },
+  {
+   "id": "6d6294da3f",
+   "title": "L'été indien",
+   "artist": "Joe Dassin, The Alexandrov Red Army Chorus",
+   "artists": [
+    "Joe Dassin",
+    "The Alexandrov Red Army Chorus"
+   ],
+   "album": "Joe Dassin chante avec Les Choeurs de l'Armée Rouge",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6d6294da3f.m4a",
+   "cover": "library/covers/6d6294da3f.jpg",
+   "color": "#951429",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:10:50Z",
+   "mime": "audio/mp4",
+   "size": 3414925,
+   "storage": "release",
+   "lufs": -21.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:V1T5sewxgYk",
+   "story": "library/stories/6d6294da3f.jpg"
+  },
+  {
+   "id": "8dc4973694",
+   "title": "Les Champs-Elysées",
+   "artist": "Joe Dassin",
+   "artists": [
+    "Joe Dassin"
+   ],
+   "album": "Les Champs-Élysées",
+   "year": 1969,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 111,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 157.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8dc4973694.m4a",
+   "cover": "library/covers/8dc4973694.jpg",
+   "color": "#dcb923",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:10:39Z",
+   "mime": "audio/mp4",
+   "size": 2550800,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:pvgjEdnTgXA",
+   "story": "library/stories/8dc4973694.jpg"
+  },
+  {
+   "id": "6b1f2850f4",
+   "title": "Et si tu n'existais pas",
+   "artist": "Joe Dassin",
+   "artists": [
+    "Joe Dassin"
+   ],
+   "album": "Joe Dassin",
+   "year": 1975,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 99,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 206.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6b1f2850f4.m4a",
+   "cover": "library/covers/6b1f2850f4.jpg",
+   "color": "#a47434",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:10:28Z",
+   "mime": "audio/mp4",
+   "size": 3337136,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:EJLDd-VOH1U",
+   "story": "library/stories/6b1f2850f4.jpg"
+  },
+  {
+   "id": "cfa582b44c",
+   "title": "Je m'voyais déjà",
+   "artist": "Charles Aznavour",
+   "artists": [
+    "Charles Aznavour"
+   ],
+   "album": "Je m'voyais déjà",
+   "year": 1960,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 205.78,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cfa582b44c.m4a",
+   "cover": "library/covers/cfa582b44c.jpg",
+   "color": "#b17d2e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:10:17Z",
+   "mime": "audio/mp4",
+   "size": 3328875,
+   "storage": "release",
+   "lufs": -13.4,
+   "gain": -0.6,
+   "via": "audio",
+   "fileKey": "yt:843CR2WFQYI",
+   "story": "library/stories/cfa582b44c.jpg"
+  },
+  {
+   "id": "0a5391e3bf",
+   "title": "Et pourtant (Bande originale du film \"Cherchez l'idole\")",
+   "artist": "Charles Aznavour",
+   "artists": [
+    "Charles Aznavour"
+   ],
+   "album": "La Mamma",
+   "year": 1963,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 171.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0a5391e3bf.m4a",
+   "cover": "library/covers/0a5391e3bf.jpg",
+   "color": "#ce8f31",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:10:03Z",
+   "mime": "audio/mp4",
+   "size": 2775301,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:UoqClwoNRjo",
+   "story": "library/stories/0a5391e3bf.jpg"
+  },
+  {
+   "id": "8af20fefbb",
+   "title": "Les comédiens",
+   "artist": "Charles Aznavour",
+   "artists": [
+    "Charles Aznavour"
+   ],
+   "album": "The Time Is Now",
+   "year": 1962,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 169,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 143.82,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8af20fefbb.m4a",
+   "cover": "library/covers/8af20fefbb.jpg",
+   "color": "#9c6376",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:09:51Z",
+   "mime": "audio/mp4",
+   "size": 2326979,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:PrLbMzaoPZU",
+   "story": "library/stories/8af20fefbb.jpg"
+  },
+  {
+   "id": "e8b391bcf9",
+   "title": "Comme ils disent (Karaoké Version) [Originally Performed By Charles Aznavour]",
+   "artist": "Pictomusic Karaoké",
+   "artists": [
+    "Pictomusic Karaoké"
+   ],
+   "album": "Comme ils disent (Karaoké Version) [Originally Performed By Charles Aznavour]",
+   "year": 2008,
+   "genre": "Other",
+   "subgenre": "Karaoke",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 297.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e8b391bcf9.m4a",
+   "cover": "library/covers/e8b391bcf9.jpg",
+   "color": "#f90670",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "itunes",
+    "shazam"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:09:41Z",
+   "mime": "audio/mp4",
+   "size": 4811562,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:xcQokwsT024",
+   "story": "library/stories/e8b391bcf9.jpg"
+  },
+  {
+   "id": "d46f6f6c46",
+   "title": "For Me... Formidable",
+   "artist": "Charles Aznavour",
+   "artists": [
+    "Charles Aznavour"
+   ],
+   "album": "Best Of 40 Chansons",
+   "year": 1963,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 139,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 139.06,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d46f6f6c46.m4a",
+   "cover": "library/covers/d46f6f6c46.jpg",
+   "color": "#7a7056",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:09:30Z",
+   "mime": "audio/mp4",
+   "size": 2249995,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:eQ89Sb_eQMY",
+   "story": "library/stories/d46f6f6c46.jpg"
+  },
+  {
+   "id": "c4e45a4b07",
+   "title": "She (She / English Version 1 - Theme from the TV Series \"Seven faces of Woman\")",
+   "artist": "Charles Aznavour",
+   "artists": [
+    "Charles Aznavour"
+   ],
+   "album": "A Tapestry Of Dreams",
+   "year": 1974,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 154.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c4e45a4b07.m4a",
+   "cover": "library/covers/c4e45a4b07.jpg",
+   "color": "#8e3e57",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:09:20Z",
+   "mime": "audio/mp4",
+   "size": 2500432,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:e1ibtHFRuJo",
+   "story": "library/stories/c4e45a4b07.jpg"
+  },
+  {
+   "id": "e1c7d48518",
+   "title": "Emmenez-moi",
+   "artist": "Charles Aznavour",
+   "artists": [
+    "Charles Aznavour"
+   ],
+   "album": "Best Of 40 Chansons",
+   "year": 1994,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.74,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e1c7d48518.m4a",
+   "cover": "library/covers/e1c7d48518.jpg",
+   "color": "#7a7056",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:09:09Z",
+   "mime": "audio/mp4",
+   "size": 3457672,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:6lGqJqaE-so",
+   "story": "library/stories/e1c7d48518.jpg"
+  },
+  {
+   "id": "c3d37b878e",
+   "title": "Hier encore",
+   "artist": "Charles Aznavour",
+   "artists": [
+    "Charles Aznavour"
+   ],
+   "album": "Best Of 40 Chansons",
+   "year": 1964,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 94,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 142.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c3d37b878e.m4a",
+   "cover": "library/covers/c3d37b878e.jpg",
+   "color": "#7a7056",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:08:56Z",
+   "mime": "audio/mp4",
+   "size": 2313461,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ypo_lAT3xUg",
+   "story": "library/stories/c3d37b878e.jpg"
+  },
+  {
+   "id": "840c47e985",
+   "title": "La bohème",
+   "artist": "Charles Aznavour",
+   "artists": [
+    "Charles Aznavour"
+   ],
+   "album": "La bohème",
+   "year": 1965,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/840c47e985.m4a",
+   "cover": "library/covers/840c47e985.jpg",
+   "color": "#b68647",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:08:44Z",
+   "mime": "audio/mp4",
+   "size": 3951095,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:1QJI6sPAiOg",
+   "story": "library/stories/840c47e985.jpg"
+  },
+  {
+   "id": "c3765cd3e5",
+   "title": "Bravo pour le clown",
+   "artist": "Édith Piaf, Choir and the Berns Grand Orchestra, Robert Chauvigny",
+   "artists": [
+    "Édith Piaf",
+    "Choir and the Berns Grand Orchestra",
+    "Robert Chauvigny"
+   ],
+   "album": "Edith Piaf at Berns in Stockholm, 1958 (feat. Choir and the Berns Grand Orchestra & Robert Chauvigny)",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 260.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c3765cd3e5.m4a",
+   "cover": "library/covers/c3765cd3e5.jpg",
+   "color": "#8f0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:08:32Z",
+   "mime": "audio/mp4",
+   "size": 4208859,
+   "storage": "release",
+   "lufs": -16.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:QPfSbHO7hsU",
+   "story": "library/stories/c3765cd3e5.jpg"
+  },
+  {
+   "id": "6ac99ca870",
+   "title": "Sous le ciel de Paris",
+   "artist": "Édith Piaf",
+   "artists": [
+    "Édith Piaf"
+   ],
+   "album": "Paris, My Love",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 93,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 202.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6ac99ca870.m4a",
+   "cover": "library/covers/6ac99ca870.jpg",
+   "color": "#6a6a6a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:08:19Z",
+   "mime": "audio/mp4",
+   "size": 3281574,
+   "storage": "release",
+   "lufs": -16.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:5fm8fqHJBGs",
+   "story": "library/stories/6ac99ca870.jpg"
+  },
+  {
+   "id": "997918b507",
+   "title": "Mon Dieu",
+   "artist": "Édith Piaf",
+   "artists": [
+    "Édith Piaf"
+   ],
+   "album": "The Voice of the Sparrow - The Very Best of Édith Piaf",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 145,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 185.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/997918b507.m4a",
+   "cover": "library/covers/997918b507.jpg",
+   "color": "#de3421",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:08:08Z",
+   "mime": "audio/mp4",
+   "size": 3005204,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:7Ll-vOfpwOk",
+   "story": "library/stories/997918b507.jpg"
+  },
+  {
+   "id": "2541863df6",
+   "title": "La foule",
+   "artist": "Édith Piaf, Legendis Orchestra",
+   "artists": [
+    "Édith Piaf",
+    "Legendis Orchestra"
+   ],
+   "album": "50 succès des années 50: 50 Enregistrements originaux remasterisés",
+   "year": 1983,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 180.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/2541863df6.m4a",
+   "cover": "library/covers/2541863df6.jpg",
+   "color": "#d1b02e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:07:58Z",
+   "mime": "audio/mp4",
+   "size": 2922999,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:gsawCE4HOYo",
+   "story": "library/stories/2541863df6.jpg"
+  },
+  {
+   "id": "e9fda86c6e",
+   "title": "L accordeoniste",
+   "artist": "Édith Piaf",
+   "artists": [
+    "Édith Piaf"
+   ],
+   "album": "The Best French Vintage Songs Volume 2",
+   "year": 1997,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 191.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e9fda86c6e.m4a",
+   "cover": "library/covers/e9fda86c6e.jpg",
+   "color": "#00438f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:07:47Z",
+   "mime": "audio/mp4",
+   "size": 3098311,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:pI2zNSCqRx8",
+   "story": "library/stories/e9fda86c6e.jpg"
+  },
+  {
+   "id": "8dbfbd0c26",
+   "title": "Padam padam",
+   "artist": "Édith Piaf",
+   "artists": [
+    "Édith Piaf"
+   ],
+   "album": "The Best of Édith Piaf",
+   "year": 1951,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 90,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8dbfbd0c26.m4a",
+   "cover": "library/covers/8dbfbd0c26.jpg",
+   "color": "#8f0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:07:33Z",
+   "mime": "audio/mp4",
+   "size": 3703645,
+   "storage": "release",
+   "lufs": -13.2,
+   "gain": -0.8,
+   "via": "audio",
+   "fileKey": "yt:KOYyOHnswY4",
+   "story": "library/stories/8dbfbd0c26.jpg"
+  },
+  {
+   "id": "720233279c",
+   "title": "Milord",
+   "artist": "Édith Piaf",
+   "artists": [
+    "Édith Piaf"
+   ],
+   "album": "French Song Anthology [1959], Volume 10",
+   "year": 2010,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 283.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/720233279c.m4a",
+   "cover": "library/covers/720233279c.jpg",
+   "color": "#252a6a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:07:23Z",
+   "mime": "audio/mp4",
+   "size": 4581625,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:SBP4N5RvfNM",
+   "story": "library/stories/720233279c.jpg"
+  },
+  {
+   "id": "0a1a96463c",
+   "title": "L'hymne à l amour",
+   "artist": "Édith Piaf",
+   "artists": [
+    "Édith Piaf"
+   ],
+   "album": "50 succès des années 50: 50 Enregistrements originaux remasterisés",
+   "year": 1983,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 111,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 125.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0a1a96463c.m4a",
+   "cover": "library/covers/0a1a96463c.jpg",
+   "color": "#d1b02e",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:07:11Z",
+   "mime": "audio/mp4",
+   "size": 2026984,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:F5RxIkD8mFY",
+   "story": "library/stories/0a1a96463c.jpg"
+  },
+  {
+   "id": "01c997c783",
+   "title": "Non je ne regrette rien",
+   "artist": "Édith Piaf",
+   "artists": [
+    "Édith Piaf"
+   ],
+   "album": "The Best of Édith Piaf",
+   "year": 1960,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 86,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 142.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/01c997c783.m4a",
+   "cover": "library/covers/01c997c783.jpg",
+   "color": "#8f0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:07:01Z",
+   "mime": "audio/mp4",
+   "size": 2311591,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:u5nlC8ZhOek",
+   "story": "library/stories/01c997c783.jpg"
+  },
+  {
+   "id": "509ec6fabf",
+   "title": "La Vie en Rose",
+   "artist": "Édith Piaf",
+   "artists": [
+    "Édith Piaf"
+   ],
+   "album": "The Best of Édith Piaf",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 163,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 188.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/509ec6fabf.m4a",
+   "cover": "library/covers/509ec6fabf.jpg",
+   "color": "#8f0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:06:51Z",
+   "mime": "audio/mp4",
+   "size": 3051684,
+   "storage": "release",
+   "lufs": -16.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:AsFGS1jY6JA",
+   "story": "library/stories/509ec6fabf.jpg"
+  },
+  {
+   "id": "60974e6357",
+   "title": "Les passants",
+   "artist": "Zaz",
+   "artists": [
+    "Zaz"
+   ],
+   "album": "Zaz",
+   "year": 2010,
+   "genre": "Other",
+   "subgenre": "Французская поп-музыка",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 154,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/60974e6357.m4a",
+   "cover": "library/covers/60974e6357.jpg",
+   "color": "#24566b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:06:41Z",
+   "mime": "audio/mp4",
+   "size": 3453148,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:GBUWZeItAOM",
+   "story": "library/stories/60974e6357.jpg"
+  },
+  {
+   "id": "0c9a4ace13",
+   "title": "Demain c'est toi",
+   "artist": "Zaz",
+   "artists": [
+    "Zaz"
+   ],
+   "album": "Effet miroir",
+   "year": 2018,
+   "genre": "Other",
+   "subgenre": "Французская поп-музыка",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 85,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 158.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0c9a4ace13.m4a",
+   "cover": "library/covers/0c9a4ace13.jpg",
+   "color": "#37787b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:06:30Z",
+   "mime": "audio/mp4",
+   "size": 2570224,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:Z8uXT_J-FG0",
+   "story": "library/stories/0c9a4ace13.jpg"
+  },
+  {
+   "id": "70d698b90d",
+   "title": "La vie en rose",
+   "artist": "Zaz",
+   "artists": [
+    "Zaz"
+   ],
+   "album": "Recto verso (Edition Collector)",
+   "year": 2013,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/70d698b90d.m4a",
+   "cover": "library/covers/70d698b90d.jpg",
+   "color": "#74251a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:06:19Z",
+   "mime": "audio/mp4",
+   "size": 3739324,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:6A_lOwSnS8c",
+   "story": "library/stories/70d698b90d.jpg"
+  },
+  {
+   "id": "75e42e9016",
+   "title": "Gamine",
+   "artist": "Zaz",
+   "artists": [
+    "Zaz"
+   ],
+   "album": "Recto verso (Deluxe)",
+   "year": 2013,
+   "genre": "Other",
+   "subgenre": "Французская поп-музыка",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.94,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/75e42e9016.m4a",
+   "cover": "library/covers/75e42e9016.jpg",
+   "color": "#dc8b23",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:06:09Z",
+   "mime": "audio/mp4",
+   "size": 3073505,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:nDF3xbOAjl8",
+   "story": "library/stories/75e42e9016.jpg"
+  },
+  {
+   "id": "f7e6aa147f",
+   "title": "La fée",
+   "artist": "Zaz",
+   "artists": [
+    "Zaz"
+   ],
+   "album": "Zaz",
+   "year": 2010,
+   "genre": "Other",
+   "subgenre": "Французская поп-музыка",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 170,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 245.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f7e6aa147f.m4a",
+   "cover": "library/covers/f7e6aa147f.jpg",
+   "color": "#24566b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:05:58Z",
+   "mime": "audio/mp4",
+   "size": 3970233,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:hLsRNhvVfg0",
+   "story": "library/stories/f7e6aa147f.jpg"
+  },
+  {
+   "id": "8e435724c6",
+   "title": "Qué vendrá",
+   "artist": "Zaz",
+   "artists": [
+    "Zaz"
+   ],
+   "album": "Effet miroir",
+   "year": 2018,
+   "genre": "Other",
+   "subgenre": "Французская поп-музыка",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 176,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 177.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8e435724c6.m4a",
+   "cover": "library/covers/8e435724c6.jpg",
+   "color": "#37787b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:05:47Z",
+   "mime": "audio/mp4",
+   "size": 2878142,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:lOKzODK4-oo",
+   "story": "library/stories/8e435724c6.jpg"
+  },
+  {
+   "id": "3c306786be",
+   "title": "Éblouie par la nuit",
+   "artist": "Zaz",
+   "artists": [
+    "Zaz"
+   ],
+   "album": "Zaz",
+   "year": 2010,
+   "genre": "Other",
+   "subgenre": "Французская поп-музыка",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 149,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 163.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3c306786be.m4a",
+   "cover": "library/covers/3c306786be.jpg",
+   "color": "#24566b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:05:34Z",
+   "mime": "audio/mp4",
+   "size": 2642782,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:N68Ca1GjUEo",
+   "story": "library/stories/3c306786be.jpg"
+  },
+  {
+   "id": "95e96310ca",
+   "title": "On ira",
+   "artist": "Zaz",
+   "artists": [
+    "Zaz"
+   ],
+   "album": "Recto verso (Deluxe)",
+   "year": 2013,
+   "genre": "Other",
+   "subgenre": "Французская поп-музыка",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 157,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 178.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/95e96310ca.m4a",
+   "cover": "library/covers/95e96310ca.jpg",
+   "color": "#dc8b23",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:05:22Z",
+   "mime": "audio/mp4",
+   "size": 2884619,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:wg_yLMuMZEo",
+   "story": "library/stories/95e96310ca.jpg"
+  },
+  {
+   "id": "16dc843ae2",
+   "title": "Je veux",
+   "artist": "Zaz",
+   "artists": [
+    "Zaz"
+   ],
+   "album": "Zaz",
+   "year": 2010,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 155,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/16dc843ae2.m4a",
+   "cover": "library/covers/16dc843ae2.jpg",
+   "color": "#24576b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:05:12Z",
+   "mime": "audio/mp4",
+   "size": 3494073,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:Z7cuTnbF-2c",
+   "story": "library/stories/16dc843ae2.jpg"
+  },
+  {
+   "id": "0299d9a871",
+   "title": "Parle à ta tête",
+   "artist": "Indila",
+   "artists": [
+    "Indila"
+   ],
+   "album": "Parle à ta tête",
+   "year": 2019,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 176.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0299d9a871.m4a",
+   "cover": "library/covers/0299d9a871.jpg",
+   "color": "#f4770b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:04:57Z",
+   "mime": "audio/mp4",
+   "size": 2863458,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:O6ak-GJcxX8",
+   "story": "library/stories/0299d9a871.jpg"
+  },
+  {
+   "id": "7376ffd5cc",
+   "title": "Ego",
+   "artist": "Indila",
+   "artists": [
+    "Indila"
+   ],
+   "album": "Mini World",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 172,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7376ffd5cc.m4a",
+   "cover": "library/covers/7376ffd5cc.jpg",
+   "color": "#7b7a85",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:04:43Z",
+   "mime": "audio/mp4",
+   "size": 4148894,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:fSjg8yrc8s0",
+   "story": "library/stories/7376ffd5cc.jpg"
+  },
+  {
+   "id": "35f6cc04bc",
+   "title": "Boite En Argent",
+   "artist": "Indila",
+   "artists": [
+    "Indila"
+   ],
+   "album": "Mini World (Deluxe)",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 134,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 265.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/35f6cc04bc.m4a",
+   "cover": "library/covers/35f6cc04bc.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:04:31Z",
+   "mime": "audio/mp4",
+   "size": 4288703,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:G2sVBDyvra0",
+   "story": "library/stories/35f6cc04bc.jpg"
+  },
+  {
+   "id": "e5cd9b1b0a",
+   "title": "Run Run",
+   "artist": "Indila",
+   "artists": [
+    "Indila"
+   ],
+   "album": "Mini World",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "sad",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e5cd9b1b0a.m4a",
+   "cover": "library/covers/e5cd9b1b0a.jpg",
+   "color": "#7b7a85",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:04:19Z",
+   "mime": "audio/mp4",
+   "size": 3643164,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:iv5bB40Rxsg",
+   "story": "library/stories/e5cd9b1b0a.jpg"
+  },
+  {
+   "id": "f3b3daa85e",
+   "title": "Ainsi bas la vida",
+   "artist": "Indila",
+   "artists": [
+    "Indila"
+   ],
+   "album": "Mini World (Deluxe Version)",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 214.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f3b3daa85e.m4a",
+   "cover": "library/covers/f3b3daa85e.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:04:08Z",
+   "mime": "audio/mp4",
+   "size": 3474958,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:rBR1nwYIFck",
+   "story": "library/stories/f3b3daa85e.jpg"
+  },
+  {
+   "id": "8e6d6ccf1c",
+   "title": "S.O.S",
+   "artist": "Indila",
+   "artists": [
+    "Indila"
+   ],
+   "album": "Mini World",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 93,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 272.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8e6d6ccf1c.m4a",
+   "cover": "library/covers/8e6d6ccf1c.jpg",
+   "color": "#7b7a85",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:03:56Z",
+   "mime": "audio/mp4",
+   "size": 4412992,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:UobP5NqGYbo",
+   "story": "library/stories/8e6d6ccf1c.jpg"
+  },
+  {
+   "id": "99384eefe8",
+   "title": "Tourner Dans Le Vide",
+   "artist": "Indila",
+   "artists": [
+    "Indila"
+   ],
+   "album": "Mini World",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/99384eefe8.m4a",
+   "cover": "library/covers/99384eefe8.jpg",
+   "color": "#7b7a85",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:03:45Z",
+   "mime": "audio/mp4",
+   "size": 3981520,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:ONlMB2oGWwE",
+   "story": "library/stories/99384eefe8.jpg"
+  },
+  {
+   "id": "888920b71d",
+   "title": "Dernière danse",
+   "artist": "Indila",
+   "artists": [
+    "Indila"
+   ],
+   "album": "Mini World",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 115,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/888920b71d.m4a",
+   "cover": "library/covers/888920b71d.jpg",
+   "color": "#7b7a85",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:03:33Z",
+   "mime": "audio/mp4",
+   "size": 3454286,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:cKE4wJMcAkc",
+   "story": "library/stories/888920b71d.jpg"
+  },
+  {
+   "id": "d765fce720",
+   "title": "quand c'est ?",
+   "artist": "Stromae",
+   "artists": [
+    "Stromae"
+   ],
+   "album": "Racine carrée",
+   "year": 2015,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 195.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d765fce720.m4a",
+   "cover": "library/covers/d765fce720.jpg",
+   "color": "#ed8612",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:03:21Z",
+   "mime": "audio/mp4",
+   "size": 3161749,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:8aJw4chksqM",
+   "story": "library/stories/d765fce720.jpg"
+  },
+  {
+   "id": "97152cd44c",
+   "title": "Fils de joie",
+   "artist": "Stromae",
+   "artists": [
+    "Stromae"
+   ],
+   "album": "Multitude (Video Album)",
+   "year": 2022,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 195.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/97152cd44c.m4a",
+   "cover": "library/covers/97152cd44c.jpg",
+   "color": "#5ca39b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:03:10Z",
+   "mime": "audio/mp4",
+   "size": 3162799,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:ex_uCGbPpTg",
+   "story": "library/stories/97152cd44c.jpg"
+  },
+  {
+   "id": "7314dcb9a9",
+   "title": "L’enfer",
+   "artist": "Stromae",
+   "artists": [
+    "Stromae"
+   ],
+   "album": "Multitude (Video Album)",
+   "year": 2022,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7314dcb9a9.m4a",
+   "cover": "library/covers/7314dcb9a9.jpg",
+   "color": "#5ca39b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:02:58Z",
+   "mime": "audio/mp4",
+   "size": 3070134,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:u-V3ZxvcMmk",
+   "story": "library/stories/7314dcb9a9.jpg"
+  },
+  {
+   "id": "86033943ef",
+   "title": "Santé",
+   "artist": "Stromae",
+   "artists": [
+    "Stromae"
+   ],
+   "album": "Multitude (Video Album)",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/86033943ef.m4a",
+   "cover": "library/covers/86033943ef.jpg",
+   "color": "#5ca39b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:02:47Z",
+   "mime": "audio/mp4",
+   "size": 3074637,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:FrSTfwlkO8s",
+   "story": "library/stories/86033943ef.jpg"
+  },
+  {
+   "id": "f9c862a5a7",
+   "title": "Ta fête",
+   "artist": "Stromae",
+   "artists": [
+    "Stromae"
+   ],
+   "album": "Racine carrée",
+   "year": 2013,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f9c862a5a7.m4a",
+   "cover": "library/covers/f9c862a5a7.jpg",
+   "color": "#ed8612",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:02:35Z",
+   "mime": "audio/mp4",
+   "size": 3250746,
+   "storage": "release",
+   "lufs": -15.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:1PxAgAbkY-8",
+   "story": "library/stories/f9c862a5a7.jpg"
+  },
+  {
+   "id": "ddae63939d",
+   "title": "carmen",
+   "artist": "Stromae",
+   "artists": [
+    "Stromae"
+   ],
+   "album": "Racine carrée",
+   "year": 2015,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ddae63939d.m4a",
+   "cover": "library/covers/ddae63939d.jpg",
+   "color": "#ed8612",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:02:19Z",
+   "mime": "audio/mp4",
+   "size": 3514734,
+   "storage": "release",
+   "lufs": -17.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:g8Z5mMbbd48",
+   "story": "library/stories/ddae63939d.jpg"
+  },
+  {
+   "id": "9f7a1a924b",
+   "title": "Tous les mêmes",
+   "artist": "Stromae",
+   "artists": [
+    "Stromae"
+   ],
+   "album": "Racine carrée",
+   "year": 2013,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "tr",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.18,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9f7a1a924b.m4a",
+   "cover": "library/covers/9f7a1a924b.jpg",
+   "color": "#ed8612",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:02:08Z",
+   "mime": "audio/mp4",
+   "size": 3513241,
+   "storage": "release",
+   "lufs": -14.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:IAsPMfJSqxI",
+   "story": "library/stories/9f7a1a924b.jpg"
+  },
+  {
+   "id": "528a9b49ba",
+   "title": "Formidable",
+   "artist": "Stromae",
+   "artists": [
+    "Stromae"
+   ],
+   "album": "Formidable",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 144,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 293.22,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/528a9b49ba.m4a",
+   "cover": "library/covers/528a9b49ba.jpg",
+   "color": "#e9bc16",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:01:56Z",
+   "mime": "audio/mp4",
+   "size": 4743060,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:uzC0k2M8vjg",
+   "story": "library/stories/528a9b49ba.jpg"
+  },
+  {
+   "id": "717e3c6583",
+   "title": "Papaoutai",
+   "artist": "Stromae",
+   "artists": [
+    "Stromae"
+   ],
+   "album": "Racine carrée",
+   "year": 2013,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/717e3c6583.m4a",
+   "cover": "library/covers/717e3c6583.jpg",
+   "color": "#ed8612",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:01:44Z",
+   "mime": "audio/mp4",
+   "size": 3762205,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:bWWyKpUSDGQ",
+   "story": "library/stories/717e3c6583.jpg"
+  },
+  {
+   "id": "6280ac709a",
+   "title": "alors on danse (stromae)",
+   "artist": "JHØNMAKER",
+   "artists": [
+    "JHØNMAKER"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 216.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6280ac709a.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:01:32Z",
+   "mime": "audio/mp4",
+   "size": 3495153,
+   "storage": "release",
+   "lufs": -5.4,
+   "gain": -8.6,
+   "via": "audio",
+   "fileKey": "yt:ZG1XOgH2JpM",
+   "story": "library/stories/6280ac709a.jpg"
+  },
+  {
+   "id": "b19e275b4c",
+   "title": "Без мозгов",
+   "artist": "TEMNEE, Клава Кока",
+   "artists": [
+    "TEMNEE",
+    "Клава Кока"
+   ],
+   "album": "Без мозгов",
+   "year": 2024,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 168.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b19e275b4c.m4a",
+   "cover": "library/covers/b19e275b4c.jpg",
+   "color": "#417e9a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:01:23Z",
+   "mime": "audio/mp4",
+   "size": 2724310,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:qlwxX8CjXYc",
+   "story": "library/stories/b19e275b4c.jpg"
+  },
+  {
+   "id": "2c2ce72c76",
+   "title": "Катастрофа",
+   "artist": "Клава Кока",
+   "artists": [
+    "Клава Кока"
+   ],
+   "album": "Катастрофа",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 127.14,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/2c2ce72c76.m4a",
+   "cover": "library/covers/2c2ce72c76.jpg",
+   "color": "#efcf10",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:01:11Z",
+   "mime": "audio/mp4",
+   "size": 2058388,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:fTeugQNI97U",
+   "story": "library/stories/2c2ce72c76.jpg"
+  },
+  {
+   "id": "26087ddc47",
+   "title": "Замуж",
+   "artist": "Клава Кока",
+   "artists": [
+    "Клава Кока"
+   ],
+   "album": "Замуж",
+   "year": 2023,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 160.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/26087ddc47.m4a",
+   "cover": "library/covers/26087ddc47.jpg",
+   "color": "#ec1364",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:00:58Z",
+   "mime": "audio/mp4",
+   "size": 2599927,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:tBLJDF2sB5w",
+   "story": "library/stories/26087ddc47.jpg"
+  },
+  {
+   "id": "da4abf35a7",
+   "title": "ЛА ЛА ЛА",
+   "artist": "Клава Кока",
+   "artists": [
+    "Клава Кока"
+   ],
+   "album": "ЛА ЛА ЛА",
+   "year": 2021,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 160.68,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/da4abf35a7.m4a",
+   "cover": "library/covers/da4abf35a7.jpg",
+   "color": "#5a2fd0",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:00:48Z",
+   "mime": "audio/mp4",
+   "size": 2600642,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:UYdT3XJxScQ",
+   "story": "library/stories/da4abf35a7.jpg"
+  },
+  {
+   "id": "2b541c5db5",
+   "title": "Пьяную домой",
+   "artist": "Клава Кока",
+   "artists": [
+    "Клава Кока"
+   ],
+   "album": "Пьяную домой",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 155.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/2b541c5db5.m4a",
+   "cover": "library/covers/2b541c5db5.jpg",
+   "color": "#583f37",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:00:36Z",
+   "mime": "audio/mp4",
+   "size": 2522638,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:ioP5xmSi09A",
+   "story": "library/stories/2b541c5db5.jpg"
+  },
+  {
+   "id": "0598a001f4",
+   "title": "Мне пох",
+   "artist": "Клава Кока, MORGENSHTERN",
+   "artists": [
+    "Клава Кока",
+    "MORGENSHTERN"
+   ],
+   "album": "Неприлично о личном",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 158.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0598a001f4.m4a",
+   "cover": "library/covers/0598a001f4.jpg",
+   "color": "#b4764b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:00:26Z",
+   "mime": "audio/mp4",
+   "size": 2570736,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:69gdP_paJ_0",
+   "story": "library/stories/0598a001f4.jpg"
+  },
+  {
+   "id": "198fecabc2",
+   "title": "Зая",
+   "artist": "Клава Кока",
+   "artists": [
+    "Клава Кока"
+   ],
+   "album": "Зая",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 161.68,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/198fecabc2.m4a",
+   "cover": "library/covers/198fecabc2.jpg",
+   "color": "#12b0ed",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:00:14Z",
+   "mime": "audio/mp4",
+   "size": 2616812,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:qA_1u_FuVdI",
+   "story": "library/stories/198fecabc2.jpg"
+  },
+  {
+   "id": "c7193b2344",
+   "title": "Краш",
+   "artist": "Клава Кока, NILETTO",
+   "artists": [
+    "Клава Кока",
+    "NILETTO"
+   ],
+   "album": "Краш",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 171.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c7193b2344.m4a",
+   "cover": "library/covers/c7193b2344.jpg",
+   "color": "#0d5c82",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:00:03Z",
+   "mime": "audio/mp4",
+   "size": 2770784,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:KWMmtFhT_Rc",
+   "story": "library/stories/c7193b2344.jpg"
+  },
+  {
+   "id": "a4017765ce",
+   "title": "Покинула чат",
+   "artist": "Клава Кока",
+   "artists": [
+    "Клава Кока"
+   ],
+   "album": "Покинула чат",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 173.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a4017765ce.m4a",
+   "cover": "library/covers/a4017765ce.jpg",
+   "color": "#6c2225",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:59:52Z",
+   "mime": "audio/mp4",
+   "size": 2805339,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:oEem4-G-4_8",
+   "story": "library/stories/a4017765ce.jpg"
+  },
+  {
+   "id": "97f7b9cbee",
+   "title": "На тату",
+   "artist": "Мари Краймбрери",
+   "artists": [
+    "Мари Краймбрери"
+   ],
+   "album": "Переобулась",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/97f7b9cbee.m4a",
+   "cover": "library/covers/97f7b9cbee.jpg",
+   "color": "#6d2226",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:59:42Z",
+   "mime": "audio/mp4",
+   "size": 3715675,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:2ygg-tOKrHU",
+   "story": "library/stories/97f7b9cbee.jpg"
+  },
+  {
+   "id": "cb7e50f784",
+   "title": "Случилась осень",
+   "artist": "Мари Краймбрери",
+   "artists": [
+    "Мари Краймбрери"
+   ],
+   "album": "Случилась осень",
+   "year": 2023,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 184.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cb7e50f784.m4a",
+   "cover": "library/covers/cb7e50f784.jpg",
+   "color": "#0a5085",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:59:33Z",
+   "mime": "audio/mp4",
+   "size": 2979199,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:Kz4och_JQf8",
+   "story": "library/stories/cb7e50f784.jpg"
+  },
+  {
+   "id": "0920f0ea16",
+   "title": "Иначе всё это зря",
+   "artist": "Мари Краймбрери",
+   "artists": [
+    "Мари Краймбрери"
+   ],
+   "album": "Иначе всё это зря",
+   "year": 2023,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 178.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0920f0ea16.m4a",
+   "cover": "library/covers/0920f0ea16.jpg",
+   "color": "#9c7d63",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:59:22Z",
+   "mime": "audio/mp4",
+   "size": 2896284,
+   "storage": "release",
+   "lufs": -6.5,
+   "gain": -7.5,
+   "via": "audio",
+   "fileKey": "yt:IHBOU-XwF58",
+   "story": "library/stories/0920f0ea16.jpg"
+  },
+  {
+   "id": "e01fc670fa",
+   "title": "Нравится жить",
+   "artist": "Мари Краймбрери",
+   "artists": [
+    "Мари Краймбрери"
+   ],
+   "album": "Нравится жить",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 181.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e01fc670fa.m4a",
+   "cover": "library/covers/e01fc670fa.jpg",
+   "color": "#6a423e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:59:13Z",
+   "mime": "audio/mp4",
+   "size": 2931982,
+   "storage": "release",
+   "lufs": -6.5,
+   "gain": -7.5,
+   "via": "audio",
+   "fileKey": "yt:NSJQe6Rjy48",
+   "story": "library/stories/e01fc670fa.jpg"
+  },
+  {
+   "id": "a505dbb11c",
+   "title": "Если устал",
+   "artist": "Мари Краймбрери",
+   "artists": [
+    "Мари Краймбрери"
+   ],
+   "album": "Если устал",
+   "year": 2022,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 197.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a505dbb11c.m4a",
+   "cover": "library/covers/a505dbb11c.jpg",
+   "color": "#917d6e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:59:02Z",
+   "mime": "audio/mp4",
+   "size": 3192123,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:ECVmjiq0u3k",
+   "story": "library/stories/a505dbb11c.jpg"
+  },
+  {
+   "id": "becdc21599",
+   "title": "Палево",
+   "artist": "Мари Краймбрери",
+   "artists": [
+    "Мари Краймбрери"
+   ],
+   "album": "Переобулась",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 224.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/becdc21599.m4a",
+   "cover": "library/covers/becdc21599.jpg",
+   "color": "#6d2226",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:58:52Z",
+   "mime": "audio/mp4",
+   "size": 3634865,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:vpaXs-rGWzE",
+   "story": "library/stories/becdc21599.jpg"
+  },
+  {
+   "id": "9fec86a8d6",
+   "title": "AMORE",
+   "artist": "Мари Краймбрери",
+   "artists": [
+    "Мари Краймбрери"
+   ],
+   "album": "AMORE",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 194.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9fec86a8d6.m4a",
+   "cover": "library/covers/9fec86a8d6.jpg",
+   "color": "#666b6d",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:58:43Z",
+   "mime": "audio/mp4",
+   "size": 3140226,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:gr8QXYTovbQ",
+   "story": "library/stories/9fec86a8d6.jpg"
+  },
+  {
+   "id": "0a02787a6f",
+   "title": "Мне так хорошо",
+   "artist": "Мари Краймбрери",
+   "artists": [
+    "Мари Краймбрери"
+   ],
+   "album": "Мне так хорошо",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 206.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0a02787a6f.m4a",
+   "cover": "library/covers/0a02787a6f.jpg",
+   "color": "#adb748",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:58:34Z",
+   "mime": "audio/mp4",
+   "size": 3343528,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:RbW_93jduZU",
+   "story": "library/stories/0a02787a6f.jpg"
+  },
+  {
+   "id": "fe40482a8f",
+   "title": "Пряталась в ванной",
+   "artist": "Мари Краймбрери",
+   "artists": [
+    "Мари Краймбрери"
+   ],
+   "album": "Пряталась в ванной",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/fe40482a8f.m4a",
+   "cover": "library/covers/fe40482a8f.jpg",
+   "color": "#837473",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:58:26Z",
+   "mime": "audio/mp4",
+   "size": 3079535,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:gC8xn5nx-c4",
+   "story": "library/stories/fe40482a8f.jpg"
+  },
+  {
+   "id": "4fa5666772",
+   "title": "Океан",
+   "artist": "Мари Краймбрери",
+   "artists": [
+    "Мари Краймбрери"
+   ],
+   "album": "Океан",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 208.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4fa5666772.m4a",
+   "cover": "library/covers/4fa5666772.jpg",
+   "color": "#a08e5f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:58:17Z",
+   "mime": "audio/mp4",
+   "size": 3368631,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:6ZbwALMsYOs",
+   "story": "library/stories/4fa5666772.jpg"
+  },
+  {
+   "id": "f742de8610",
+   "title": "Быть Счастливой",
+   "artist": "ARTIK, ASTI, Artik & Asti",
+   "artists": [
+    "ARTIK",
+    "ASTI",
+    "Artik & Asti"
+   ],
+   "album": "Быть Счастливой",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f742de8610.m4a",
+   "cover": "library/covers/f742de8610.jpg",
+   "color": "#890611",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:58:04Z",
+   "mime": "audio/mp4",
+   "size": 3744614,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:oKD4p_J1ieY",
+   "story": "library/stories/f742de8610.jpg"
+  },
+  {
+   "id": "3451186277",
+   "title": "Модный Поп",
+   "artist": "ARTIK, ASTI, Artik & Asti",
+   "artists": [
+    "ARTIK",
+    "ASTI",
+    "Artik & Asti"
+   ],
+   "album": "Модный Поп",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.79,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3451186277.m4a",
+   "cover": "library/covers/3451186277.jpg",
+   "color": "#22aadd",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:57:52Z",
+   "mime": "audio/mp4",
+   "size": 3136148,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:N0nEDgmqHoU",
+   "story": "library/stories/3451186277.jpg"
+  },
+  {
+   "id": "92b8e97bae",
+   "title": "Качели",
+   "artist": "ARTIK, ASTI, Artik & Asti",
+   "artists": [
+    "ARTIK",
+    "ASTI",
+    "Artik & Asti"
+   ],
+   "album": "Качели",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/92b8e97bae.m4a",
+   "cover": "library/covers/92b8e97bae.jpg",
+   "color": "#d56d2a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:57:40Z",
+   "mime": "audio/mp4",
+   "size": 3658586,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:U-pQzrlGDIc",
+   "story": "library/stories/92b8e97bae.jpg"
+  },
+  {
+   "id": "3eadb33800",
+   "title": "Вселенная",
+   "artist": "ARTIK, ASTI, Artik & Asti",
+   "artists": [
+    "ARTIK",
+    "ASTI",
+    "Artik & Asti"
+   ],
+   "album": "Вселенная",
+   "year": 2023,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.5,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3eadb33800.m4a",
+   "cover": "library/covers/3eadb33800.jpg",
+   "color": "#1a4d75",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:57:29Z",
+   "mime": "audio/mp4",
+   "size": 3826736,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:rStdsG-Qb-o",
+   "story": "library/stories/3eadb33800.jpg"
+  },
+  {
+   "id": "3b7e28431b",
+   "title": "Под гипнозом",
+   "artist": "ARTIK, ASTI, Artik & Asti, Seville, MG ZEA, Selen Orchestra",
+   "artists": [
+    "ARTIK",
+    "ASTI",
+    "Artik & Asti",
+    "Seville",
+    "MG ZEA",
+    "Selen Orchestra"
+   ],
+   "album": "7 (Part 1)",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 337.18,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3b7e28431b.m4a",
+   "cover": "library/covers/3b7e28431b.jpg",
+   "color": "#73008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:57:17Z",
+   "mime": "audio/mp4",
+   "size": 5453987,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:EGTve67nArU",
+   "story": "library/stories/3b7e28431b.jpg"
+  },
+  {
+   "id": "c39e4d00a4",
+   "title": "Девочка танцуй",
+   "artist": "ARTIK, ASTI",
+   "artists": [
+    "ARTIK",
+    "ASTI"
+   ],
+   "album": "7 (Part 2)",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.1,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c39e4d00a4.m4a",
+   "cover": "library/covers/c39e4d00a4.jpg",
+   "color": "#a41b01",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:57:01Z",
+   "mime": "audio/mp4",
+   "size": 4353174,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:Jb1_hbjD8tQ",
+   "story": "library/stories/c39e4d00a4.jpg"
+  },
+  {
+   "id": "96d2b7437f",
+   "title": "Как снимали: Artik & Asti - Грустный дэнс (и не только)",
+   "artist": "ОЛЕЖЭ",
+   "artists": [
+    "ОЛЕЖЭ"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 123.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/96d2b7437f.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:56:49Z",
+   "mime": "audio/mp4",
+   "size": 1990123,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:Cpez4o9MxDM",
+   "story": "library/stories/96d2b7437f.jpg"
+  },
+  {
+   "id": "3c43150361",
+   "title": "Fly",
+   "artist": "Zivert",
+   "artists": [
+    "Zivert"
+   ],
+   "album": "Vinyl #1",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3c43150361.m4a",
+   "cover": "library/covers/3c43150361.jpg",
+   "color": "#667a14",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:56:41Z",
+   "mime": "audio/mp4",
+   "size": 3134313,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:ldC8ra6Bw3Y",
+   "story": "library/stories/3c43150361.jpg"
+  },
   {
    "id": "eeebb6707a",
    "title": "Эгоистка",
