@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T16:24:34Z",
- "count": 1759,
+ "updatedAt": "2026-11-30T16:55:20Z",
+ "count": 1823,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -10809,7 +10809,9 @@
    "checked": "2026-11-30T16:09:56Z",
    "verifiedAt": "2026-11-30T16:09:56Z",
    "fans": 60486,
-   "albums": 393
+   "albums": 393,
+   "itunesId": 3579411,
+   "apple": "https://music.apple.com/us/artist/alka-yagnik/3579411"
   },
   "DJ Rik": {
    "aliases": [],
@@ -11106,7 +11108,15 @@
    "aliases": [
     "Vishal-Shekhar"
    ],
-   "verified": false
+   "verified": true,
+   "deezerId": 7760,
+   "deezer": "https://www.deezer.com/artist/7760",
+   "image": "library/artists/vishal-shexar.jpg",
+   "color": "#73635c",
+   "checked": "2026-11-30T16:29:54Z",
+   "verifiedAt": "2026-11-30T16:29:54Z",
+   "fans": 8669,
+   "albums": 219
   },
   "Salim-Sulaiman": {
    "aliases": [],
@@ -11223,9 +11233,3370 @@
    "albums": 491,
    "itunesId": 18056658,
    "apple": "https://music.apple.com/us/artist/sonu-nigam/18056658"
+  },
+  "Lata Mangeshkar": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 10587,
+   "itunesId": 14291575,
+   "deezer": "https://www.deezer.com/artist/10587",
+   "apple": "https://music.apple.com/us/artist/lata-mangeshkar/14291575",
+   "image": "library/artists/lata-mangeshkar.jpg",
+   "color": "#c65c39",
+   "checked": "2026-11-30T16:30:07Z",
+   "verifiedAt": "2026-11-30T16:30:07Z",
+   "fans": 88579,
+   "albums": 95
+  },
+  "Javed Akhtar": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 98639,
+   "deezer": "https://www.deezer.com/artist/98639",
+   "image": "library/artists/javed-axtar.jpg",
+   "color": "#5a5a5a",
+   "checked": "2026-11-30T16:30:07Z",
+   "verifiedAt": "2026-11-30T16:30:07Z",
+   "fans": 3003,
+   "albums": 159
+  },
+  "Late Madan Mohan": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4833664,
+   "deezer": "https://www.deezer.com/artist/4833664",
+   "image": "library/artists/late-madan-mohan.jpg",
+   "color": "#e6b719",
+   "checked": "2026-11-30T16:30:07Z",
+   "verifiedAt": "2026-11-30T16:30:07Z",
+   "fans": 1034,
+   "albums": 14
+  },
+  "Dileep Bajaj": {
+   "aliases": [],
+   "verified": false
+  },
+  "Hema Sardesai": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 322880,
+   "deezer": "https://www.deezer.com/artist/322880",
+   "image": "library/artists/hema-sardesai.jpg",
+   "color": "#a97756",
+   "checked": "2026-11-30T16:30:28Z",
+   "verifiedAt": "2026-11-30T16:30:28Z",
+   "fans": 1103,
+   "albums": 29
+  },
+  "Udit Narayan": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 71798,
+   "deezer": "https://www.deezer.com/artist/71798",
+   "image": "library/artists/udit-narayan.jpg",
+   "color": "#0b5a84",
+   "checked": "2026-11-30T16:31:21Z",
+   "verifiedAt": "2026-11-30T16:31:21Z",
+   "fans": 67647,
+   "albums": 490,
+   "itunesId": 18485031,
+   "apple": "https://music.apple.com/us/artist/udit-narayan/18485031"
+  },
+  "Kumar Sanu": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 70758,
+   "itunesId": 17731266,
+   "deezer": "https://www.deezer.com/artist/70758",
+   "apple": "https://music.apple.com/us/artist/kumar-sanu/17731266",
+   "image": "library/artists/kumar-sanu.jpg",
+   "color": "#e66c19",
+   "checked": "2026-11-30T16:31:32Z",
+   "verifiedAt": "2026-11-30T16:31:32Z",
+   "fans": 47482,
+   "albums": 489
+  },
+  "Jatin Lalit": {
+   "aliases": [
+    "Jatin-Lalit"
+   ],
+   "verified": true,
+   "deezerId": 124682,
+   "itunesId": 153634002,
+   "deezer": "https://www.deezer.com/artist/124682",
+   "apple": "https://music.apple.com/ru/artist/jatin-lalit/153634002",
+   "image": "library/artists/jatin-lalit.jpg",
+   "color": "#0e0689",
+   "checked": "2026-11-30T16:31:43Z",
+   "verifiedAt": "2026-11-30T16:31:43Z",
+   "fans": 8646,
+   "albums": 108
+  },
+  "Hetal Art": {
+   "aliases": [],
+   "verified": false
+  },
+  "Abhijeet Bhattacharya": {
+   "aliases": [],
+   "verified": false
+  },
+  "Raj Barman": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 11351992,
+   "deezer": "https://www.deezer.com/artist/11351992",
+   "image": "library/artists/raj-barman.jpg",
+   "color": "#476889",
+   "checked": "2026-11-30T16:32:25Z",
+   "verifiedAt": "2026-11-30T16:32:25Z",
+   "fans": 202,
+   "albums": 297
+  },
+  "Sadhana Sargam": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 103068,
+   "deezer": "https://www.deezer.com/artist/103068",
+   "image": "library/artists/sadhana-sargam.jpg",
+   "color": "#8a3319",
+   "checked": "2026-11-30T16:33:03Z",
+   "verifiedAt": "2026-11-30T16:33:03Z",
+   "fans": 6452,
+   "albums": 492
+  },
+  "Kavita Subrahmanyam": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5303618,
+   "deezer": "https://www.deezer.com/artist/5303618",
+   "image": "library/artists/kavita-subrahmanyam.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T16:33:14Z",
+   "verifiedAt": "2026-11-30T16:33:14Z",
+   "fans": 0,
+   "albums": 1
+  },
+  "Chitra": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 109107,
+   "deezer": "https://www.deezer.com/artist/109107",
+   "image": "library/artists/chitra.jpg",
+   "color": "#77738c",
+   "checked": "2026-11-30T16:33:58Z",
+   "verifiedAt": "2026-11-30T16:33:58Z",
+   "fans": 1861,
+   "albums": 77
+  },
+  "Ibrahim Ashq": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1391365,
+   "deezer": "https://www.deezer.com/artist/1391365",
+   "image": "library/artists/ibrahim-ashq.jpg",
+   "color": "#0386c2",
+   "checked": "2026-11-30T16:33:58Z",
+   "verifiedAt": "2026-11-30T16:33:58Z",
+   "fans": 4,
+   "albums": 2
+  },
+  "Badshah": {
+   "aliases": [
+    "BADSHAH"
+   ],
+   "verified": true,
+   "deezerId": 1093616,
+   "itunesId": 214832525,
+   "deezer": "https://www.deezer.com/artist/1093616",
+   "apple": "https://music.apple.com/us/artist/badshah/214832525",
+   "image": "library/artists/badshah.jpg",
+   "color": "#0c0c83",
+   "checked": "2026-11-30T16:34:32Z",
+   "verifiedAt": "2026-11-30T16:34:32Z",
+   "fans": 76866,
+   "albums": 293
+  },
+  "Aastha Gill": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 8185380,
+   "deezer": "https://www.deezer.com/artist/8185380",
+   "image": "library/artists/aastha-gill.jpg",
+   "color": "#0c833b",
+   "checked": "2026-11-30T16:34:32Z",
+   "verifiedAt": "2026-11-30T16:34:32Z",
+   "fans": 8373,
+   "albums": 69
+  },
+  "Payal Dev": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5283058,
+   "deezer": "https://www.deezer.com/artist/5283058",
+   "image": "library/artists/payal-dev.jpg",
+   "color": "#701f35",
+   "checked": "2026-11-30T16:34:43Z",
+   "verifiedAt": "2026-11-30T16:34:43Z",
+   "fans": 2734,
+   "albums": 225
+  },
+  "AASTHA": {
+   "aliases": [
+    "Aastha"
+   ],
+   "verified": false
+  },
+  "Nikhita Gandhi": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 7099947,
+   "deezer": "https://www.deezer.com/artist/7099947",
+   "image": "library/artists/nixita-gandhi.jpg",
+   "color": "#836d5b",
+   "checked": "2026-11-30T16:35:25Z",
+   "verifiedAt": "2026-11-30T16:35:25Z",
+   "fans": 574,
+   "albums": 209
+  },
+  "Jacqueline Fernandez": {
+   "aliases": [],
+   "verified": false
+  },
+  "Amaal Mallik": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 7269486,
+   "deezer": "https://www.deezer.com/artist/7269486",
+   "image": "library/artists/amaal-mallik.jpg",
+   "color": "#062b89",
+   "checked": "2026-11-30T16:41:53Z",
+   "verifiedAt": "2026-11-30T16:41:53Z",
+   "fans": 10045,
+   "albums": 173
+  },
+  "Fazilpuria": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5897297,
+   "deezer": "https://www.deezer.com/artist/5897297",
+   "image": "library/artists/fazilpuria.jpg",
+   "color": "#772018",
+   "checked": "2026-11-30T16:41:53Z",
+   "verifiedAt": "2026-11-30T16:41:53Z",
+   "fans": 1739,
+   "albums": 37
+  },
+  "Sukriti Kakar": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5301816,
+   "deezer": "https://www.deezer.com/artist/5301816",
+   "image": "library/artists/sukriti-kakar.jpg",
+   "color": "#755441",
+   "checked": "2026-11-30T16:41:53Z",
+   "verifiedAt": "2026-11-30T16:41:53Z",
+   "fans": 4060,
+   "albums": 54
+  },
+  "Neha Kakkar": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 129846,
+   "deezer": "https://www.deezer.com/artist/129846",
+   "image": "library/artists/neha-kakkar.jpg",
+   "color": "#ab6d2c",
+   "checked": "2026-11-30T16:41:54Z",
+   "verifiedAt": "2026-11-30T16:41:54Z",
+   "fans": 75067,
+   "albums": 309
+  },
+  "Lakhwinder Wadali": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1643611,
+   "deezer": "https://www.deezer.com/artist/1643611",
+   "image": "library/artists/laxwinder-wadali.jpg",
+   "color": "#927148",
+   "checked": "2026-11-30T16:42:05Z",
+   "verifiedAt": "2026-11-30T16:42:05Z",
+   "fans": 236,
+   "albums": 95
+  },
+  "Lucky Noor": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 6446042,
+   "deezer": "https://www.deezer.com/artist/6446042",
+   "image": "library/artists/lucky-noor.jpg",
+   "color": "#49699c",
+   "checked": "2026-11-30T16:42:05Z",
+   "verifiedAt": "2026-11-30T16:42:05Z",
+   "fans": 2
+  },
+  "AS Music Ltd": {
+   "aliases": [],
+   "verified": false
+  },
+  "YO YO HONEY SINGH": {
+   "aliases": [
+    "Yo Yo Honey Singh"
+   ],
+   "verified": true,
+   "deezerId": 1511979,
+   "itunesId": 479406160,
+   "deezer": "https://www.deezer.com/artist/1511979",
+   "apple": "https://music.apple.com/us/artist/yo-yo-honey-singh/479406160",
+   "image": "library/artists/yo-yo-honey-singh.jpg",
+   "color": "#aaff00",
+   "checked": "2026-11-30T16:42:24Z",
+   "verifiedAt": "2026-11-30T16:42:24Z",
+   "fans": 112280,
+   "albums": 248
+  },
+  "LILL GOLLU": {
+   "aliases": [],
+   "verified": false
+  },
+  "Planet Recordz": {
+   "aliases": [],
+   "verified": false
+  },
+  "Singhsta": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 8436574,
+   "deezer": "https://www.deezer.com/artist/8436574",
+   "image": "library/artists/singhsta.jpg",
+   "color": "#84533f",
+   "checked": "2026-11-30T16:43:35Z",
+   "verifiedAt": "2026-11-30T16:43:35Z",
+   "fans": 22,
+   "albums": 26
+  },
+  "Pinaki": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 7602058,
+   "deezer": "https://www.deezer.com/artist/7602058",
+   "image": "library/artists/pinaki.jpg",
+   "color": "#12597d",
+   "checked": "2026-11-30T16:43:36Z",
+   "verifiedAt": "2026-11-30T16:43:36Z",
+   "fans": 2,
+   "albums": 5
+  },
+  "Sean": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 408768462,
+   "deezer": "https://www.deezer.com/artist/408768462",
+   "image": "library/artists/sean.jpg",
+   "color": "#7d3232",
+   "checked": "2026-11-30T16:43:36Z",
+   "verifiedAt": "2026-11-30T16:43:36Z",
+   "fans": 0,
+   "albums": 3
+  },
+  "Allistair": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4349181,
+   "deezer": "https://www.deezer.com/artist/4349181",
+   "image": "library/artists/allistair.jpg",
+   "color": "#82100c",
+   "checked": "2026-11-30T16:43:36Z",
+   "verifiedAt": "2026-11-30T16:43:36Z",
+   "fans": 95,
+   "albums": 16
+  },
+  "AP Dhillon": {
+   "aliases": [
+    "AP DHILLON"
+   ],
+   "verified": true,
+   "deezerId": 76708242,
+   "itunesId": 1484701109,
+   "deezer": "https://www.deezer.com/artist/76708242",
+   "apple": "https://music.apple.com/us/artist/ap-dhillon/1484701109",
+   "image": "library/artists/ap-dhillon.jpg",
+   "color": "#56413a",
+   "checked": "2026-11-30T16:43:58Z",
+   "verifiedAt": "2026-11-30T16:43:58Z",
+   "fans": 29037,
+   "albums": 48
+  },
+  "Gurinder Gill": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 77743632,
+   "deezer": "https://www.deezer.com/artist/77743632",
+   "image": "library/artists/gurinder-gill.jpg",
+   "color": "#897569",
+   "checked": "2026-11-30T16:43:58Z",
+   "verifiedAt": "2026-11-30T16:43:58Z",
+   "fans": 9668,
+   "albums": 27
+  },
+  "Shinda Kahlon": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 76708272,
+   "deezer": "https://www.deezer.com/artist/76708272",
+   "image": "library/artists/shinda-kahlon.jpg",
+   "color": "#7c7c7a",
+   "checked": "2026-11-30T16:43:59Z",
+   "verifiedAt": "2026-11-30T16:43:59Z",
+   "fans": 3725,
+   "albums": 12
+  },
+  "Gminxr": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 76708252,
+   "deezer": "https://www.deezer.com/artist/76708252",
+   "image": "library/artists/gminxr.jpg",
+   "color": "#9a7c65",
+   "checked": "2026-11-30T16:43:59Z",
+   "verifiedAt": "2026-11-30T16:43:59Z",
+   "fans": 2739,
+   "albums": 23
+  },
+  "Intense": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 97110,
+   "deezer": "https://www.deezer.com/artist/97110",
+   "image": "library/artists/intense.jpg",
+   "color": "#7c5a4b",
+   "checked": "2026-11-30T16:44:10Z",
+   "verifiedAt": "2026-11-30T16:44:10Z",
+   "fans": 3853,
+   "albums": 109
+  },
+  "Gurinder Gill | AP Dhillon new song": {
+   "aliases": [],
+   "verified": false
+  },
+  "Sidhu Moose Wala": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 12423322,
+   "itunesId": 1257856923,
+   "deezer": "https://www.deezer.com/artist/12423322",
+   "apple": "https://music.apple.com/us/artist/sidhu-moose-wala/1257856923",
+   "image": "library/artists/sidhu-moose-wala.jpg",
+   "color": "#c9b936",
+   "checked": "2026-11-30T16:47:52Z",
+   "verifiedAt": "2026-11-30T16:47:52Z",
+   "fans": 37787,
+   "albums": 121
+  },
+  "Bohemia": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 891590,
+   "itunesId": 6616234,
+   "deezer": "https://www.deezer.com/artist/891590",
+   "apple": "https://music.apple.com/us/artist/bohemia/6616234",
+   "image": "library/artists/bohemia.jpg",
+   "color": "#c92722",
+   "checked": "2026-11-30T16:50:11Z",
+   "verifiedAt": "2026-11-30T16:50:11Z",
+   "fans": 10755,
+   "albums": 156
+  },
+  "Sunny Malton": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5511125,
+   "deezer": "https://www.deezer.com/artist/5511125",
+   "image": "library/artists/sunny-malton.jpg",
+   "color": "#7c7b7b",
+   "checked": "2026-11-30T16:50:51Z",
+   "verifiedAt": "2026-11-30T16:50:51Z",
+   "fans": 1340,
+   "albums": 40
+  },
+  "Moose wala": {
+   "aliases": [],
+   "verified": false
+  },
+  "Amrit Maan": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5368682,
+   "itunesId": 662129804,
+   "deezer": "https://www.deezer.com/artist/5368682",
+   "apple": "https://music.apple.com/us/artist/amrit-maan/662129804",
+   "image": "library/artists/amrit-maan.jpg",
+   "color": "#db5724",
+   "checked": "2026-11-30T16:52:31Z",
+   "verifiedAt": "2026-11-30T16:52:31Z",
+   "fans": 9134,
+   "albums": 144
+  },
+  "Prem Dhillon": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 14393879,
+   "itunesId": 1362328913,
+   "deezer": "https://www.deezer.com/artist/14393879",
+   "apple": "https://music.apple.com/us/artist/prem-dhillon/1362328913",
+   "image": "library/artists/prem-dhillon.jpg",
+   "color": "#7e5f58",
+   "checked": "2026-11-30T16:53:05Z",
+   "verifiedAt": "2026-11-30T16:53:05Z",
+   "fans": 4406,
+   "albums": 75
+  },
+  "Naseeb": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 227635745,
+   "deezer": "https://www.deezer.com/artist/227635745",
+   "image": "library/artists/naseeb.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T16:53:06Z",
+   "verifiedAt": "2026-11-30T16:53:06Z",
+   "fans": 0,
+   "albums": 11
+  },
+  "Wazir Patar": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 11964499,
+   "deezer": "https://www.deezer.com/artist/11964499",
+   "image": "library/artists/wazir-patar.jpg",
+   "color": "#741b1b",
+   "checked": "2026-11-30T16:53:54Z",
+   "verifiedAt": "2026-11-30T16:53:54Z",
+   "fans": 406,
+   "albums": 90
+  },
+  "Shubh": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 14499793,
+   "itunesId": 1585737475,
+   "deezer": "https://www.deezer.com/artist/14499793",
+   "apple": "https://music.apple.com/us/artist/shubh/1585737475",
+   "image": "library/artists/shubh.jpg",
+   "color": "#545555",
+   "checked": "2026-11-30T16:54:19Z",
+   "verifiedAt": "2026-11-30T16:54:19Z",
+   "fans": 16306,
+   "albums": 133
   }
  },
  "songs": [
+  {
+   "id": "c45786a631",
+   "title": "Cheques",
+   "artist": "Shubh",
+   "artists": [
+    "Shubh"
+   ],
+   "album": "Still Rollin",
+   "year": 2023,
+   "genre": "Hip-Hop",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "tr",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 188.62,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c45786a631.m4a",
+   "cover": "library/covers/c45786a631.jpg",
+   "color": "#5e4130",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:55:20Z",
+   "mime": "audio/mp4",
+   "size": 3051339,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:OEo9mz8pljQ",
+   "story": "library/stories/c45786a631.jpg"
+  },
+  {
+   "id": "98aba7094a",
+   "title": "Still Rollin",
+   "artist": "Shubh",
+   "artists": [
+    "Shubh"
+   ],
+   "album": "Still Rollin",
+   "year": 2023,
+   "genre": "Hip-Hop",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "tr",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 171.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/98aba7094a.m4a",
+   "cover": "library/covers/98aba7094a.jpg",
+   "color": "#5e4130",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:54:25Z",
+   "mime": "audio/mp4",
+   "size": 2773723,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:wLRDsTCphbw",
+   "story": "library/stories/98aba7094a.jpg"
+  },
+  {
+   "id": "0c7c2014d2",
+   "title": "GOAT",
+   "artist": "Sidhu Moose Wala, Wazir Patar",
+   "artists": [
+    "Sidhu Moose Wala",
+    "Wazir Patar"
+   ],
+   "album": "Moosetape",
+   "year": 2021,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 214.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0c7c2014d2.m4a",
+   "cover": "library/covers/0c7c2014d2.jpg",
+   "color": "#8d130a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:54:00Z",
+   "mime": "audio/mp4",
+   "size": 3477068,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:uaRYR2k9eEk",
+   "story": "library/stories/0c7c2014d2.jpg"
+  },
+  {
+   "id": "bbcb95f394",
+   "title": "Old Skool",
+   "artist": "Prem Dhillon, Sidhu Moose Wala, Naseeb",
+   "artists": [
+    "Prem Dhillon",
+    "Sidhu Moose Wala",
+    "Naseeb"
+   ],
+   "album": "Old Skool",
+   "year": 2020,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 253.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/bbcb95f394.m4a",
+   "cover": "library/covers/bbcb95f394.jpg",
+   "color": "#693728",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:53:13Z",
+   "mime": "audio/mp4",
+   "size": 4093813,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:uhAct5B7P1s",
+   "story": "library/stories/bbcb95f394.jpg"
+  },
+  {
+   "id": "21e9a0e26a",
+   "title": "Bambiha Bole",
+   "artist": "Amrit Maan, Sidhu Moose Wala",
+   "artists": [
+    "Amrit Maan",
+    "Sidhu Moose Wala"
+   ],
+   "album": "Bambiha Bole (feat. Sidhu Moose Wala)",
+   "year": 2020,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 301.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/21e9a0e26a.m4a",
+   "cover": "library/covers/21e9a0e26a.jpg",
+   "color": "#0c2483",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:52:40Z",
+   "mime": "audio/mp4",
+   "size": 4874430,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:4gxn3mOQl08",
+   "story": "library/stories/21e9a0e26a.jpg"
+  },
+  {
+   "id": "d4178fc1c9",
+   "title": "#Sidhu Moose wala dollar",
+   "artist": "Moose wala",
+   "artists": [
+    "Moose wala"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 160.98,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d4178fc1c9.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:52:04Z",
+   "mime": "audio/mp4",
+   "size": 2604427,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:GWyGVRR-mP4",
+   "story": "library/stories/d4178fc1c9.jpg"
+  },
+  {
+   "id": "9373ed32d5",
+   "title": "Legend",
+   "artist": "Sidhu Moose Wala",
+   "artists": [
+    "Sidhu Moose Wala"
+   ],
+   "album": "Legend",
+   "year": 2019,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "uz",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 278.62,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9373ed32d5.m4a",
+   "cover": "library/covers/9373ed32d5.jpg",
+   "color": "#99664c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:51:47Z",
+   "mime": "audio/mp4",
+   "size": 4508037,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:wLFsWrsqJ6c",
+   "story": "library/stories/9373ed32d5.jpg"
+  },
+  {
+   "id": "b307bc967f",
+   "title": "Just Listen",
+   "artist": "Sidhu Moose Wala, Sunny Malton",
+   "artists": [
+    "Sidhu Moose Wala",
+    "Sunny Malton"
+   ],
+   "album": "Just Listen",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": "Punjabi Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 283.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b307bc967f.m4a",
+   "cover": "library/covers/b307bc967f.jpg",
+   "color": "#7c7b7b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:50:59Z",
+   "mime": "audio/mp4",
+   "size": 4593636,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:FLlJhAAID48",
+   "story": "library/stories/b307bc967f.jpg"
+  },
+  {
+   "id": "d9d24c5b81",
+   "title": "Same Beef",
+   "artist": "Bohemia, Sidhu Moose Wala",
+   "artists": [
+    "Bohemia",
+    "Sidhu Moose Wala"
+   ],
+   "album": "Same Beef",
+   "year": 2019,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 290.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d9d24c5b81.m4a",
+   "cover": "library/covers/d9d24c5b81.jpg",
+   "color": "#ae8351",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:50:19Z",
+   "mime": "audio/mp4",
+   "size": 4697995,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:34d2f8TYkaE",
+   "story": "library/stories/d9d24c5b81.jpg"
+  },
+  {
+   "id": "179b5fe15d",
+   "title": "The Last Ride",
+   "artist": "Sidhu Moose Wala",
+   "artists": [
+    "Sidhu Moose Wala"
+   ],
+   "album": "The Last Ride",
+   "year": 2022,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 262.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/179b5fe15d.m4a",
+   "cover": "library/covers/179b5fe15d.jpg",
+   "color": "#642f2b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:49:44Z",
+   "mime": "audio/mp4",
+   "size": 4243139,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:sF0Pf9WrlLM",
+   "story": "library/stories/179b5fe15d.jpg"
+  },
+  {
+   "id": "54e0230c07",
+   "title": "295",
+   "artist": "Sidhu Moose Wala",
+   "artists": [
+    "Sidhu Moose Wala"
+   ],
+   "album": "Moosetape",
+   "year": 2021,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 270.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/54e0230c07.mp3",
+   "cover": "library/covers/54e0230c07.jpg",
+   "color": "#8d130a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:49:04Z",
+   "mime": "audio/mpeg",
+   "size": 6482060,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:gD4EtH2Plik",
+   "story": "library/stories/54e0230c07.jpg"
+  },
+  {
+   "id": "1087b076d5",
+   "title": "So High",
+   "artist": "Sidhu Moose Wala",
+   "artists": [
+    "Sidhu Moose Wala"
+   ],
+   "album": "So High",
+   "year": 2017,
+   "genre": "Other",
+   "subgenre": "Punjabi",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1087b076d5.mp3",
+   "cover": "library/covers/1087b076d5.jpg",
+   "color": "#82504b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:47:57Z",
+   "mime": "audio/mpeg",
+   "size": 5123087,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:sKK6MOdXrG0",
+   "story": "library/stories/1087b076d5.jpg"
+  },
+  {
+   "id": "c35e3223e1",
+   "title": "Spaceship AP Dhillon",
+   "artist": "AP Dhillon, Gurinder Gill | AP Dhillon new song",
+   "artists": [
+    "AP Dhillon",
+    "Gurinder Gill | AP Dhillon new song"
+   ],
+   "album": "Hidden Gems",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": "Punjabi Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c35e3223e1.m4a",
+   "cover": "library/covers/c35e3223e1.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:46:49Z",
+   "mime": "audio/mp4",
+   "size": 3072098,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:XIDUoQPediM",
+   "story": "library/stories/c35e3223e1.jpg"
+  },
+  {
+   "id": "4ed9a31aa0",
+   "title": "Thodi Si Daaru",
+   "artist": "AP Dhillon, Shreya Ghoshal",
+   "artists": [
+    "AP Dhillon",
+    "Shreya Ghoshal"
+   ],
+   "album": "Thodi Si Daaru",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 340.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4ed9a31aa0.m4a",
+   "cover": "library/covers/4ed9a31aa0.jpg",
+   "color": "#a15f3b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:46:12Z",
+   "mime": "audio/mp4",
+   "size": 5509405,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:COatCg74F70",
+   "story": "library/stories/4ed9a31aa0.jpg"
+  },
+  {
+   "id": "940e795d27",
+   "title": "Desires Ap dhillon gurinder gill shinda kahlon new Punjabi song 2022",
+   "artist": "AP Dhillon",
+   "artists": [
+    "AP Dhillon"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 168.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/940e795d27.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:45:19Z",
+   "mime": "audio/mp4",
+   "size": 2719380,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:fSP_vy45DtM",
+   "story": "library/stories/940e795d27.jpg"
+  },
+  {
+   "id": "6b79c9d5e0",
+   "title": "True Stories",
+   "artist": "AP Dhillon, Shinda Kahlon",
+   "artists": [
+    "AP Dhillon",
+    "Shinda Kahlon"
+   ],
+   "album": "True Stories",
+   "year": 2023,
+   "genre": "Hip-Hop",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "tr",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 121.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6b79c9d5e0.m4a",
+   "cover": "library/covers/6b79c9d5e0.jpg",
+   "color": "#ac8953",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:45:10Z",
+   "mime": "audio/mp4",
+   "size": 1969477,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:Km07GBS8myc",
+   "story": "library/stories/6b79c9d5e0.jpg"
+  },
+  {
+   "id": "e17cce418b",
+   "title": "Dil Nu",
+   "artist": "Shinda Kahlon, AP Dhillon",
+   "artists": [
+    "Shinda Kahlon",
+    "AP Dhillon"
+   ],
+   "album": "Two Hearts Never Break the Same",
+   "year": 2022,
+   "genre": "Pop",
+   "subgenre": "Punjabi Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e17cce418b.m4a",
+   "cover": "library/covers/e17cce418b.jpg",
+   "color": "#5f008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:44:58Z",
+   "mime": "audio/mp4",
+   "size": 3780859,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:vNPwjl-TzQ0",
+   "story": "library/stories/e17cce418b.jpg"
+  },
+  {
+   "id": "eda8fba0db",
+   "title": "With You",
+   "artist": "AP Dhillon",
+   "artists": [
+    "AP Dhillon"
+   ],
+   "album": "With You",
+   "year": 2023,
+   "genre": "Other",
+   "subgenre": "Punjabi",
+   "moods": [
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 155.06,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/eda8fba0db.m4a",
+   "cover": "library/covers/eda8fba0db.jpg",
+   "color": "#3484a4",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:44:47Z",
+   "mime": "audio/mp4",
+   "size": 2508713,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:wScs3JNn8Lg",
+   "story": "library/stories/eda8fba0db.jpg"
+  },
+  {
+   "id": "c7d0cb4046",
+   "title": "Summer High",
+   "artist": "AP Dhillon",
+   "artists": [
+    "AP Dhillon"
+   ],
+   "album": "Summer High",
+   "year": 2022,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 177.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c7d0cb4046.m4a",
+   "cover": "library/covers/c7d0cb4046.jpg",
+   "color": "#f1870a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:44:36Z",
+   "mime": "audio/mp4",
+   "size": 2871083,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:t5IzCyDZmes",
+   "story": "library/stories/c7d0cb4046.jpg"
+  },
+  {
+   "id": "8b5205c7bf",
+   "title": "Insane",
+   "artist": "AP Dhillon, Shinda Kahlon, Gurinder Gill, Gminxr",
+   "artists": [
+    "AP Dhillon",
+    "Shinda Kahlon",
+    "Gurinder Gill",
+    "Gminxr"
+   ],
+   "album": "Insane",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 206.06,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8b5205c7bf.m4a",
+   "cover": "library/covers/8b5205c7bf.jpg",
+   "color": "#7c625d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:44:26Z",
+   "mime": "audio/mp4",
+   "size": 3334502,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:5DlJJbkXQe0",
+   "story": "library/stories/8b5205c7bf.jpg"
+  },
+  {
+   "id": "82ceca5efd",
+   "title": "Excuses",
+   "artist": "AP Dhillon, Gurinder Gill, Intense",
+   "artists": [
+    "AP Dhillon",
+    "Gurinder Gill",
+    "Intense"
+   ],
+   "album": "Excuses",
+   "year": 2020,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "calm"
+   ],
+   "language": "uz",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 176.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/82ceca5efd.m4a",
+   "cover": "library/covers/82ceca5efd.jpg",
+   "color": "#b14e9b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:44:14Z",
+   "mime": "audio/mp4",
+   "size": 2852245,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:x18b0D8sTwo",
+   "story": "library/stories/82ceca5efd.jpg"
+  },
+  {
+   "id": "2b689f5e7a",
+   "title": "Brown Munde",
+   "artist": "AP Dhillon, Gurinder Gill, Shinda Kahlon, Gminxr",
+   "artists": [
+    "AP Dhillon",
+    "Gurinder Gill",
+    "Shinda Kahlon",
+    "Gminxr"
+   ],
+   "album": "Brown Munde",
+   "year": 2020,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 254.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/2b689f5e7a.m4a",
+   "cover": "library/covers/2b689f5e7a.jpg",
+   "color": "#682f2a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:44:05Z",
+   "mime": "audio/mp4",
+   "size": 4116271,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:FM2ykrYbzqg",
+   "story": "library/stories/2b689f5e7a.jpg"
+  },
+  {
+   "id": "4f3dc3acea",
+   "title": "Dheere Dheere",
+   "artist": "YO YO HONEY SINGH",
+   "artists": [
+    "YO YO HONEY SINGH"
+   ],
+   "album": "Dheere Dheere",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4f3dc3acea.m4a",
+   "cover": "library/covers/4f3dc3acea.jpg",
+   "color": "#098acd",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:43:53Z",
+   "mime": "audio/mp4",
+   "size": 3437024,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:nnjSgp0-z-Q",
+   "story": "library/stories/4f3dc3acea.jpg"
+  },
+  {
+   "id": "0bc138de96",
+   "title": "Makhna",
+   "artist": "YO YO HONEY SINGH, Neha Kakkar, Singhsta, Pinaki, Sean, Allistair",
+   "artists": [
+    "YO YO HONEY SINGH",
+    "Neha Kakkar",
+    "Singhsta",
+    "Pinaki",
+    "Sean",
+    "Allistair"
+   ],
+   "album": "Makhna",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 191.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0bc138de96.m4a",
+   "cover": "library/covers/0bc138de96.jpg",
+   "color": "#7d3333",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:43:42Z",
+   "mime": "audio/mp4",
+   "size": 3103205,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:fS4bN_99asc",
+   "story": "library/stories/0bc138de96.jpg"
+  },
+  {
+   "id": "710d6ea599",
+   "title": "Chaar Botal Vodka",
+   "artist": "YO YO HONEY SINGH",
+   "artists": [
+    "YO YO HONEY SINGH"
+   ],
+   "album": "Ragini MMS 2 (Original Motion Picture Soundtrack)",
+   "year": 2014,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/710d6ea599.m4a",
+   "cover": "library/covers/710d6ea599.jpg",
+   "color": "#33147a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:43:30Z",
+   "mime": "audio/mp4",
+   "size": 3654116,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:sUbf9PhT7VQ",
+   "story": "library/stories/710d6ea599.jpg"
+  },
+  {
+   "id": "add4dbfb74",
+   "title": "DOPE SHOPE (OFFICAL VIDEO) | YO YO HONEY SINGH & DEEP MONEY | PLANET RECORDZ | #punjabisong",
+   "artist": "Planet Recordz",
+   "artists": [
+    "Planet Recordz"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 493.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/add4dbfb74.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:43:20Z",
+   "mime": "audio/mp4",
+   "size": 7984231,
+   "storage": "release",
+   "lufs": -19.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:C6xvQ4_l6WI",
+   "story": "library/stories/add4dbfb74.jpg"
+  },
+  {
+   "id": "341b685283",
+   "title": "Angreji Beat (Original Video): Yo Yo Honey Singh | Gippy Grewal | Rimpy Prince | Veet Baljit",
+   "artist": "YO YO HONEY SINGH",
+   "artists": [
+    "YO YO HONEY SINGH"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 247.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/341b685283.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:43:10Z",
+   "mime": "audio/mp4",
+   "size": 3997439,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:YEf_hnXBbyI",
+   "story": "library/stories/341b685283.jpg"
+  },
+  {
+   "id": "9280938edb",
+   "title": "Love Dose",
+   "artist": "YO YO HONEY SINGH",
+   "artists": [
+    "YO YO HONEY SINGH"
+   ],
+   "album": "Desi Kalakaar",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 224.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9280938edb.m4a",
+   "cover": "library/covers/9280938edb.jpg",
+   "color": "#0f3380",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:43:02Z",
+   "mime": "audio/mp4",
+   "size": 3631539,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:gYmVMU2_J0o",
+   "story": "library/stories/9280938edb.jpg"
+  },
+  {
+   "id": "01e1933f61",
+   "title": "Desi Kalakaar",
+   "artist": "YO YO HONEY SINGH",
+   "artists": [
+    "YO YO HONEY SINGH"
+   ],
+   "album": "Desi Kalakaar",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 253.35,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/01e1933f61.m4a",
+   "cover": "library/covers/01e1933f61.jpg",
+   "color": "#0f3380",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:42:51Z",
+   "mime": "audio/mp4",
+   "size": 4099064,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:4MOV2I1QVoU",
+   "story": "library/stories/01e1933f61.jpg"
+  },
+  {
+   "id": "d17cec1d33",
+   "title": "Lungi Dance (From \"Chennai Express\")",
+   "artist": "YO YO HONEY SINGH",
+   "artists": [
+    "YO YO HONEY SINGH"
+   ],
+   "album": "Yo Yo Honey Singh Is Back",
+   "year": 2013,
+   "genre": "Other",
+   "subgenre": "Indian",
+   "moods": [
+    "party",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 275.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d17cec1d33.m4a",
+   "cover": "library/covers/d17cec1d33.jpg",
+   "color": "#305c5f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:42:38Z",
+   "mime": "audio/mp4",
+   "size": 4455849,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:qny5OwwoYVE",
+   "story": "library/stories/d17cec1d33.jpg"
+  },
+  {
+   "id": "3e0b649cd8",
+   "title": "BLUE EYES",
+   "artist": "YO YO HONEY SINGH, LILL GOLLU",
+   "artists": [
+    "YO YO HONEY SINGH",
+    "LILL GOLLU"
+   ],
+   "album": "Blue Eyes",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "romantic",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.94,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3e0b649cd8.m4a",
+   "cover": "library/covers/3e0b649cd8.jpg",
+   "color": "#897f6b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:42:29Z",
+   "mime": "audio/mp4",
+   "size": 3574843,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:R7JjuceJzFY",
+   "story": "library/stories/3e0b649cd8.jpg"
+  },
+  {
+   "id": "1c2e6f8f69",
+   "title": "Brown Rang (8K Video) | Yo Yo Honey Singh | Full Song | Latest Punjabi Song 2026",
+   "artist": "AS Music Ltd",
+   "artists": [
+    "AS Music Ltd"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 172.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1c2e6f8f69.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:42:18Z",
+   "mime": "audio/mp4",
+   "size": 2797267,
+   "storage": "release",
+   "lufs": -14.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:2OH3cSANKG0",
+   "story": "library/stories/1c2e6f8f69.jpg"
+  },
+  {
+   "id": "3e8980b7d4",
+   "title": "Sanak",
+   "artist": "Badshah, Lakhwinder Wadali, Lucky Noor",
+   "artists": [
+    "Badshah",
+    "Lakhwinder Wadali",
+    "Lucky Noor"
+   ],
+   "album": "3:00 AM Sessions",
+   "year": 2023,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 135.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3e8980b7d4.m4a",
+   "cover": "library/covers/3e8980b7d4.jpg",
+   "color": "#a1150b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:42:10Z",
+   "mime": "audio/mp4",
+   "size": 2185474,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:Ab8I4I8Ue4c",
+   "story": "library/stories/3e8980b7d4.jpg"
+  },
+  {
+   "id": "d04b4c76ed",
+   "title": "Kar Gayi Chull (From \"Kapoor & Sons (Since 1921)\")",
+   "artist": "Badshah, Amaal Mallik, Fazilpuria, Sukriti Kakar, Neha Kakkar",
+   "artists": [
+    "Badshah",
+    "Amaal Mallik",
+    "Fazilpuria",
+    "Sukriti Kakar",
+    "Neha Kakkar"
+   ],
+   "album": "Kapoor & Sons (Since 1921) (Original Motion Picture Soundtrack) [Deluxe Edition]",
+   "year": 2016,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 122,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d04b4c76ed.m4a",
+   "cover": "library/covers/d04b4c76ed.jpg",
+   "color": "#a3775c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:41:59Z",
+   "mime": "audio/mp4",
+   "size": 3037862,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:nqsBspRl5Ok",
+   "story": "library/stories/d04b4c76ed.jpg"
+  },
+  {
+   "id": "5d3de957b4",
+   "title": "Paani Paani",
+   "artist": "Badshah, Aastha Gill, Jacqueline Fernandez",
+   "artists": [
+    "Badshah",
+    "Aastha Gill",
+    "Jacqueline Fernandez"
+   ],
+   "album": "Paani Paani",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 174.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5d3de957b4.m4a",
+   "cover": "library/covers/5d3de957b4.jpg",
+   "color": "#e27e1d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:35:41Z",
+   "mime": "audio/mp4",
+   "size": 2816325,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:OOYmu8ATLes",
+   "story": "library/stories/5d3de957b4.jpg"
+  },
+  {
+   "id": "24b1083a38",
+   "title": "Jugnu",
+   "artist": "Badshah, Nikhita Gandhi",
+   "artists": [
+    "Badshah",
+    "Nikhita Gandhi"
+   ],
+   "album": "Jugnu (feat. Nikhita Gandhi)",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/24b1083a38.m4a",
+   "cover": "library/covers/24b1083a38.jpg",
+   "color": "#ab7654",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:35:30Z",
+   "mime": "audio/mp4",
+   "size": 3728064,
+   "storage": "release",
+   "lufs": -6.8,
+   "gain": -7.2,
+   "via": "audio",
+   "fileKey": "yt:07JWyfBg19E",
+   "story": "library/stories/24b1083a38.jpg"
+  },
+  {
+   "id": "59e8f82627",
+   "title": "ABHI TOH PARTY SHURU HUI HAI",
+   "artist": "AASTHA, Badshah",
+   "artists": [
+    "AASTHA",
+    "Badshah"
+   ],
+   "album": "Khoobsurat (Original Motion Picture Soundtrack)",
+   "year": 2014,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 179.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/59e8f82627.m4a",
+   "cover": "library/covers/59e8f82627.jpg",
+   "color": "#0eabd6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:35:20Z",
+   "mime": "audio/mp4",
+   "size": 2911342,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:XAJSWVvgR2M",
+   "story": "library/stories/59e8f82627.jpg"
+  },
+  {
+   "id": "d11226a8e2",
+   "title": "Mercy",
+   "artist": "Badshah",
+   "artists": [
+    "Badshah"
+   ],
+   "album": "ONE (Original Never Ends)",
+   "year": 2017,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "party",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 180,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 162.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d11226a8e2.m4a",
+   "cover": "library/covers/d11226a8e2.jpg",
+   "color": "#771e23",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:35:09Z",
+   "mime": "audio/mp4",
+   "size": 2628411,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:p2YjElnxRe4",
+   "story": "library/stories/d11226a8e2.jpg"
+  },
+  {
+   "id": "feb0609b4d",
+   "title": "Paagal",
+   "artist": "Badshah",
+   "artists": [
+    "Badshah"
+   ],
+   "album": "Paagal",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 169.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/feb0609b4d.m4a",
+   "cover": "library/covers/feb0609b4d.jpg",
+   "color": "#c1b73e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:34:58Z",
+   "mime": "audio/mp4",
+   "size": 2749743,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:RCTI7XLLMPY",
+   "story": "library/stories/feb0609b4d.jpg"
+  },
+  {
+   "id": "b4d4a87df3",
+   "title": "Genda Phool",
+   "artist": "Badshah, Payal Dev",
+   "artists": [
+    "Badshah",
+    "Payal Dev"
+   ],
+   "album": "Genda Phool (feat. Payal Dev)",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "party",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 170.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b4d4a87df3.m4a",
+   "cover": "library/covers/b4d4a87df3.jpg",
+   "color": "#41717d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:34:48Z",
+   "mime": "audio/mp4",
+   "size": 2763643,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:rrTwP_N2BN4",
+   "story": "library/stories/b4d4a87df3.jpg"
+  },
+  {
+   "id": "5afea4f8cc",
+   "title": "Dj Waley Babu",
+   "artist": "Badshah, Aastha Gill",
+   "artists": [
+    "Badshah",
+    "Aastha Gill"
+   ],
+   "album": "Dj Waley Babu (feat. Aastha Gill)",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 169.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5afea4f8cc.m4a",
+   "cover": "library/covers/5afea4f8cc.jpg",
+   "color": "#995b40",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:34:37Z",
+   "mime": "audio/mp4",
+   "size": 2736612,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:yfhVZrJHIjA",
+   "story": "library/stories/5afea4f8cc.jpg"
+  },
+  {
+   "id": "2ab4dffc05",
+   "title": "Phoolon Sa Chehra Tera",
+   "artist": "Udit Narayan",
+   "artists": [
+    "Udit Narayan"
+   ],
+   "album": "Anari",
+   "year": 1993,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 408.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/2ab4dffc05.m4a",
+   "cover": "library/covers/2ab4dffc05.jpg",
+   "color": "#d1602e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:34:26Z",
+   "mime": "audio/mp4",
+   "size": 6600057,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:_JhAQBK3eIQ",
+   "story": "library/stories/2ab4dffc05.jpg"
+  },
+  {
+   "id": "bfa1df532c",
+   "title": "Aaye Ho Meri Zindagi Mein (Male)",
+   "artist": "Udit Narayan",
+   "artists": [
+    "Udit Narayan"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 362.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/bfa1df532c.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:34:14Z",
+   "mime": "audio/mp4",
+   "size": 5871412,
+   "storage": "release",
+   "lufs": -15.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Mj3KyjuKbqI",
+   "story": "library/stories/bfa1df532c.jpg"
+  },
+  {
+   "id": "c88cb92d4c",
+   "title": "Koi Mil Gaya",
+   "artist": "Udit Narayan, Chitra, Ibrahim Ashq",
+   "artists": [
+    "Udit Narayan",
+    "Chitra",
+    "Ibrahim Ashq"
+   ],
+   "album": "Koi Mil Gaya (Original Motion Picture Soundtrack)",
+   "year": 2003,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 430.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c88cb92d4c.m4a",
+   "cover": "library/covers/c88cb92d4c.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:34:03Z",
+   "mime": "audio/mp4",
+   "size": 6963121,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:aKnlUlPz2kE",
+   "story": "library/stories/c88cb92d4c.jpg"
+  },
+  {
+   "id": "43a245ffd0",
+   "title": "Ruk Ja O Dil Deewane",
+   "artist": "Udit Narayan",
+   "artists": [
+    "Udit Narayan"
+   ],
+   "album": "Dilwale Dulhania Le Jayenge (Original Motion Picture Soundtrack) [Dialogues Version]",
+   "year": 1961,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "uz",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 106,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 312.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/43a245ffd0.m4a",
+   "cover": "library/covers/43a245ffd0.jpg",
+   "color": "#f3ca0c",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:33:52Z",
+   "mime": "audio/mp4",
+   "size": 5053245,
+   "storage": "release",
+   "lufs": -15.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:wbn6kz55eOQ",
+   "story": "library/stories/43a245ffd0.jpg"
+  },
+  {
+   "id": "3f61b0f0c4",
+   "title": "Mehndi Laga Ke Rakhna",
+   "artist": "Lata Mangeshkar, Udit Narayan",
+   "artists": [
+    "Lata Mangeshkar",
+    "Udit Narayan"
+   ],
+   "album": "Dilwale Dulhania Le Jayenge (Original Motion Picture Soundtrack) [Dialogues Version]",
+   "year": 2007,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 196,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 286.7,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3f61b0f0c4.m4a",
+   "cover": "library/covers/3f61b0f0c4.jpg",
+   "color": "#f3ca0c",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:33:40Z",
+   "mime": "audio/mp4",
+   "size": 4638419,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:hOWNbqv9fzw",
+   "story": "library/stories/3f61b0f0c4.jpg"
+  },
+  {
+   "id": "f254809ca7",
+   "title": "Jaadu Teri Nazar",
+   "artist": "Udit Narayan",
+   "artists": [
+    "Udit Narayan"
+   ],
+   "album": "The Pathaan of Bollywood",
+   "year": 1990,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 176,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 279.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f254809ca7.m4a",
+   "cover": "library/covers/f254809ca7.jpg",
+   "color": "#cb5417",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:33:30Z",
+   "mime": "audio/mp4",
+   "size": 4528671,
+   "storage": "release",
+   "lufs": -16.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:AlrRpGEL2h4",
+   "story": "library/stories/f254809ca7.jpg"
+  },
+  {
+   "id": "f1e4063d5c",
+   "title": "CHALO CHALE MITWA",
+   "artist": "Udit Narayan, Kavita Subrahmanyam, A. R. Rahman",
+   "artists": [
+    "Udit Narayan",
+    "Kavita Subrahmanyam",
+    "A. R. Rahman"
+   ],
+   "album": "Nayak (Original Motion Picture Soundtrack)",
+   "year": 2001,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 398.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f1e4063d5c.m4a",
+   "cover": "library/covers/f1e4063d5c.jpg",
+   "color": "#0f4580",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:33:19Z",
+   "mime": "audio/mp4",
+   "size": 6445058,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:UELOJHGlRyo",
+   "story": "library/stories/f1e4063d5c.jpg"
+  },
+  {
+   "id": "e03678443b",
+   "title": "Pehla Nasha",
+   "artist": "Udit Narayan, Sadhana Sargam",
+   "artists": [
+    "Udit Narayan",
+    "Sadhana Sargam"
+   ],
+   "album": "Jo Jeeta Wohi Sikandar (Original Motion Picture Soundtrack)",
+   "year": 1992,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 153,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 291.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e03678443b.m4a",
+   "cover": "library/covers/e03678443b.jpg",
+   "color": "#702e2b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:33:08Z",
+   "mime": "audio/mp4",
+   "size": 4717981,
+   "storage": "release",
+   "lufs": -17.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:1R8MGdgZDns",
+   "story": "library/stories/e03678443b.jpg"
+  },
+  {
+   "id": "0d43c43452",
+   "title": "Papa Kehte Hain",
+   "artist": "Udit Narayan",
+   "artists": [
+    "Udit Narayan"
+   ],
+   "album": "Papa Meri Jaan",
+   "year": 2024,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 282.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0d43c43452.m4a",
+   "cover": "library/covers/0d43c43452.jpg",
+   "color": "#1c9dcb",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:32:57Z",
+   "mime": "audio/mp4",
+   "size": 4563586,
+   "storage": "release",
+   "lufs": -5.4,
+   "gain": -8.6,
+   "via": "audio",
+   "fileKey": "yt:Fa_M7434Tqs",
+   "story": "library/stories/0d43c43452.jpg"
+  },
+  {
+   "id": "ab255908be",
+   "title": "Aaye Ho Meri Zindagi Mein (Female)",
+   "artist": "Alka Yagnik",
+   "artists": [
+    "Alka Yagnik"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 363.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ab255908be.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:32:46Z",
+   "mime": "audio/mp4",
+   "size": 5877859,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:VoTnpKGUW8k",
+   "story": "library/stories/ab255908be.jpg"
+  },
+  {
+   "id": "b1c51a6975",
+   "title": "Tumhi Dekho Naa (Jammin')",
+   "artist": "Alka Yagnik, Raj Barman",
+   "artists": [
+    "Alka Yagnik",
+    "Raj Barman"
+   ],
+   "album": "Jammin', 7",
+   "year": 2020,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 245.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b1c51a6975.m4a",
+   "cover": "library/covers/b1c51a6975.jpg",
+   "color": "#7c2a2d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:32:30Z",
+   "mime": "audio/mp4",
+   "size": 3972177,
+   "storage": "release",
+   "lufs": -17.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:gdPdm9K2E8s",
+   "story": "library/stories/b1c51a6975.jpg"
+  },
+  {
+   "id": "b822d33026",
+   "title": "Aankhon Mein Base Ho Tum",
+   "artist": "Abhijeet Bhattacharya, Alka Yagnik",
+   "artists": [
+    "Abhijeet Bhattacharya",
+    "Alka Yagnik"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 335.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b822d33026.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:32:20Z",
+   "mime": "audio/mp4",
+   "size": 5420092,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:cW5KnYiNgHU",
+   "story": "library/stories/b822d33026.jpg"
+  },
+  {
+   "id": "dd9d1c971a",
+   "title": "Gali Mein Aaj Chand Nikla | Alka Yagnik | Classic Romantic Songs",
+   "artist": "Hetal Art",
+   "artists": [
+    "Hetal Art"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 280.94,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/dd9d1c971a.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:32:08Z",
+   "mime": "audio/mp4",
+   "size": 4544394,
+   "storage": "release",
+   "lufs": -70.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:U174fUH_s8Q",
+   "story": "library/stories/dd9d1c971a.jpg"
+  },
+  {
+   "id": "8775756f28",
+   "title": "Dil Ne Yeh Kaha Hain Dil Se",
+   "artist": "Udit Narayan, Alka Yagnik",
+   "artists": [
+    "Udit Narayan",
+    "Alka Yagnik"
+   ],
+   "album": "Dhadkan (Original Motion Picture Soundtrack)",
+   "year": 1992,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "uz",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 162,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 426.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8775756f28.m4a",
+   "cover": "library/covers/8775756f28.jpg",
+   "color": "#ba2606",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:31:59Z",
+   "mime": "audio/mp4",
+   "size": 6901656,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:bkWpCme6JCo",
+   "story": "library/stories/8775756f28.jpg"
+  },
+  {
+   "id": "eaae6c4cdc",
+   "title": "Kuch Kuch Hota Hai (Sad)",
+   "artist": "Jatin Lalit, Alka Yagnik, Udit Narayan",
+   "artists": [
+    "Jatin Lalit",
+    "Alka Yagnik",
+    "Udit Narayan"
+   ],
+   "album": "Добро пожаловать в Болливуд",
+   "year": 1998,
+   "genre": "Other",
+   "subgenre": "Со всего мира",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 87.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/eaae6c4cdc.m4a",
+   "cover": "library/covers/eaae6c4cdc.jpg",
+   "color": "#ab2845",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:31:48Z",
+   "mime": "audio/mp4",
+   "size": 1421656,
+   "storage": "release",
+   "lufs": -17.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:KI8ndOp7AaU",
+   "story": "library/stories/eaae6c4cdc.jpg"
+  },
+  {
+   "id": "82df6e9246",
+   "title": "Chura Ke Dil Mera",
+   "artist": "Kumar Sanu, Alka Yagnik",
+   "artists": [
+    "Kumar Sanu",
+    "Alka Yagnik"
+   ],
+   "album": "Main Khiladi Tu Anari (Original Motion Picture Soundtrack)",
+   "year": 1994,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "uz",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 468.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/82df6e9246.m4a",
+   "cover": "library/covers/82df6e9246.jpg",
+   "color": "#bf4041",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:31:37Z",
+   "mime": "audio/mp4",
+   "size": 7582362,
+   "storage": "release",
+   "lufs": -12.3,
+   "gain": -1.7,
+   "via": "audio",
+   "fileKey": "yt:jhp3CxOVXrs",
+   "story": "library/stories/82df6e9246.jpg"
+  },
+  {
+   "id": "ff4016839c",
+   "title": "Tip Tip Barsa Paani (Jhankar Beats)",
+   "artist": "Alka Yagnik, Udit Narayan",
+   "artists": [
+    "Alka Yagnik",
+    "Udit Narayan"
+   ],
+   "album": "Mohra (With Jhankar Beats) [Original Motion Picture Soundtrack]",
+   "year": 1994,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 297.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ff4016839c.m4a",
+   "cover": "library/covers/ff4016839c.jpg",
+   "color": "#a44848",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:31:26Z",
+   "mime": "audio/mp4",
+   "size": 4811510,
+   "storage": "release",
+   "lufs": -11.0,
+   "gain": -3.0,
+   "via": "audio",
+   "fileKey": "yt:EW0I_4pDXvI",
+   "story": "library/stories/ff4016839c.jpg"
+  },
+  {
+   "id": "690767ba41",
+   "title": "Deewana Tera",
+   "artist": "Sonu Nigam",
+   "artists": [
+    "Sonu Nigam"
+   ],
+   "album": "Deewana",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 360.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/690767ba41.m4a",
+   "cover": "library/covers/690767ba41.jpg",
+   "color": "#db9c24",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:31:14Z",
+   "mime": "audio/mp4",
+   "size": 5836211,
+   "storage": "release",
+   "lufs": -13.9,
+   "gain": -0.1,
+   "via": "audio",
+   "fileKey": "yt:2LkKAcnLcHM",
+   "story": "library/stories/690767ba41.jpg"
+  },
+  {
+   "id": "4fd6deb61c",
+   "title": "Tanhayee",
+   "artist": "Sonu Nigam",
+   "artists": [
+    "Sonu Nigam"
+   ],
+   "album": "Dil Chahta Hai (Original Motion Picture Soundtrack)",
+   "year": 2001,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 369.55,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4fd6deb61c.m4a",
+   "cover": "library/covers/4fd6deb61c.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:30:44Z",
+   "mime": "audio/mp4",
+   "size": 5978199,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:_FWiJf2uuvM",
+   "story": "library/stories/4fd6deb61c.jpg"
+  },
+  {
+   "id": "d03760ffb7",
+   "title": "Yeh Dil Deewana",
+   "artist": "Sonu Nigam, Hema Sardesai, Shankar Mahadevan",
+   "artists": [
+    "Sonu Nigam",
+    "Hema Sardesai",
+    "Shankar Mahadevan"
+   ],
+   "album": "Pardes (Original Motion Picture Soundtrack)",
+   "year": 1997,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 426.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d03760ffb7.m4a",
+   "cover": "library/covers/d03760ffb7.jpg",
+   "color": "#f6ca09",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:30:33Z",
+   "mime": "audio/mp4",
+   "size": 6897882,
+   "storage": "release",
+   "lufs": -16.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:d7MDzmchS50",
+   "story": "library/stories/d03760ffb7.jpg"
+  },
+  {
+   "id": "dbc0eb739c",
+   "title": "Sonu Nigam Wembley - Sandese aate hain",
+   "artist": "Dileep Bajaj",
+   "artists": [
+    "Dileep Bajaj"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 301.7,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/dbc0eb739c.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:30:21Z",
+   "mime": "audio/mp4",
+   "size": 4880594,
+   "storage": "release",
+   "lufs": -15.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:R8JrhZavI3g",
+   "story": "library/stories/dbc0eb739c.jpg"
+  },
+  {
+   "id": "2a7f479c9b",
+   "title": "Do Pal",
+   "artist": "Lata Mangeshkar, Sonu Nigam, Javed Akhtar, Late Madan Mohan",
+   "artists": [
+    "Lata Mangeshkar",
+    "Sonu Nigam",
+    "Javed Akhtar",
+    "Late Madan Mohan"
+   ],
+   "album": "Veer-Zaara (Original Motion Picture Soundtrack)",
+   "year": 2004,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 265.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/2a7f479c9b.m4a",
+   "cover": "library/covers/2a7f479c9b.jpg",
+   "color": "#e7b818",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:30:12Z",
+   "mime": "audio/mp4",
+   "size": 4295935,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:FAPuQDOasj4",
+   "story": "library/stories/2a7f479c9b.jpg"
+  },
+  {
+   "id": "3d4ee1c2f1",
+   "title": "Main Agar Kahoon",
+   "artist": "VISHAL-SHEKHAR, Sonu Nigam, Shreya Ghoshal",
+   "artists": [
+    "VISHAL-SHEKHAR",
+    "Sonu Nigam",
+    "Shreya Ghoshal"
+   ],
+   "album": "Om Shanti Om (Original Motion Picture Soundtrack)",
+   "year": 2007,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 308.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3d4ee1c2f1.m4a",
+   "cover": "library/covers/3d4ee1c2f1.jpg",
+   "color": "#af2a52",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T16:30:00Z",
+   "mime": "audio/mp4",
+   "size": 4985384,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:8PEqEh1lnNE",
+   "story": "library/stories/3d4ee1c2f1.jpg"
+  },
   {
    "id": "534eabbf86",
    "title": "Saathiya",
