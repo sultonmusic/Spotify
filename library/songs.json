@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T17:32:45Z",
- "count": 1914,
+ "updatedAt": "2026-11-30T17:40:52Z",
+ "count": 1930,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -11918,9 +11918,767 @@
    "verifiedAt": "2026-11-30T17:30:45Z",
    "fans": 333272,
    "albums": 54
+  },
+  "t.A.T.u": {
+   "aliases": [
+    "t.A.T.u."
+   ],
+   "verified": true,
+   "deezerId": 37,
+   "itunesId": 352317,
+   "deezer": "https://www.deezer.com/artist/37",
+   "apple": "https://music.apple.com/us/artist/t-a-t-u/352317",
+   "image": "library/artists/t-a-t-u.jpg",
+   "color": "#744836",
+   "checked": "2026-11-30T17:38:38Z",
+   "verifiedAt": "2026-11-30T17:38:38Z",
+   "fans": 206714,
+   "albums": 22
+  },
+  "Enigma": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2402,
+   "itunesId": 3218461,
+   "deezer": "https://www.deezer.com/artist/2402",
+   "apple": "https://music.apple.com/us/artist/enigma/3218461",
+   "image": "library/artists/enigma.jpg",
+   "color": "#00258f",
+   "checked": "2026-11-30T17:40:35Z",
+   "verifiedAt": "2026-11-30T17:40:35Z",
+   "fans": 192796,
+   "albums": 40
   }
  },
  "songs": [
+  {
+   "id": "b650b7dfe9",
+   "title": "Return To Innocence",
+   "artist": "Enigma",
+   "artists": [
+    "Enigma"
+   ],
+   "album": "Love Sensuality Devotion: The Greatest Hits",
+   "year": 1993,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": 88,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 255.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b650b7dfe9.m4a",
+   "cover": "library/covers/b650b7dfe9.jpg",
+   "color": "#7e735c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:40:52Z",
+   "mime": "audio/mp4",
+   "size": 4133563,
+   "storage": "release",
+   "lufs": -14.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:tgaYtpHThIQ",
+   "story": "library/stories/b650b7dfe9.jpg"
+  },
+  {
+   "id": "ac3aae8126",
+   "title": "Sadeness (Part I / Extended Trance Mix)",
+   "artist": "Enigma",
+   "artists": [
+    "Enigma"
+   ],
+   "album": "Sadeness (Part I)",
+   "year": 1990,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 302.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ac3aae8126.m4a",
+   "cover": "library/covers/ac3aae8126.jpg",
+   "color": "#8f4030",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:40:42Z",
+   "mime": "audio/mp4",
+   "size": 4890706,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:tl0jmpkniNk",
+   "story": "library/stories/ac3aae8126.jpg"
+  },
+  {
+   "id": "bddd6a3ca7",
+   "title": "Clowns (Can You See Me Now?)",
+   "artist": "t.A.T.u",
+   "artists": [
+    "t.A.T.u"
+   ],
+   "album": "200 KM/H In The Wrong Lane (10th Anniversary Edition)",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 133,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/bddd6a3ca7.m4a",
+   "cover": "library/covers/bddd6a3ca7.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:40:32Z",
+   "mime": "audio/mp4",
+   "size": 3116747,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:ujcveo2vJLc",
+   "story": "library/stories/bddd6a3ca7.jpg"
+  },
+  {
+   "id": "13015a95cc",
+   "title": "Perfect Enemy",
+   "artist": "t.A.T.u",
+   "artists": [
+    "t.A.T.u"
+   ],
+   "album": "Dangerous and Moving",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 252.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/13015a95cc.m4a",
+   "cover": "library/covers/13015a95cc.jpg",
+   "color": "#00308f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:40:22Z",
+   "mime": "audio/mp4",
+   "size": 4083928,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:Fub-bTIXqak",
+   "story": "library/stories/13015a95cc.jpg"
+  },
+  {
+   "id": "4e9dde9e2d",
+   "title": "Show Me Love",
+   "artist": "t.A.T.u",
+   "artists": [
+    "t.A.T.u"
+   ],
+   "album": "200 KM/H In the Wrong Lane",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4e9dde9e2d.m4a",
+   "cover": "library/covers/4e9dde9e2d.jpg",
+   "color": "#e4db1b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:40:12Z",
+   "mime": "audio/mp4",
+   "size": 4146769,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:Y5fkCHYeVak",
+   "story": "library/stories/4e9dde9e2d.jpg"
+  },
+  {
+   "id": "8630dc2b3b",
+   "title": "Gomenasai",
+   "artist": "t.A.T.u",
+   "artists": [
+    "t.A.T.u"
+   ],
+   "album": "T.A.T.U.: The Best",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 170,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.68,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8630dc2b3b.m4a",
+   "cover": "library/covers/8630dc2b3b.jpg",
+   "color": "#835f48",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:39:57Z",
+   "mime": "audio/mp4",
+   "size": 3586088,
+   "storage": "release",
+   "lufs": -17.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:7QdfjqbhF_c",
+   "story": "library/stories/8630dc2b3b.jpg"
+  },
+  {
+   "id": "ac6a6a6ce2",
+   "title": "Loves Me Not",
+   "artist": "t.A.T.u",
+   "artists": [
+    "t.A.T.u"
+   ],
+   "album": "Dangerous and Moving",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 174.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ac6a6a6ce2.m4a",
+   "cover": "library/covers/ac6a6a6ce2.jpg",
+   "color": "#00308f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:39:38Z",
+   "mime": "audio/mp4",
+   "size": 2828293,
+   "storage": "release",
+   "lufs": -6.5,
+   "gain": -7.5,
+   "via": "audio",
+   "fileKey": "yt:X_3L7Ncug60",
+   "story": "library/stories/ac6a6a6ce2.jpg"
+  },
+  {
+   "id": "2bad43eab3",
+   "title": "Friend or Foe",
+   "artist": "t.A.T.u",
+   "artists": [
+    "t.A.T.u"
+   ],
+   "album": "Dangerous and Moving",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 112,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/2bad43eab3.m4a",
+   "cover": "library/covers/2bad43eab3.jpg",
+   "color": "#00308f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:39:26Z",
+   "mime": "audio/mp4",
+   "size": 3905190,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:XJjTZtdZ5qg",
+   "story": "library/stories/2bad43eab3.jpg"
+  },
+  {
+   "id": "07bbb34c0b",
+   "title": "All About Us",
+   "artist": "t.A.T.u",
+   "artists": [
+    "t.A.T.u"
+   ],
+   "album": "Dangerous and Moving",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 162,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 208.14,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/07bbb34c0b.m4a",
+   "cover": "library/covers/07bbb34c0b.jpg",
+   "color": "#00308f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:39:13Z",
+   "mime": "audio/mp4",
+   "size": 3367177,
+   "storage": "release",
+   "lufs": -17.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:5r_-av9BB0Q",
+   "story": "library/stories/07bbb34c0b.jpg"
+  },
+  {
+   "id": "46585e4b8d",
+   "title": "30 Minutes",
+   "artist": "t.A.T.u",
+   "artists": [
+    "t.A.T.u"
+   ],
+   "album": "T.A.T.U.: The Best",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 196.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/46585e4b8d.m4a",
+   "cover": "library/covers/46585e4b8d.jpg",
+   "color": "#835f48",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:39:03Z",
+   "mime": "audio/mp4",
+   "size": 3186169,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:ui8yQA6FC_o",
+   "story": "library/stories/46585e4b8d.jpg"
+  },
+  {
+   "id": "4da4fd4971",
+   "title": "Not Gonna Get Us",
+   "artist": "t.A.T.u",
+   "artists": [
+    "t.A.T.u"
+   ],
+   "album": "200 KM/H In the Wrong Lane",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 261.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4da4fd4971.m4a",
+   "cover": "library/covers/4da4fd4971.jpg",
+   "color": "#e4db1b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:38:53Z",
+   "mime": "audio/mp4",
+   "size": 4226008,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:hIT5Lg8_kwg",
+   "story": "library/stories/4da4fd4971.jpg"
+  },
+  {
+   "id": "5d97da6db7",
+   "title": "All The Things She Said",
+   "artist": "t.A.T.u",
+   "artists": [
+    "t.A.T.u"
+   ],
+   "album": "200 KM/H In the Wrong Lane",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 180,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 214.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5d97da6db7.m4a",
+   "cover": "library/covers/5d97da6db7.jpg",
+   "color": "#e4db1b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:38:43Z",
+   "mime": "audio/mp4",
+   "size": 3469942,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:ujpvNvSgcic",
+   "story": "library/stories/5d97da6db7.jpg"
+  },
+  {
+   "id": "509c666869",
+   "title": "Sexy Sexy Lover (Vocal Version)",
+   "artist": "Modern Talking",
+   "artists": [
+    "Modern Talking"
+   ],
+   "album": "Modern Talking 40",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 213.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/509c666869.m4a",
+   "cover": "library/covers/509c666869.jpg",
+   "color": "#c3a13c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:38:33Z",
+   "mime": "audio/mp4",
+   "size": 3452815,
+   "storage": "release",
+   "lufs": -6.3,
+   "gain": -7.7,
+   "via": "audio",
+   "fileKey": "yt:xzfxdLb0U-Q",
+   "story": "library/stories/509c666869.jpg"
+  },
+  {
+   "id": "b6904edc1a",
+   "title": "Win the Race",
+   "artist": "Modern Talking",
+   "artists": [
+    "Modern Talking"
+   ],
+   "album": "25 Years of Disco-Pop",
+   "year": 2001,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 216.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b6904edc1a.m4a",
+   "cover": "library/covers/b6904edc1a.jpg",
+   "color": "#04048b",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:38:22Z",
+   "mime": "audio/mp4",
+   "size": 3498989,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:4R6uYgxfIwY",
+   "story": "library/stories/b6904edc1a.jpg"
+  },
+  {
+   "id": "5ff9b09ccd",
+   "title": "Lady Lai",
+   "artist": "Modern Talking",
+   "artists": [
+    "Modern Talking"
+   ],
+   "album": "The Collection",
+   "year": 1986,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 164,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 299.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5ff9b09ccd.m4a",
+   "cover": "library/covers/5ff9b09ccd.jpg",
+   "color": "#d95826",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:38:13Z",
+   "mime": "audio/mp4",
+   "size": 4840229,
+   "storage": "release",
+   "lufs": -13.6,
+   "gain": -0.4,
+   "via": "audio",
+   "fileKey": "yt:ivwe_FL6Quk",
+   "story": "library/stories/5ff9b09ccd.jpg"
+  },
+  {
+   "id": "cf36d29012",
+   "title": "Jet Airliner",
+   "artist": "Modern Talking",
+   "artists": [
+    "Modern Talking"
+   ],
+   "album": "The Collection",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 262.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cf36d29012.m4a",
+   "cover": "library/covers/cf36d29012.jpg",
+   "color": "#d95826",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T17:38:02Z",
+   "mime": "audio/mp4",
+   "size": 4245518,
+   "storage": "release",
+   "lufs": -15.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:kXQBY8T8pIQ",
+   "story": "library/stories/cf36d29012.jpg"
+  },
   {
    "id": "e72aeb392d",
    "title": "You Can Win If You Want",
