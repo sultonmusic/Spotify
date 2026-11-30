@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T14:15:00Z",
- "count": 1290,
+ "updatedAt": "2026-11-30T14:51:34Z",
+ "count": 1428,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -9484,9 +9484,6502 @@
    "verifiedAt": "2026-11-30T14:14:55Z",
    "fans": 15,
    "albums": 11
+  },
+  "Просто говоря": {
+   "aliases": [],
+   "verified": false
+  },
+  "ANDY.Vidual": {
+   "aliases": [],
+   "verified": false
+  },
+  "Dmitry Devyatkin": {
+   "aliases": [],
+   "verified": false
+  },
+  "JONY": {
+   "aliases": [
+    "Jony"
+   ],
+   "verified": true,
+   "deezerId": 79551312,
+   "itunesId": 1444702518,
+   "deezer": "https://www.deezer.com/artist/79551312",
+   "apple": "https://music.apple.com/us/artist/jony/1444702518",
+   "image": "library/artists/jony.jpg",
+   "color": "#667078",
+   "checked": "2026-11-30T14:26:43Z",
+   "verifiedAt": "2026-11-30T14:26:43Z",
+   "fans": 3805,
+   "albums": 27
+  },
+  "mazorak": {
+   "aliases": [],
+   "verified": false
+  },
+  "МОТ": {
+   "aliases": [
+    "Мот"
+   ],
+   "verified": true,
+   "deezerId": 4512791,
+   "itunesId": 166747511,
+   "deezer": "https://www.deezer.com/artist/4512791",
+   "apple": "https://music.apple.com/us/artist/%D0%BC%D0%BE%D1%82/166747511",
+   "image": "library/artists/mot.jpg",
+   "color": "#a56e5a",
+   "checked": "2026-11-30T14:27:57Z",
+   "verifiedAt": "2026-11-30T14:27:57Z",
+   "fans": 177875,
+   "albums": 119
+  },
+  "Ани Лорак": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4388201,
+   "deezer": "https://www.deezer.com/artist/4388201",
+   "image": "library/artists/ani-lorak.jpg",
+   "color": "#723c1d",
+   "checked": "2026-11-30T14:28:19Z",
+   "verifiedAt": "2026-11-30T14:28:19Z",
+   "fans": 63624,
+   "albums": 3
+  },
+  "Бьянка": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4613664,
+   "deezer": "https://www.deezer.com/artist/4613664",
+   "image": "library/artists/byanka.jpg",
+   "color": "#f7ff00",
+   "checked": "2026-11-30T14:28:30Z",
+   "verifiedAt": "2026-11-30T14:28:30Z",
+   "fans": 8187,
+   "albums": 120
+  },
+  "Музыка~мир2022": {
+   "aliases": [],
+   "verified": false
+  },
+  "Егор Крид": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5532315,
+   "deezer": "https://www.deezer.com/artist/5532315",
+   "image": "library/artists/egor-krid.jpg",
+   "color": "#8b7c74",
+   "checked": "2026-11-30T14:29:42Z",
+   "verifiedAt": "2026-11-30T14:29:42Z",
+   "fans": 234114,
+   "albums": 36,
+   "itunesId": 818678567,
+   "apple": "https://music.apple.com/ru/artist/%D0%B5%D0%B3%D0%BE%D1%80-%D0%BA%D1%80%D0%B8%D0%B4/818678567"
+  },
+  "Egor Kreed": {
+   "aliases": [],
+   "verified": true,
+   "itunesId": 818678567,
+   "apple": "https://music.apple.com/us/artist/egor-kreed/818678567",
+   "checked": "2026-11-30T14:30:16Z",
+   "verifiedAt": "2026-11-30T14:30:16Z"
+  },
+  "Дневник Егора Крида": {
+   "aliases": [],
+   "verified": false
+  },
+  "_zombik_ _yt_": {
+   "aliases": [],
+   "verified": false
+  },
+  "hammali": {
+   "aliases": [],
+   "verified": false
+  },
+  "Navai -- мне всё равно...бравл і майн": {
+   "aliases": [],
+   "verified": false
+  },
+  "BELINGO": {
+   "aliases": [],
+   "verified": false
+  },
+  "Баста": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4170146,
+   "itunesId": 1372953342,
+   "deezer": "https://www.deezer.com/artist/4170146",
+   "apple": "https://music.apple.com/us/artist/basta/1372953342",
+   "image": "library/artists/basta.jpg",
+   "color": "#255a6a",
+   "checked": "2026-11-30T14:31:14Z",
+   "verifiedAt": "2026-11-30T14:31:14Z",
+   "fans": 338587,
+   "albums": 125
+  },
+  "Сергей Бобунец": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4476727,
+   "deezer": "https://www.deezer.com/artist/4476727",
+   "image": "library/artists/sergey-bobunets.jpg",
+   "color": "#6a6a6a",
+   "checked": "2026-11-30T14:31:15Z",
+   "verifiedAt": "2026-11-30T14:31:15Z",
+   "fans": 498,
+   "albums": 51
+  },
+  "Диана Арбенина": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5045529,
+   "deezer": "https://www.deezer.com/artist/5045529",
+   "image": "library/artists/diana-arbenina.jpg",
+   "color": "#324772",
+   "checked": "2026-11-30T14:31:15Z",
+   "verifiedAt": "2026-11-30T14:31:15Z",
+   "fans": 9286,
+   "albums": 17
+  },
+  "Александр Ф. Скляр": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4315463,
+   "deezer": "https://www.deezer.com/artist/4315463",
+   "image": "library/artists/aleksandr-f-sklyar.jpg",
+   "color": "#555555",
+   "checked": "2026-11-30T14:31:16Z",
+   "verifiedAt": "2026-11-30T14:31:16Z",
+   "fans": 439,
+   "albums": 31
+  },
+  "Sunsay": {
+   "aliases": [
+    "SunSay"
+   ],
+   "verified": true,
+   "deezerId": 648112,
+   "deezer": "https://www.deezer.com/artist/648112",
+   "image": "library/artists/sunsay.jpg",
+   "color": "#7f7c82",
+   "checked": "2026-11-30T14:31:16Z",
+   "verifiedAt": "2026-11-30T14:31:16Z",
+   "fans": 6418,
+   "albums": 36
+  },
+  "Скриптонит": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5603958,
+   "deezer": "https://www.deezer.com/artist/5603958",
+   "image": "library/artists/skriptonit.jpg",
+   "color": "#73441c",
+   "checked": "2026-11-30T14:31:16Z",
+   "verifiedAt": "2026-11-30T14:31:16Z",
+   "fans": 274580,
+   "albums": 112
+  },
+  "Ант": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5414506,
+   "deezer": "https://www.deezer.com/artist/5414506",
+   "image": "library/artists/ant.jpg",
+   "color": "#00708f",
+   "checked": "2026-11-30T14:31:17Z",
+   "verifiedAt": "2026-11-30T14:31:17Z",
+   "fans": 153,
+   "albums": 9
+  },
+  "Guf": {
+   "aliases": [],
+   "verified": false
+  },
+  "андрей меньшиков": {
+   "aliases": [],
+   "verified": false
+  },
+  "Andro": {
+   "aliases": [
+    "ANDRO"
+   ],
+   "verified": true,
+   "deezerId": 89075152,
+   "deezer": "https://www.deezer.com/artist/89075152",
+   "image": "library/artists/andro.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T14:32:32Z",
+   "verifiedAt": "2026-11-30T14:32:32Z",
+   "fans": 19,
+   "albums": 66
+  },
+  "Тати": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4631571,
+   "deezer": "https://www.deezer.com/artist/4631571",
+   "image": "library/artists/tati.jpg",
+   "color": "#813937",
+   "checked": "2026-11-30T14:32:56Z",
+   "verifiedAt": "2026-11-30T14:32:56Z",
+   "fans": 833,
+   "albums": 34
+  },
+  "Земфира": {
+   "aliases": [
+    "Zemfira"
+   ],
+   "verified": true,
+   "deezerId": 4913467,
+   "itunesId": 380174444,
+   "deezer": "https://www.deezer.com/artist/4913467",
+   "apple": "https://music.apple.com/us/artist/zemfira/380174444",
+   "image": "library/artists/zemfira.jpg",
+   "color": "#ec8413",
+   "checked": "2026-11-30T14:33:08Z",
+   "verifiedAt": "2026-11-30T14:33:08Z",
+   "fans": 175658,
+   "albums": 17
+  },
+  "Би-2": {
+   "aliases": [
+    "БИ-2"
+   ],
+   "verified": true,
+   "deezerId": 4546074,
+   "itunesId": 586919688,
+   "deezer": "https://www.deezer.com/artist/4546074",
+   "apple": "https://music.apple.com/us/artist/bi-2/586919688",
+   "image": "library/artists/bi-2.jpg",
+   "color": "#93775f",
+   "checked": "2026-11-30T14:34:45Z",
+   "verifiedAt": "2026-11-30T14:34:45Z",
+   "fans": 262870,
+   "albums": 76
+  },
+  "Юлия Чичерина": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5378117,
+   "deezer": "https://www.deezer.com/artist/5378117",
+   "image": "library/artists/yuliya-chicherina.jpg",
+   "color": "#3777c8",
+   "checked": "2026-11-30T14:34:57Z",
+   "verifiedAt": "2026-11-30T14:34:57Z",
+   "fans": 88,
+   "albums": 1
+  },
+  "Brainstorm": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5258956,
+   "deezer": "https://www.deezer.com/artist/5258956",
+   "image": "library/artists/brainstorm.jpg",
+   "color": "#736f5f",
+   "checked": "2026-11-30T14:36:00Z",
+   "verifiedAt": "2026-11-30T14:36:00Z",
+   "fans": 4093,
+   "albums": 35
+  },
+  "Кино": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4505880,
+   "itunesId": 621768190,
+   "deezer": "https://www.deezer.com/artist/4505880",
+   "apple": "https://music.apple.com/us/artist/kino/621768190",
+   "image": "library/artists/kino.jpg",
+   "color": "#265669",
+   "checked": "2026-11-30T14:36:44Z",
+   "verifiedAt": "2026-11-30T14:36:44Z",
+   "fans": 324020,
+   "albums": 18
+  },
+  "ДДТ": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4487263,
+   "itunesId": 215934500,
+   "deezer": "https://www.deezer.com/artist/4487263",
+   "apple": "https://music.apple.com/us/artist/ddt/215934500",
+   "image": "library/artists/ddt.jpg",
+   "color": "#808080",
+   "checked": "2026-11-30T14:38:31Z",
+   "verifiedAt": "2026-11-30T14:38:31Z",
+   "fans": 119488,
+   "albums": 46
+  },
+  "Мумий Тролль": {
+   "aliases": [
+    "Mumiy Troll"
+   ],
+   "verified": true,
+   "deezerId": 296604,
+   "itunesId": 268782751,
+   "deezer": "https://www.deezer.com/artist/296604",
+   "apple": "https://music.apple.com/us/artist/mumiy-troll/268782751",
+   "image": "library/artists/mumiy-troll.jpg",
+   "color": "#00478f",
+   "checked": "2026-11-30T14:40:29Z",
+   "verifiedAt": "2026-11-30T14:40:29Z",
+   "fans": 163016,
+   "albums": 62
+  },
+  "Music Moments": {
+   "aliases": [],
+   "verified": false
+  },
+  "Руки Вверх": {
+   "aliases": [
+    "Руки Вверх!"
+   ],
+   "verified": true,
+   "deezerId": 4237484,
+   "itunesId": 101927659,
+   "deezer": "https://www.deezer.com/artist/4237484",
+   "apple": "https://music.apple.com/us/artist/ruki-vverkh/101927659",
+   "image": "library/artists/ruki-vverx.jpg",
+   "color": "#cf2e27",
+   "checked": "2026-11-30T14:42:19Z",
+   "verifiedAt": "2026-11-30T14:42:19Z",
+   "fans": 128896,
+   "albums": 28
+  },
+  "ZZR MEDIA": {
+   "aliases": [],
+   "verified": false
+  },
+  "ben benov": {
+   "aliases": [],
+   "verified": false
+  },
+  "faindrix": {
+   "aliases": [],
+   "verified": false
+  },
+  "Maksim": {
+   "aliases": [
+    "МакSим",
+    "Макsим"
+   ],
+   "verified": true,
+   "deezerId": 5854427,
+   "itunesId": 448571608,
+   "deezer": "https://www.deezer.com/artist/5854427",
+   "apple": "https://music.apple.com/us/artist/maksim/448571608",
+   "image": "library/artists/maksim.jpg",
+   "color": "#7e5540",
+   "checked": "2026-11-30T14:45:04Z",
+   "verifiedAt": "2026-11-30T14:45:04Z",
+   "fans": 12134,
+   "albums": 21
+  },
+  "ICO": {
+   "aliases": [],
+   "verified": false
+  },
+  "DEFI projects": {
+   "aliases": [],
+   "verified": false
+  },
+  "Gimme more": {
+   "aliases": [],
+   "verified": false
+  },
+  "М.Мышка": {
+   "aliases": [],
+   "verified": false
+  },
+  "Евгений Фокин - ЖеNёк": {
+   "aliases": [],
+   "verified": false
+  },
+  "StarPro": {
+   "aliases": [],
+   "verified": false
+  },
+  "Полина Гагарина": {
+   "aliases": [],
+   "verified": false
+  },
+  "stanozavr🦖": {
+   "aliases": [],
+   "verified": false
+  },
+  "Лучшие Хиты 2018": {
+   "aliases": [],
+   "verified": false
+  },
+  "Миша Шарм": {
+   "aliases": [],
+   "verified": false
+  },
+  "Daniela Streams": {
+   "aliases": [],
+   "verified": false
+  },
+  "Right Ways Fund": {
+   "aliases": [],
+   "verified": false
+  },
+  "Velvet Music": {
+   "aliases": [],
+   "verified": false
+  },
+  "Дима Билан": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 808834,
+   "itunesId": 160343465,
+   "deezer": "https://www.deezer.com/artist/808834",
+   "apple": "https://music.apple.com/us/artist/dima-bilan/160343465",
+   "image": "library/artists/dima-bilan.jpg",
+   "color": "#e38e1c",
+   "checked": "2026-11-30T14:47:06Z",
+   "verifiedAt": "2026-11-30T14:47:06Z",
+   "fans": 71447,
+   "albums": 49
+  },
+  "Yaroslava": {
+   "aliases": [],
+   "verified": false
+  },
+  "Nur Akbayev": {
+   "aliases": [],
+   "verified": false
+  },
+  "Zivert": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 12250622,
+   "itunesId": 1222992819,
+   "deezer": "https://www.deezer.com/artist/12250622",
+   "apple": "https://music.apple.com/us/artist/zivert/1222992819",
+   "image": "library/artists/zivert.jpg",
+   "color": "#884e64",
+   "checked": "2026-11-30T14:48:45Z",
+   "verifiedAt": "2026-11-30T14:48:45Z",
+   "fans": 299222,
+   "albums": 51
   }
  },
  "songs": [
+  {
+   "id": "eeebb6707a",
+   "title": "Эгоистка",
+   "artist": "Zivert",
+   "artists": [
+    "Zivert"
+   ],
+   "album": "Эгоистка",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 196.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/eeebb6707a.m4a",
+   "cover": "library/covers/eeebb6707a.jpg",
+   "color": "#882422",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:51:34Z",
+   "mime": "audio/mp4",
+   "size": 3181348,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:XJ1H-V3kK44",
+   "story": "library/stories/eeebb6707a.jpg"
+  },
+  {
+   "id": "351f8e57dd",
+   "title": "WAKE UP!",
+   "artist": "Zivert",
+   "artists": [
+    "Zivert"
+   ],
+   "album": "WAKE UP!",
+   "year": 2022,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/351f8e57dd.m4a",
+   "cover": "library/covers/351f8e57dd.jpg",
+   "color": "#8220df",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:51:12Z",
+   "mime": "audio/mp4",
+   "size": 3791025,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:rnGnWZf06iM",
+   "story": "library/stories/351f8e57dd.jpg"
+  },
+  {
+   "id": "2fc8405b2a",
+   "title": "Три Дня Любви",
+   "artist": "Zivert",
+   "artists": [
+    "Zivert"
+   ],
+   "album": "Vinyl #2",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 191.5,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/2fc8405b2a.m4a",
+   "cover": "library/covers/2fc8405b2a.jpg",
+   "color": "#03448c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:50:52Z",
+   "mime": "audio/mp4",
+   "size": 3099008,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:aFRM4LMNrE4",
+   "story": "library/stories/2fc8405b2a.jpg"
+  },
+  {
+   "id": "6b9a11a906",
+   "title": "Многоточия",
+   "artist": "Zivert",
+   "artists": [
+    "Zivert"
+   ],
+   "album": "Многоточия",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 207.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6b9a11a906.m4a",
+   "cover": "library/covers/6b9a11a906.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:50:32Z",
+   "mime": "audio/mp4",
+   "size": 3354037,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:9bErZoDqVg4",
+   "story": "library/stories/6b9a11a906.jpg"
+  },
+  {
+   "id": "dfd271b01f",
+   "title": "ЯТЛ",
+   "artist": "Zivert",
+   "artists": [
+    "Zivert"
+   ],
+   "album": "ЯТЛ",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/dfd271b01f.m4a",
+   "cover": "library/covers/dfd271b01f.jpg",
+   "color": "#5c3e33",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:50:12Z",
+   "mime": "audio/mp4",
+   "size": 3620195,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:DtkK_gHBuUI",
+   "story": "library/stories/dfd271b01f.jpg"
+  },
+  {
+   "id": "0bc5d10a6c",
+   "title": "Зелёные волны",
+   "artist": "Zivert",
+   "artists": [
+    "Zivert"
+   ],
+   "album": "Сияй",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0bc5d10a6c.m4a",
+   "cover": "library/covers/0bc5d10a6c.jpg",
+   "color": "#847783",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:49:50Z",
+   "mime": "audio/mp4",
+   "size": 3611036,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:mWl7mG0WaHA",
+   "story": "library/stories/0bc5d10a6c.jpg"
+  },
+  {
+   "id": "12ab6f8252",
+   "title": "Credo",
+   "artist": "Zivert",
+   "artists": [
+    "Zivert"
+   ],
+   "album": "Vinyl #1",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 184.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/12ab6f8252.m4a",
+   "cover": "library/covers/12ab6f8252.jpg",
+   "color": "#667a14",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:49:30Z",
+   "mime": "audio/mp4",
+   "size": 2980655,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:yYO-g0ArEHo",
+   "story": "library/stories/12ab6f8252.jpg"
+  },
+  {
+   "id": "ef5e463e94",
+   "title": "Beverly Hills",
+   "artist": "Zivert",
+   "artists": [
+    "Zivert"
+   ],
+   "album": "Vinyl #1",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ef5e463e94.m4a",
+   "cover": "library/covers/ef5e463e94.jpg",
+   "color": "#667a14",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:49:09Z",
+   "mime": "audio/mp4",
+   "size": 3554479,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:XmAqm0RYJ1k",
+   "story": "library/stories/ef5e463e94.jpg"
+  },
+  {
+   "id": "8bd5e1c043",
+   "title": "Life",
+   "artist": "Zivert",
+   "artists": [
+    "Zivert"
+   ],
+   "album": "Life",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 188.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8bd5e1c043.m4a",
+   "cover": "library/covers/8bd5e1c043.jpg",
+   "color": "#242e7b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:48:50Z",
+   "mime": "audio/mp4",
+   "size": 3042320,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:tFuhAzCUMl8",
+   "story": "library/stories/8bd5e1c043.jpg"
+  },
+  {
+   "id": "1dc11cb1e4",
+   "title": "Это была любовь",
+   "artist": "Дима Билан",
+   "artists": [
+    "Дима Билан"
+   ],
+   "album": "Время-река",
+   "year": 2006,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 224.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1dc11cb1e4.m4a",
+   "cover": "library/covers/1dc11cb1e4.jpg",
+   "color": "#3971c6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:48:41Z",
+   "mime": "audio/mp4",
+   "size": 3628562,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:W1MIUx38O8o",
+   "story": "library/stories/1dc11cb1e4.jpg"
+  },
+  {
+   "id": "bff8dae7dc",
+   "title": "Дима Билан “ ты должна рядом быть)",
+   "artist": "Nur Akbayev",
+   "artists": [
+    "Nur Akbayev"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/bff8dae7dc.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:48:31Z",
+   "mime": "audio/mp4",
+   "size": 3566174,
+   "storage": "release",
+   "lufs": -11.0,
+   "gain": -3.0,
+   "via": "audio",
+   "fileKey": "yt:u97yr8br0sk",
+   "story": "library/stories/bff8dae7dc.jpg"
+  },
+  {
+   "id": "427dca3140",
+   "title": "Так устроен этот мир",
+   "artist": "Дима Билан",
+   "artists": [
+    "Дима Билан"
+   ],
+   "album": "Время-река",
+   "year": 2006,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.68,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/427dca3140.m4a",
+   "cover": "library/covers/427dca3140.jpg",
+   "color": "#3971c6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:48:24Z",
+   "mime": "audio/mp4",
+   "size": 3037112,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:UzXF2Hpe92M",
+   "story": "library/stories/427dca3140.jpg"
+  },
+  {
+   "id": "567dfee378",
+   "title": "Я ночной хулиган",
+   "artist": "Дима Билан",
+   "artists": [
+    "Дима Билан"
+   ],
+   "album": "Я ночной хулиган",
+   "year": 2004,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 194.82,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/567dfee378.m4a",
+   "cover": "library/covers/567dfee378.jpg",
+   "color": "#ca3d35",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:48:13Z",
+   "mime": "audio/mp4",
+   "size": 3151655,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:ewxwUjQDZ-4",
+   "story": "library/stories/567dfee378.jpg"
+  },
+  {
+   "id": "9114ada6de",
+   "title": "Держи",
+   "artist": "Дима Билан",
+   "artists": [
+    "Дима Билан"
+   ],
+   "album": "Держи",
+   "year": 2017,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9114ada6de.m4a",
+   "cover": "library/covers/9114ada6de.jpg",
+   "color": "#9b7164",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:48:02Z",
+   "mime": "audio/mp4",
+   "size": 3563194,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:VC6QXyhSihw",
+   "story": "library/stories/9114ada6de.jpg"
+  },
+  {
+   "id": "a74a515a5d",
+   "title": "Молния",
+   "artist": "Дима Билан",
+   "artists": [
+    "Дима Билан"
+   ],
+   "album": "Молния",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 179.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a74a515a5d.m4a",
+   "cover": "library/covers/a74a515a5d.jpg",
+   "color": "#aa0202",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:47:51Z",
+   "mime": "audio/mp4",
+   "size": 2906704,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:C2FD8wQlsAE",
+   "story": "library/stories/a74a515a5d.jpg"
+  },
+  {
+   "id": "ba6f51f6b3",
+   "title": "Я просто люблю тебя",
+   "artist": "Дима Билан",
+   "artists": [
+    "Дима Билан"
+   ],
+   "album": "Мечтатель",
+   "year": 2010,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 260.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ba6f51f6b3.m4a",
+   "cover": "library/covers/ba6f51f6b3.jpg",
+   "color": "#2d3275",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:47:40Z",
+   "mime": "audio/mp4",
+   "size": 4214677,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:UK7FPcFHNkU",
+   "story": "library/stories/ba6f51f6b3.jpg"
+  },
+  {
+   "id": "94bfde8307",
+   "title": "Дима Билан-На берегу неба💓 30.12.22гг.",
+   "artist": "Yaroslava",
+   "artists": [
+    "Yaroslava"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/94bfde8307.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:47:30Z",
+   "mime": "audio/mp4",
+   "size": 3881426,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:hhj-2R3dhGY",
+   "story": "library/stories/94bfde8307.jpg"
+  },
+  {
+   "id": "b9da7a1f71",
+   "title": "Believe",
+   "artist": "Дима Билан",
+   "artists": [
+    "Дима Билан"
+   ],
+   "album": "Против правил",
+   "year": 2008,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b9da7a1f71.m4a",
+   "cover": "library/covers/b9da7a1f71.jpg",
+   "color": "#86706c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:47:21Z",
+   "mime": "audio/mp4",
+   "size": 3786265,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:khe5HmuoUp4",
+   "story": "library/stories/b9da7a1f71.jpg"
+  },
+  {
+   "id": "71586c6f7e",
+   "title": "Невозможное возможно",
+   "artist": "Дима Билан",
+   "artists": [
+    "Дима Билан"
+   ],
+   "album": "Время-река",
+   "year": 2006,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 191.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/71586c6f7e.m4a",
+   "cover": "library/covers/71586c6f7e.jpg",
+   "color": "#3971c6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:47:10Z",
+   "mime": "audio/mp4",
+   "size": 3102091,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:kPy-PMlGZhM",
+   "story": "library/stories/71586c6f7e.jpg"
+  },
+  {
+   "id": "366f407341",
+   "title": "Полина Гагарина - Осколки",
+   "artist": "Velvet Music",
+   "artists": [
+    "Velvet Music"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/366f407341.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:47:00Z",
+   "mime": "audio/mp4",
+   "size": 3640512,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:a9xXuUx7IAg",
+   "story": "library/stories/366f407341.jpg"
+  },
+  {
+   "id": "e6f737445c",
+   "title": "Полина Гагарина - Я Твоя",
+   "artist": "Right Ways Fund",
+   "artists": [
+    "Right Ways Fund"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 166.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e6f737445c.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:46:52Z",
+   "mime": "audio/mp4",
+   "size": 2695702,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:E5GgiLwU90A",
+   "story": "library/stories/e6f737445c.jpg"
+  },
+  {
+   "id": "fdb51ebd83",
+   "title": "Полина Гагарина - Million Voices (ENG/RUS) (Даниэла-Daniela)",
+   "artist": "Daniela Streams",
+   "artists": [
+    "Daniela Streams"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/fdb51ebd83.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:46:44Z",
+   "mime": "audio/mp4",
+   "size": 3112942,
+   "storage": "release",
+   "lufs": -17.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:oapkSbfMB9o",
+   "story": "library/stories/fdb51ebd83.jpg"
+  },
+  {
+   "id": "4d19871252",
+   "title": "Полина Гагарина - Нет (Iive).",
+   "artist": "Полина Гагарина",
+   "artists": [
+    "Полина Гагарина"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4d19871252.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:46:36Z",
+   "mime": "audio/mp4",
+   "size": 3955602,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:Ce1lPSUpfLM",
+   "story": "library/stories/4d19871252.jpg"
+  },
+  {
+   "id": "3b45eba89c",
+   "title": "Полина Гагарина - Шагай (2014г.)",
+   "artist": "Миша Шарм",
+   "artists": [
+    "Миша Шарм"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3b45eba89c.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:46:27Z",
+   "mime": "audio/mp4",
+   "size": 3873345,
+   "storage": "release",
+   "lufs": -6.8,
+   "gain": -7.2,
+   "via": "audio",
+   "fileKey": "yt:zjmJBlJKrms",
+   "story": "library/stories/3b45eba89c.jpg"
+  },
+  {
+   "id": "487b4f2ab3",
+   "title": "Полина Гагарина - Колыбельная",
+   "artist": "StarPro",
+   "artists": [
+    "StarPro"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/487b4f2ab3.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:46:18Z",
+   "mime": "audio/mp4",
+   "size": 3610098,
+   "storage": "release",
+   "lufs": -15.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:XUaTdMVMDFo",
+   "story": "library/stories/487b4f2ab3.jpg"
+  },
+  {
+   "id": "4708ade8b5",
+   "title": "ЛУЧШИЙ КЛИП 2018! Полина Гагарина  - Обезоружена",
+   "artist": "Лучшие Хиты 2018",
+   "artists": [
+    "Лучшие Хиты 2018"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4708ade8b5.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:46:09Z",
+   "mime": "audio/mp4",
+   "size": 3722051,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:4800BVtlZ4c",
+   "story": "library/stories/4708ade8b5.jpg"
+  },
+  {
+   "id": "37584ff4be",
+   "title": "Полина Гагарина - Драмы Больше Нет! (премьера трека, 2017)",
+   "artist": "stanozavr🦖",
+   "artists": [
+    "stanozavr🦖"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 195.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/37584ff4be.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:46:01Z",
+   "mime": "audio/mp4",
+   "size": 3161024,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:rDQ_fhB-qbU",
+   "story": "library/stories/37584ff4be.jpg"
+  },
+  {
+   "id": "d1974e61fb",
+   "title": "Полина Гагарина — спектакль окончен ( премьера клипа 2012 года )",
+   "artist": "Полина Гагарина",
+   "artists": [
+    "Полина Гагарина"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d1974e61fb.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:45:52Z",
+   "mime": "audio/mp4",
+   "size": 3870813,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:0YhRvaRfofo",
+   "story": "library/stories/d1974e61fb.jpg"
+  },
+  {
+   "id": "47133a6198",
+   "title": "Полина Гагарина - Кукушка (OST Битва за Севастополь)",
+   "artist": "StarPro",
+   "artists": [
+    "StarPro"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 201.18,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/47133a6198.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:45:43Z",
+   "mime": "audio/mp4",
+   "size": 3254543,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:fuPX8mjeb-E",
+   "story": "library/stories/47133a6198.jpg"
+  },
+  {
+   "id": "cd54f3358d",
+   "title": "МакSим - Не отдам (Премия Золотой граммофон 2009)",
+   "artist": "Евгений Фокин - ЖеNёк",
+   "artists": [
+    "Евгений Фокин - ЖеNёк"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 181.14,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cd54f3358d.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:45:34Z",
+   "mime": "audio/mp4",
+   "size": 2930796,
+   "storage": "release",
+   "lufs": -22.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:pkllZLNvfM4",
+   "story": "library/stories/cd54f3358d.jpg"
+  },
+  {
+   "id": "c9c4582ac8",
+   "title": "[PMV] МакSим - Весна",
+   "artist": "М.Мышка",
+   "artists": [
+    "М.Мышка"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 178.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c9c4582ac8.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:45:26Z",
+   "mime": "audio/mp4",
+   "size": 2829879,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:MHuQ7APCNBM",
+   "story": "library/stories/c9c4582ac8.jpg"
+  },
+  {
+   "id": "55df78431f",
+   "title": "ПРЕМЬЕРА! МакSим - Одиночка.flv",
+   "artist": "Gimme more",
+   "artists": [
+    "Gimme more"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 148.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/55df78431f.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:45:17Z",
+   "mime": "audio/mp4",
+   "size": 2402425,
+   "storage": "release",
+   "lufs": -13.2,
+   "gain": -0.8,
+   "via": "audio",
+   "fileKey": "yt:AMuerRffboM",
+   "story": "library/stories/55df78431f.jpg"
+  },
+  {
+   "id": "fa2ba03f8a",
+   "title": "Нежность (Настроение 2025)",
+   "artist": "Maksim",
+   "artists": [
+    "Maksim"
+   ],
+   "album": "Нежность (Настроение 2025)",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 148.7,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/fa2ba03f8a.m4a",
+   "cover": "library/covers/fa2ba03f8a.jpg",
+   "color": "#6b3d23",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:45:09Z",
+   "mime": "audio/mp4",
+   "size": 2406646,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:Yb_1p1LDL8M",
+   "story": "library/stories/fa2ba03f8a.jpg"
+  },
+  {
+   "id": "b441a3a5fd",
+   "title": "МакSим - Отпускаю (официальный клип)",
+   "artist": "Maksim",
+   "artists": [
+    "Maksim"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b441a3a5fd.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:44:58Z",
+   "mime": "audio/mp4",
+   "size": 3743417,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:w2LMBcMGqUM",
+   "story": "library/stories/b441a3a5fd.jpg"
+  },
+  {
+   "id": "cbec517bc4",
+   "title": "МакSим - Мой рай (клип)",
+   "artist": "ICO, DEFI projects",
+   "artists": [
+    "ICO",
+    "DEFI projects"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cbec517bc4.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:44:50Z",
+   "mime": "audio/mp4",
+   "size": 3552263,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:jZFamxLmz9Y",
+   "story": "library/stories/cbec517bc4.jpg"
+  },
+  {
+   "id": "3169d63609",
+   "title": "МакSим - Ветром стать (официальный клип)",
+   "artist": "Maksim",
+   "artists": [
+    "Maksim"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 197.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3169d63609.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:44:41Z",
+   "mime": "audio/mp4",
+   "size": 3202688,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:q8Il2rhe3MI",
+   "story": "library/stories/3169d63609.jpg"
+  },
+  {
+   "id": "5b9da7c1c5",
+   "title": "МакSим -Научусь Летать HD",
+   "artist": "faindrix",
+   "artists": [
+    "faindrix"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5b9da7c1c5.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:44:32Z",
+   "mime": "audio/mp4",
+   "size": 3653219,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:ICBkEPtBK2g",
+   "story": "library/stories/5b9da7c1c5.jpg"
+  },
+  {
+   "id": "4b8c86fb65",
+   "title": "МакSим   Трудный возраст (не официальный клип)",
+   "artist": "ben benov",
+   "artists": [
+    "ben benov"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.38,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4b8c86fb65.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:44:23Z",
+   "mime": "audio/mp4",
+   "size": 3022484,
+   "storage": "release",
+   "lufs": -14.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:RBUQXjDmvcA",
+   "story": "library/stories/4b8c86fb65.jpg"
+  },
+  {
+   "id": "74cc45a58b",
+   "title": "МакSим - Знаешь ли ты (Кубок России по футболу 2025) (оригинал)",
+   "artist": "ZZR MEDIA",
+   "artists": [
+    "ZZR MEDIA"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 264.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/74cc45a58b.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:44:14Z",
+   "mime": "audio/mp4",
+   "size": 4275201,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:tcrb48_TtqI",
+   "story": "library/stories/74cc45a58b.jpg"
+  },
+  {
+   "id": "c29b2b20e9",
+   "title": "Когда мы были молодыми",
+   "artist": "Руки Вверх",
+   "artists": [
+    "Руки Вверх"
+   ],
+   "album": "Когда мы были молодыми",
+   "year": 2016,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 273.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c29b2b20e9.m4a",
+   "cover": "library/covers/c29b2b20e9.jpg",
+   "color": "#13f607",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:44:05Z",
+   "mime": "audio/mp4",
+   "size": 4418318,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:JFzR_M9T1JA",
+   "story": "library/stories/c29b2b20e9.jpg"
+  },
+  {
+   "id": "1828a20fbe",
+   "title": "Лишь о тебе мечтая",
+   "artist": "Руки Вверх",
+   "artists": [
+    "Руки Вверх"
+   ],
+   "album": "Медляки",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 320.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1828a20fbe.m4a",
+   "cover": "library/covers/1828a20fbe.jpg",
+   "color": "#b01f38",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:43:55Z",
+   "mime": "audio/mp4",
+   "size": 5182840,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:meGXaG9i9n0",
+   "story": "library/stories/1828a20fbe.jpg"
+  },
+  {
+   "id": "cfe6ea03de",
+   "title": "Назови его как меня (Сынишка)",
+   "artist": "Руки Вверх",
+   "artists": [
+    "Руки Вверх"
+   ],
+   "album": "Без тормозов",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 279.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cfe6ea03de.m4a",
+   "cover": "library/covers/cfe6ea03de.jpg",
+   "color": "#5d615f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:43:43Z",
+   "mime": "audio/mp4",
+   "size": 4515570,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:kp-MwmFOjvM",
+   "story": "library/stories/cfe6ea03de.jpg"
+  },
+  {
+   "id": "02b22548d3",
+   "title": "Песенка",
+   "artist": "Руки Вверх",
+   "artists": [
+    "Руки Вверх"
+   ],
+   "album": "Огонь",
+   "year": 2001,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 184.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/02b22548d3.m4a",
+   "cover": "library/covers/02b22548d3.jpg",
+   "color": "#fb0202",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:43:27Z",
+   "mime": "audio/mp4",
+   "size": 2984895,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:z1ZMTsk9X9Q",
+   "story": "library/stories/02b22548d3.jpg"
+  },
+  {
+   "id": "175960a1d3",
+   "title": "Чужие губы",
+   "artist": "Руки Вверх",
+   "artists": [
+    "Руки Вверх"
+   ],
+   "album": "30 нам уже! Часть 1",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 242.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/175960a1d3.m4a",
+   "cover": "library/covers/175960a1d3.jpg",
+   "color": "#ef0487",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:43:17Z",
+   "mime": "audio/mp4",
+   "size": 3930106,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:gJ74iHXesqM",
+   "story": "library/stories/175960a1d3.jpg"
+  },
+  {
+   "id": "4bb073fae0",
+   "title": "Студент (Remastered 2024)",
+   "artist": "Руки Вверх",
+   "artists": [
+    "Руки Вверх"
+   ],
+   "album": "Дышите равномерно (Remastered 2024)",
+   "year": 1997,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.66,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4bb073fae0.m4a",
+   "cover": "library/covers/4bb073fae0.jpg",
+   "color": "#fdd901",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:43:07Z",
+   "mime": "audio/mp4",
+   "size": 3700065,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:F8oiYXpPn_A",
+   "story": "library/stories/4bb073fae0.jpg"
+  },
+  {
+   "id": "b72b296ce7",
+   "title": "Алёшка",
+   "artist": "Руки Вверх",
+   "artists": [
+    "Руки Вверх"
+   ],
+   "album": "Медляки",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 203.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b72b296ce7.m4a",
+   "cover": "library/covers/b72b296ce7.jpg",
+   "color": "#b01f38",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:42:56Z",
+   "mime": "audio/mp4",
+   "size": 3297333,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:-ohc812LSy0",
+   "story": "library/stories/b72b296ce7.jpg"
+  },
+  {
+   "id": "0cc2fc55fa",
+   "title": "Он тебя целует",
+   "artist": "Руки Вверх",
+   "artists": [
+    "Руки Вверх"
+   ],
+   "album": "Конец попсе, танцуют все",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0cc2fc55fa.m4a",
+   "cover": "library/covers/0cc2fc55fa.jpg",
+   "color": "#fc3802",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:42:45Z",
+   "mime": "audio/mp4",
+   "size": 3934633,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:lluIQebmAMM",
+   "story": "library/stories/0cc2fc55fa.jpg"
+  },
+  {
+   "id": "9087826f6f",
+   "title": "18 Мне уже",
+   "artist": "Руки Вверх",
+   "artists": [
+    "Руки Вверх"
+   ],
+   "album": "Маленькие девочки",
+   "year": 2001,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 245.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9087826f6f.m4a",
+   "cover": "library/covers/9087826f6f.jpg",
+   "color": "#d22678",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:42:35Z",
+   "mime": "audio/mp4",
+   "size": 3965416,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:03tPmS-YimQ",
+   "story": "library/stories/9087826f6f.jpg"
+  },
+  {
+   "id": "148a01229c",
+   "title": "Крошка моя",
+   "artist": "Руки Вверх",
+   "artists": [
+    "Руки Вверх"
+   ],
+   "album": "30 нам уже! Часть 1",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 251.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/148a01229c.m4a",
+   "cover": "library/covers/148a01229c.jpg",
+   "color": "#ef0487",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:42:25Z",
+   "mime": "audio/mp4",
+   "size": 4069423,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:kQAc295Rq2s",
+   "story": "library/stories/148a01229c.jpg"
+  },
+  {
+   "id": "cb3aefadec",
+   "title": "Невеста?",
+   "artist": "Мумий Тролль",
+   "artists": [
+    "Мумий Тролль"
+   ],
+   "album": "The Best",
+   "year": 2000,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cb3aefadec.m4a",
+   "cover": "library/covers/cb3aefadec.jpg",
+   "color": "#a35c72",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:42:08Z",
+   "mime": "audio/mp4",
+   "size": 3826066,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:yvsEtS8nL10",
+   "story": "library/stories/cb3aefadec.jpg"
+  },
+  {
+   "id": "a9ee21161a",
+   "title": "Карнавала.нет",
+   "artist": "Мумий Тролль",
+   "artists": [
+    "Мумий Тролль"
+   ],
+   "album": "The Best",
+   "year": 1999,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 191.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a9ee21161a.m4a",
+   "cover": "library/covers/a9ee21161a.jpg",
+   "color": "#a35c72",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:42:00Z",
+   "mime": "audio/mp4",
+   "size": 3097189,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:-GqNgq_N8d0",
+   "story": "library/stories/a9ee21161a.jpg"
+  },
+  {
+   "id": "58c35b3072",
+   "title": "Фантастика",
+   "artist": "Мумий Тролль",
+   "artists": [
+    "Мумий Тролль"
+   ],
+   "album": "The Best",
+   "year": 2008,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/58c35b3072.m4a",
+   "cover": "library/covers/58c35b3072.jpg",
+   "color": "#a35c72",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:41:50Z",
+   "mime": "audio/mp4",
+   "size": 3060375,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:SmkMkUYpacs",
+   "story": "library/stories/58c35b3072.jpg"
+  },
+  {
+   "id": "7be5598517",
+   "title": "Новая луна апреля",
+   "artist": "Мумий Тролль",
+   "artists": [
+    "Мумий Тролль"
+   ],
+   "album": "Морская (Deluxe)",
+   "year": 1997,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "uz",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 179.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7be5598517.m4a",
+   "cover": "library/covers/7be5598517.jpg",
+   "color": "#9d2500",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:41:35Z",
+   "mime": "audio/mp4",
+   "size": 2905696,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:0PQ1fZ5sMkg",
+   "story": "library/stories/7be5598517.jpg"
+  },
+  {
+   "id": "22e22dce73",
+   "title": "Контрабанды (Ледовый дворец, Санкт-Петербург, 2010)",
+   "artist": "Мумий Тролль",
+   "artists": [
+    "Мумий Тролль"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 242.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/22e22dce73.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:41:25Z",
+   "mime": "audio/mp4",
+   "size": 3915630,
+   "storage": "release",
+   "lufs": -22.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Y6c1mKuqBRQ",
+   "story": "library/stories/22e22dce73.jpg"
+  },
+  {
+   "id": "3c148c75a9",
+   "title": "Это по любви",
+   "artist": "Мумий Тролль",
+   "artists": [
+    "Мумий Тролль"
+   ],
+   "album": "The Best",
+   "year": 2002,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 175.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3c148c75a9.m4a",
+   "cover": "library/covers/3c148c75a9.jpg",
+   "color": "#a35c72",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:41:15Z",
+   "mime": "audio/mp4",
+   "size": 2832069,
+   "storage": "release",
+   "lufs": -11.5,
+   "gain": -2.5,
+   "via": "audio",
+   "fileKey": "yt:O5aC5QGTIn8",
+   "story": "library/stories/3c148c75a9.jpg"
+  },
+  {
+   "id": "93d7d88746",
+   "title": "Мумий Тролль - Дельфины",
+   "artist": "Music Moments",
+   "artists": [
+    "Music Moments"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 280.94,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/93d7d88746.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:41:05Z",
+   "mime": "audio/mp4",
+   "size": 4544412,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:2nv4D8FDDL0",
+   "story": "library/stories/93d7d88746.jpg"
+  },
+  {
+   "id": "be5c48a155",
+   "title": "Медведица. Слияние и поглощение.",
+   "artist": "Мумий Тролль, Земфира",
+   "artists": [
+    "Мумий Тролль",
+    "Земфира"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 321.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/be5c48a155.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:40:56Z",
+   "mime": "audio/mp4",
+   "size": 5201578,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:5TobAIluYaU",
+   "story": "library/stories/be5c48a155.jpg"
+  },
+  {
+   "id": "c554071bc5",
+   "title": "Утекай",
+   "artist": "Мумий Тролль",
+   "artists": [
+    "Мумий Тролль"
+   ],
+   "album": "Морская (Deluxe)",
+   "year": 1997,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 141.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c554071bc5.m4a",
+   "cover": "library/covers/c554071bc5.jpg",
+   "color": "#9d2500",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:40:44Z",
+   "mime": "audio/mp4",
+   "size": 2289073,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:QkGVHLAw0VA",
+   "story": "library/stories/c554071bc5.jpg"
+  },
+  {
+   "id": "cc595df22e",
+   "title": "Владивосток 2000",
+   "artist": "Мумий Тролль",
+   "artists": [
+    "Мумий Тролль"
+   ],
+   "album": "The Best",
+   "year": 1997,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 161.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cc595df22e.m4a",
+   "cover": "library/covers/cc595df22e.jpg",
+   "color": "#a35c72",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:40:34Z",
+   "mime": "audio/mp4",
+   "size": 2618028,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:TAbS41KKNko",
+   "story": "library/stories/cc595df22e.jpg"
+  },
+  {
+   "id": "54e8eae0e5",
+   "title": "Любовь",
+   "artist": "ДДТ",
+   "artists": [
+    "ДДТ"
+   ],
+   "album": "Любовь",
+   "year": 1996,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "uz",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 287.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/54e8eae0e5.m4a",
+   "cover": "library/covers/54e8eae0e5.jpg",
+   "color": "#87461f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:40:23Z",
+   "mime": "audio/mp4",
+   "size": 4656702,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ykPoQFURFAA",
+   "story": "library/stories/54e8eae0e5.jpg"
+  },
+  {
+   "id": "b466d331b9",
+   "title": "Актриса весна (Remastering 2025)",
+   "artist": "ДДТ",
+   "artists": [
+    "ДДТ"
+   ],
+   "album": "Актриса Весна (Remastering 2025)",
+   "year": 1992,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 342.79,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b466d331b9.m4a",
+   "cover": "library/covers/b466d331b9.jpg",
+   "color": "#019fdc",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:40:12Z",
+   "mime": "audio/mp4",
+   "size": 5545637,
+   "storage": "release",
+   "lufs": -13.4,
+   "gain": -0.6,
+   "via": "audio",
+   "fileKey": "yt:s3YkNdiOWTQ",
+   "story": "library/stories/b466d331b9.jpg"
+  },
+  {
+   "id": "a3ebf3db3d",
+   "title": "Ветер",
+   "artist": "ДДТ",
+   "artists": [
+    "ДДТ"
+   ],
+   "album": "Просвистела",
+   "year": 1994,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 291.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a3ebf3db3d.m4a",
+   "cover": "library/covers/a3ebf3db3d.jpg",
+   "color": "#125f7d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:39:45Z",
+   "mime": "audio/mp4",
+   "size": 4723577,
+   "storage": "release",
+   "lufs": -13.8,
+   "gain": -0.2,
+   "via": "audio",
+   "fileKey": "yt:KxvyxA-4US0",
+   "story": "library/stories/a3ebf3db3d.jpg"
+  },
+  {
+   "id": "9f77d788b2",
+   "title": "В последнюю осень",
+   "artist": "ДДТ",
+   "artists": [
+    "ДДТ"
+   ],
+   "album": "Актриса весна",
+   "year": 1992,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 285.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9f77d788b2.m4a",
+   "cover": "library/covers/9f77d788b2.jpg",
+   "color": "#0188c0",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:39:34Z",
+   "mime": "audio/mp4",
+   "size": 4611298,
+   "storage": "release",
+   "lufs": -14.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:q8Y91xTUjwI",
+   "story": "library/stories/9f77d788b2.jpg"
+  },
+  {
+   "id": "cab47354b7",
+   "title": "Родина",
+   "artist": "ДДТ",
+   "artists": [
+    "ДДТ"
+   ],
+   "album": "Просвистела",
+   "year": 1992,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "uz",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 277.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cab47354b7.m4a",
+   "cover": "library/covers/cab47354b7.jpg",
+   "color": "#125f7d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:39:21Z",
+   "mime": "audio/mp4",
+   "size": 4492259,
+   "storage": "release",
+   "lufs": -15.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:pxnZ4KJfT7M",
+   "story": "library/stories/cab47354b7.jpg"
+  },
+  {
+   "id": "7a9cfb4873",
+   "title": "Просвистела",
+   "artist": "ДДТ",
+   "artists": [
+    "ДДТ"
+   ],
+   "album": "Просвистела",
+   "year": 1999,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7a9cfb4873.m4a",
+   "cover": "library/covers/7a9cfb4873.jpg",
+   "color": "#125f7d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:39:11Z",
+   "mime": "audio/mp4",
+   "size": 3592121,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:uXdG_ZIy25c",
+   "story": "library/stories/7a9cfb4873.jpg"
+  },
+  {
+   "id": "96a5e12075",
+   "title": "Метель",
+   "artist": "ДДТ",
+   "artists": [
+    "ДДТ"
+   ],
+   "album": "Мир номер ноль",
+   "year": 1999,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 460.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/96a5e12075.m4a",
+   "cover": "library/covers/96a5e12075.jpg",
+   "color": "#463e51",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:39:00Z",
+   "mime": "audio/mp4",
+   "size": 7451039,
+   "storage": "release",
+   "lufs": -18.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:S6dZzZH6zAw",
+   "story": "library/stories/96a5e12075.jpg"
+  },
+  {
+   "id": "6a250ccd5f",
+   "title": "Это всё",
+   "artist": "ДДТ",
+   "artists": [
+    "ДДТ"
+   ],
+   "album": "Это всё",
+   "year": 1994,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 469.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6a250ccd5f.m4a",
+   "cover": "library/covers/6a250ccd5f.jpg",
+   "color": "#694226",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:38:48Z",
+   "mime": "audio/mp4",
+   "size": 7588771,
+   "storage": "release",
+   "lufs": -14.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Wc1sWBXl4x8",
+   "story": "library/stories/6a250ccd5f.jpg"
+  },
+  {
+   "id": "37432bb7ed",
+   "title": "Что такое осень",
+   "artist": "ДДТ",
+   "artists": [
+    "ДДТ"
+   ],
+   "album": "Актриса весна",
+   "year": 1992,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 297.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/37432bb7ed.m4a",
+   "cover": "library/covers/37432bb7ed.jpg",
+   "color": "#0188c0",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:38:36Z",
+   "mime": "audio/mp4",
+   "size": 4816327,
+   "storage": "release",
+   "lufs": -15.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:_bvx_1B5P38",
+   "story": "library/stories/37432bb7ed.jpg"
+  },
+  {
+   "id": "6ab5e3e06e",
+   "title": "Алюминиевые огурцы",
+   "artist": "Кино",
+   "artists": [
+    "Кино"
+   ],
+   "album": "45",
+   "year": 1982,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 176.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6ab5e3e06e.m4a",
+   "cover": "library/covers/6ab5e3e06e.jpg",
+   "color": "#30305f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:38:25Z",
+   "mime": "audio/mp4",
+   "size": 2860225,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:TMZM-NxeXxM",
+   "story": "library/stories/6ab5e3e06e.jpg"
+  },
+  {
+   "id": "ad780f1ea9",
+   "title": "Мама, мы все тяжело больны",
+   "artist": "Кино",
+   "artists": [
+    "Кино"
+   ],
+   "album": "Последний герой",
+   "year": 1989,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ad780f1ea9.m4a",
+   "cover": "library/covers/ad780f1ea9.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:38:14Z",
+   "mime": "audio/mp4",
+   "size": 3656309,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:5ilpyUFll6A",
+   "story": "library/stories/ad780f1ea9.jpg"
+  },
+  {
+   "id": "f576f2ab57",
+   "title": "Спокойная ночь",
+   "artist": "Кино",
+   "artists": [
+    "Кино"
+   ],
+   "album": "Легенда",
+   "year": 1989,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 382.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f576f2ab57.m4a",
+   "cover": "library/covers/f576f2ab57.jpg",
+   "color": "#fa050e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:38:04Z",
+   "mime": "audio/mp4",
+   "size": 6192906,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:DiDUIfMk7go",
+   "story": "library/stories/f576f2ab57.jpg"
+  },
+  {
+   "id": "dff64c0d0b",
+   "title": "Когда твоя девушка больна",
+   "artist": "Кино",
+   "artists": [
+    "Кино"
+   ],
+   "album": "Легенда",
+   "year": 1990,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "uz",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 259.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/dff64c0d0b.m4a",
+   "cover": "library/covers/dff64c0d0b.jpg",
+   "color": "#fa050e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:37:53Z",
+   "mime": "audio/mp4",
+   "size": 4206296,
+   "storage": "release",
+   "lufs": -13.8,
+   "gain": -0.2,
+   "via": "audio",
+   "fileKey": "yt:X1TyisQ1bNk",
+   "story": "library/stories/dff64c0d0b.jpg"
+  },
+  {
+   "id": "15aee0eafc",
+   "title": "Восьмиклассница",
+   "artist": "Кино",
+   "artists": [
+    "Кино"
+   ],
+   "album": "45",
+   "year": 1988,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 165.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/15aee0eafc.m4a",
+   "cover": "library/covers/15aee0eafc.jpg",
+   "color": "#30305f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:37:42Z",
+   "mime": "audio/mp4",
+   "size": 2673951,
+   "storage": "release",
+   "lufs": -14.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:zbbfA_yiS14",
+   "story": "library/stories/15aee0eafc.jpg"
+  },
+  {
+   "id": "87fd8719e9",
+   "title": "Хочу перемен",
+   "artist": "Кино",
+   "artists": [
+    "Кино"
+   ],
+   "album": "Последний герой",
+   "year": 1989,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 292.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/87fd8719e9.m4a",
+   "cover": "library/covers/87fd8719e9.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:37:31Z",
+   "mime": "audio/mp4",
+   "size": 4734089,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:-vdfEZwPd3M",
+   "story": "library/stories/87fd8719e9.jpg"
+  },
+  {
+   "id": "e7cb963dc7",
+   "title": "Пачка сигарет",
+   "artist": "Кино",
+   "artists": [
+    "Кино"
+   ],
+   "album": "Звезда по имени Солнце",
+   "year": 1989,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 266.02,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e7cb963dc7.m4a",
+   "cover": "library/covers/e7cb963dc7.jpg",
+   "color": "#474747",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:37:20Z",
+   "mime": "audio/mp4",
+   "size": 4304013,
+   "storage": "release",
+   "lufs": -15.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:w7GTLIhNO1g",
+   "story": "library/stories/e7cb963dc7.jpg"
+  },
+  {
+   "id": "b6fb070050",
+   "title": "Кукушка",
+   "artist": "Кино",
+   "artists": [
+    "Кино"
+   ],
+   "album": "Чёрный альбом",
+   "year": 1990,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 398.66,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b6fb070050.m4a",
+   "cover": "library/covers/b6fb070050.jpg",
+   "color": "#474747",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:37:11Z",
+   "mime": "audio/mp4",
+   "size": 6449093,
+   "storage": "release",
+   "lufs": -15.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:iXk8QXhr7Fk",
+   "story": "library/stories/b6fb070050.jpg"
+  },
+  {
+   "id": "1616613091",
+   "title": "Звезда по имени Солнце",
+   "artist": "Кино",
+   "artists": [
+    "Кино"
+   ],
+   "album": "Звезда по имени Солнце",
+   "year": 1988,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1616613091.m4a",
+   "cover": "library/covers/1616613091.jpg",
+   "color": "#474747",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:36:59Z",
+   "mime": "audio/mp4",
+   "size": 3651806,
+   "storage": "release",
+   "lufs": -14.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Z4jQ4hZfk00",
+   "story": "library/stories/1616613091.jpg"
+  },
+  {
+   "id": "53a86c982c",
+   "title": "Группа крови",
+   "artist": "Кино",
+   "artists": [
+    "Кино"
+   ],
+   "album": "Группа крови",
+   "year": 1988,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 284.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/53a86c982c.m4a",
+   "cover": "library/covers/53a86c982c.jpg",
+   "color": "#b3844c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:36:48Z",
+   "mime": "audio/mp4",
+   "size": 4594766,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:xtxjm7ciwmc",
+   "story": "library/stories/53a86c982c.jpg"
+  },
+  {
+   "id": "a2854d2f65",
+   "title": "Я никому не верю",
+   "artist": "Би-2",
+   "artists": [
+    "Би-2"
+   ],
+   "album": "Я никому не верю",
+   "year": 2022,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 368.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a2854d2f65.m4a",
+   "cover": "library/covers/a2854d2f65.jpg",
+   "color": "#c81c32",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:36:38Z",
+   "mime": "audio/mp4",
+   "size": 5967206,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:SyL8KQvO4Nk",
+   "story": "library/stories/a2854d2f65.jpg"
+  },
+  {
+   "id": "aed3b68991",
+   "title": "Последний герой (Остаться в живых)",
+   "artist": "Би-2",
+   "artists": [
+    "Би-2"
+   ],
+   "album": "Мяу кисс ми",
+   "year": 2001,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 92,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/aed3b68991.m4a",
+   "cover": "library/covers/aed3b68991.jpg",
+   "color": "#7e112a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:36:26Z",
+   "mime": "audio/mp4",
+   "size": 3757012,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:CRrZCyX5HaU",
+   "story": "library/stories/aed3b68991.jpg"
+  },
+  {
+   "id": "a18828ef70",
+   "title": "Дурочка",
+   "artist": "Би-2",
+   "artists": [
+    "Би-2"
+   ],
+   "album": "Молоко",
+   "year": 2005,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 245.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a18828ef70.m4a",
+   "cover": "library/covers/a18828ef70.jpg",
+   "color": "#79162c",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:36:16Z",
+   "mime": "audio/mp4",
+   "size": 3964141,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:YCkOAVp1X_o",
+   "story": "library/stories/a18828ef70.jpg"
+  },
+  {
+   "id": "6f3e50e842",
+   "title": "Скользкие улицы",
+   "artist": "Би-2, Brainstorm",
+   "artists": [
+    "Би-2",
+    "Brainstorm"
+   ],
+   "album": "Super Izlase V",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 339.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6f3e50e842.m4a",
+   "cover": "library/covers/6f3e50e842.jpg",
+   "color": "#ffff00",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:36:06Z",
+   "mime": "audio/mp4",
+   "size": 5499402,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:z33pkvcbp2I",
+   "story": "library/stories/6f3e50e842.jpg"
+  },
+  {
+   "id": "818aa14d9a",
+   "title": "Молитва",
+   "artist": "Би-2",
+   "artists": [
+    "Би-2"
+   ],
+   "album": "Spirit",
+   "year": 2012,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 337.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/818aa14d9a.m4a",
+   "cover": "library/covers/818aa14d9a.jpg",
+   "color": "#50749d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:35:54Z",
+   "mime": "audio/mp4",
+   "size": 5465946,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:xlL-j0AqT8s",
+   "story": "library/stories/818aa14d9a.jpg"
+  },
+  {
+   "id": "6784eed759",
+   "title": "Компромисс",
+   "artist": "Би-2",
+   "artists": [
+    "Би-2"
+   ],
+   "album": "#16плюс (Deluxe Version)",
+   "year": 2014,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6784eed759.mp3",
+   "cover": "library/covers/6784eed759.jpg",
+   "color": "#0000fe",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:35:44Z",
+   "mime": "audio/mpeg",
+   "size": 6477317,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:h74Xajf-dOI",
+   "story": "library/stories/6784eed759.jpg"
+  },
+  {
+   "id": "f078740531",
+   "title": "Серебро",
+   "artist": "Би-2",
+   "artists": [
+    "Би-2"
+   ],
+   "album": "Би-2",
+   "year": 2000,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 85,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 277.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f078740531.m4a",
+   "cover": "library/covers/f078740531.jpg",
+   "color": "#39669e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:35:23Z",
+   "mime": "audio/mp4",
+   "size": 4483596,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:stX57V1qOfo",
+   "story": "library/stories/f078740531.jpg"
+  },
+  {
+   "id": "8817a2d5ca",
+   "title": "Варвара",
+   "artist": "Би-2",
+   "artists": [
+    "Би-2"
+   ],
+   "album": "Би-2",
+   "year": 2000,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 301.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8817a2d5ca.m4a",
+   "cover": "library/covers/8817a2d5ca.jpg",
+   "color": "#39669e",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:35:13Z",
+   "mime": "audio/mp4",
+   "size": 4870369,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:pLI54N-NOEs",
+   "story": "library/stories/8817a2d5ca.jpg"
+  },
+  {
+   "id": "60e9e41fbf",
+   "title": "Мой рок-н-ролл",
+   "artist": "Би-2, Юлия Чичерина",
+   "artists": [
+    "Би-2",
+    "Юлия Чичерина"
+   ],
+   "album": "Мяу кисс ми",
+   "year": 2001,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 405.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/60e9e41fbf.m4a",
+   "cover": "library/covers/60e9e41fbf.jpg",
+   "color": "#7e112a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:35:02Z",
+   "mime": "audio/mp4",
+   "size": 6558037,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:jtr2q0GRDGA",
+   "story": "library/stories/60e9e41fbf.jpg"
+  },
+  {
+   "id": "d622eacc42",
+   "title": "Полковнику никто не пишет",
+   "artist": "Би-2",
+   "artists": [
+    "Би-2"
+   ],
+   "album": "Би-2",
+   "year": 2000,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 88,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 292.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d622eacc42.m4a",
+   "cover": "library/covers/d622eacc42.jpg",
+   "color": "#39669e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:34:50Z",
+   "mime": "audio/mp4",
+   "size": 4725039,
+   "storage": "release",
+   "lufs": -5.7,
+   "gain": -8.3,
+   "via": "audio",
+   "fileKey": "yt:ihOxsYme6pk",
+   "story": "library/stories/d622eacc42.jpg"
+  },
+  {
+   "id": "85267aacc3",
+   "title": "НЕ ОТПУСКАЙ",
+   "artist": "Земфира",
+   "artists": [
+    "Земфира"
+   ],
+   "album": "ПРОСТИ МЕНЯ МОЯ ЛЮБОВЬ",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/85267aacc3.m4a",
+   "cover": "library/covers/85267aacc3.jpg",
+   "color": "#6b6f72",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:34:39Z",
+   "mime": "audio/mp4",
+   "size": 3996308,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:LhblxMRx6jA",
+   "story": "library/stories/85267aacc3.jpg"
+  },
+  {
+   "id": "5d151dc2cf",
+   "title": "П.М.М.Л.",
+   "artist": "Земфира",
+   "artists": [
+    "Земфира"
+   ],
+   "album": "ПРОСТИ МЕНЯ МОЯ ЛЮБОВЬ",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5d151dc2cf.m4a",
+   "cover": "library/covers/5d151dc2cf.jpg",
+   "color": "#6b6f72",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:34:28Z",
+   "mime": "audio/mp4",
+   "size": 3514029,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:gqXde_na_YA",
+   "story": "library/stories/5d151dc2cf.jpg"
+  },
+  {
+   "id": "fa1c830058",
+   "title": "МЫ РАЗБИВАЕМСЯ",
+   "artist": "Земфира",
+   "artists": [
+    "Земфира"
+   ],
+   "album": "СПАСИБО",
+   "year": 2007,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 202.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/fa1c830058.m4a",
+   "cover": "library/covers/fa1c830058.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:34:17Z",
+   "mime": "audio/mp4",
+   "size": 3269772,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:XIFoJqGKPQo",
+   "story": "library/stories/fa1c830058.jpg"
+  },
+  {
+   "id": "e0122f5c00",
+   "title": "ЖИТЬ В ТВОЕЙ ГОЛОВЕ",
+   "artist": "Земфира",
+   "artists": [
+    "Земфира"
+   ],
+   "album": "ЖИТЬ В ТВОЕЙ ГОЛОВЕ",
+   "year": 2013,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "ru",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 324.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e0122f5c00.m4a",
+   "cover": "library/covers/e0122f5c00.jpg",
+   "color": "#656565",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:34:06Z",
+   "mime": "audio/mp4",
+   "size": 5253647,
+   "storage": "release",
+   "lufs": -18.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:9nSmZSkxA7M",
+   "story": "library/stories/e0122f5c00.jpg"
+  },
+  {
+   "id": "7696cbe0a3",
+   "title": "Земфира — Бесконечность",
+   "artist": "Земфира",
+   "artists": [
+    "Земфира"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 312.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7696cbe0a3.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:33:55Z",
+   "mime": "audio/mp4",
+   "size": 5051719,
+   "storage": "release",
+   "lufs": -11.0,
+   "gain": -3.0,
+   "via": "audio",
+   "fileKey": "yt:A29cDw57qWQ",
+   "story": "library/stories/7696cbe0a3.jpg"
+  },
+  {
+   "id": "eef2ceefdb",
+   "title": "ромашки",
+   "artist": "Земфира",
+   "artists": [
+    "Земфира"
+   ],
+   "album": "земфира",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 206.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/eef2ceefdb.m4a",
+   "cover": "library/covers/eef2ceefdb.jpg",
+   "color": "#bc7543",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:33:44Z",
+   "mime": "audio/mp4",
+   "size": 3347649,
+   "storage": "release",
+   "lufs": -12.3,
+   "gain": -1.7,
+   "via": "audio",
+   "fileKey": "yt:i5PA9DQMIPY",
+   "story": "library/stories/eef2ceefdb.jpg"
+  },
+  {
+   "id": "c7555c0643",
+   "title": "ариведерчи",
+   "artist": "Земфира",
+   "artists": [
+    "Земфира"
+   ],
+   "album": "земфира",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 166.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c7555c0643.m4a",
+   "cover": "library/covers/c7555c0643.jpg",
+   "color": "#bc7543",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:33:34Z",
+   "mime": "audio/mp4",
+   "size": 2694999,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:-umhaWJhh1g",
+   "story": "library/stories/c7555c0643.jpg"
+  },
+  {
+   "id": "1ffeacc8d0",
+   "title": "ИСКАЛА",
+   "artist": "Земфира",
+   "artists": [
+    "Земфира"
+   ],
+   "album": "ПРОСТИ МЕНЯ МОЯ ЛЮБОВЬ",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 214.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1ffeacc8d0.m4a",
+   "cover": "library/covers/1ffeacc8d0.jpg",
+   "color": "#6b6f72",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:33:23Z",
+   "mime": "audio/mp4",
+   "size": 3462849,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:eN_YiZ4uBe8",
+   "story": "library/stories/1ffeacc8d0.jpg"
+  },
+  {
+   "id": "07cc659bfb",
+   "title": "ХОЧЕШЬ?",
+   "artist": "Земфира",
+   "artists": [
+    "Земфира"
+   ],
+   "album": "ПРОСТИ МЕНЯ МОЯ ЛЮБОВЬ",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 198.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/07cc659bfb.m4a",
+   "cover": "library/covers/07cc659bfb.jpg",
+   "color": "#6b6f72",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:33:13Z",
+   "mime": "audio/mp4",
+   "size": 3203863,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:iz6S2a94Gy4",
+   "story": "library/stories/07cc659bfb.jpg"
+  },
+  {
+   "id": "25b7d5c1a6",
+   "title": "Любовь без памяти",
+   "artist": "Баста, Тати",
+   "artists": [
+    "Баста",
+    "Тати"
+   ],
+   "album": "Баста 3",
+   "year": 2010,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "energetic",
+    "motivational"
+   ],
+   "language": "uz",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 209.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/25b7d5c1a6.m4a",
+   "cover": "library/covers/25b7d5c1a6.jpg",
+   "color": "#605e63",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:33:02Z",
+   "mime": "audio/mp4",
+   "size": 3393455,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:dJu3rQmS5fE",
+   "story": "library/stories/25b7d5c1a6.jpg"
+  },
+  {
+   "id": "5997286718",
+   "title": "На заре",
+   "artist": "Баста",
+   "artists": [
+    "Баста"
+   ],
+   "album": "На заре",
+   "year": 2019,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 306.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5997286718.m4a",
+   "cover": "library/covers/5997286718.jpg",
+   "color": "#4a94af",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:32:50Z",
+   "mime": "audio/mp4",
+   "size": 4957433,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:g0OS3HFaadU",
+   "story": "library/stories/5997286718.jpg"
+  },
+  {
+   "id": "84b8972a16",
+   "title": "Осень (20.22)",
+   "artist": "Баста, Andro",
+   "artists": [
+    "Баста",
+    "Andro"
+   ],
+   "album": "Осень (20.22)",
+   "year": 2022,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "romantic",
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 172.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/84b8972a16.m4a",
+   "cover": "library/covers/84b8972a16.jpg",
+   "color": "#634746",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:32:39Z",
+   "mime": "audio/mp4",
+   "size": 2787393,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:3-Sj0_Gbgy4",
+   "story": "library/stories/84b8972a16.jpg"
+  },
+  {
+   "id": "39df59e703",
+   "title": "ЧК (Чистый кайф)",
+   "artist": "Баста",
+   "artists": [
+    "Баста"
+   ],
+   "album": "ЧК (Чистый кайф)",
+   "year": 2013,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 365.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/39df59e703.m4a",
+   "cover": "library/covers/39df59e703.jpg",
+   "color": "#ac1723",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:32:25Z",
+   "mime": "audio/mp4",
+   "size": 5909472,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:DaJFUvT0tZ0",
+   "story": "library/stories/39df59e703.jpg"
+  },
+  {
+   "id": "b0769c7a8c",
+   "title": "Баста & Тати - ты моя вселенная ...",
+   "artist": "андрей меньшиков",
+   "artists": [
+    "андрей меньшиков"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 210.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b0769c7a8c.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:32:11Z",
+   "mime": "audio/mp4",
+   "size": 3399847,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:yvIyw55YP2Q",
+   "story": "library/stories/b0769c7a8c.jpg"
+  },
+  {
+   "id": "e99df74682",
+   "title": "Урбан",
+   "artist": "Баста",
+   "artists": [
+    "Баста"
+   ],
+   "album": "Баста 3",
+   "year": 2010,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 252.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e99df74682.m4a",
+   "cover": "library/covers/e99df74682.jpg",
+   "color": "#605e63",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:32:02Z",
+   "mime": "audio/mp4",
+   "size": 4089149,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:oAVN2LGGFy8",
+   "story": "library/stories/e99df74682.jpg"
+  },
+  {
+   "id": "d8387663f8",
+   "title": "Выпускной (Медлячок)",
+   "artist": "Баста",
+   "artists": [
+    "Баста"
+   ],
+   "album": "Баста 5, Часть 2",
+   "year": 2016,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "uz",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 335.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d8387663f8.m4a",
+   "cover": "library/covers/d8387663f8.jpg",
+   "color": "#830c0c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:31:47Z",
+   "mime": "audio/mp4",
+   "size": 5419432,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:KV-ZHPJNSOk",
+   "story": "library/stories/d8387663f8.jpg"
+  },
+  {
+   "id": "33c4f2a20e",
+   "title": "Моя игра",
+   "artist": "Баста, Guf",
+   "artists": [
+    "Баста",
+    "Guf"
+   ],
+   "album": "Баста 2",
+   "year": 2007,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "sad",
+    "energetic",
+    "motivational"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 334.55,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/33c4f2a20e.m4a",
+   "cover": "library/covers/33c4f2a20e.jpg",
+   "color": "#4f4044",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:31:35Z",
+   "mime": "audio/mp4",
+   "size": 5412290,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:94a7zUyyiB8",
+   "story": "library/stories/33c4f2a20e.jpg"
+  },
+  {
+   "id": "31af88599a",
+   "title": "Сансара",
+   "artist": "Баста, Сергей Бобунец, Диана Арбенина, Александр Ф. Скляр, Sunsay, Скриптонит, Ант",
+   "artists": [
+    "Баста",
+    "Сергей Бобунец",
+    "Диана Арбенина",
+    "Александр Ф. Скляр",
+    "Sunsay",
+    "Скриптонит",
+    "Ант"
+   ],
+   "album": "Сансара (feat. Диана Арбенина, Александр Ф. Скляр, Сергей Бобунец, SUNSAY, Скриптонит & АНТ)",
+   "year": 2017,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 362.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/31af88599a.m4a",
+   "cover": "library/covers/31af88599a.jpg",
+   "color": "#16a3e9",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:31:22Z",
+   "mime": "audio/mp4",
+   "size": 5868324,
+   "storage": "release",
+   "lufs": -11.8,
+   "gain": -2.2,
+   "via": "audio",
+   "fileKey": "yt:35W2wIEnoME",
+   "story": "library/stories/31af88599a.jpg"
+  },
+  {
+   "id": "8237766de2",
+   "title": "Берегу",
+   "artist": "Егор Крид",
+   "artists": [
+    "Егор Крид"
+   ],
+   "album": "Холостяк",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.02,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8237766de2.m4a",
+   "cover": "library/covers/8237766de2.jpg",
+   "color": "#183077",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:31:07Z",
+   "mime": "audio/mp4",
+   "size": 3107316,
+   "storage": "release",
+   "lufs": -6.8,
+   "gain": -7.2,
+   "via": "audio",
+   "fileKey": "yt:OmycRVguBS8",
+   "story": "library/stories/8237766de2.jpg"
+  },
+  {
+   "id": "6f7c4ea691",
+   "title": "Егор Крид - Слеза (премьера трека, 2017)",
+   "artist": "BELINGO",
+   "artists": [
+    "BELINGO"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.58,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6f7c4ea691.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:30:57Z",
+   "mime": "audio/mp4",
+   "size": 3439197,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:TCu9H67g6o0",
+   "story": "library/stories/6f7c4ea691.jpg"
+  },
+  {
+   "id": "994fc94dc3",
+   "title": "Егор Крид",
+   "artist": "_zombik_ _yt_, hammali, Navai -- мне всё равно...бравл і майн",
+   "artists": [
+    "_zombik_ _yt_",
+    "hammali",
+    "Navai -- мне всё равно...бравл і майн"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 194.82,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/994fc94dc3.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:30:47Z",
+   "mime": "audio/mp4",
+   "size": 3151623,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:ukGg1sSwcZk",
+   "story": "library/stories/994fc94dc3.jpg"
+  },
+  {
+   "id": "5b784c1f2b",
+   "title": "Потрачу",
+   "artist": "Егор Крид",
+   "artists": [
+    "Егор Крид"
+   ],
+   "album": "Что они знают?",
+   "year": 2017,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 184.5,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5b784c1f2b.m4a",
+   "cover": "library/covers/5b784c1f2b.jpg",
+   "color": "#054f8a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:30:38Z",
+   "mime": "audio/mp4",
+   "size": 2985941,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:avIgaoE1b7A",
+   "story": "library/stories/5b784c1f2b.jpg"
+  },
+  {
+   "id": "a18322b75a",
+   "title": "Егор Крид Грехи feth.Клава Кока",
+   "artist": "Дневник Егора Крида",
+   "artists": [
+    "Дневник Егора Крида"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.66,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a18322b75a.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:30:27Z",
+   "mime": "audio/mp4",
+   "size": 3116690,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:FO6NuQyICOo",
+   "story": "library/stories/a18322b75a.jpg"
+  },
+  {
+   "id": "f46d48a70b",
+   "title": "Егор Крид - Сердцеедка (Премьера Клипа 2019)",
+   "artist": "Egor Kreed",
+   "artists": [
+    "Egor Kreed"
+   ],
+   "album": "Сердцеедка",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 300.86,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f46d48a70b.m4a",
+   "cover": "library/covers/f46d48a70b.jpg",
+   "color": "#b37724",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:30:18Z",
+   "mime": "audio/mp4",
+   "size": 4866696,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:idT9nBbIb0M",
+   "story": "library/stories/f46d48a70b.jpg"
+  },
+  {
+   "id": "1adc4117aa",
+   "title": "Невеста",
+   "artist": "Егор Крид",
+   "artists": [
+    "Егор Крид"
+   ],
+   "album": "Холостяк",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 206.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1adc4117aa.m4a",
+   "cover": "library/covers/1adc4117aa.jpg",
+   "color": "#183077",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:30:08Z",
+   "mime": "audio/mp4",
+   "size": 3337515,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:YoZq_zW-vgo",
+   "story": "library/stories/1adc4117aa.jpg"
+  },
+  {
+   "id": "d632363956",
+   "title": "Будильник",
+   "artist": "Егор Крид",
+   "artists": [
+    "Егор Крид"
+   ],
+   "album": "Будильник",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.06,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d632363956.m4a",
+   "cover": "library/covers/d632363956.jpg",
+   "color": "#1da6e2",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:29:57Z",
+   "mime": "audio/mp4",
+   "size": 3302176,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:QfWkZ-4WWTQ",
+   "story": "library/stories/d632363956.jpg"
+  },
+  {
+   "id": "ff846a8626",
+   "title": "Самая самая",
+   "artist": "Егор Крид",
+   "artists": [
+    "Егор Крид"
+   ],
+   "album": "Холостяк",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ff846a8626.m4a",
+   "cover": "library/covers/ff846a8626.jpg",
+   "color": "#183077",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:29:46Z",
+   "mime": "audio/mp4",
+   "size": 3731066,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:Qb-y6-IxPbk",
+   "story": "library/stories/ff846a8626.jpg"
+  },
+  {
+   "id": "e2e2ae2582",
+   "title": "Перекрестки",
+   "artist": "МОТ",
+   "artists": [
+    "МОТ"
+   ],
+   "album": "Перекрёстки",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e2e2ae2582.m4a",
+   "cover": "library/covers/e2e2ae2582.jpg",
+   "color": "#60918d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:29:35Z",
+   "mime": "audio/mp4",
+   "size": 3577400,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:ZuKOpyyAYcA",
+   "story": "library/stories/e2e2ae2582.jpg"
+  },
+  {
+   "id": "b1fe0f24f2",
+   "title": "мот - По душам 2022🎶 песни",
+   "artist": "Музыка~мир2022",
+   "artists": [
+    "Музыка~мир2022"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 158.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b1fe0f24f2.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:29:24Z",
+   "mime": "audio/mp4",
+   "size": 2563528,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:ZhEKZL1vTNg",
+   "story": "library/stories/b1fe0f24f2.jpg"
+  },
+  {
+   "id": "bd5bf3e650",
+   "title": "Случайности не случайны",
+   "artist": "МОТ",
+   "artists": [
+    "МОТ"
+   ],
+   "album": "Случайности не случайны",
+   "year": 2023,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 169.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/bd5bf3e650.m4a",
+   "cover": "library/covers/bd5bf3e650.jpg",
+   "color": "#c96836",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:29:16Z",
+   "mime": "audio/mp4",
+   "size": 2735131,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:qj2NP9Cn5cM",
+   "story": "library/stories/bd5bf3e650.jpg"
+  },
+  {
+   "id": "1cda1597a9",
+   "title": "Мама, я в Дубае",
+   "artist": "МОТ",
+   "artists": [
+    "МОТ"
+   ],
+   "album": "Мама, я в Дубае",
+   "year": 2014,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 146,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 144.66,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1cda1597a9.m4a",
+   "cover": "library/covers/1cda1597a9.jpg",
+   "color": "#a28b5a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:29:06Z",
+   "mime": "audio/mp4",
+   "size": 2341274,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:L-S03hMHJpU",
+   "story": "library/stories/1cda1597a9.jpg"
+  },
+  {
+   "id": "ead908946a",
+   "title": "Когда исчезнет Слово",
+   "artist": "МОТ",
+   "artists": [
+    "МОТ"
+   ],
+   "album": "Добрая музыка клавиш",
+   "year": 2017,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 176.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ead908946a.m4a",
+   "cover": "library/covers/ead908946a.jpg",
+   "color": "#696b66",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:28:56Z",
+   "mime": "audio/mp4",
+   "size": 2858321,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:_pbTAIW-YW4",
+   "story": "library/stories/ead908946a.jpg"
+  },
+  {
+   "id": "82a9f6b450",
+   "title": "На дне",
+   "artist": "МОТ",
+   "artists": [
+    "МОТ"
+   ],
+   "album": "92 дня",
+   "year": 2016,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 198.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/82a9f6b450.m4a",
+   "cover": "library/covers/82a9f6b450.jpg",
+   "color": "#44bbb9",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:28:45Z",
+   "mime": "audio/mp4",
+   "size": 3204562,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:7CltLZGd2cg",
+   "story": "library/stories/82a9f6b450.jpg"
+  },
+  {
+   "id": "47a53b22a1",
+   "title": "Абсолютно всё",
+   "artist": "МОТ, Бьянка",
+   "artists": [
+    "МОТ",
+    "Бьянка"
+   ],
+   "album": "Абсолютно всё (feat. Бьянка)",
+   "year": 2015,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "ru",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 154,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 188.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/47a53b22a1.m4a",
+   "cover": "library/covers/47a53b22a1.jpg",
+   "color": "#524142",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:28:35Z",
+   "mime": "audio/mp4",
+   "size": 3051728,
+   "storage": "release",
+   "lufs": -6.4,
+   "gain": -7.6,
+   "via": "audio",
+   "fileKey": "yt:4YmgxoSFxOc",
+   "story": "library/stories/47a53b22a1.jpg"
+  },
+  {
+   "id": "623cf7833f",
+   "title": "Сопрано",
+   "artist": "МОТ, Ани Лорак",
+   "artists": [
+    "МОТ",
+    "Ани Лорак"
+   ],
+   "album": "Сопрано (feat. Ани Лорак)",
+   "year": 2017,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 209.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/623cf7833f.m4a",
+   "cover": "library/covers/623cf7833f.jpg",
+   "color": "#77796b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:28:24Z",
+   "mime": "audio/mp4",
+   "size": 3389369,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:i2eSXpyq4W0",
+   "story": "library/stories/623cf7833f.jpg"
+  },
+  {
+   "id": "44c7745b38",
+   "title": "Август - это ты",
+   "artist": "МОТ",
+   "artists": [
+    "МОТ"
+   ],
+   "album": "Август - это ты",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 165.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/44c7745b38.m4a",
+   "cover": "library/covers/44c7745b38.jpg",
+   "color": "#a67759",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:28:13Z",
+   "mime": "audio/mp4",
+   "size": 2676847,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:8Hf7C1FxV10",
+   "story": "library/stories/44c7745b38.jpg"
+  },
+  {
+   "id": "367fa2a677",
+   "title": "Капкан",
+   "artist": "МОТ",
+   "artists": [
+    "МОТ"
+   ],
+   "album": "Наизнанку",
+   "year": 2016,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.63,
+   "danceability": 0.68,
+   "bpm": 84,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/367fa2a677.m4a",
+   "cover": "library/covers/367fa2a677.jpg",
+   "color": "#646b7f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:28:02Z",
+   "mime": "audio/mp4",
+   "size": 3698525,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:zX-yf9UgDHA",
+   "story": "library/stories/367fa2a677.jpg"
+  },
+  {
+   "id": "ac2a62e4cf",
+   "title": "JONY, HammAli & Navai - Без тебя я не я (legendado/tradução) (PT-BR)",
+   "artist": "mazorak",
+   "artists": [
+    "mazorak"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ac2a62e4cf.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:27:51Z",
+   "mime": "audio/mp4",
+   "size": 3238749,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:Tpn4iulTmuU",
+   "story": "library/stories/ac2a62e4cf.jpg"
+  },
+  {
+   "id": "bdd3901377",
+   "title": "Love Your Voice",
+   "artist": "JONY",
+   "artists": [
+    "JONY"
+   ],
+   "album": "Список твоих мыслей",
+   "year": 2019,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 150.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/bdd3901377.m4a",
+   "cover": "library/covers/bdd3901377.jpg",
+   "color": "#76716e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:27:42Z",
+   "mime": "audio/mp4",
+   "size": 2433157,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:z4TGYm22APQ",
+   "story": "library/stories/bdd3901377.jpg"
+  },
+  {
+   "id": "db91011619",
+   "title": "Мир сошёл с ума",
+   "artist": "JONY",
+   "artists": [
+    "JONY"
+   ],
+   "album": "Небесные розы",
+   "year": 2020,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [
+    "sad"
+   ],
+   "language": "ru",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/db91011619.m4a",
+   "cover": "library/covers/db91011619.jpg",
+   "color": "#6f1f1f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:27:32Z",
+   "mime": "audio/mp4",
+   "size": 3568087,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:cGT_SCckJtM",
+   "story": "library/stories/db91011619.jpg"
+  },
+  {
+   "id": "e482ca74ca",
+   "title": "Помню",
+   "artist": "JONY",
+   "artists": [
+    "JONY"
+   ],
+   "album": "Рядом",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e482ca74ca.m4a",
+   "cover": "library/covers/e482ca74ca.jpg",
+   "color": "#765127",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:27:21Z",
+   "mime": "audio/mp4",
+   "size": 3562005,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:Lpq6uaXn4v4",
+   "story": "library/stories/e482ca74ca.jpg"
+  },
+  {
+   "id": "651de38dc2",
+   "title": "Ты беспощадна",
+   "artist": "JONY",
+   "artists": [
+    "JONY"
+   ],
+   "album": "Ты беспощадна",
+   "year": 2020,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.58,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/651de38dc2.m4a",
+   "cover": "library/covers/651de38dc2.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:27:10Z",
+   "mime": "audio/mp4",
+   "size": 3940225,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:426sxIkVVgw",
+   "story": "library/stories/651de38dc2.jpg"
+  },
+  {
+   "id": "8a98417197",
+   "title": "Никак",
+   "artist": "JONY",
+   "artists": [
+    "JONY"
+   ],
+   "album": "Никак",
+   "year": 2022,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 180.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8a98417197.m4a",
+   "cover": "library/covers/8a98417197.jpg",
+   "color": "#617884",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:26:58Z",
+   "mime": "audio/mp4",
+   "size": 2916156,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:QQ5djqRRbGU",
+   "story": "library/stories/8a98417197.jpg"
+  },
+  {
+   "id": "b47e10771a",
+   "title": "Титры",
+   "artist": "JONY",
+   "artists": [
+    "JONY"
+   ],
+   "album": "Титры",
+   "year": 2022,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 203.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b47e10771a.m4a",
+   "cover": "library/covers/b47e10771a.jpg",
+   "color": "#65342a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:26:49Z",
+   "mime": "audio/mp4",
+   "size": 3290928,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:XiyBdlLeWs0",
+   "story": "library/stories/b47e10771a.jpg"
+  },
+  {
+   "id": "c024973c0d",
+   "title": "Лали (Премьера альбома 2019)",
+   "artist": "JONY",
+   "artists": [
+    "JONY"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 148.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c024973c0d.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:26:37Z",
+   "mime": "audio/mp4",
+   "size": 2396406,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:yVa7zUXp8Nw",
+   "story": "library/stories/c024973c0d.jpg"
+  },
+  {
+   "id": "83286057d5",
+   "title": "Аллея (Премьера трека 2019)",
+   "artist": "JONY",
+   "artists": [
+    "JONY"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 142.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/83286057d5.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:26:28Z",
+   "mime": "audio/mp4",
+   "size": 2306655,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:Bbif6bMWr1A",
+   "story": "library/stories/83286057d5.jpg"
+  },
+  {
+   "id": "bf97841c9b",
+   "title": "JONY - Комета /Choreo Devyatkin",
+   "artist": "Dmitry Devyatkin",
+   "artists": [
+    "Dmitry Devyatkin"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 165.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/bf97841c9b.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:26:19Z",
+   "mime": "audio/mp4",
+   "size": 2675794,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:XgpBjYCHitI",
+   "story": "library/stories/bf97841c9b.jpg"
+  },
+  {
+   "id": "052219bc86",
+   "title": "MiyaGi & Andy Panda - Пустота",
+   "artist": "ANDY.Vidual",
+   "artists": [
+    "ANDY.Vidual"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/052219bc86.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:26:07Z",
+   "mime": "audio/mp4",
+   "size": 3308542,
+   "storage": "release",
+   "lufs": -6.4,
+   "gain": -7.6,
+   "via": "audio",
+   "fileKey": "yt:SqkgmOdbyyI",
+   "story": "library/stories/052219bc86.jpg"
+  },
+  {
+   "id": "ac125a31a3",
+   "title": "Miyagi/Andy Panda - Там ревели горы (2020)",
+   "artist": "Просто говоря",
+   "artists": [
+    "Просто говоря"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 173.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ac125a31a3.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:25:58Z",
+   "mime": "audio/mp4",
+   "size": 2807353,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:Jr-w5wWqPaw",
+   "story": "library/stories/ac125a31a3.jpg"
+  },
+  {
+   "id": "fff6fdde64",
+   "title": "Лабиринты",
+   "artist": "Miyagi, Andy Panda, MiyaGi & Эндшпиль",
+   "artists": [
+    "Miyagi",
+    "Andy Panda",
+    "MiyaGi & Эндшпиль"
+   ],
+   "album": "Hajime, Pt. 1",
+   "year": 2016,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 194.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/fff6fdde64.m4a",
+   "cover": "library/covers/fff6fdde64.jpg",
+   "color": "#555555",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T14:25:49Z",
+   "mime": "audio/mp4",
+   "size": 3141706,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:4S3xJ9nLBvY",
+   "story": "library/stories/fff6fdde64.jpg"
+  },
   {
    "id": "ce9accaaa4",
    "title": "I Wanna Feel the Love",
