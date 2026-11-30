@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T15:22:24Z",
- "count": 1556,
+ "updatedAt": "2026-11-30T15:53:36Z",
+ "count": 1660,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -38,7 +38,9 @@
    "youtubeMusic": "https://music.youtube.com/channel/UCs5yGUc0WlEGc2_T2INCrRg"
   },
   "Elissa": {
-   "aliases": [],
+   "aliases": [
+    "ellissa"
+   ],
    "verified": true,
    "deezerId": 722,
    "itunesId": 28117976,
@@ -98,7 +100,9 @@
    },
    "ytPhotoChecked": "2026-11-26T20:51:32Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCq3Rh1L8aSl8C7hlMzRXCKQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCq3Rh1L8aSl8C7hlMzRXCKQ",
+   "itunesId": 544406111,
+   "apple": "https://music.apple.com/us/artist/saad-lamjarred/544406111"
   },
   "Adele": {
    "aliases": [],
@@ -10418,9 +10422,4732 @@
   "أغاني القلوب الدافئة": {
    "aliases": [],
    "verified": false
+  },
+  "Maher Zain": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1336994,
+   "itunesId": 335438840,
+   "deezer": "https://www.deezer.com/artist/1336994",
+   "apple": "https://music.apple.com/us/artist/maher-zain/335438840",
+   "image": "library/artists/maher-zain.jpg",
+   "color": "#00ffff",
+   "checked": "2026-11-30T15:27:50Z",
+   "verifiedAt": "2026-11-30T15:27:50Z",
+   "fans": 639388,
+   "albums": 82
+  },
+  "Nzzek": {
+   "aliases": [],
+   "verified": false
+  },
+  "Mohamed Ramadan": {
+   "aliases": [],
+   "verified": false
+  },
+  "Sanjay Leela Bhansali": {
+   "aliases": [],
+   "verified": false
+  },
+  "Maryouma Harrachia": {
+   "aliases": [],
+   "verified": false
+  },
+  "منتظر الربيعي Manthzer al_rubaie": {
+   "aliases": [],
+   "verified": false
+  },
+  "Nancy Ajram": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 11088,
+   "itunesId": 14826472,
+   "deezer": "https://www.deezer.com/artist/11088",
+   "apple": "https://music.apple.com/us/artist/nancy-ajram/14826472",
+   "image": "library/artists/nancy-ajram.jpg",
+   "color": "#180c83",
+   "checked": "2026-11-30T15:35:27Z",
+   "verifiedAt": "2026-11-30T15:35:27Z",
+   "fans": 1091969,
+   "albums": 76
+  },
+  "Kenan NATTurkey": {
+   "aliases": [],
+   "verified": false
+  },
+  "Jamaika Jamal": {
+   "aliases": [],
+   "verified": false
+  },
+  "Frank “Frank” Coffman": {
+   "aliases": [],
+   "verified": false
+  },
+  "HaifaWehbe2308": {
+   "aliases": [],
+   "verified": false
+  },
+  "Alia LebGirl": {
+   "aliases": [],
+   "verified": false
+  },
+  "baghdad123abc": {
+   "aliases": [],
+   "verified": false
+  },
+  "David Vendetta": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4600,
+   "itunesId": 192495837,
+   "deezer": "https://www.deezer.com/artist/4600",
+   "apple": "https://music.apple.com/us/artist/david-vendetta/192495837",
+   "image": "library/artists/david-vendetta.jpg",
+   "color": "#af7850",
+   "checked": "2026-11-30T15:39:39Z",
+   "verifiedAt": "2026-11-30T15:39:39Z",
+   "fans": 63938,
+   "albums": 58
+  },
+  "Haifa Wehbe": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 99302,
+   "deezer": "https://www.deezer.com/artist/99302",
+   "image": "library/artists/haifa-wehbe.jpg",
+   "color": "#b17246",
+   "checked": "2026-11-30T15:39:39Z",
+   "verifiedAt": "2026-11-30T15:39:39Z",
+   "fans": 201950,
+   "albums": 5,
+   "itunesId": 161512847,
+   "apple": "https://music.apple.com/us/artist/haifa-wehbe/161512847"
+  },
+  "REGINA 999": {
+   "aliases": [],
+   "verified": false
+  },
+  "Goodmood": {
+   "aliases": [],
+   "verified": false
+  },
+  "Midou Dz (MiiyDoo)": {
+   "aliases": [],
+   "verified": false
+  },
+  "Khaled": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 75354,
+   "itunesId": 384924,
+   "deezer": "https://www.deezer.com/artist/75354",
+   "apple": "https://music.apple.com/ru/artist/khaled/384924",
+   "image": "library/artists/xaled.jpg",
+   "color": "#2a9065",
+   "checked": "2026-11-30T15:40:49Z",
+   "verifiedAt": "2026-11-30T15:40:49Z",
+   "fans": 713458,
+   "albums": 34
+  },
+  "Rai Avenue": {
+   "aliases": [],
+   "verified": false
+  },
+  "Cheb Khaled": {
+   "aliases": [],
+   "verified": false
+  },
+  "البيضة مون امور": {
+   "aliases": [],
+   "verified": false
+  },
+  "Ahmed": {
+   "aliases": [],
+   "verified": false
+  },
+  "Mohamed Cedra 27 Mosta": {
+   "aliases": [],
+   "verified": false
+  },
+  "Folk Songs International": {
+   "aliases": [],
+   "verified": false
+  },
+  "Özcan Zöngör": {
+   "aliases": [],
+   "verified": false
+  },
+  "Anatolian Kiss": {
+   "aliases": [],
+   "verified": false
+  },
+  "Sisters Shahrazad Maria a n d Lizi": {
+   "aliases": [],
+   "verified": false
+  },
+  "Ufuk Uğuriş": {
+   "aliases": [],
+   "verified": false
+  },
+  "Candan Uzun": {
+   "aliases": [],
+   "verified": false
+  },
+  "Turkish Echo Music": {
+   "aliases": [],
+   "verified": false
+  },
+  "Leah Uijterlinde": {
+   "aliases": [],
+   "verified": false
+  },
+  "Rd'CA Channel I": {
+   "aliases": [],
+   "verified": false
+  },
+  "Tarkan": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 3254,
+   "itunesId": 102640,
+   "deezer": "https://www.deezer.com/artist/3254",
+   "apple": "https://music.apple.com/us/artist/tarkan/102640",
+   "image": "library/artists/tarkan.jpg",
+   "color": "#997866",
+   "checked": "2026-11-30T15:43:32Z",
+   "verifiedAt": "2026-11-30T15:43:32Z",
+   "fans": 542624,
+   "albums": 35
+  },
+  "Sezen Aksu": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 9289,
+   "itunesId": 14420857,
+   "deezer": "https://www.deezer.com/artist/9289",
+   "apple": "https://music.apple.com/ru/artist/sezen-aksu/14420857",
+   "image": "library/artists/sezen-aksu.jpg",
+   "color": "#a87857",
+   "checked": "2026-11-30T15:45:29Z",
+   "verifiedAt": "2026-11-30T15:45:29Z",
+   "fans": 1187656,
+   "albums": 7
+  },
+  "Ajda Pekkan": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 16628,
+   "itunesId": 258195023,
+   "deezer": "https://www.deezer.com/artist/16628",
+   "apple": "https://music.apple.com/ru/artist/ajda-pekkan/258195023",
+   "image": "library/artists/ajda-pekkan.jpg",
+   "color": "#03038b",
+   "checked": "2026-11-30T15:47:39Z",
+   "verifiedAt": "2026-11-30T15:47:39Z",
+   "fans": 56028,
+   "albums": 66
+  },
+  "Mustafa Sandal": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4317,
+   "itunesId": 14899548,
+   "deezer": "https://www.deezer.com/artist/4317",
+   "apple": "https://music.apple.com/us/artist/mustafa-sandal/14899548",
+   "image": "library/artists/mustafa-sandal.jpg",
+   "color": "#1a8de5",
+   "checked": "2026-11-30T15:49:35Z",
+   "verifiedAt": "2026-11-30T15:49:35Z",
+   "fans": 226490,
+   "albums": 68
+  },
+  "Zeynep Bastık": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 6995669,
+   "deezer": "https://www.deezer.com/artist/6995669",
+   "image": "library/artists/zeynep-bast-k.jpg",
+   "color": "#956b57",
+   "checked": "2026-11-30T15:52:09Z",
+   "verifiedAt": "2026-11-30T15:52:09Z",
+   "fans": 667768,
+   "albums": 35
+  },
+  "Kenan Doğulu": {
+   "aliases": [
+    "Kenan Dogulu"
+   ],
+   "verified": true,
+   "deezerId": 91598,
+   "itunesId": 257940197,
+   "deezer": "https://www.deezer.com/artist/91598",
+   "apple": "https://music.apple.com/us/artist/kenan-do%C4%9Fulu/257940197",
+   "image": "library/artists/kenan-dogulu.jpg",
+   "color": "#24516b",
+   "checked": "2026-11-30T15:52:30Z",
+   "verifiedAt": "2026-11-30T15:52:30Z",
+   "fans": 131483,
+   "albums": 57
   }
  },
  "songs": [
+  {
+   "id": "a4fa6dcea5",
+   "title": "Tutamıyorum Zamanı",
+   "artist": "Kenan Doğulu",
+   "artists": [
+    "Kenan Doğulu"
+   ],
+   "album": "Ex Aşkım",
+   "year": 1993,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a4fa6dcea5.m4a",
+   "cover": "library/covers/a4fa6dcea5.jpg",
+   "color": "#3a6679",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:53:36Z",
+   "mime": "audio/mp4",
+   "size": 3850471,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:RwBhofodqFs",
+   "story": "library/stories/a4fa6dcea5.jpg"
+  },
+  {
+   "id": "cd6310486d",
+   "title": "Aşk İle Yap",
+   "artist": "Kenan Doğulu",
+   "artists": [
+    "Kenan Doğulu"
+   ],
+   "album": "Aşk İle Yap",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cd6310486d.m4a",
+   "cover": "library/covers/cd6310486d.jpg",
+   "color": "#e91632",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:53:04Z",
+   "mime": "audio/mp4",
+   "size": 3755687,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:8i92rqQUO70",
+   "story": "library/stories/cd6310486d.jpg"
+  },
+  {
+   "id": "1400bc361c",
+   "title": "Çakkıdı",
+   "artist": "Kenan Doğulu",
+   "artists": [
+    "Kenan Doğulu"
+   ],
+   "album": "Festival",
+   "year": 2006,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 198.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1400bc361c.m4a",
+   "cover": "library/covers/1400bc361c.jpg",
+   "color": "#ed8012",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:52:37Z",
+   "mime": "audio/mp4",
+   "size": 3214341,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:FOuIx9qm-o4",
+   "story": "library/stories/1400bc361c.jpg"
+  },
+  {
+   "id": "6290a60c8e",
+   "title": "Mod",
+   "artist": "Mustafa Sandal, Zeynep Bastık",
+   "artists": [
+    "Mustafa Sandal",
+    "Zeynep Bastık"
+   ],
+   "album": "Mod",
+   "year": 2019,
+   "genre": "Other",
+   "subgenre": "Турецкая поп-музыка",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 183.46,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6290a60c8e.m4a",
+   "cover": "library/covers/6290a60c8e.jpg",
+   "color": "#537d7d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:52:15Z",
+   "mime": "audio/mp4",
+   "size": 2969006,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:WGacYTcn6gk",
+   "story": "library/stories/6290a60c8e.jpg"
+  },
+  {
+   "id": "4bf7607257",
+   "title": "Kop",
+   "artist": "Mustafa Sandal",
+   "artists": [
+    "Mustafa Sandal"
+   ],
+   "album": "Aşka Yürek Gerek",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4bf7607257.m4a",
+   "cover": "library/covers/4bf7607257.jpg",
+   "color": "#977768",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:51:48Z",
+   "mime": "audio/mp4",
+   "size": 3795629,
+   "storage": "release",
+   "lufs": -15.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:lmXs58i9M9E",
+   "story": "library/stories/4bf7607257.jpg"
+  },
+  {
+   "id": "ca6bf96f6f",
+   "title": "Gel Aşkım",
+   "artist": "Mustafa Sandal",
+   "artists": [
+    "Mustafa Sandal"
+   ],
+   "album": "İste",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 101,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ca6bf96f6f.m4a",
+   "cover": "library/covers/ca6bf96f6f.jpg",
+   "color": "#ff0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:51:10Z",
+   "mime": "audio/mp4",
+   "size": 3865103,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:g3obDjtqvxE",
+   "story": "library/stories/ca6bf96f6f.jpg"
+  },
+  {
+   "id": "46ed3c9f94",
+   "title": "Gönlünü Gün Edeni",
+   "artist": "Mustafa Sandal",
+   "artists": [
+    "Mustafa Sandal"
+   ],
+   "album": "Devamı Var",
+   "year": 2007,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 250.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/46ed3c9f94.m4a",
+   "cover": "library/covers/46ed3c9f94.jpg",
+   "color": "#4f4d54",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:50:57Z",
+   "mime": "audio/mp4",
+   "size": 4049499,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:dFvL9ANz21w",
+   "story": "library/stories/46ed3c9f94.jpg"
+  },
+  {
+   "id": "1464fd356e",
+   "title": "Aşka Yürek Gerek",
+   "artist": "Mustafa Sandal",
+   "artists": [
+    "Mustafa Sandal"
+   ],
+   "album": "Aşka Yürek Gerek",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 340.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1464fd356e.m4a",
+   "cover": "library/covers/1464fd356e.jpg",
+   "color": "#977768",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:50:47Z",
+   "mime": "audio/mp4",
+   "size": 5502011,
+   "storage": "release",
+   "lufs": -17.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:bES7yYUZSkU",
+   "story": "library/stories/1464fd356e.jpg"
+  },
+  {
+   "id": "3e277fe7de",
+   "title": "Jest Oldu",
+   "artist": "Mustafa Sandal",
+   "artists": [
+    "Mustafa Sandal"
+   ],
+   "album": "Araba",
+   "year": 1996,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 190,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 254.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3e277fe7de.m4a",
+   "cover": "library/covers/3e277fe7de.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:50:25Z",
+   "mime": "audio/mp4",
+   "size": 4110691,
+   "storage": "release",
+   "lufs": -14.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:TpaUNWG6LXQ",
+   "story": "library/stories/3e277fe7de.jpg"
+  },
+  {
+   "id": "778a057d4f",
+   "title": "Pazara Kadar",
+   "artist": "Mustafa Sandal",
+   "artists": [
+    "Mustafa Sandal"
+   ],
+   "album": "Kop",
+   "year": 2002,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 145,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 206.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/778a057d4f.m4a",
+   "cover": "library/covers/778a057d4f.jpg",
+   "color": "#e73918",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:50:14Z",
+   "mime": "audio/mp4",
+   "size": 3340879,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:EO_W-Z3mN0s",
+   "story": "library/stories/778a057d4f.jpg"
+  },
+  {
+   "id": "f939bb7280",
+   "title": "İsyankar",
+   "artist": "Mustafa Sandal",
+   "artists": [
+    "Mustafa Sandal"
+   ],
+   "album": "İste",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "tr",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 180,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f939bb7280.m4a",
+   "cover": "library/covers/f939bb7280.jpg",
+   "color": "#ff0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:50:02Z",
+   "mime": "audio/mp4",
+   "size": 3807646,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:Nb4G-O1LHhc",
+   "story": "library/stories/f939bb7280.jpg"
+  },
+  {
+   "id": "992bf19df3",
+   "title": "Aya Benzer",
+   "artist": "Mustafa Sandal",
+   "artists": [
+    "Mustafa Sandal"
+   ],
+   "album": "Aşka Yürek Gerek",
+   "year": 2003,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 190,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/992bf19df3.m4a",
+   "cover": "library/covers/992bf19df3.jpg",
+   "color": "#977768",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:49:51Z",
+   "mime": "audio/mp4",
+   "size": 3824183,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:RsnjAxL2jSo",
+   "story": "library/stories/992bf19df3.jpg"
+  },
+  {
+   "id": "febff812ba",
+   "title": "Araba",
+   "artist": "Mustafa Sandal",
+   "artists": [
+    "Mustafa Sandal"
+   ],
+   "album": "Araba",
+   "year": 1999,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 281.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/febff812ba.m4a",
+   "cover": "library/covers/febff812ba.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:49:40Z",
+   "mime": "audio/mp4",
+   "size": 4553429,
+   "storage": "release",
+   "lufs": -16.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:S1bxP3IadK0",
+   "story": "library/stories/febff812ba.jpg"
+  },
+  {
+   "id": "b0459cca17",
+   "title": "Arada Sırada",
+   "artist": "Ajda Pekkan",
+   "artists": [
+    "Ajda Pekkan"
+   ],
+   "album": "Farkın Bu",
+   "year": 2011,
+   "genre": "Folk",
+   "subgenre": "Turkish Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 132,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b0459cca17.m4a",
+   "cover": "library/covers/b0459cca17.jpg",
+   "color": "#8a0508",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:49:30Z",
+   "mime": "audio/mp4",
+   "size": 3870365,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:chZHq2wUwOU",
+   "story": "library/stories/b0459cca17.jpg"
+  },
+  {
+   "id": "ee726b69b8",
+   "title": "Eğlen Güzelim",
+   "artist": "Ajda Pekkan",
+   "artists": [
+    "Ajda Pekkan"
+   ],
+   "album": "Ajda Pekkan",
+   "year": 1996,
+   "genre": "Folk",
+   "subgenre": "Turkish Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 169,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 262.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ee726b69b8.m4a",
+   "cover": "library/covers/ee726b69b8.jpg",
+   "color": "#81160e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:49:18Z",
+   "mime": "audio/mp4",
+   "size": 4238753,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:l6Vc28sT9vc",
+   "story": "library/stories/ee726b69b8.jpg"
+  },
+  {
+   "id": "23a78eef31",
+   "title": "O Benim Dünyam",
+   "artist": "Ajda Pekkan",
+   "artists": [
+    "Ajda Pekkan"
+   ],
+   "album": "The Best Of Ajda Pekkan",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 227.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/23a78eef31.m4a",
+   "cover": "library/covers/23a78eef31.jpg",
+   "color": "#351975",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:49:08Z",
+   "mime": "audio/mp4",
+   "size": 3681493,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:I-772-3oHFQ",
+   "story": "library/stories/23a78eef31.jpg"
+  },
+  {
+   "id": "1f856f39e6",
+   "title": "Uykusuz Her Gece",
+   "artist": "Ajda Pekkan",
+   "artists": [
+    "Ajda Pekkan"
+   ],
+   "album": "Süperstar 83",
+   "year": 1983,
+   "genre": "Folk",
+   "subgenre": "Turkish",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.55,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1f856f39e6.m4a",
+   "cover": "library/covers/1f856f39e6.jpg",
+   "color": "#752f77",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:48:57Z",
+   "mime": "audio/mp4",
+   "size": 3519265,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:zfS-ioL0eGk",
+   "story": "library/stories/1f856f39e6.jpg"
+  },
+  {
+   "id": "888af77038",
+   "title": "Kimler Geldi Kimler Geçti",
+   "artist": "Ajda Pekkan",
+   "artists": [
+    "Ajda Pekkan"
+   ],
+   "album": "The Best Of Ajda Pekkan",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 346.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/888af77038.m4a",
+   "cover": "library/covers/888af77038.jpg",
+   "color": "#351975",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:48:47Z",
+   "mime": "audio/mp4",
+   "size": 5607950,
+   "storage": "release",
+   "lufs": -14.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:FRKAp3_ZTF4",
+   "story": "library/stories/888af77038.jpg"
+  },
+  {
+   "id": "8ae5adec21",
+   "title": "Sana Neler Edeceğim",
+   "artist": "Ajda Pekkan",
+   "artists": [
+    "Ajda Pekkan"
+   ],
+   "album": "Sana Neler Edeceğim",
+   "year": 1975,
+   "genre": "Folk",
+   "subgenre": "Turkish Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 134,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 185.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8ae5adec21.m4a",
+   "cover": "library/covers/8ae5adec21.jpg",
+   "color": "#fd1402",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:48:35Z",
+   "mime": "audio/mp4",
+   "size": 3001358,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:ksYPUMivV3M",
+   "story": "library/stories/8ae5adec21.jpg"
+  },
+  {
+   "id": "76afee7860",
+   "title": "Hoşgör Sen",
+   "artist": "Ajda Pekkan",
+   "artists": [
+    "Ajda Pekkan"
+   ],
+   "album": "Hoşgör Sen",
+   "year": 1975,
+   "genre": "Folk",
+   "subgenre": "Turkish Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 192,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 185.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/76afee7860.m4a",
+   "cover": "library/covers/76afee7860.jpg",
+   "color": "#f9bc06",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:48:25Z",
+   "mime": "audio/mp4",
+   "size": 2999854,
+   "storage": "release",
+   "lufs": -11.5,
+   "gain": -2.5,
+   "via": "audio",
+   "fileKey": "yt:M7j_RvRXn7s",
+   "story": "library/stories/76afee7860.jpg"
+  },
+  {
+   "id": "308736c680",
+   "title": "Bambaşka Biri",
+   "artist": "Ajda Pekkan",
+   "artists": [
+    "Ajda Pekkan"
+   ],
+   "album": "The Best Of Ajda Pekkan",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 323.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/308736c680.m4a",
+   "cover": "library/covers/308736c680.jpg",
+   "color": "#351975",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:48:15Z",
+   "mime": "audio/mp4",
+   "size": 5236521,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:aVnJFACyh2w",
+   "story": "library/stories/308736c680.jpg"
+  },
+  {
+   "id": "a2be750bc6",
+   "title": "Pet'r Oil",
+   "artist": "Ajda Pekkan",
+   "artists": [
+    "Ajda Pekkan"
+   ],
+   "album": "Pet'r Oil / Le roi du pétrole",
+   "year": 2026,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 175.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a2be750bc6.m4a",
+   "cover": "library/covers/a2be750bc6.jpg",
+   "color": "#ac8153",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:48:03Z",
+   "mime": "audio/mp4",
+   "size": 2840655,
+   "storage": "release",
+   "lufs": -17.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:6B-WKE4PQBo",
+   "story": "library/stories/a2be750bc6.jpg"
+  },
+  {
+   "id": "8faba1f262",
+   "title": "Yaz Yaz Yaz",
+   "artist": "Ajda Pekkan",
+   "artists": [
+    "Ajda Pekkan"
+   ],
+   "album": "1990",
+   "year": 1990,
+   "genre": "Other",
+   "subgenre": "Турецкая поп-музыка",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 252.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8faba1f262.m4a",
+   "cover": "library/covers/8faba1f262.jpg",
+   "color": "#f4cb0b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:47:45Z",
+   "mime": "audio/mp4",
+   "size": 4089661,
+   "storage": "release",
+   "lufs": -15.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:gAzMCgdby8g",
+   "story": "library/stories/8faba1f262.jpg"
+  },
+  {
+   "id": "a40f1ed623",
+   "title": "Küçüğüm",
+   "artist": "Sezen Aksu",
+   "artists": [
+    "Sezen Aksu"
+   ],
+   "album": "Uzay Heparı Sonsuza",
+   "year": 1993,
+   "genre": "Other",
+   "subgenre": "Со всего мира",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a40f1ed623.m4a",
+   "cover": "library/covers/a40f1ed623.jpg",
+   "color": "#3971aa",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:47:34Z",
+   "mime": "audio/mp4",
+   "size": 3749085,
+   "storage": "release",
+   "lufs": -17.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:kD-UQJPquK8",
+   "story": "library/stories/a40f1ed623.jpg"
+  },
+  {
+   "id": "1c535776f7",
+   "title": "Her Şeyi Yak",
+   "artist": "Sezen Aksu",
+   "artists": [
+    "Sezen Aksu"
+   ],
+   "album": "Gülümse",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 305.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1c535776f7.m4a",
+   "cover": "library/covers/1c535776f7.jpg",
+   "color": "#883919",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:47:17Z",
+   "mime": "audio/mp4",
+   "size": 4947719,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:qsVB5SH2pU4",
+   "story": "library/stories/1c535776f7.jpg"
+  },
+  {
+   "id": "76f35550c8",
+   "title": "Yalnızca Sitem",
+   "artist": "Sezen Aksu",
+   "artists": [
+    "Sezen Aksu"
+   ],
+   "album": "Git",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/76f35550c8.m4a",
+   "cover": "library/covers/76f35550c8.jpg",
+   "color": "#e5911a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:47:00Z",
+   "mime": "audio/mp4",
+   "size": 3931935,
+   "storage": "release",
+   "lufs": -5.7,
+   "gain": -8.3,
+   "via": "audio",
+   "fileKey": "yt:e4Jki4oudx0",
+   "story": "library/stories/76f35550c8.jpg"
+  },
+  {
+   "id": "4a92e7cae6",
+   "title": "Keskin Bıçak",
+   "artist": "Sezen Aksu",
+   "artists": [
+    "Sezen Aksu"
+   ],
+   "album": "Deliveren",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 315.26,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4a92e7cae6.m4a",
+   "cover": "library/covers/4a92e7cae6.jpg",
+   "color": "#806649",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:46:43Z",
+   "mime": "audio/mp4",
+   "size": 5099446,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:HSDshpDwAXw",
+   "story": "library/stories/4a92e7cae6.jpg"
+  },
+  {
+   "id": "5d64a432e6",
+   "title": "Vazgeçtim",
+   "artist": "Sezen Aksu",
+   "artists": [
+    "Sezen Aksu"
+   ],
+   "album": "Gülümse",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 364.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5d64a432e6.m4a",
+   "cover": "library/covers/5d64a432e6.jpg",
+   "color": "#883919",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:46:31Z",
+   "mime": "audio/mp4",
+   "size": 5892894,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:YyRwAWrwB-Y",
+   "story": "library/stories/5d64a432e6.jpg"
+  },
+  {
+   "id": "e8f341a061",
+   "title": "Firuze",
+   "artist": "Sezen Aksu",
+   "artists": [
+    "Sezen Aksu"
+   ],
+   "album": "Firuze",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 299.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e8f341a061.m4a",
+   "cover": "library/covers/e8f341a061.jpg",
+   "color": "#b68249",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:46:11Z",
+   "mime": "audio/mp4",
+   "size": 4843319,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:DFkjyxLmc74",
+   "story": "library/stories/e8f341a061.jpg"
+  },
+  {
+   "id": "bf99d2b90c",
+   "title": "Tükeneceğiz",
+   "artist": "Sezen Aksu",
+   "artists": [
+    "Sezen Aksu"
+   ],
+   "album": "Kurtuluş Son Durak (Original Motion Picture Soundtrack)",
+   "year": 1984,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "dreamy",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 196.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/bf99d2b90c.m4a",
+   "cover": "library/covers/bf99d2b90c.jpg",
+   "color": "#eab315",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:45:59Z",
+   "mime": "audio/mp4",
+   "size": 3171938,
+   "storage": "release",
+   "lufs": -13.2,
+   "gain": -0.8,
+   "via": "audio",
+   "fileKey": "yt:f9xnJEQVwxA",
+   "story": "library/stories/bf99d2b90c.jpg"
+  },
+  {
+   "id": "347ee1265e",
+   "title": "Hadi Bakalım",
+   "artist": "Sezen Aksu",
+   "artists": [
+    "Sezen Aksu"
+   ],
+   "album": "Hadi Bakalim",
+   "year": 1991,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 294.34,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/347ee1265e.m4a",
+   "cover": "library/covers/347ee1265e.jpg",
+   "color": "#f3780c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:45:47Z",
+   "mime": "audio/mp4",
+   "size": 4761093,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:WVDXzzOFHOk",
+   "story": "library/stories/347ee1265e.jpg"
+  },
+  {
+   "id": "484c1e3a76",
+   "title": "Gülümse",
+   "artist": "Sezen Aksu",
+   "artists": [
+    "Sezen Aksu"
+   ],
+   "album": "Sev Dünyayı, Vol. 1",
+   "year": 1992,
+   "genre": "Other",
+   "subgenre": "Со всего мира",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 299.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/484c1e3a76.m4a",
+   "cover": "library/covers/484c1e3a76.jpg",
+   "color": "#b54a8c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:45:36Z",
+   "mime": "audio/mp4",
+   "size": 4839625,
+   "storage": "release",
+   "lufs": -18.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:6DD4moehDeE",
+   "story": "library/stories/484c1e3a76.jpg"
+  },
+  {
+   "id": "5fff85c02e",
+   "title": "Beni Çok Sev",
+   "artist": "Tarkan",
+   "artists": [
+    "Tarkan"
+   ],
+   "album": "10",
+   "year": 2017,
+   "genre": "Other",
+   "subgenre": "Турецкая поп-музыка",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5fff85c02e.m4a",
+   "cover": "library/covers/5fff85c02e.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:45:16Z",
+   "mime": "audio/mp4",
+   "size": 4178654,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:vgJQbtda03g",
+   "story": "library/stories/5fff85c02e.jpg"
+  },
+  {
+   "id": "604411b8d3",
+   "title": "Geççek",
+   "artist": "Tarkan",
+   "artists": [
+    "Tarkan"
+   ],
+   "album": "Geççek",
+   "year": 2022,
+   "genre": "Other",
+   "subgenre": "Турецкая поп-музыка",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 194.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/604411b8d3.m4a",
+   "cover": "library/covers/604411b8d3.jpg",
+   "color": "#0e0e81",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:45:04Z",
+   "mime": "audio/mp4",
+   "size": 3153859,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:EFdhMJby7Ts",
+   "story": "library/stories/604411b8d3.jpg"
+  },
+  {
+   "id": "eaccf9e4ee",
+   "title": "Kış Güneşi",
+   "artist": "Tarkan",
+   "artists": [
+    "Tarkan"
+   ],
+   "album": "Aacayipsin",
+   "year": 1994,
+   "genre": "Folk",
+   "subgenre": "Turkish Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 182,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/eaccf9e4ee.m4a",
+   "cover": "library/covers/eaccf9e4ee.jpg",
+   "color": "#827d7e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:44:51Z",
+   "mime": "audio/mp4",
+   "size": 3804176,
+   "storage": "release",
+   "lufs": -16.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:tREKKkj6eMM",
+   "story": "library/stories/eaccf9e4ee.jpg"
+  },
+  {
+   "id": "f498f373db",
+   "title": "Yolla",
+   "artist": "Tarkan",
+   "artists": [
+    "Tarkan"
+   ],
+   "album": "10",
+   "year": 2017,
+   "genre": "Other",
+   "subgenre": "Турецкая поп-музыка",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 286.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f498f373db.m4a",
+   "cover": "library/covers/f498f373db.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:44:41Z",
+   "mime": "audio/mp4",
+   "size": 4633780,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:72oWGn9uQV8",
+   "story": "library/stories/f498f373db.jpg"
+  },
+  {
+   "id": "9724912569",
+   "title": "Adımı Kalbine Yaz",
+   "artist": "Tarkan",
+   "artists": [
+    "Tarkan"
+   ],
+   "album": "Adımı Kalbine Yaz",
+   "year": 2010,
+   "genre": "Other",
+   "subgenre": "Турецкая поп-музыка",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 312.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9724912569.m4a",
+   "cover": "library/covers/9724912569.jpg",
+   "color": "#595045",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:44:28Z",
+   "mime": "audio/mp4",
+   "size": 5050184,
+   "storage": "release",
+   "lufs": -6.5,
+   "gain": -7.5,
+   "via": "audio",
+   "fileKey": "yt:MtfJjY57gww",
+   "story": "library/stories/9724912569.jpg"
+  },
+  {
+   "id": "3257aa6cfe",
+   "title": "Ölürüm Sana",
+   "artist": "Tarkan",
+   "artists": [
+    "Tarkan"
+   ],
+   "album": "Ölürüm Sana",
+   "year": 1997,
+   "genre": "Folk",
+   "subgenre": "Turkish Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3257aa6cfe.m4a",
+   "cover": "library/covers/3257aa6cfe.jpg",
+   "color": "#e59d1a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:44:17Z",
+   "mime": "audio/mp4",
+   "size": 3986323,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:NM8epU87zhk",
+   "story": "library/stories/3257aa6cfe.jpg"
+  },
+  {
+   "id": "66da09eb8a",
+   "title": "Dudu",
+   "artist": "Tarkan",
+   "artists": [
+    "Tarkan"
+   ],
+   "album": "Dudu",
+   "year": 2003,
+   "genre": "Other",
+   "subgenre": "Турецкая поп-музыка",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 182,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 277.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/66da09eb8a.m4a",
+   "cover": "library/covers/66da09eb8a.jpg",
+   "color": "#a0835f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:44:05Z",
+   "mime": "audio/mp4",
+   "size": 4495470,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:zfkzSJHKdhg",
+   "story": "library/stories/66da09eb8a.jpg"
+  },
+  {
+   "id": "40455b613b",
+   "title": "Kuzu Kuzu Orijinal Versiyon",
+   "artist": "Tarkan",
+   "artists": [
+    "Tarkan"
+   ],
+   "album": "Karma",
+   "year": 2006,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 188,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/40455b613b.m4a",
+   "cover": "library/covers/40455b613b.jpg",
+   "color": "#e96f16",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:43:53Z",
+   "mime": "audio/mp4",
+   "size": 3773426,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:_CgHTNuEUHc",
+   "story": "library/stories/40455b613b.jpg"
+  },
+  {
+   "id": "d8a8671305",
+   "title": "Sımarık",
+   "artist": "Tarkan",
+   "artists": [
+    "Tarkan"
+   ],
+   "album": "Ölürüm Sana",
+   "year": 1997,
+   "genre": "Folk",
+   "subgenre": "Turkish Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 97,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d8a8671305.m4a",
+   "cover": "library/covers/d8a8671305.jpg",
+   "color": "#e59d1a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:43:39Z",
+   "mime": "audio/mp4",
+   "size": 3804568,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:JJPlzNajdUs",
+   "story": "library/stories/d8a8671305.jpg"
+  },
+  {
+   "id": "cd2d4a9eb5",
+   "title": "Drama Köprüsü - Rumelian Turkish Folk Song",
+   "artist": "Rd'CA Channel I",
+   "artists": [
+    "Rd'CA Channel I"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 289.62,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cd2d4a9eb5.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:43:21Z",
+   "mime": "audio/mp4",
+   "size": 4685313,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:x_cBXSkybIk",
+   "story": "library/stories/cd2d4a9eb5.jpg"
+  },
+  {
+   "id": "ed151536e6",
+   "title": "Çökertme - Turkish Folk song",
+   "artist": "Leah Uijterlinde",
+   "artists": [
+    "Leah Uijterlinde"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 286.35,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ed151536e6.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:43:13Z",
+   "mime": "audio/mp4",
+   "size": 4631899,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:rwKFDbXO7S4",
+   "story": "library/stories/ed151536e6.jpg"
+  },
+  {
+   "id": "12fb4b603b",
+   "title": "Uzun İnce Bir Yoldayım – Turkish Folk Music | Anadolu Türküsü",
+   "artist": "Turkish Echo Music",
+   "artists": [
+    "Turkish Echo Music"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 181.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/12fb4b603b.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:42:59Z",
+   "mime": "audio/mp4",
+   "size": 2941537,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:PgN_nV8Rbmw",
+   "story": "library/stories/12fb4b603b.jpg"
+  },
+  {
+   "id": "41b98f829b",
+   "title": "Fikrimin İnce Gülü [Turkish Classical Music]",
+   "artist": "Ufuk Uğuriş, Candan Uzun",
+   "artists": [
+    "Ufuk Uğuriş",
+    "Candan Uzun"
+   ],
+   "album": "Atatürk'ün Sevdiği Şarkılar (Ataturk's Favourites Songs)",
+   "year": 2008,
+   "genre": "Other",
+   "subgenre": "Sanat",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 167.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/41b98f829b.m4a",
+   "cover": "library/covers/41b98f829b.jpg",
+   "color": "#c42e20",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:42:51Z",
+   "mime": "audio/mp4",
+   "size": 2704850,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:Gsgtpc6YAHk",
+   "story": "library/stories/41b98f829b.jpg"
+  },
+  {
+   "id": "46efb008d5",
+   "title": "Yüksek yüksek tepelere ev kurmasınlar - Türk Halk Müziği - Turkish Folk Music",
+   "artist": "Sisters Shahrazad Maria a n d Lizi",
+   "artists": [
+    "Sisters Shahrazad Maria a n d Lizi"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 88.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/46efb008d5.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:42:41Z",
+   "mime": "audio/mp4",
+   "size": 1398623,
+   "storage": "release",
+   "lufs": -11.8,
+   "gain": -2.2,
+   "via": "audio",
+   "fileKey": "yt:cvCdGGSdEto",
+   "story": "library/stories/46efb008d5.jpg"
+  },
+  {
+   "id": "a8c0dd9335",
+   "title": "Sarı Gelin Lofi Version | Turkish Folk Lofi",
+   "artist": "Anatolian Kiss",
+   "artists": [
+    "Anatolian Kiss"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a8c0dd9335.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:42:33Z",
+   "mime": "audio/mp4",
+   "size": 3035547,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:8m0IrdiUyuc",
+   "story": "library/stories/a8c0dd9335.jpg"
+  },
+  {
+   "id": "db4c09ac6d",
+   "title": "Çanakkale türküsü. Çanakkale içinde.  Turkish folk music",
+   "artist": "Özcan Zöngör",
+   "artists": [
+    "Özcan Zöngör"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 381.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/db4c09ac6d.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:42:20Z",
+   "mime": "audio/mp4",
+   "size": 6167919,
+   "storage": "release",
+   "lufs": -19.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:D_4XkUBsJgw",
+   "story": "library/stories/db4c09ac6d.jpg"
+  },
+  {
+   "id": "26dc01b3f5",
+   "title": "Turkish Folk Song - Üsküdar'a Gider İken (Katibim)",
+   "artist": "Folk Songs International",
+   "artists": [
+    "Folk Songs International"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 133.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/26dc01b3f5.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:42:06Z",
+   "mime": "audio/mp4",
+   "size": 2153253,
+   "storage": "release",
+   "lufs": -15.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ag0D16-y0to",
+   "story": "library/stories/26dc01b3f5.jpg"
+  },
+  {
+   "id": "0c14b8d5b0",
+   "title": "Cheb khaled n'ssi n'ssi",
+   "artist": "Mohamed Cedra 27 Mosta",
+   "artists": [
+    "Mohamed Cedra 27 Mosta"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 399.34,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0c14b8d5b0.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:41:53Z",
+   "mime": "audio/mp4",
+   "size": 6459159,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:j1BYuPPFYpw",
+   "story": "library/stories/0c14b8d5b0.jpg"
+  },
+  {
+   "id": "277a1cebd6",
+   "title": "El Arbi",
+   "artist": "Cheb Khaled",
+   "artists": [
+    "Cheb Khaled"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "uz",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/277a1cebd6.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:41:44Z",
+   "mime": "audio/mp4",
+   "size": 3480146,
+   "storage": "release",
+   "lufs": -14.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:xKYkyCxm22E",
+   "story": "library/stories/277a1cebd6.jpg"
+  },
+  {
+   "id": "c492a6dc28",
+   "title": "CHEB KHALED ALECH TAADI",
+   "artist": "Ahmed",
+   "artists": [
+    "Ahmed"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 250.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c492a6dc28.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:41:30Z",
+   "mime": "audio/mp4",
+   "size": 4058447,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:BIW8Ioi-Kew",
+   "story": "library/stories/c492a6dc28.jpg"
+  },
+  {
+   "id": "e96e2d65b9",
+   "title": "Cheb Khaled - Bakhta (BEST RAI SONG / 2026 ) | الشاب خالد - بختة",
+   "artist": "البيضة مون امور",
+   "artists": [
+    "البيضة مون امور"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 242.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e96e2d65b9.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:41:22Z",
+   "mime": "audio/mp4",
+   "size": 3929030,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:NWNop_B2pYo",
+   "story": "library/stories/e96e2d65b9.jpg"
+  },
+  {
+   "id": "4b87a61140",
+   "title": "Wahrane wahrane",
+   "artist": "Cheb Khaled",
+   "artists": [
+    "Cheb Khaled"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 268.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4b87a61140.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:41:14Z",
+   "mime": "audio/mp4",
+   "size": 4342338,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Uq-GZiolp_E",
+   "story": "library/stories/4b87a61140.jpg"
+  },
+  {
+   "id": "df0658b7df",
+   "title": "عبد القادر يا بوعلام 🔥 | Cheb Khaled × Rachid Taha × Faudel | Abdel Kader | 1,2,3 Soleils | Old Rai",
+   "artist": "Rai Avenue",
+   "artists": [
+    "Rai Avenue"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 227.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/df0658b7df.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:41:03Z",
+   "mime": "audio/mp4",
+   "size": 3685648,
+   "storage": "release",
+   "lufs": -15.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:1HMYD_Os-LQ",
+   "story": "library/stories/df0658b7df.jpg"
+  },
+  {
+   "id": "c5920d2232",
+   "title": "C’est la vie",
+   "artist": "Khaled",
+   "artists": [
+    "Khaled"
+   ],
+   "album": "Mariage Algérien",
+   "year": 2012,
+   "genre": "Other",
+   "subgenre": "Со всего мира",
+   "moods": [],
+   "language": "ar",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.66,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c5920d2232.m4a",
+   "cover": "library/covers/c5920d2232.jpg",
+   "color": "#c9365e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:40:54Z",
+   "mime": "audio/mp4",
+   "size": 3828315,
+   "storage": "release",
+   "lufs": -16.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:hToD6-5wJ_0",
+   "story": "library/stories/c5920d2232.jpg"
+  },
+  {
+   "id": "6a8c82ef15",
+   "title": "Cheb Khaled   Didi Original",
+   "artist": "Midou Dz (MiiyDoo)",
+   "artists": [
+    "Midou Dz (MiiyDoo)"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 304.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6a8c82ef15.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:40:38Z",
+   "mime": "audio/mp4",
+   "size": 4918395,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:d43hAb8yrI0",
+   "story": "library/stories/6a8c82ef15.jpg"
+  },
+  {
+   "id": "466f5c2b62",
+   "title": "Cheb Khaled - Aicha@Goodmood-2026",
+   "artist": "Goodmood",
+   "artists": [
+    "Goodmood"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 259.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/466f5c2b62.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:40:30Z",
+   "mime": "audio/mp4",
+   "size": 4205609,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:q3hkcnMbX3Q",
+   "story": "library/stories/466f5c2b62.jpg"
+  },
+  {
+   "id": "ec826666dd",
+   "title": "Touta",
+   "artist": "Haifa Wehbe",
+   "artists": [
+    "Haifa Wehbe"
+   ],
+   "album": "Hawwa",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ar",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ec826666dd.m4a",
+   "cover": "library/covers/ec826666dd.jpg",
+   "color": "#1c5873",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:40:17Z",
+   "mime": "audio/mp4",
+   "size": 3769336,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:Nw2Eedi1NrY",
+   "story": "library/stories/ec826666dd.jpg"
+  },
+  {
+   "id": "357cefc30d",
+   "title": "El Wawa",
+   "artist": "Haifa Wehbe",
+   "artists": [
+    "Haifa Wehbe"
+   ],
+   "album": "Baby Haifa",
+   "year": 2010,
+   "genre": "Folk",
+   "subgenre": "Arabic",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 180.7,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/357cefc30d.m4a",
+   "cover": "library/covers/357cefc30d.jpg",
+   "color": "#2898d7",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:40:05Z",
+   "mime": "audio/mp4",
+   "size": 2923275,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:DItBupKxdPo",
+   "story": "library/stories/357cefc30d.jpg"
+  },
+  {
+   "id": "58cb04a7d7",
+   "title": "Haifa Wehbe   Ana Haifa VERY HQ!!",
+   "artist": "REGINA 999",
+   "artists": [
+    "REGINA 999"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 248.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/58cb04a7d7.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:39:55Z",
+   "mime": "audio/mp4",
+   "size": 4023539,
+   "storage": "release",
+   "lufs": -17.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:FSUv0x7l4nI",
+   "story": "library/stories/58cb04a7d7.jpg"
+  },
+  {
+   "id": "8f17627316",
+   "title": "Yama Layali",
+   "artist": "David Vendetta, Haifa Wehbe",
+   "artists": [
+    "David Vendetta",
+    "Haifa Wehbe"
+   ],
+   "album": "Vendetta",
+   "year": 2009,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "ar",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 129,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 326.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8f17627316.m4a",
+   "cover": "library/covers/8f17627316.jpg",
+   "color": "#aa5a55",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:39:47Z",
+   "mime": "audio/mp4",
+   "size": 5285060,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:D46oUg6r7IE",
+   "story": "library/stories/8f17627316.jpg"
+  },
+  {
+   "id": "c16df7470c",
+   "title": "Haifa Wehbe - Baddi Eesh HQ!",
+   "artist": "baghdad123abc",
+   "artists": [
+    "baghdad123abc"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.9,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c16df7470c.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:39:33Z",
+   "mime": "audio/mp4",
+   "size": 3492541,
+   "storage": "release",
+   "lufs": -21.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:3kATbrHVdHg",
+   "story": "library/stories/c16df7470c.jpg"
+  },
+  {
+   "id": "3bad2f99ae",
+   "title": "Haifa Wehbe Ragab",
+   "artist": "Alia LebGirl",
+   "artists": [
+    "Alia LebGirl"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 202.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3bad2f99ae.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:39:25Z",
+   "mime": "audio/mp4",
+   "size": 3277356,
+   "storage": "release",
+   "lufs": -13.4,
+   "gain": -0.6,
+   "via": "audio",
+   "fileKey": "yt:5Fd9L_r6iKA",
+   "story": "library/stories/3bad2f99ae.jpg"
+  },
+  {
+   "id": "b2552507a6",
+   "title": "Haifa Wehbe MJK   Kobba Album 2012   هيفاء وهبي كوبا  جديد",
+   "artist": "HaifaWehbe2308",
+   "artists": [
+    "HaifaWehbe2308"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 92.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b2552507a6.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:39:17Z",
+   "mime": "audio/mp4",
+   "size": 1494055,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:SyuUaXZqsHs",
+   "story": "library/stories/b2552507a6.jpg"
+  },
+  {
+   "id": "01eff3a642",
+   "title": "Haifa Wehbe \"Boos El Wawa\" (Kiss the Owie) translation الواوا",
+   "artist": "Frank “Frank” Coffman",
+   "artists": [
+    "Frank “Frank” Coffman"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 336.18,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/01eff3a642.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:39:10Z",
+   "mime": "audio/mp4",
+   "size": 5437826,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:bD0lPIN_rF8",
+   "story": "library/stories/01eff3a642.jpg"
+  },
+  {
+   "id": "ac6a302e46",
+   "title": "Nefsi Aollo",
+   "artist": "Elissa",
+   "artists": [
+    "Elissa"
+   ],
+   "album": "Ila Kol Elli Bihebbouni",
+   "year": 2018,
+   "genre": "Folk",
+   "subgenre": "Arabic",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 332.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ac6a302e46.m4a",
+   "cover": "library/covers/ac6a302e46.jpg",
+   "color": "#05688a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:39:01Z",
+   "mime": "audio/mp4",
+   "size": 5385187,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:JYqgSE6Eklc",
+   "story": "library/stories/ac6a302e46.jpg"
+  },
+  {
+   "id": "55b9432431",
+   "title": "Asaad Wahda",
+   "artist": "Elissa",
+   "artists": [
+    "Elissa"
+   ],
+   "album": "Asaad Wahda",
+   "year": 2012,
+   "genre": "Folk",
+   "subgenre": "Arabic",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 276.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/55b9432431.m4a",
+   "cover": "library/covers/55b9432431.jpg",
+   "color": "#9b7664",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:38:49Z",
+   "mime": "audio/mp4",
+   "size": 4465561,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:PKwYtOWAS7E",
+   "story": "library/stories/55b9432431.jpg"
+  },
+  {
+   "id": "b0730e707c",
+   "title": "Law",
+   "artist": "Elissa",
+   "artists": [
+    "Elissa"
+   ],
+   "album": "Law",
+   "year": 2014,
+   "genre": "Folk",
+   "subgenre": "Arabic Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b0730e707c.m4a",
+   "cover": "library/covers/b0730e707c.jpg",
+   "color": "#00008f",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:38:37Z",
+   "mime": "audio/mp4",
+   "size": 3062534,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:VOe8GoBnJxk",
+   "story": "library/stories/b0730e707c.jpg"
+  },
+  {
+   "id": "bd5907db54",
+   "title": "▶ ‫إليسا حب كل حياتي 2014 Elissa Hob Kol Hayati‬‎",
+   "artist": "Jamaika Jamal",
+   "artists": [
+    "Jamaika Jamal"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/bd5907db54.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:38:26Z",
+   "mime": "audio/mp4",
+   "size": 3925325,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:cmLIpMJeJes",
+   "story": "library/stories/bd5907db54.jpg"
+  },
+  {
+   "id": "13d47cc209",
+   "title": "Krahni",
+   "artist": "Elissa",
+   "artists": [
+    "Elissa"
+   ],
+   "album": "Ila Kol Elli Bihebbouni",
+   "year": 2018,
+   "genre": "Folk",
+   "subgenre": "Arabic",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 290.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/13d47cc209.m4a",
+   "cover": "library/covers/13d47cc209.jpg",
+   "color": "#05688a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:38:18Z",
+   "mime": "audio/mp4",
+   "size": 4696081,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:TciRmO3uR80",
+   "story": "library/stories/13d47cc209.jpg"
+  },
+  {
+   "id": "3f2286130b",
+   "title": "Aayshalak",
+   "artist": "Elissa",
+   "artists": [
+    "Elissa"
+   ],
+   "album": "Now Dance Arabia",
+   "year": 2000,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 280.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3f2286130b.m4a",
+   "cover": "library/covers/3f2286130b.jpg",
+   "color": "#d4612b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:38:06Z",
+   "mime": "audio/mp4",
+   "size": 4531280,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:hODVrXRGsY4",
+   "story": "library/stories/3f2286130b.jpg"
+  },
+  {
+   "id": "b1389e8662",
+   "title": "Betmoun",
+   "artist": "Elissa",
+   "artists": [
+    "Elissa"
+   ],
+   "album": "Ayami Beek",
+   "year": 2007,
+   "genre": "Folk",
+   "subgenre": "Arabic",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 245.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b1389e8662.m4a",
+   "cover": "library/covers/b1389e8662.jpg",
+   "color": "#1d4b71",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:37:52Z",
+   "mime": "audio/mp4",
+   "size": 3963858,
+   "storage": "release",
+   "lufs": -11.0,
+   "gain": -3.0,
+   "via": "audio",
+   "fileKey": "yt:84lw7LqrsS8",
+   "story": "library/stories/b1389e8662.jpg"
+  },
+  {
+   "id": "1dd2b13a9a",
+   "title": "Halet Hob",
+   "artist": "Elissa",
+   "artists": [
+    "Elissa"
+   ],
+   "album": "Halet Hob",
+   "year": 2014,
+   "genre": "Folk",
+   "subgenre": "Arabic",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 309.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1dd2b13a9a.m4a",
+   "cover": "library/covers/1dd2b13a9a.jpg",
+   "color": "#d02f42",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:37:40Z",
+   "mime": "audio/mp4",
+   "size": 4999558,
+   "storage": "release",
+   "lufs": -11.5,
+   "gain": -2.5,
+   "via": "audio",
+   "fileKey": "yt:WLaUxiIFhk4",
+   "story": "library/stories/1dd2b13a9a.jpg"
+  },
+  {
+   "id": "413e761034",
+   "title": "Bastanak",
+   "artist": "Elissa",
+   "artists": [
+    "Elissa"
+   ],
+   "album": "Bastanak",
+   "year": 2006,
+   "genre": "Folk",
+   "subgenre": "Arabic",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/413e761034.m4a",
+   "cover": "library/covers/413e761034.jpg",
+   "color": "#ab5a54",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:37:28Z",
+   "mime": "audio/mp4",
+   "size": 3836181,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:aneMJDvL7NQ",
+   "story": "library/stories/413e761034.jpg"
+  },
+  {
+   "id": "0384760cc6",
+   "title": "Elissa - Aa Bali Habibi _ إليسا - ع بالي حبيبي",
+   "artist": "Elissa",
+   "artists": [
+    "Elissa"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 314.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0384760cc6.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:37:16Z",
+   "mime": "audio/mp4",
+   "size": 5094742,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:0QrBOwC_OYA",
+   "story": "library/stories/0384760cc6.jpg"
+  },
+  {
+   "id": "c8f81fb524",
+   "title": "Aam Betaala' Feek",
+   "artist": "Nancy Ajram",
+   "artists": [
+    "Nancy Ajram"
+   ],
+   "album": "Nancy 9 (Hassa Beek)",
+   "year": 2016,
+   "genre": "Other",
+   "subgenre": "Арабская музыка",
+   "moods": [],
+   "language": "ar",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 154,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.9,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c8f81fb524.m4a",
+   "cover": "library/covers/c8f81fb524.jpg",
+   "color": "#8f695a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:37:04Z",
+   "mime": "audio/mp4",
+   "size": 3558200,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:Tt_2ngFjul0",
+   "story": "library/stories/c8f81fb524.jpg"
+  },
+  {
+   "id": "ee3c32ee81",
+   "title": "Nancy Ajram - Ehsas Jdeed Turkish Subtitle HD (Türkçe Altyazılı)",
+   "artist": "Kenan NATTurkey",
+   "artists": [
+    "Kenan NATTurkey"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 477.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ee3c32ee81.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:36:51Z",
+   "mime": "audio/mp4",
+   "size": 7716088,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:mh6I8Yg9kaA",
+   "story": "library/stories/ee3c32ee81.jpg"
+  },
+  {
+   "id": "43f6d4c408",
+   "title": "Fi Hagat",
+   "artist": "Nancy Ajram",
+   "artists": [
+    "Nancy Ajram"
+   ],
+   "album": "Nancy 7",
+   "year": 2010,
+   "genre": "Other",
+   "subgenre": "Арабская музыка",
+   "moods": [],
+   "language": "ar",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 156,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 266.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/43f6d4c408.m4a",
+   "cover": "library/covers/43f6d4c408.jpg",
+   "color": "#9f8460",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:36:42Z",
+   "mime": "audio/mp4",
+   "size": 4306739,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:8GISKSBrLKk",
+   "story": "library/stories/43f6d4c408.jpg"
+  },
+  {
+   "id": "b60dda5f6e",
+   "title": "Lawn Ouyounak",
+   "artist": "Nancy Ajram",
+   "artists": [
+    "Nancy Ajram"
+   ],
+   "album": "Ah W Noss",
+   "year": 2004,
+   "genre": "Folk",
+   "subgenre": "Arabic Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 134,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 259.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b60dda5f6e.m4a",
+   "cover": "library/covers/b60dda5f6e.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:36:30Z",
+   "mime": "audio/mp4",
+   "size": 4203442,
+   "storage": "release",
+   "lufs": -24.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:jEGnvYKH18A",
+   "story": "library/stories/b60dda5f6e.jpg"
+  },
+  {
+   "id": "961cb216f5",
+   "title": "Ma Tegi Hena",
+   "artist": "Nancy Ajram",
+   "artists": [
+    "Nancy Ajram"
+   ],
+   "album": "Nancy 8",
+   "year": 2014,
+   "genre": "Other",
+   "subgenre": "Арабская поп-музыка",
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 253.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/961cb216f5.m4a",
+   "cover": "library/covers/961cb216f5.jpg",
+   "color": "#8e7a64",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:36:19Z",
+   "mime": "audio/mp4",
+   "size": 4094585,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:B0zn8Gg2HvU",
+   "story": "library/stories/961cb216f5.jpg"
+  },
+  {
+   "id": "0aac38617c",
+   "title": "Akhasmak Ah",
+   "artist": "Nancy Ajram",
+   "artists": [
+    "Nancy Ajram"
+   ],
+   "album": "Greatest Hits",
+   "year": 2003,
+   "genre": "Folk",
+   "subgenre": "Arabic Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 302.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0aac38617c.m4a",
+   "cover": "library/covers/0aac38617c.jpg",
+   "color": "#0d1192",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:36:08Z",
+   "mime": "audio/mp4",
+   "size": 4887652,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:JUA1P3Z7GWU",
+   "story": "library/stories/0aac38617c.jpg"
+  },
+  {
+   "id": "3d4a9a9974",
+   "title": "Inta Eyh",
+   "artist": "Nancy Ajram",
+   "artists": [
+    "Nancy Ajram"
+   ],
+   "album": "Greatest Hits",
+   "year": 2008,
+   "genre": "Folk",
+   "subgenre": "Arabic Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 304.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3d4a9a9974.m4a",
+   "cover": "library/covers/3d4a9a9974.jpg",
+   "color": "#0d1192",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:35:55Z",
+   "mime": "audio/mp4",
+   "size": 4929707,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:IqyA38QxKjg",
+   "story": "library/stories/3d4a9a9974.jpg"
+  },
+  {
+   "id": "31d7b778fa",
+   "title": "Badna Nwalee El Jaw",
+   "artist": "Nancy Ajram",
+   "artists": [
+    "Nancy Ajram"
+   ],
+   "album": "Badna Nwalee El Jaw",
+   "year": 2018,
+   "genre": "Folk",
+   "subgenre": "Arabic",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/31d7b778fa.m4a",
+   "cover": "library/covers/31d7b778fa.jpg",
+   "color": "#6f351f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:35:44Z",
+   "mime": "audio/mp4",
+   "size": 3451928,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:QOAjGc1-mwk",
+   "story": "library/stories/31d7b778fa.jpg"
+  },
+  {
+   "id": "a68a80b536",
+   "title": "Ya Tabtab Wa Dallaa",
+   "artist": "Nancy Ajram",
+   "artists": [
+    "Nancy Ajram"
+   ],
+   "album": "Ya Tabtab Wa Dallaa",
+   "year": 2006,
+   "genre": "Folk",
+   "subgenre": "Arabic Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 262.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a68a80b536.m4a",
+   "cover": "library/covers/a68a80b536.jpg",
+   "color": "#d4342b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:35:34Z",
+   "mime": "audio/mp4",
+   "size": 4242911,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:LkHZKATnzD8",
+   "story": "library/stories/a68a80b536.jpg"
+  },
+  {
+   "id": "72699de17e",
+   "title": "سعد المجرد SAAD LAMJARRED ..2018.. يا الله ..Ya allah",
+   "artist": "منتظر الربيعي Manthzer al_rubaie",
+   "artists": [
+    "منتظر الربيعي Manthzer al_rubaie"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 78.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/72699de17e.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:34:36Z",
+   "mime": "audio/mp4",
+   "size": 1276277,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:ol7rtUdG-o4",
+   "story": "library/stories/72699de17e.jpg"
+  },
+  {
+   "id": "aa6343ca89",
+   "title": "Saad Lamjarred   Aziz ou ghali",
+   "artist": "Maryouma Harrachia",
+   "artists": [
+    "Maryouma Harrachia"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 216.06,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/aa6343ca89.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:34:29Z",
+   "mime": "audio/mp4",
+   "size": 3495709,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:KnxDx6siuIM",
+   "story": "library/stories/aa6343ca89.jpg"
+  },
+  {
+   "id": "5f474d7038",
+   "title": "Baddek Eih (Binte Dil Arabic)",
+   "artist": "Saad Lamjarred, Sanjay Leela Bhansali",
+   "artists": [
+    "Saad Lamjarred",
+    "Sanjay Leela Bhansali"
+   ],
+   "album": "Baddek Eih (Binte Dil Arabic)",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5f474d7038.m4a",
+   "cover": "library/covers/5f474d7038.jpg",
+   "color": "#0c4d83",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:34:14Z",
+   "mime": "audio/mp4",
+   "size": 3086337,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:FLJDcEiX-tk",
+   "story": "library/stories/5f474d7038.jpg"
+  },
+  {
+   "id": "593cf82861",
+   "title": "CASABLANCA (EXCLUSIVE Music Video) | (فيديو كليب حصري) CASABLANCA - سعد لمجرد",
+   "artist": "Saad Lamjarred",
+   "artists": [
+    "Saad Lamjarred"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 167.58,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/593cf82861.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:34:06Z",
+   "mime": "audio/mp4",
+   "size": 2711152,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:ygHkJmTnmvo",
+   "story": "library/stories/593cf82861.jpg"
+  },
+  {
+   "id": "a2a811c980",
+   "title": "Ensay",
+   "artist": "Mohamed Ramadan, Saad Lamjarred",
+   "artists": [
+    "Mohamed Ramadan",
+    "Saad Lamjarred"
+   ],
+   "album": "Ensay",
+   "year": 2019,
+   "genre": "Folk",
+   "subgenre": "Arabic Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 467.02,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a2a811c980.m4a",
+   "cover": "library/covers/a2a811c980.jpg",
+   "color": "#220b84",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:33:55Z",
+   "mime": "audio/mp4",
+   "size": 7553861,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:7iSJbEUuRnE",
+   "story": "library/stories/a2a811c980.jpg"
+  },
+  {
+   "id": "a60b60dc5b",
+   "title": "Salina Salina (Exclusive Music Video) | (سعد لمجرد - سلينا سلينا (فيديو كليب حصري",
+   "artist": "Saad Lamjarred",
+   "artists": [
+    "Saad Lamjarred"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 285.54,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a60b60dc5b.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:33:27Z",
+   "mime": "audio/mp4",
+   "size": 4618812,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:fMA_fyqPeEg",
+   "story": "library/stories/a60b60dc5b.jpg"
+  },
+  {
+   "id": "96b60a59bb",
+   "title": "LET GO (EXCLUSIVE Music Video) | (فيديو كليب حصري) LET GO - سعد لمجرد",
+   "artist": "Saad Lamjarred",
+   "artists": [
+    "Saad Lamjarred"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 297.1,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/96b60a59bb.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:33:08Z",
+   "mime": "audio/mp4",
+   "size": 4805799,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:EvHW5vBSPjk",
+   "story": "library/stories/96b60a59bb.jpg"
+  },
+  {
+   "id": "c7be8c0ac1",
+   "title": "Ghazali",
+   "artist": "Saad Lamjarred",
+   "artists": [
+    "Saad Lamjarred"
+   ],
+   "album": "Ghazali",
+   "year": 2018,
+   "genre": "Folk",
+   "subgenre": "Arabic Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c7be8c0ac1.m4a",
+   "cover": "library/covers/c7be8c0ac1.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:32:48Z",
+   "mime": "audio/mp4",
+   "size": 3827166,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:lhnmVSB-Rxc",
+   "story": "library/stories/c7be8c0ac1.jpg"
+  },
+  {
+   "id": "fa2b17ab3c",
+   "title": "Saad Lamjarred - LM3ALLEM ( Exclusive Music Video ) [ Official Video ]Nzzek Release",
+   "artist": "Nzzek",
+   "artists": [
+    "Nzzek"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 206.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/fa2b17ab3c.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:32:31Z",
+   "mime": "audio/mp4",
+   "size": 3342149,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:jWpv9ew3VA8",
+   "story": "library/stories/fa2b17ab3c.jpg"
+  },
+  {
+   "id": "7ec1633460",
+   "title": "Rahmatun Lil'Alameen",
+   "artist": "Maher Zain",
+   "artists": [
+    "Maher Zain"
+   ],
+   "album": "Rahmatun Lil'Alameen",
+   "year": 2022,
+   "genre": "Religious",
+   "subgenre": "Islamic",
+   "moods": [
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.3,
+   "danceability": 0.35,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7ec1633460.m4a",
+   "cover": "library/covers/7ec1633460.jpg",
+   "color": "#8f0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:32:23Z",
+   "mime": "audio/mp4",
+   "size": 3732946,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:WbkooeqB7wQ",
+   "story": "library/stories/7ec1633460.jpg"
+  },
+  {
+   "id": "08a49d41b1",
+   "title": "13-Open Your Eyes",
+   "artist": "Maher Zain",
+   "artists": [
+    "Maher Zain"
+   ],
+   "album": "Thank You Allah",
+   "year": 2009,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 264.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/08a49d41b1.m4a",
+   "cover": "library/covers/08a49d41b1.jpg",
+   "color": "#9c373c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:32:06Z",
+   "mime": "audio/mp4",
+   "size": 4279692,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:qgaNV27RXps",
+   "story": "library/stories/08a49d41b1.jpg"
+  },
+  {
+   "id": "83fbe4f4c9",
+   "title": "Assubhu Bada",
+   "artist": "Maher Zain",
+   "artists": [
+    "Maher Zain"
+   ],
+   "album": "Assubhu Bada",
+   "year": 2017,
+   "genre": "Religious",
+   "subgenre": "Islamic",
+   "moods": [
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.42,
+   "danceability": 0.47,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 290.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/83fbe4f4c9.m4a",
+   "cover": "library/covers/83fbe4f4c9.jpg",
+   "color": "#353a5a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:31:44Z",
+   "mime": "audio/mp4",
+   "size": 4692386,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:n5894c9A6wI",
+   "story": "library/stories/83fbe4f4c9.jpg"
+  },
+  {
+   "id": "c76cbec075",
+   "title": "Mawlaya",
+   "artist": "Maher Zain",
+   "artists": [
+    "Maher Zain"
+   ],
+   "album": "Forgive Me (Bahasa - Malay Version)",
+   "year": 2012,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 91,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 295.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c76cbec075.m4a",
+   "cover": "library/covers/c76cbec075.jpg",
+   "color": "#19abe6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:31:11Z",
+   "mime": "audio/mp4",
+   "size": 4778393,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:Q6m2yb42-a8",
+   "story": "library/stories/c76cbec075.jpg"
+  },
+  {
+   "id": "d31f17f235",
+   "title": "For the Rest of My Life",
+   "artist": "Maher Zain",
+   "artists": [
+    "Maher Zain"
+   ],
+   "album": "Thank You Allah",
+   "year": 2009,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 113,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d31f17f235.m4a",
+   "cover": "library/covers/d31f17f235.jpg",
+   "color": "#9c373c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:30:24Z",
+   "mime": "audio/mp4",
+   "size": 3803425,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:E6Fmal_PeM8",
+   "story": "library/stories/d31f17f235.jpg"
+  },
+  {
+   "id": "0dbf93c80d",
+   "title": "8-Baraka Allahu Lakuma",
+   "artist": "Maher Zain",
+   "artists": [
+    "Maher Zain"
+   ],
+   "album": "Thank You Allah (Malay Version)",
+   "year": 2009,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 98,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 267.86,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0dbf93c80d.m4a",
+   "cover": "library/covers/0dbf93c80d.jpg",
+   "color": "#9c373c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:29:58Z",
+   "mime": "audio/mp4",
+   "size": 4334043,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:OzV5mvbNXYs",
+   "story": "library/stories/0dbf93c80d.jpg"
+  },
+  {
+   "id": "b174e53144",
+   "title": "The Chosen One",
+   "artist": "Maher Zain",
+   "artists": [
+    "Maher Zain"
+   ],
+   "album": "Thank You Allah (Malay Version)",
+   "year": 2009,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "calm",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.35,
+   "danceability": 0.4,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b174e53144.m4a",
+   "cover": "library/covers/b174e53144.jpg",
+   "color": "#9c373c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:29:36Z",
+   "mime": "audio/mp4",
+   "size": 3752724,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:xiSotpzeft4",
+   "story": "library/stories/b174e53144.jpg"
+  },
+  {
+   "id": "d8c43e83f3",
+   "title": "Number One For Me",
+   "artist": "Maher Zain",
+   "artists": [
+    "Maher Zain"
+   ],
+   "album": "Number One for Me",
+   "year": 2012,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 92,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 259.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d8c43e83f3.m4a",
+   "cover": "library/covers/d8c43e83f3.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:29:10Z",
+   "mime": "audio/mp4",
+   "size": 4199579,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:kYkcYkxlFTo",
+   "story": "library/stories/d8c43e83f3.jpg"
+  },
+  {
+   "id": "1edc8b41e7",
+   "title": "2-Ya Nabi Salam Alayka",
+   "artist": "Maher Zain",
+   "artists": [
+    "Maher Zain"
+   ],
+   "album": "Thank You Allah",
+   "year": 2009,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 296.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1edc8b41e7.m4a",
+   "cover": "library/covers/1edc8b41e7.jpg",
+   "color": "#9c373c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:28:34Z",
+   "mime": "audio/mp4",
+   "size": 4804673,
+   "storage": "release",
+   "lufs": -6.0,
+   "gain": -8.0,
+   "via": "audio",
+   "fileKey": "yt:R7yDlJOtFkQ",
+   "story": "library/stories/1edc8b41e7.jpg"
+  },
+  {
+   "id": "fd577a1f2d",
+   "title": "3-Insha Allah",
+   "artist": "Maher Zain",
+   "artists": [
+    "Maher Zain"
+   ],
+   "album": "The Ramadan Album",
+   "year": 2009,
+   "genre": "Religious",
+   "subgenre": "Islamic",
+   "moods": [
+    "motivational",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 170,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 268.7,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/fd577a1f2d.m4a",
+   "cover": "library/covers/fd577a1f2d.jpg",
+   "color": "#77008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T15:27:56Z",
+   "mime": "audio/mp4",
+   "size": 4347314,
+   "storage": "release",
+   "lufs": -6.5,
+   "gain": -7.5,
+   "via": "audio",
+   "fileKey": "yt:sVfVLVFSrkw",
+   "story": "library/stories/fd577a1f2d.jpg"
+  },
   {
    "id": "3ceede1952",
    "title": "El Hawa Hawaya",
