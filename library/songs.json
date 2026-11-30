@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T13:47:17Z",
- "count": 1229,
+ "updatedAt": "2026-11-30T13:49:40Z",
+ "count": 1230,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -5614,7 +5614,23 @@
    "albums": 95,
    "ytPhotoChecked": "2026-11-27T00:06:22Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCHhKCdsmx9t-PSqlSfa-VKA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCHhKCdsmx9t-PSqlSfa-VKA",
+   "bioChecked": "2026-11-30T13:46:29Z",
+   "bio": {
+    "en": "Gordon Matthew Thomas Sumner, known as Sting, is an English musician, songwriter, actor and activist. He was the lead vocalist, principal songwriter and bassist for the rock band the Police. He began a solo career in 1985, after leaving the Police, and has included elements of rock, jazz, reggae, classical, new-age, and worldbeat in his music.",
+    "ru": "Го́рдон Мэ́ттью То́мас Са́мнер, более известный под сценическим псевдонимом Стинг — английский музыкант-мультиинструменталист, певец и автор песен, актёр, общественный деятель и филантроп. Вокалист группы The Police в 1976—1984 годах. С 1984 года — сольный исполнитель.",
+    "uz": "Gordon Matthew Thomas Sumner CBE — ingliz musiqachisi, qoʻshiqchisi, qoʻshiqnavisi va aktyori. U oʻn yetti karra Grammy mukofoti laureati, Oltin globus mukofoti sovrindori, toʻrt karra Akademiya (Oscar) va Emmy mukfotlari nomzodidir. Britaniya imperiyasi ordenining CBE darajasi bilan taqdirlangan. 2020-yilda Rolling Stone jurnali uni barcha zamonlarning eng buyuk 50 ta ijrochisi roʻyxatida 32-oʻriga joylashtirdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Sting_(musician)",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B8%D0%BD%D0%B3",
+    "uz": "https://uz.wikipedia.org/wiki/Sting"
+   },
+   "desc": {
+    "en": "English musician and songwriter (born 1951)",
+    "ru": "британский музыкант",
+    "uz": "Ingliz musiqachisi"
+   }
   },
   "British Pop All-Stars": {
    "aliases": [],
@@ -5631,7 +5647,8 @@
    "albums": 3,
    "ytPhotoChecked": "2026-11-27T03:17:41Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC8zRjYr3E8DogPBOMPaWdSQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UC8zRjYr3E8DogPBOMPaWdSQ",
+   "bioChecked": "2026-11-30T13:46:33Z"
   },
   "Kendrick Lamar": {
    "aliases": [],
@@ -5646,7 +5663,22 @@
    "albums": 35,
    "ytPhotoChecked": "2026-11-27T03:17:42Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCprAFmT0C6O4X0ToEXpeFTQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCprAFmT0C6O4X0ToEXpeFTQ",
+   "bioChecked": "2026-11-30T13:46:35Z",
+   "bio": {
+    "en": "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture. Music journalists have listed Lamar among the greatest rappers of all time. In 2018, he became the first musician outside of the classical and jazz genres to receive the Pulitzer Prize for Music.",
+    "ru": "Ке́ндрик Лама́р Да́кворт — американский рэпер, один из наиболее влиятельных представителей современного хип-хопа и один из величайших исполнителей в истории жанра. Его творчество отличается техническим мастерством, сложной лирической структурой и глубоким социальным содержанием. В 2018 году Ламар стал первым музыкантом за пределами классической и джазовой музыки, удостоенным Пулитцеровской премии в области музыки.",
+    "uz": "Kéndrik Lamár Dákvort – amerikalik reper, qoʻshiq muallifi, prodyuser va tadbirkor. U Kaliforniyaning Kompton shahridan. U oʻzining Overly Dedicated, Section.80, Good Kid, MAAD City, To Pimp a Butterfly va DAMN. albomlari bilan mashhur. Shuningdek, u beshta miksteyp chiqargan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Kendrick_Lamar",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D0%BD%D0%B4%D1%80%D0%B8%D0%BA_%D0%9B%D0%B0%D0%BC%D0%B0%D1%80",
+    "uz": "https://uz.wikipedia.org/wiki/Kendrik_Lamar"
+   },
+   "desc": {
+    "en": "American rapper and songwriter (born 1987)",
+    "ru": "американский хип-хоп исполнитель"
+   }
   },
   "Swedish House Mafia": {
    "aliases": [],
@@ -7904,7 +7936,8 @@
   "PSYVideos": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-11-30T12:24:03Z"
+   "ytPhotoChecked": "2026-11-30T12:24:03Z",
+   "checked": "2026-11-30T13:46:23Z"
   },
   "Bad Bunny": {
    "aliases": [],
@@ -8270,7 +8303,8 @@
    "image": "library/artists/jeezy-yt.jpg",
    "color": "#bd8b42",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCpo3AnV4YNbdNhbbscuB46w"
+   "youtubeMusic": "https://music.youtube.com/channel/UCpo3AnV4YNbdNhbbscuB46w",
+   "checked": "2026-11-30T13:46:23Z"
   },
   "will.i.am": {
    "aliases": [],
@@ -8433,7 +8467,8 @@
   "Curtain Calls by Andrew": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-11-30T12:24:42Z"
+   "ytPhotoChecked": "2026-11-30T12:24:42Z",
+   "checked": "2026-11-30T13:46:24Z"
   },
   "Sky One Silver": {
    "aliases": [],
@@ -8466,7 +8501,8 @@
   "Kira Sakura": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-11-30T12:24:44Z"
+   "ytPhotoChecked": "2026-11-30T12:24:44Z",
+   "checked": "2026-11-30T13:46:25Z"
   },
   "Karaoke - Ameritz": {
    "aliases": [],
@@ -9094,6 +9130,12 @@
    "verifiedAt": "2026-11-30T13:47:14Z",
    "fans": 0,
    "albums": 33
+  },
+  "Noma'lum ijrochi": {
+   "aliases": [],
+   "verified": false,
+   "checked": "2026-11-30T13:46:25Z",
+   "ytPhotoChecked": "2026-11-30T13:46:26Z"
   }
  },
  "songs": [
@@ -10018,6 +10060,53 @@
    "via": "audio",
    "fileKey": "yt:ZFD6rKO32do",
    "story": "library/stories/14c4089923.jpg"
+  },
+  {
+   "id": "cea1b1889c",
+   "title": "Noma'lum qo'shiq",
+   "artist": "Noma'lum ijrochi",
+   "artists": [
+    "Noma'lum ijrochi"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 696.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cea1b1889c.m4a",
+   "cover": "library/covers/cea1b1889c.jpg",
+   "color": "#341f70",
+   "lyrics": null,
+   "confidence": 0.4,
+   "sources": [],
+   "tg": {
+    "msgs": [
+     1643,
+     1647
+    ]
+   },
+   "addedAt": "2026-11-30T13:41:40Z",
+   "mime": "audio/mp4",
+   "size": 5706961,
+   "storage": "release",
+   "lufs": -17.1,
+   "gain": 0.0,
+   "via": "video",
+   "fileKey": "cea1b1889c7de4d7",
+   "story": "library/stories/cea1b1889c.jpg",
+   "video": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cea1b1889c-v1796046180.mp4",
+   "videoSize": 18877208,
+   "videoOffset": 0.0,
+   "videoKey": "cea1b1889c7de4d7",
+   "updatedAt": "2026-11-30T13:43:02Z"
   },
   {
    "id": "206fe22541",
