@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T02:40:12Z",
+ "updatedAt": "2026-11-30T05:20:12Z",
  "count": 615,
  "site": {
   "admins": [
@@ -5299,7 +5299,24 @@
    "albums": 209,
    "ytPhotoChecked": "2026-11-27T00:06:09Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC3QmG1Jn9cE5fTMt14DLuZw"
+   "youtubeMusic": "https://music.youtube.com/channel/UC3QmG1Jn9cE5fTMt14DLuZw",
+   "bioChecked": "2026-11-30T05:20:05Z",
+   "bio": {
+    "en": "Cameron Jibril Thomaz, known professionally as Wiz Khalifa, is an American rapper, singer-songwriter, entrepreneur, and actor. Raised in Pittsburgh, Pennsylvania, he signed with the local independent label Rostrum Records to release his debut studio album, Show and Prove (2006). His contract entered a short-lived joint venture with Warner Bros. Records the following year. His Eurodance-influenced 2008 single \"Say Yeah\" received urban radio airplay and entered both the Rhythmic Top 40 and Hot Rap Songs charts, becoming his first minor hit.",
+    "ru": "Кэ́мерон Джи́брил То́маз, более известный под псевдонимом Уиз Хали́фа — американский рэпер. В 2006 году выпустил дебютный альбом Show and Prove, в 2007 — подписал контракт с Warner Bros. Records. В том же году запускает сингл «Say Yeah», который попал в ротацию различных радиостанций, а также в чарты Rhythmic Airplay Chart и Hot Rap Songs. В 2009 году он уходит из Warner Bros., а в ноябре того же года выпускает второй альбом Deal or No Deal.",
+    "uz": "Kameron Jibril Tomaz, professional ravishda Wiz Khalifa nomi bilan tanilgan, amerikalik repper, qo'shiqchi-qo'shiq muallifi, tadbirkor va aktyor. Pensilvaniya shtatining Pitsburg shahrida o'sgan u mahalliy mustaqil Rostrum Records yorlig'i bilan o'zining Show and Prove (2006) debyut studiyaviy albomini chiqarish uchun imzoladi. Uning shartnomasi Warner Bros bilan qisqa muddatli qo'shma korxonaga kirdi. Keyingi yil qayd etadi. Uning 2008 yilda Eurodance ta'sirida bo'lgan \"Say Yeah\" singli shahar radiosi orqali eshitildi va Rhythmic Top 40 va Hot Rep Songs chartlariga kirdi va uning birinchi kichik hitiga aylandi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Wiz_Khalifa",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A3%D0%B8%D0%B7_%D0%A5%D0%B0%D0%BB%D0%B8%D1%84%D0%B0"
+   },
+   "desc": {
+    "en": "American rapper and singer-songwriter (born 1987)",
+    "ru": "американский рэпер и актёр"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Major Lazer": {
    "aliases": [],
@@ -5316,7 +5333,24 @@
    "albums": 126,
    "ytPhotoChecked": "2026-11-27T00:06:11Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCKQ-xBLhj3SkN9Wz6MwjLaA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCKQ-xBLhj3SkN9Wz6MwjLaA",
+   "bioChecked": "2026-11-30T05:20:08Z",
+   "bio": {
+    "en": "Major Lazer is an American electronic dance music and DJ group, which includes record producer Diplo, and DJs Walshy Fire, Ape Drums and vocalist America Foster. They were founded in 2008 by Diplo and Switch, with Switch leaving after three years in 2011. He was then replaced by both Jillionaire and Walshy Fire. In June 2019, Jillionaire left the group and was replaced by Ape Drums. In 2025, British-Jamaican artist and Internet personality America Foster joined the group. Their music spans numerous genres, mixing reggae with dancehall, ReggaeEDM, reggaeton, soca, house and moombahton.",
+    "ru": "Major Lazer [Мэйджор Ле́йзер] — музыкальный проект диджея и продюсера Diplo. На данный момент Diplo работает над проектом совместно с Jillionaire и Walshy Fire.",
+    "uz": "Major Lazer - Amerika elektron raqs musiqasi va DJ guruhi bo'lib, uning tarkibiga rekord prodyuser Diplo, DJ Walshy Fire, Ape Drums va vokalchi America Foster kiradi. Ular 2008 yilda Diplo va Switch tomonidan tashkil etilgan bo'lib, Switch 2011 yilda uch yildan so'ng tark etadi. Keyin uning o'rnini Jillioner va Uolshi Fayr egalladi. 2019 yil iyun oyida Jillionaire guruhni tark etdi va uning o'rniga Ape Drums keldi. 2025 yilda ingliz-yamaykalik rassom va Internet-shaxs America Foster guruhga qo'shildi. Ularning musiqasi ko'plab janrlarni o'z ichiga oladi, reggi bilan dansxoll, ReggaeEDM, reggaeton, soca, house va moombahtonni aralashtirib yuboradi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Major_Lazer",
+    "ru": "https://ru.wikipedia.org/wiki/Major_Lazer"
+   },
+   "desc": {
+    "en": "American electronic music group",
+    "ru": "ямайско-американская EDM-группа"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "MØ": {
    "aliases": [],
@@ -5331,7 +5365,24 @@
    "albums": 69,
    "ytPhotoChecked": "2026-11-27T00:06:12Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCRcnXWrpGwuy6GTatKAa97Q"
+   "youtubeMusic": "https://music.youtube.com/channel/UCRcnXWrpGwuy6GTatKAa97Q",
+   "bioChecked": "2026-11-30T05:20:11Z",
+   "bio": {
+    "en": "Karen Marie Aagaard Ørsted Andersen, known professionally as MØ is a Danish singer and songwriter. She signed a recording contract with Sony Music in 2012 and released her debut extended play (EP), Bikini Daze (2013), and her debut studio album, No Mythologies to Follow (2014).",
+    "ru": "Карен Мари Эрстед, более известная как MØ — датская певица и автор песен, начавшая свою музыкальную деятельность в 2006 году. В 2013 году она выпустила свой первый мини-альбом «Bikini Daze», а в 2014-м — первый полноценный студийный альбом под названием «No Mythologies To Follow», который и принес ей популярность. В ноябре 2014 года MØ получила 4 награды на премии Danish Music Awards в номинациях: «Прорыв года», «Запись года», «Лучший артист года» и «Клип года».",
+    "uz": "Karen Mari Aagaard Ørsted Andersen, professional sifatida MØ nomi bilan tanilgan daniyalik qo'shiqchi va qo'shiq muallifi. U 2012 yilda Sony Music bilan ovoz yozish shartnomasini imzoladi va o'zining debyut kengaytirilgan pyesasi (EP), Bikini Daze (2013) va debyut studiyaviy albomi \"No Mythologies to Follow\" (2014) ni chiqardi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/M%C3%98",
+    "ru": "https://ru.wikipedia.org/wiki/M%C3%98"
+   },
+   "desc": {
+    "en": "Danish singer (born 1988)",
+    "ru": "датский музыкант, певица и автор песен"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Descemer Bueno": {
    "aliases": [],
