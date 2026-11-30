@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T05:21:55Z",
- "count": 640,
+ "updatedAt": "2026-11-30T05:45:05Z",
+ "count": 741,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -4179,7 +4179,9 @@
    "desc": {
     "en": "American singer and actor (1915–1998)",
     "ru": "американский актёр, певец и шоумэн"
-   }
+   },
+   "itunesId": 171366,
+   "apple": "https://music.apple.com/us/artist/frank-sinatra/171366"
   },
   "Elvis Presley": {
    "aliases": [],
@@ -6861,9 +6863,4703 @@
    "verifiedAt": "2026-11-30T05:21:13Z",
    "fans": 46611,
    "albums": 27
+  },
+  "Birdy": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 107666,
+   "deezer": "https://www.deezer.com/artist/107666",
+   "image": "library/artists/birdy.jpg",
+   "color": "#5c76a3",
+   "checked": "2026-11-30T05:27:39Z",
+   "verifiedAt": "2026-11-30T05:27:39Z",
+   "fans": 1384907,
+   "albums": 85
+  },
+  "Foy Vance": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 74334,
+   "deezer": "https://www.deezer.com/artist/74334",
+   "image": "library/artists/foy-vance.jpg",
+   "color": "#65422a",
+   "checked": "2026-11-30T05:27:48Z",
+   "verifiedAt": "2026-11-30T05:27:48Z",
+   "fans": 26471,
+   "albums": 50
+  },
+  "Tiarne Lambert": {
+   "aliases": [],
+   "verified": false
+  },
+  "Mavis Staples": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 12980,
+   "deezer": "https://www.deezer.com/artist/12980",
+   "image": "library/artists/mavis-staples.jpg",
+   "color": "#7d624c",
+   "checked": "2026-11-30T05:30:16Z",
+   "verifiedAt": "2026-11-30T05:30:16Z",
+   "fans": 15034,
+   "albums": 27
+  },
+  "Cheb Mami": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 245952292,
+   "deezer": "https://www.deezer.com/artist/245952292",
+   "image": "library/artists/cheb-mami.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T05:33:30Z",
+   "verifiedAt": "2026-11-30T05:33:30Z",
+   "fans": 46,
+   "albums": 12
+  },
+  "Count Basie And His Orchestra": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 69632,
+   "deezer": "https://www.deezer.com/artist/69632",
+   "image": "library/artists/count-basie-and-his-orchestra.jpg",
+   "color": "#7e6941",
+   "checked": "2026-11-30T05:40:15Z",
+   "verifiedAt": "2026-11-30T05:40:15Z",
+   "fans": 13557,
+   "albums": 41
+  },
+  "Nancy Sinatra": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1032,
+   "deezer": "https://www.deezer.com/artist/1032",
+   "image": "library/artists/nancy-sinatra.jpg",
+   "color": "#956444",
+   "checked": "2026-11-30T05:41:42Z",
+   "verifiedAt": "2026-11-30T05:41:42Z",
+   "fans": 135342,
+   "albums": 27
+  },
+  "Kane Brown": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 827425,
+   "deezer": "https://www.deezer.com/artist/827425",
+   "image": "library/artists/kane-brown.jpg",
+   "color": "#9f7f55",
+   "checked": "2026-11-30T05:42:47Z",
+   "verifiedAt": "2026-11-30T05:42:47Z",
+   "fans": 256296,
+   "albums": 65
+  },
+  "ABBA": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 180,
+   "itunesId": 372976,
+   "deezer": "https://www.deezer.com/artist/180",
+   "apple": "https://music.apple.com/us/artist/abba/372976",
+   "image": "library/artists/abba.jpg",
+   "color": "#9c7463",
+   "checked": "2026-11-30T05:43:03Z",
+   "verifiedAt": "2026-11-30T05:43:03Z",
+   "fans": 3216887,
+   "albums": 31
   }
  },
  "songs": [
+  {
+   "id": "3adc299057",
+   "title": "Super Trouper",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "Super Trouper (Bonus Track Version)",
+   "year": 1980,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 252.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/3adc299057.m4a",
+   "cover": "library/covers/3adc299057.jpg",
+   "color": "#693e30",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:45:05Z",
+   "mime": "audio/mp4",
+   "size": 4091187,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:cBjAZvpJDQs",
+   "story": "library/stories/3adc299057.jpg"
+  },
+  {
+   "id": "3155170a20",
+   "title": "Thank You For The Music",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "ABBA: The Album",
+   "year": 1977,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/3155170a20.m4a",
+   "cover": "library/covers/3155170a20.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:44:48Z",
+   "mime": "audio/mp4",
+   "size": 3712850,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:MjKUy_dw0Tk",
+   "story": "library/stories/3155170a20.jpg"
+  },
+  {
+   "id": "f3c2c2ed75",
+   "title": "Summer Night City",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "Voulez-Vous (Bonus Track Version)",
+   "year": 1978,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 214.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/f3c2c2ed75.m4a",
+   "cover": "library/covers/f3c2c2ed75.jpg",
+   "color": "#06a3d1",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:44:37Z",
+   "mime": "audio/mp4",
+   "size": 3474272,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:JPMqkfMEJ9A",
+   "story": "library/stories/f3c2c2ed75.jpg"
+  },
+  {
+   "id": "286bec209f",
+   "title": "Lay All Your Love On Me",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "ABBA Gold: Greatest Hits",
+   "year": 1981,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 274.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/286bec209f.m4a",
+   "cover": "library/covers/286bec209f.jpg",
+   "color": "#005a8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:44:25Z",
+   "mime": "audio/mp4",
+   "size": 4440771,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:5mHzaIehRTE",
+   "story": "library/stories/286bec209f.jpg"
+  },
+  {
+   "id": "dfff729565",
+   "title": "Does Your Mother Know",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "ABBA Gold: Greatest Hits",
+   "year": 1979,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/dfff729565.m4a",
+   "cover": "library/covers/dfff729565.jpg",
+   "color": "#005a8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:43:54Z",
+   "mime": "audio/mp4",
+   "size": 3130484,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:PfvAiukymyw",
+   "story": "library/stories/dfff729565.jpg"
+  },
+  {
+   "id": "0e7c118c85",
+   "title": "One Of Us",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "Thank You For The Music",
+   "year": 1981,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0e7c118c85.m4a",
+   "cover": "library/covers/0e7c118c85.jpg",
+   "color": "#c77b38",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:43:36Z",
+   "mime": "audio/mp4",
+   "size": 3869153,
+   "storage": "release",
+   "lufs": -11.8,
+   "gain": -2.2,
+   "via": "audio",
+   "fileKey": "yt:NaJ5KjuFxIQ",
+   "story": "library/stories/0e7c118c85.jpg"
+  },
+  {
+   "id": "4b814e1a65",
+   "title": "The Name Of The Game",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "ABBA: The Album",
+   "year": 1977,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 153,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 291.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/4b814e1a65.m4a",
+   "cover": "library/covers/4b814e1a65.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:43:29Z",
+   "mime": "audio/mp4",
+   "size": 4722096,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:mK3f-D4kdLs",
+   "story": "library/stories/4b814e1a65.jpg"
+  },
+  {
+   "id": "b7ee06ff38",
+   "title": "Money, Money, Money",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "ABBA Gold: Greatest Hits",
+   "year": 1976,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 186.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b7ee06ff38.m4a",
+   "cover": "library/covers/b7ee06ff38.jpg",
+   "color": "#005a8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:43:15Z",
+   "mime": "audio/mp4",
+   "size": 3017003,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:1LPNuFkteI8",
+   "story": "library/stories/b7ee06ff38.jpg"
+  },
+  {
+   "id": "0cafeff221",
+   "title": "Knowing Me, Knowing You",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "Arrival (Bonus Track Version)",
+   "year": 1976,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0cafeff221.m4a",
+   "cover": "library/covers/0cafeff221.jpg",
+   "color": "#927656",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:43:07Z",
+   "mime": "audio/mp4",
+   "size": 3914322,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:_oAnFBiQng4",
+   "story": "library/stories/0cafeff221.jpg"
+  },
+  {
+   "id": "a73fb2a63c",
+   "title": "Crying In the Chapel",
+   "artist": "Elvis Presley",
+   "artists": [
+    "Elvis Presley"
+   ],
+   "album": "Elv1s: 30 #1 Hits",
+   "year": 1965,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 145.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a73fb2a63c.m4a",
+   "cover": "library/covers/a73fb2a63c.jpg",
+   "color": "#b0964f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:42:59Z",
+   "mime": "audio/mp4",
+   "size": 2353489,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:gHI_UFIp37U",
+   "story": "library/stories/a73fb2a63c.jpg"
+  },
+  {
+   "id": "118d6012ca",
+   "title": "Blue Christmas",
+   "artist": "Elvis Presley, Kane Brown",
+   "artists": [
+    "Elvis Presley",
+    "Kane Brown"
+   ],
+   "album": "Elvis' Christmas Album",
+   "year": 1957,
+   "genre": "Other",
+   "subgenre": "Christmas: Classic",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 129.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/118d6012ca.m4a",
+   "cover": "library/covers/118d6012ca.jpg",
+   "color": "#cd3232",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:42:51Z",
+   "mime": "audio/mp4",
+   "size": 2091086,
+   "storage": "release",
+   "lufs": -18.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:NqwENLwSTWQ",
+   "story": "library/stories/118d6012ca.jpg"
+  },
+  {
+   "id": "88c2e055a8",
+   "title": "That's All Right (EPiC Version)",
+   "artist": "Elvis Presley",
+   "artists": [
+    "Elvis Presley"
+   ],
+   "album": "EPiC: Elvis Presley in Concert - Original Motion Picture Soundtrack",
+   "year": 2026,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 165.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/88c2e055a8.m4a",
+   "cover": "library/covers/88c2e055a8.jpg",
+   "color": "#953e2e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:42:44Z",
+   "mime": "audio/mp4",
+   "size": 2674717,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:TRtndjCCHfE",
+   "story": "library/stories/88c2e055a8.jpg"
+  },
+  {
+   "id": "52ec3d101f",
+   "title": "Love Me",
+   "artist": "Elvis Presley",
+   "artists": [
+    "Elvis Presley"
+   ],
+   "album": "Elvis",
+   "year": 1956,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 163.79,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/52ec3d101f.m4a",
+   "cover": "library/covers/52ec3d101f.jpg",
+   "color": "#f7b308",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:42:30Z",
+   "mime": "audio/mp4",
+   "size": 2651168,
+   "storage": "release",
+   "lufs": -15.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:MK4nOH5pmmE",
+   "story": "library/stories/52ec3d101f.jpg"
+  },
+  {
+   "id": "26acdd31bb",
+   "title": "Viva Las Vegas",
+   "artist": "Elvis Presley",
+   "artists": [
+    "Elvis Presley"
+   ],
+   "album": "The Essential Elvis Presley",
+   "year": 1964,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 144.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/26acdd31bb.m4a",
+   "cover": "library/covers/26acdd31bb.jpg",
+   "color": "#888177",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:42:22Z",
+   "mime": "audio/mp4",
+   "size": 2344271,
+   "storage": "release",
+   "lufs": -14.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:y_6T2KQx9SY",
+   "story": "library/stories/26acdd31bb.jpg"
+  },
+  {
+   "id": "7311ffbf0a",
+   "title": "A Little Less Conversation",
+   "artist": "Elvis Presley",
+   "artists": [
+    "Elvis Presley"
+   ],
+   "album": "Jackass: Number Two (Music from the Motion Picture)",
+   "year": 1972,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 115,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 132.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7311ffbf0a.m4a",
+   "cover": "library/covers/7311ffbf0a.jpg",
+   "color": "#8f0047",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:42:16Z",
+   "mime": "audio/mp4",
+   "size": 2136892,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:NVopDink4uQ",
+   "story": "library/stories/7311ffbf0a.jpg"
+  },
+  {
+   "id": "497dab9b54",
+   "title": "Suspicious Minds",
+   "artist": "Elvis Presley",
+   "artists": [
+    "Elvis Presley"
+   ],
+   "album": "From Elvis In Memphis",
+   "year": 1969,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 261.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/497dab9b54.m4a",
+   "cover": "library/covers/497dab9b54.jpg",
+   "color": "#812a2f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:42:09Z",
+   "mime": "audio/mp4",
+   "size": 4227355,
+   "storage": "release",
+   "lufs": -13.6,
+   "gain": -0.4,
+   "via": "audio",
+   "fileKey": "yt:4Zt8yLQTNqM",
+   "story": "library/stories/497dab9b54.jpg"
+  },
+  {
+   "id": "cfc82e2136",
+   "title": "Heartbreak Hotel",
+   "artist": "Elvis Presley",
+   "artists": [
+    "Elvis Presley"
+   ],
+   "album": "Elv1s: 30 #1 Hits",
+   "year": 1956,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 127.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/cfc82e2136.m4a",
+   "cover": "library/covers/cfc82e2136.jpg",
+   "color": "#b0964f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:42:01Z",
+   "mime": "audio/mp4",
+   "size": 2071244,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:LGwO2BaDJQc",
+   "story": "library/stories/cfc82e2136.jpg"
+  },
+  {
+   "id": "4f68a7fa9c",
+   "title": "Blue Suede Shoes",
+   "artist": "Elvis Presley",
+   "artists": [
+    "Elvis Presley"
+   ],
+   "album": "Elvis Presley",
+   "year": 1956,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 119.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/4f68a7fa9c.m4a",
+   "cover": "library/covers/4f68a7fa9c.jpg",
+   "color": "#51ae77",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:41:54Z",
+   "mime": "audio/mp4",
+   "size": 1929848,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:0qz4sTM9XkM",
+   "story": "library/stories/4f68a7fa9c.jpg"
+  },
+  {
+   "id": "53c663204e",
+   "title": "Somethin' Stupid (2008 Remastered)",
+   "artist": "Frank Sinatra, Nancy Sinatra",
+   "artists": [
+    "Frank Sinatra",
+    "Nancy Sinatra"
+   ],
+   "album": "Ultimate Sinatra: The Centennial Collection",
+   "year": 1967,
+   "genre": "Jazz",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 160.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/53c663204e.m4a",
+   "cover": "library/covers/53c663204e.jpg",
+   "color": "#497695",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:41:46Z",
+   "mime": "audio/mp4",
+   "size": 2596671,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:Y_t2gNCXYbY",
+   "story": "library/stories/53c663204e.jpg"
+  },
+  {
+   "id": "011b4c3451",
+   "title": "I Get A Kick Out Of You (Remastered 1998)",
+   "artist": "Frank Sinatra",
+   "artists": [
+    "Frank Sinatra"
+   ],
+   "album": "Ultimate Sinatra: The Centennial Collection",
+   "year": 1954,
+   "genre": "Other",
+   "subgenre": "Easy Listening",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 144,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 174.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/011b4c3451.m4a",
+   "cover": "library/covers/011b4c3451.jpg",
+   "color": "#497695",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:41:38Z",
+   "mime": "audio/mp4",
+   "size": 2829861,
+   "storage": "release",
+   "lufs": -15.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:II78P4HxcX8",
+   "story": "library/stories/011b4c3451.jpg"
+  },
+  {
+   "id": "f643a2611d",
+   "title": "Come Fly With Me (2008 Remastered)",
+   "artist": "Frank Sinatra",
+   "artists": [
+    "Frank Sinatra"
+   ],
+   "album": "Nothing But The Best (2008 Remastered)",
+   "year": 2013,
+   "genre": "Jazz",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "calm",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 138,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/f643a2611d.m4a",
+   "cover": "library/covers/f643a2611d.jpg",
+   "color": "#1a82c1",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:41:22Z",
+   "mime": "audio/mp4",
+   "size": 3133631,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:yOzEeJZ92X8",
+   "story": "library/stories/f643a2611d.jpg"
+  },
+  {
+   "id": "233b883a8f",
+   "title": "The Way You Look Tonight (2008 Remastered)",
+   "artist": "Frank Sinatra",
+   "artists": [
+    "Frank Sinatra"
+   ],
+   "album": "Nothing But The Best (2008 Remastered)",
+   "year": 2013,
+   "genre": "Jazz",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 133,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 202.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/233b883a8f.m4a",
+   "cover": "library/covers/233b883a8f.jpg",
+   "color": "#1a82c1",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:41:15Z",
+   "mime": "audio/mp4",
+   "size": 3273360,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:YFham2Xu6nA",
+   "story": "library/stories/233b883a8f.jpg"
+  },
+  {
+   "id": "08241a5052",
+   "title": "I've Got You Under My Skin (Remastered 1998)",
+   "artist": "Frank Sinatra",
+   "artists": [
+    "Frank Sinatra"
+   ],
+   "album": "Ultimate Sinatra: The Centennial Collection",
+   "year": 1956,
+   "genre": "Other",
+   "subgenre": "Easy Listening",
+   "moods": [
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/08241a5052.m4a",
+   "cover": "library/covers/08241a5052.jpg",
+   "color": "#497695",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:41:01Z",
+   "mime": "audio/mp4",
+   "size": 3620712,
+   "storage": "release",
+   "lufs": -16.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:xz5W5bKLj_4",
+   "story": "library/stories/08241a5052.jpg"
+  },
+  {
+   "id": "1674185d89",
+   "title": "That's Life",
+   "artist": "Frank Sinatra",
+   "artists": [
+    "Frank Sinatra"
+   ],
+   "album": "Nothing But the Best (Remastered)",
+   "year": 1966,
+   "genre": "Jazz",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 111,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/1674185d89.m4a",
+   "cover": "library/covers/1674185d89.jpg",
+   "color": "#2385c6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:40:54Z",
+   "mime": "audio/mp4",
+   "size": 3026592,
+   "storage": "release",
+   "lufs": -17.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:XvfImv9NseY",
+   "story": "library/stories/1674185d89.jpg"
+  },
+  {
+   "id": "05f908c4e7",
+   "title": "Strangers In The Night",
+   "artist": "Frank Sinatra",
+   "artists": [
+    "Frank Sinatra"
+   ],
+   "album": "Strangers In the Night (Expanded Edition)",
+   "year": 1966,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 90,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 157.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/05f908c4e7.m4a",
+   "cover": "library/covers/05f908c4e7.jpg",
+   "color": "#00308f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:40:47Z",
+   "mime": "audio/mp4",
+   "size": 2554958,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:BTOeRwIUnG0",
+   "story": "library/stories/05f908c4e7.jpg"
+  },
+  {
+   "id": "7886aaa2d0",
+   "title": "Theme From New York, New York (2008 Remastered)",
+   "artist": "Frank Sinatra",
+   "artists": [
+    "Frank Sinatra"
+   ],
+   "album": "Ultimate Sinatra: The Centennial Collection",
+   "year": 1977,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7886aaa2d0.m4a",
+   "cover": "library/covers/7886aaa2d0.jpg",
+   "color": "#497695",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:40:28Z",
+   "mime": "audio/mp4",
+   "size": 3315791,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:le1QF3uoQNg",
+   "story": "library/stories/7886aaa2d0.jpg"
+  },
+  {
+   "id": "20cd961b8b",
+   "title": "Fly Me To The Moon (2008 Remastered)",
+   "artist": "Frank Sinatra, Count Basie And His Orchestra",
+   "artists": [
+    "Frank Sinatra",
+    "Count Basie And His Orchestra"
+   ],
+   "album": "Nothing But The Best (2008 Remastered)",
+   "year": 2013,
+   "genre": "Jazz",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 119,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 147.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/20cd961b8b.m4a",
+   "cover": "library/covers/20cd961b8b.jpg",
+   "color": "#1a82c1",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:40:20Z",
+   "mime": "audio/mp4",
+   "size": 2387519,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:ZEcqHA7dbwM",
+   "story": "library/stories/20cd961b8b.jpg"
+  },
+  {
+   "id": "76c64f8cb2",
+   "title": "Jigsaw Falling Into Place",
+   "artist": "Radiohead",
+   "artists": [
+    "Radiohead"
+   ],
+   "album": "In Rainbows",
+   "year": 2007,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "party",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 165,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 248.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/76c64f8cb2.m4a",
+   "cover": "library/covers/76c64f8cb2.jpg",
+   "color": "#d4602b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:40:12Z",
+   "mime": "audio/mp4",
+   "size": 4026969,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:CvjRlYpXS5U",
+   "story": "library/stories/76c64f8cb2.jpg"
+  },
+  {
+   "id": "17541d1f8d",
+   "title": "Everything In Its Right Place",
+   "artist": "Radiohead",
+   "artists": [
+    "Radiohead"
+   ],
+   "album": "Kid A",
+   "year": 2000,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "nostalgic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 251.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/17541d1f8d.m4a",
+   "cover": "library/covers/17541d1f8d.jpg",
+   "color": "#657381",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:40:05Z",
+   "mime": "audio/mp4",
+   "size": 4068191,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:NUnXxh5U25Y",
+   "story": "library/stories/17541d1f8d.jpg"
+  },
+  {
+   "id": "c4cd173a5b",
+   "title": "Street Spirit (Fade Out)",
+   "artist": "Radiohead",
+   "artists": [
+    "Radiohead"
+   ],
+   "album": "The Bends",
+   "year": 1995,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 138,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 253.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c4cd173a5b.m4a",
+   "cover": "library/covers/c4cd173a5b.jpg",
+   "color": "#f26e0d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:39:51Z",
+   "mime": "audio/mp4",
+   "size": 4107327,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:2y6kop0VTXY",
+   "story": "library/stories/c4cd173a5b.jpg"
+  },
+  {
+   "id": "cc3f8be8ba",
+   "title": "Exit Music (For A Film)",
+   "artist": "Radiohead",
+   "artists": [
+    "Radiohead"
+   ],
+   "album": "OK Computer",
+   "year": 1997,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 121,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 267.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/cc3f8be8ba.m4a",
+   "cover": "library/covers/cc3f8be8ba.jpg",
+   "color": "#ff0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:39:43Z",
+   "mime": "audio/mp4",
+   "size": 4322880,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:Bf01riuiJWA",
+   "story": "library/stories/cc3f8be8ba.jpg"
+  },
+  {
+   "id": "8fafdfbdec",
+   "title": "Paranoid Android",
+   "artist": "Radiohead",
+   "artists": [
+    "Radiohead"
+   ],
+   "album": "OK Computer",
+   "year": 1997,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "calm",
+    "nostalgic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 163,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 383.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8fafdfbdec.m4a",
+   "cover": "library/covers/8fafdfbdec.jpg",
+   "color": "#ff0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:39:30Z",
+   "mime": "audio/mp4",
+   "size": 6211387,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:DExBeFCx3mQ",
+   "story": "library/stories/8fafdfbdec.jpg"
+  },
+  {
+   "id": "9fff38f438",
+   "title": "High and Dry",
+   "artist": "Radiohead",
+   "artists": [
+    "Radiohead"
+   ],
+   "album": "The Bends",
+   "year": 1995,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 257.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9fff38f438.m4a",
+   "cover": "library/covers/9fff38f438.jpg",
+   "color": "#f26e0d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:39:22Z",
+   "mime": "audio/mp4",
+   "size": 4165896,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:7fv84nPfTH0",
+   "story": "library/stories/9fff38f438.jpg"
+  },
+  {
+   "id": "d664b5a699",
+   "title": "Fake Plastic Trees",
+   "artist": "Radiohead",
+   "artists": [
+    "Radiohead"
+   ],
+   "album": "The Bends",
+   "year": 1995,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 147,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 290.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d664b5a699.m4a",
+   "cover": "library/covers/d664b5a699.jpg",
+   "color": "#f26e0d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:39:03Z",
+   "mime": "audio/mp4",
+   "size": 4703669,
+   "storage": "release",
+   "lufs": -13.2,
+   "gain": -0.8,
+   "via": "audio",
+   "fileKey": "yt:6gDhsUWCHrg",
+   "story": "library/stories/d664b5a699.jpg"
+  },
+  {
+   "id": "752f8ccdb1",
+   "title": "No Surprises",
+   "artist": "Radiohead",
+   "artists": [
+    "Radiohead"
+   ],
+   "album": "OK Computer",
+   "year": 1997,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/752f8ccdb1.m4a",
+   "cover": "library/covers/752f8ccdb1.jpg",
+   "color": "#ff0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:38:50Z",
+   "mime": "audio/mp4",
+   "size": 3695372,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:7374CZQoS2Y",
+   "story": "library/stories/752f8ccdb1.jpg"
+  },
+  {
+   "id": "06a7ba8e82",
+   "title": "Karma Police",
+   "artist": "Radiohead",
+   "artists": [
+    "Radiohead"
+   ],
+   "album": "OK Computer",
+   "year": 1997,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 151,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 261.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/06a7ba8e82.m4a",
+   "cover": "library/covers/06a7ba8e82.jpg",
+   "color": "#ff0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:38:43Z",
+   "mime": "audio/mp4",
+   "size": 4230294,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:nbCOAPR33ME",
+   "story": "library/stories/06a7ba8e82.jpg"
+  },
+  {
+   "id": "6bc3f7c597",
+   "title": "Ridiculous Thoughts",
+   "artist": "The Cranberries",
+   "artists": [
+    "The Cranberries"
+   ],
+   "album": "Treasure Box for Boys and Girls: The Complete Sessions 1991–1999",
+   "year": 1994,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 271.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/6bc3f7c597.m4a",
+   "cover": "library/covers/6bc3f7c597.jpg",
+   "color": "#d82730",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:38:25Z",
+   "mime": "audio/mp4",
+   "size": 4388271,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:z23q9Le0fOw",
+   "story": "library/stories/6bc3f7c597.jpg"
+  },
+  {
+   "id": "29b22a8c80",
+   "title": "Promises",
+   "artist": "The Cranberries",
+   "artists": [
+    "The Cranberries"
+   ],
+   "album": "Bury the Hatchet",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 327.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/29b22a8c80.m4a",
+   "cover": "library/covers/29b22a8c80.jpg",
+   "color": "#055c91",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:38:17Z",
+   "mime": "audio/mp4",
+   "size": 5299212,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:9jJoMOlHpTg",
+   "story": "library/stories/29b22a8c80.jpg"
+  },
+  {
+   "id": "30cda9571f",
+   "title": "Just My Imagination",
+   "artist": "The Cranberries",
+   "artists": [
+    "The Cranberries"
+   ],
+   "album": "Bury the Hatchet",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/30cda9571f.m4a",
+   "cover": "library/covers/30cda9571f.jpg",
+   "color": "#055c91",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:38:03Z",
+   "mime": "audio/mp4",
+   "size": 3580812,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:2tPW7Hqmtpk",
+   "story": "library/stories/30cda9571f.jpg"
+  },
+  {
+   "id": "4bd105197b",
+   "title": "Animal Instinct",
+   "artist": "The Cranberries",
+   "artists": [
+    "The Cranberries"
+   ],
+   "album": "Stars: The Best Of The Cranberries 1992-2002",
+   "year": 1999,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/4bd105197b.m4a",
+   "cover": "library/covers/4bd105197b.jpg",
+   "color": "#427dbd",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:37:55Z",
+   "mime": "audio/mp4",
+   "size": 3415276,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:PSuLP1wUFmM",
+   "story": "library/stories/4bd105197b.jpg"
+  },
+  {
+   "id": "472e8d4c40",
+   "title": "When You're Gone",
+   "artist": "The Cranberries",
+   "artists": [
+    "The Cranberries"
+   ],
+   "album": "To the Faithful Departed (The Complete Sessions 1996-1997)",
+   "year": 1996,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "sad",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 93,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 296.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/472e8d4c40.m4a",
+   "cover": "library/covers/472e8d4c40.jpg",
+   "color": "#edcc12",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:37:47Z",
+   "mime": "audio/mp4",
+   "size": 4791973,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:xkbVRGxsd8E",
+   "story": "library/stories/472e8d4c40.jpg"
+  },
+  {
+   "id": "d98d58fbde",
+   "title": "Salvation",
+   "artist": "The Cranberries",
+   "artists": [
+    "The Cranberries"
+   ],
+   "album": "To the Faithful Departed",
+   "year": 1996,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 142.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d98d58fbde.m4a",
+   "cover": "library/covers/d98d58fbde.jpg",
+   "color": "#e9b616",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:37:28Z",
+   "mime": "audio/mp4",
+   "size": 2313103,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:ayxiGjrDnsE",
+   "story": "library/stories/d98d58fbde.jpg"
+  },
+  {
+   "id": "db2be3444f",
+   "title": "Ode To My Family",
+   "artist": "The Cranberries",
+   "artists": [
+    "The Cranberries"
+   ],
+   "album": "Stars: The Best Of The Cranberries 1992-2002",
+   "year": 1994,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 191,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 271.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/db2be3444f.m4a",
+   "cover": "library/covers/db2be3444f.jpg",
+   "color": "#427dbd",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:37:20Z",
+   "mime": "audio/mp4",
+   "size": 4393531,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:0MBIlOaIfmY",
+   "story": "library/stories/db2be3444f.jpg"
+  },
+  {
+   "id": "f1afdb6b3c",
+   "title": "Dreams",
+   "artist": "The Cranberries",
+   "artists": [
+    "The Cranberries"
+   ],
+   "album": "You've Got Mail (Music from the Motion Picture)",
+   "year": 1992,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 271.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/f1afdb6b3c.m4a",
+   "cover": "library/covers/f1afdb6b3c.jpg",
+   "color": "#9cb54a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:37:12Z",
+   "mime": "audio/mp4",
+   "size": 4393762,
+   "storage": "release",
+   "lufs": -16.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:SezuFrHm8f0",
+   "story": "library/stories/f1afdb6b3c.jpg"
+  },
+  {
+   "id": "ebf53e150e",
+   "title": "Linger",
+   "artist": "The Cranberries",
+   "artists": [
+    "The Cranberries"
+   ],
+   "album": "Stars: The Best Of The Cranberries 1992-2002",
+   "year": 1993,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 190,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 274.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ebf53e150e.m4a",
+   "cover": "library/covers/ebf53e150e.jpg",
+   "color": "#427dbd",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:36:58Z",
+   "mime": "audio/mp4",
+   "size": 4444745,
+   "storage": "release",
+   "lufs": -16.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:PXDlU0YDQ6U",
+   "story": "library/stories/ebf53e150e.jpg"
+  },
+  {
+   "id": "c68d040721",
+   "title": "How Do You Do!",
+   "artist": "Roxette",
+   "artists": [
+    "Roxette"
+   ],
+   "album": "Don't Bore Us - Get to the Chorus! Roxette's Greatest Hits 30th Anniversary Edition",
+   "year": 1992,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 191.1,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c68d040721.m4a",
+   "cover": "library/covers/c68d040721.jpg",
+   "color": "#f4d40b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:36:50Z",
+   "mime": "audio/mp4",
+   "size": 3091595,
+   "storage": "release",
+   "lufs": -26.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:GX1Y7ri_0zU",
+   "story": "library/stories/c68d040721.jpg"
+  },
+  {
+   "id": "b6361b65eb",
+   "title": "Almost Unreal (AC Mix)",
+   "artist": "Roxette",
+   "artists": [
+    "Roxette"
+   ],
+   "album": "Crash! Boom! Bang! 30th Anniversary Edition",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 242.14,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b6361b65eb.m4a",
+   "cover": "library/covers/b6361b65eb.jpg",
+   "color": "#9c2c1f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:36:37Z",
+   "mime": "audio/mp4",
+   "size": 3917036,
+   "storage": "release",
+   "lufs": -26.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:hs1vJ2BImWI",
+   "story": "library/stories/b6361b65eb.jpg"
+  },
+  {
+   "id": "b272c6dd81",
+   "title": "Dangerous",
+   "artist": "Roxette",
+   "artists": [
+    "Roxette"
+   ],
+   "album": "Greatest Hits",
+   "year": 1988,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b272c6dd81.m4a",
+   "cover": "library/covers/b272c6dd81.jpg",
+   "color": "#89060f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:36:18Z",
+   "mime": "audio/mp4",
+   "size": 3756193,
+   "storage": "release",
+   "lufs": -24.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:wwzzYTe5UVg",
+   "story": "library/stories/b272c6dd81.jpg"
+  },
+  {
+   "id": "73e48f3868",
+   "title": "Dressed For Success",
+   "artist": "Roxette",
+   "artists": [
+    "Roxette"
+   ],
+   "album": "Look Sharp! 30th Anniversary Edition",
+   "year": 1988,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.94,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/73e48f3868.m4a",
+   "cover": "library/covers/73e48f3868.jpg",
+   "color": "#7e1418",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:36:00Z",
+   "mime": "audio/mp4",
+   "size": 3994681,
+   "storage": "release",
+   "lufs": -24.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:N0GK3xm96f0",
+   "story": "library/stories/73e48f3868.jpg"
+  },
+  {
+   "id": "bc7b818731",
+   "title": "Fading Like A Flower (Every Time You Leave)",
+   "artist": "Roxette",
+   "artists": [
+    "Roxette"
+   ],
+   "album": "Greatest Hits",
+   "year": 1991,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 106,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/bc7b818731.m4a",
+   "cover": "library/covers/bc7b818731.jpg",
+   "color": "#89060f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:35:41Z",
+   "mime": "audio/mp4",
+   "size": 3788146,
+   "storage": "release",
+   "lufs": -26.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:MlTrbg1pgj8",
+   "story": "library/stories/bc7b818731.jpg"
+  },
+  {
+   "id": "75dd6ecda7",
+   "title": "Spending My Time",
+   "artist": "Roxette",
+   "artists": [
+    "Roxette"
+   ],
+   "album": "Joyride (30th Anniversary Edition)",
+   "year": 1991,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 85,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 272.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/75dd6ecda7.m4a",
+   "cover": "library/covers/75dd6ecda7.jpg",
+   "color": "#c05319",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:35:27Z",
+   "mime": "audio/mp4",
+   "size": 4408614,
+   "storage": "release",
+   "lufs": -25.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Al8vsN1-z6s",
+   "story": "library/stories/75dd6ecda7.jpg"
+  },
+  {
+   "id": "bacbd63fe2",
+   "title": "Joyride",
+   "artist": "Roxette",
+   "artists": [
+    "Roxette"
+   ],
+   "album": "Joyride (30th Anniversary Edition)",
+   "year": 1991,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 102,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 270.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/bacbd63fe2.m4a",
+   "cover": "library/covers/bacbd63fe2.jpg",
+   "color": "#c05319",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:35:13Z",
+   "mime": "audio/mp4",
+   "size": 4380717,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:UG74gIbqskk",
+   "story": "library/stories/bacbd63fe2.jpg"
+  },
+  {
+   "id": "94a99e6552",
+   "title": "The Look",
+   "artist": "Roxette",
+   "artists": [
+    "Roxette"
+   ],
+   "album": "Greatest Hits",
+   "year": 1988,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/94a99e6552.m4a",
+   "cover": "library/covers/94a99e6552.jpg",
+   "color": "#89060f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:34:54Z",
+   "mime": "audio/mp4",
+   "size": 3752762,
+   "storage": "release",
+   "lufs": -24.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:SV_AFU9SADI",
+   "story": "library/stories/94a99e6552.jpg"
+  },
+  {
+   "id": "7845f6d927",
+   "title": "It Must Have Been Love (From the Film \"Pretty Woman\")",
+   "artist": "Roxette",
+   "artists": [
+    "Roxette"
+   ],
+   "album": "Don't Bore Us - Get to the Chorus! Roxette's Greatest Hits 30th Anniversary Edition",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 259.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7845f6d927.m4a",
+   "cover": "library/covers/7845f6d927.jpg",
+   "color": "#f4d40b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:34:46Z",
+   "mime": "audio/mp4",
+   "size": 4201306,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:dsMZtkmGHaM",
+   "story": "library/stories/7845f6d927.jpg"
+  },
+  {
+   "id": "df7ca6a3ba",
+   "title": "All This Time",
+   "artist": "Sting",
+   "artists": [
+    "Sting"
+   ],
+   "album": "The Soul Cages",
+   "year": 1991,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 294.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/df7ca6a3ba.m4a",
+   "cover": "library/covers/df7ca6a3ba.jpg",
+   "color": "#ff00ff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:34:38Z",
+   "mime": "audio/mp4",
+   "size": 4762106,
+   "storage": "release",
+   "lufs": -16.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:izDm772fGEE",
+   "story": "library/stories/df7ca6a3ba.jpg"
+  },
+  {
+   "id": "d92b4aac7c",
+   "title": "We'll Be Together",
+   "artist": "Sting",
+   "artists": [
+    "Sting"
+   ],
+   "album": "...Nothing Like the Sun",
+   "year": 1987,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 295.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d92b4aac7c.m4a",
+   "cover": "library/covers/d92b4aac7c.jpg",
+   "color": "#283f67",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:34:22Z",
+   "mime": "audio/mp4",
+   "size": 4781765,
+   "storage": "release",
+   "lufs": -16.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:yfFOGskW3vk",
+   "story": "library/stories/d92b4aac7c.jpg"
+  },
+  {
+   "id": "ff7d7de6c5",
+   "title": "Every Breath You Take (My Songs Version)",
+   "artist": "Sting",
+   "artists": [
+    "Sting"
+   ],
+   "album": "My Songs (Deluxe)",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 117,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ff7d7de6c5.m4a",
+   "cover": "library/covers/ff7d7de6c5.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:34:14Z",
+   "mime": "audio/mp4",
+   "size": 4148652,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:irKZ840nRXQ",
+   "story": "library/stories/ff7d7de6c5.jpg"
+  },
+  {
+   "id": "1c72bc5d90",
+   "title": "Russians",
+   "artist": "Sting",
+   "artists": [
+    "Sting"
+   ],
+   "album": "The Dream of the Blue Turtles",
+   "year": 1985,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 115,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/1c72bc5d90.m4a",
+   "cover": "library/covers/1c72bc5d90.jpg",
+   "color": "#051689",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:34:06Z",
+   "mime": "audio/mp4",
+   "size": 3854977,
+   "storage": "release",
+   "lufs": -18.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:wy_iiPTP4tk",
+   "story": "library/stories/1c72bc5d90.jpg"
+  },
+  {
+   "id": "5c6ec8fb1a",
+   "title": "If You Love Somebody Set Them Free",
+   "artist": "Sting",
+   "artists": [
+    "Sting"
+   ],
+   "album": "The Dream of the Blue Turtles",
+   "year": 1985,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5c6ec8fb1a.m4a",
+   "cover": "library/covers/5c6ec8fb1a.jpg",
+   "color": "#051689",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:33:52Z",
+   "mime": "audio/mp4",
+   "size": 4145655,
+   "storage": "release",
+   "lufs": -14.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:d8ZLqnfvoYQ",
+   "story": "library/stories/5c6ec8fb1a.jpg"
+  },
+  {
+   "id": "30b07371a0",
+   "title": "Fragile",
+   "artist": "Sting",
+   "artists": [
+    "Sting"
+   ],
+   "album": "...Nothing Like the Sun",
+   "year": 1987,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "calm",
+    "sad",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.82,
+   "danceability": 0.87,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/30b07371a0.m4a",
+   "cover": "library/covers/30b07371a0.jpg",
+   "color": "#283f67",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:33:44Z",
+   "mime": "audio/mp4",
+   "size": 3823426,
+   "storage": "release",
+   "lufs": -19.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Fx6aAnd0ywI",
+   "story": "library/stories/30b07371a0.jpg"
+  },
+  {
+   "id": "4aca178e99",
+   "title": "Desert Rose",
+   "artist": "Sting, Cheb Mami",
+   "artists": [
+    "Sting",
+    "Cheb Mami"
+   ],
+   "album": "Brand New Day",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 112,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 283.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/4aca178e99.m4a",
+   "cover": "library/covers/4aca178e99.jpg",
+   "color": "#6d7f57",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:33:35Z",
+   "mime": "audio/mp4",
+   "size": 4592401,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:-J0E2OZe2ec",
+   "story": "library/stories/4aca178e99.jpg"
+  },
+  {
+   "id": "350542b10a",
+   "title": "Fields Of Gold",
+   "artist": "Sting",
+   "artists": [
+    "Sting"
+   ],
+   "album": "Ten Summoner's Tales",
+   "year": 1993,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/350542b10a.m4a",
+   "cover": "library/covers/350542b10a.jpg",
+   "color": "#ebc914",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:33:26Z",
+   "mime": "audio/mp4",
+   "size": 3594000,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:_Am11wcyXig",
+   "story": "library/stories/350542b10a.jpg"
+  },
+  {
+   "id": "1cb2dc2c9a",
+   "title": "Englishman In New York",
+   "artist": "Sting",
+   "artists": [
+    "Sting"
+   ],
+   "album": "...Nothing Like the Sun",
+   "year": 1987,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 102,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 267.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/1cb2dc2c9a.m4a",
+   "cover": "library/covers/1cb2dc2c9a.jpg",
+   "color": "#283f67",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:33:18Z",
+   "mime": "audio/mp4",
+   "size": 4324326,
+   "storage": "release",
+   "lufs": -19.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:hgGlDovNMog",
+   "story": "library/stories/1cb2dc2c9a.jpg"
+  },
+  {
+   "id": "cf415071c4",
+   "title": "Amazing",
+   "artist": "George Michael",
+   "artists": [
+    "George Michael"
+   ],
+   "album": "Twenty Five",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 265.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/cf415071c4.m4a",
+   "cover": "library/covers/cf415071c4.jpg",
+   "color": "#717772",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:33:09Z",
+   "mime": "audio/mp4",
+   "size": 4300980,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:Vi4mvEIPtbs",
+   "story": "library/stories/cf415071c4.jpg"
+  },
+  {
+   "id": "05b97bad0c",
+   "title": "Praying for Time",
+   "artist": "George Michael",
+   "artists": [
+    "George Michael"
+   ],
+   "album": "Listen Without Prejudice, Vol. 1 (2017 Remastered)",
+   "year": 1990,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 275.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/05b97bad0c.m4a",
+   "cover": "library/covers/05b97bad0c.jpg",
+   "color": "#74716d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:32:59Z",
+   "mime": "audio/mp4",
+   "size": 4463670,
+   "storage": "release",
+   "lufs": -15.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:cqGIxpj3Y74",
+   "story": "library/stories/05b97bad0c.jpg"
+  },
+  {
+   "id": "12f1353078",
+   "title": "Kissing a Fool",
+   "artist": "George Michael",
+   "artists": [
+    "George Michael"
+   ],
+   "album": "Faith (2010 Remastered)",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 280.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/12f1353078.m4a",
+   "cover": "library/covers/12f1353078.jpg",
+   "color": "#714f3d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:32:50Z",
+   "mime": "audio/mp4",
+   "size": 4542121,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:2oMBNwv4OW4",
+   "story": "library/stories/12f1353078.jpg"
+  },
+  {
+   "id": "322dc41696",
+   "title": "Jesus to a Child",
+   "artist": "George Michael",
+   "artists": [
+    "George Michael"
+   ],
+   "album": "Older",
+   "year": 1996,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 411.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/322dc41696.m4a",
+   "cover": "library/covers/322dc41696.jpg",
+   "color": "#3f454f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:32:42Z",
+   "mime": "audio/mp4",
+   "size": 6651097,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:FoGhN9r1L9o",
+   "story": "library/stories/322dc41696.jpg"
+  },
+  {
+   "id": "4e11497ad6",
+   "title": "Fastlove, Pt. 1",
+   "artist": "George Michael",
+   "artists": [
+    "George Michael"
+   ],
+   "album": "Older",
+   "year": 1996,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 324.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/4e11497ad6.m4a",
+   "cover": "library/covers/4e11497ad6.jpg",
+   "color": "#3f454f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:32:34Z",
+   "mime": "audio/mp4",
+   "size": 5252557,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:DHHA79s1BV8",
+   "story": "library/stories/4e11497ad6.jpg"
+  },
+  {
+   "id": "eab2bee285",
+   "title": "One More Try",
+   "artist": "George Michael",
+   "artists": [
+    "George Michael"
+   ],
+   "album": "Faith (2010 Remastered)",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 350.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/eab2bee285.m4a",
+   "cover": "library/covers/eab2bee285.jpg",
+   "color": "#714f3d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:32:25Z",
+   "mime": "audio/mp4",
+   "size": 5673216,
+   "storage": "release",
+   "lufs": -14.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:gQn2xzLLSyo",
+   "story": "library/stories/eab2bee285.jpg"
+  },
+  {
+   "id": "c4c286e077",
+   "title": "Freedom! '90",
+   "artist": "George Michael",
+   "artists": [
+    "George Michael"
+   ],
+   "album": "Listen Without Prejudice, Vol. 1 (2017 Remastered)",
+   "year": 1990,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 399.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c4c286e077.m4a",
+   "cover": "library/covers/c4c286e077.jpg",
+   "color": "#74716d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:32:17Z",
+   "mime": "audio/mp4",
+   "size": 6465648,
+   "storage": "release",
+   "lufs": -15.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ZEULmgsz7-8",
+   "story": "library/stories/c4c286e077.jpg"
+  },
+  {
+   "id": "ce4947a9b4",
+   "title": "Father Figure",
+   "artist": "George Michael",
+   "artists": [
+    "George Michael"
+   ],
+   "album": "Faith (2010 Remastered)",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 336.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ce4947a9b4.m4a",
+   "cover": "library/covers/ce4947a9b4.jpg",
+   "color": "#714f3d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:32:01Z",
+   "mime": "audio/mp4",
+   "size": 5446836,
+   "storage": "release",
+   "lufs": -16.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:2WNVNAOQWCE",
+   "story": "library/stories/ce4947a9b4.jpg"
+  },
+  {
+   "id": "9e4e4fce8a",
+   "title": "Faith",
+   "artist": "George Michael",
+   "artists": [
+    "George Michael"
+   ],
+   "album": "Twenty Five",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/9e4e4fce8a.m4a",
+   "cover": "library/covers/9e4e4fce8a.jpg",
+   "color": "#717772",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:31:50Z",
+   "mime": "audio/mp4",
+   "size": 3126370,
+   "storage": "release",
+   "lufs": -15.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ORJKRYao4x8",
+   "story": "library/stories/9e4e4fce8a.jpg"
+  },
+  {
+   "id": "0e7faf02bb",
+   "title": "Car's Outside",
+   "artist": "James Arthur",
+   "artists": [
+    "James Arthur"
+   ],
+   "album": "YOU",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 248.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0e7faf02bb.m4a",
+   "cover": "library/covers/0e7faf02bb.jpg",
+   "color": "#7a7c85",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:31:37Z",
+   "mime": "audio/mp4",
+   "size": 4018700,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:UgpIk0v8Z2g",
+   "story": "library/stories/0e7faf02bb.jpg"
+  },
+  {
+   "id": "853c16a248",
+   "title": "Empty Space",
+   "artist": "James Arthur",
+   "artists": [
+    "James Arthur"
+   ],
+   "album": "Empty Space",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 165,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/853c16a248.m4a",
+   "cover": "library/covers/853c16a248.jpg",
+   "color": "#5f5f5f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:31:29Z",
+   "mime": "audio/mp4",
+   "size": 3451285,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:rXoTc7WkuyQ",
+   "story": "library/stories/853c16a248.jpg"
+  },
+  {
+   "id": "12566f990c",
+   "title": "Quite Miss Home",
+   "artist": "James Arthur",
+   "artists": [
+    "James Arthur"
+   ],
+   "album": "YOU",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "party",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/12566f990c.m4a",
+   "cover": "library/covers/12566f990c.jpg",
+   "color": "#7a7c85",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:31:21Z",
+   "mime": "audio/mp4",
+   "size": 3934574,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:vnC9w8BnCfw",
+   "story": "library/stories/12566f990c.jpg"
+  },
+  {
+   "id": "7bce6e188b",
+   "title": "Falling Like The Stars",
+   "artist": "James Arthur",
+   "artists": [
+    "James Arthur"
+   ],
+   "album": "Falling like the Stars",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 114,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7bce6e188b.m4a",
+   "cover": "library/covers/7bce6e188b.jpg",
+   "color": "#30405e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:31:14Z",
+   "mime": "audio/mp4",
+   "size": 3424645,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:LMCjBVSPudo",
+   "story": "library/stories/7bce6e188b.jpg"
+  },
+  {
+   "id": "d78bee1ab6",
+   "title": "Rewrite The Stars",
+   "artist": "James Arthur, Anne-Marie",
+   "artists": [
+    "James Arthur",
+    "Anne-Marie"
+   ],
+   "album": "The Greatest Showman: Reimagined",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 218.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/d78bee1ab6.m4a",
+   "cover": "library/covers/d78bee1ab6.jpg",
+   "color": "#96784a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:31:06Z",
+   "mime": "audio/mp4",
+   "size": 3532060,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:GtXvzJRuH9M",
+   "story": "library/stories/d78bee1ab6.jpg"
+  },
+  {
+   "id": "2d4aa3eabf",
+   "title": "Train Wreck",
+   "artist": "James Arthur",
+   "artists": [
+    "James Arthur"
+   ],
+   "album": "Back from the Edge (Deluxe Edition)",
+   "year": 2016,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 208.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/2d4aa3eabf.m4a",
+   "cover": "library/covers/2d4aa3eabf.jpg",
+   "color": "#585d70",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:30:56Z",
+   "mime": "audio/mp4",
+   "size": 3379172,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:W1UNDLRsF8M",
+   "story": "library/stories/2d4aa3eabf.jpg"
+  },
+  {
+   "id": "0214a701d3",
+   "title": "Can I Be Him",
+   "artist": "James Arthur",
+   "artists": [
+    "James Arthur"
+   ],
+   "album": "Back from the Edge (Deluxe Edition)",
+   "year": 2016,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 108,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0214a701d3.m4a",
+   "cover": "library/covers/0214a701d3.jpg",
+   "color": "#585d70",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:30:47Z",
+   "mime": "audio/mp4",
+   "size": 3994617,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:9Isb6vm6rwc",
+   "story": "library/stories/0214a701d3.jpg"
+  },
+  {
+   "id": "bcab9f7091",
+   "title": "Naked",
+   "artist": "James Arthur",
+   "artists": [
+    "James Arthur"
+   ],
+   "album": "Naked",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 102,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/bcab9f7091.m4a",
+   "cover": "library/covers/bcab9f7091.jpg",
+   "color": "#dd9022",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:30:39Z",
+   "mime": "audio/mp4",
+   "size": 3776472,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:-BqpUIwGvr8",
+   "story": "library/stories/bcab9f7091.jpg"
+  },
+  {
+   "id": "8275e43a57",
+   "title": "Say You Won't Let Go",
+   "artist": "James Arthur",
+   "artists": [
+    "James Arthur"
+   ],
+   "album": "Back from the Edge (Deluxe Edition)",
+   "year": 2016,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8275e43a57.m4a",
+   "cover": "library/covers/8275e43a57.jpg",
+   "color": "#585d70",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:30:32Z",
+   "mime": "audio/mp4",
+   "size": 3418154,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:TUnEJM6W-Fw",
+   "story": "library/stories/8275e43a57.jpg"
+  },
+  {
+   "id": "5e5930edef",
+   "title": "Nina Cried Power",
+   "artist": "Hozier, Mavis Staples",
+   "artists": [
+    "Hozier",
+    "Mavis Staples"
+   ],
+   "album": "Wasteland, Baby!",
+   "year": 2018,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 99,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.34,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5e5930edef.m4a",
+   "cover": "library/covers/5e5930edef.jpg",
+   "color": "#3a5c62",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:30:21Z",
+   "mime": "audio/mp4",
+   "size": 3758472,
+   "storage": "release",
+   "lufs": -5.3,
+   "gain": -8.7,
+   "via": "audio",
+   "fileKey": "yt:U_G5rdCxWTk",
+   "story": "library/stories/5e5930edef.jpg"
+  },
+  {
+   "id": "7cfb5ea0ac",
+   "title": "Francesca",
+   "artist": "Hozier",
+   "artists": [
+    "Hozier"
+   ],
+   "album": "Unreal Unearth",
+   "year": 2023,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 270.86,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/7cfb5ea0ac.m4a",
+   "cover": "library/covers/7cfb5ea0ac.jpg",
+   "color": "#7c5642",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:30:12Z",
+   "mime": "audio/mp4",
+   "size": 4381451,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:fV5WSN0YHGk",
+   "story": "library/stories/7cfb5ea0ac.jpg"
+  },
+  {
+   "id": "0f13d89b50",
+   "title": "From Eden",
+   "artist": "Hozier",
+   "artists": [
+    "Hozier"
+   ],
+   "album": "From Eden",
+   "year": 2014,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 143,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/0f13d89b50.m4a",
+   "cover": "library/covers/0f13d89b50.jpg",
+   "color": "#22486d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:29:58Z",
+   "mime": "audio/mp4",
+   "size": 3601113,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:O38FedIEUBg",
+   "story": "library/stories/0f13d89b50.jpg"
+  },
+  {
+   "id": "bdb1b7368a",
+   "title": "Almost (Sweet Music)",
+   "artist": "Hozier",
+   "artists": [
+    "Hozier"
+   ],
+   "album": "Wasteland, Baby! (Special Edition)",
+   "year": 2019,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 180,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/bdb1b7368a.m4a",
+   "cover": "library/covers/bdb1b7368a.jpg",
+   "color": "#3a5c62",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:29:45Z",
+   "mime": "audio/mp4",
+   "size": 3751720,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:DY5WMBffRT0",
+   "story": "library/stories/bdb1b7368a.jpg"
+  },
+  {
+   "id": "5cd7d00693",
+   "title": "Movement",
+   "artist": "Hozier",
+   "artists": [
+    "Hozier"
+   ],
+   "album": "Wasteland, Baby!",
+   "year": 2018,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "party",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 142,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.98,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5cd7d00693.m4a",
+   "cover": "library/covers/5cd7d00693.jpg",
+   "color": "#3a5c62",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:29:32Z",
+   "mime": "audio/mp4",
+   "size": 3817406,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:cCQ1N008MsE",
+   "story": "library/stories/5cd7d00693.jpg"
+  },
+  {
+   "id": "48b319caad",
+   "title": "Someone New",
+   "artist": "Hozier",
+   "artists": [
+    "Hozier"
+   ],
+   "album": "Hozier (Expanded Edition)",
+   "year": 2014,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 92,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 242.14,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/48b319caad.m4a",
+   "cover": "library/covers/48b319caad.jpg",
+   "color": "#b57e4a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:29:19Z",
+   "mime": "audio/mp4",
+   "size": 3916930,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:QUnF1Vuon2s",
+   "story": "library/stories/48b319caad.jpg"
+  },
+  {
+   "id": "8a16696391",
+   "title": "Cherry Wine",
+   "artist": "Hozier",
+   "artists": [
+    "Hozier"
+   ],
+   "album": "Cherry Wine",
+   "year": 2014,
+   "genre": "Other",
+   "subgenre": "Авторы-исполнители",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 253.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8a16696391.m4a",
+   "cover": "library/covers/8a16696391.jpg",
+   "color": "#6a2424",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:29:11Z",
+   "mime": "audio/mp4",
+   "size": 4102423,
+   "storage": "release",
+   "lufs": -13.2,
+   "gain": -0.8,
+   "via": "audio",
+   "fileKey": "yt:SdSCCwtNEjA",
+   "story": "library/stories/8a16696391.jpg"
+  },
+  {
+   "id": "099f13d87c",
+   "title": "Work Song",
+   "artist": "Hozier",
+   "artists": [
+    "Hozier"
+   ],
+   "album": "Hozier (Expanded Edition)",
+   "year": 2014,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 121,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.22,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/099f13d87c.m4a",
+   "cover": "library/covers/099f13d87c.jpg",
+   "color": "#b57e4a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:29:02Z",
+   "mime": "audio/mp4",
+   "size": 3513996,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:EtdapG2ABQ0",
+   "story": "library/stories/099f13d87c.jpg"
+  },
+  {
+   "id": "80bf10806b",
+   "title": "Too Sweet",
+   "artist": "Hozier",
+   "artists": [
+    "Hozier"
+   ],
+   "album": "Unheard",
+   "year": 2024,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 248.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/80bf10806b.m4a",
+   "cover": "library/covers/80bf10806b.jpg",
+   "color": "#ab8f54",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:28:49Z",
+   "mime": "audio/mp4",
+   "size": 4016048,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:mfha0a8IXKs",
+   "story": "library/stories/80bf10806b.jpg"
+  },
+  {
+   "id": "21f8dd0e41",
+   "title": "Anywhere",
+   "artist": "Passenger",
+   "artists": [
+    "Passenger"
+   ],
+   "album": "Young as the Morning Old as the Sea (Deluxe)",
+   "year": 2016,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 197.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/21f8dd0e41.mp3",
+   "cover": "library/covers/21f8dd0e41.jpg",
+   "color": "#5885a7",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:28:36Z",
+   "mime": "audio/mpeg",
+   "size": 4739500,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:2goRYvPQjNI",
+   "story": "library/stories/21f8dd0e41.jpg"
+  },
+  {
+   "id": "5451e71fae",
+   "title": "Passenger - Riding To New York (Perth 13/12/13)",
+   "artist": "Tiarne Lambert",
+   "artists": [
+    "Tiarne Lambert"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 567.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5451e71fae.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:28:02Z",
+   "mime": "audio/mp4",
+   "size": 9173436,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:CkvTi6o72f0",
+   "story": "library/stories/5451e71fae.jpg"
+  },
+  {
+   "id": "e927562143",
+   "title": "Life's For The Living (Anniversary Edition)",
+   "artist": "Passenger, Foy Vance",
+   "artists": [
+    "Passenger",
+    "Foy Vance"
+   ],
+   "album": "All The Little Lights (Anniversary Edition)",
+   "year": 2023,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "sad",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 326.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e927562143.m4a",
+   "cover": "library/covers/e927562143.jpg",
+   "color": "#00308f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:27:55Z",
+   "mime": "audio/mp4",
+   "size": 5286891,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:hSRA3StWspk",
+   "story": "library/stories/e927562143.jpg"
+  },
+  {
+   "id": "5946fc64f2",
+   "title": "Beautiful Birds",
+   "artist": "Passenger, Birdy",
+   "artists": [
+    "Passenger",
+    "Birdy"
+   ],
+   "album": "Young as the Morning Old as the Sea (Deluxe)",
+   "year": 2016,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5946fc64f2.m4a",
+   "cover": "library/covers/5946fc64f2.jpg",
+   "color": "#5885a7",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:27:43Z",
+   "mime": "audio/mp4",
+   "size": 3481735,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:DhhoE00D4UA",
+   "story": "library/stories/5946fc64f2.jpg"
+  },
+  {
+   "id": "ccf0047d43",
+   "title": "Sword from the Stone",
+   "artist": "Passenger",
+   "artists": [
+    "Passenger"
+   ],
+   "album": "Songs for the Drunk and Broken Hearted",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "motivational",
+    "sad",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 206.1,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ccf0047d43.m4a",
+   "cover": "library/covers/ccf0047d43.jpg",
+   "color": "#faad05",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:27:29Z",
+   "mime": "audio/mp4",
+   "size": 3334148,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:5048WNYKZJ4",
+   "story": "library/stories/ccf0047d43.jpg"
+  },
+  {
+   "id": "b6dd88622e",
+   "title": "Heart's On Fire",
+   "artist": "Passenger",
+   "artists": [
+    "Passenger"
+   ],
+   "album": "Whispers (Deluxe)",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/b6dd88622e.m4a",
+   "cover": "library/covers/b6dd88622e.jpg",
+   "color": "#253a6a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:27:16Z",
+   "mime": "audio/mp4",
+   "size": 3649933,
+   "storage": "release",
+   "lufs": -16.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:8cYsYSeyOoo",
+   "story": "library/stories/b6dd88622e.jpg"
+  },
+  {
+   "id": "a821ae5a8a",
+   "title": "The Wrong Direction",
+   "artist": "Passenger",
+   "artists": [
+    "Passenger"
+   ],
+   "album": "The Wrong Direction",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 229.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/a821ae5a8a.m4a",
+   "cover": "library/covers/a821ae5a8a.jpg",
+   "color": "#3c3fc3",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:27:08Z",
+   "mime": "audio/mp4",
+   "size": 3712275,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:olperdP7aNc",
+   "story": "library/stories/a821ae5a8a.jpg"
+  },
+  {
+   "id": "8b42862959",
+   "title": "Scare Away the Dark",
+   "artist": "Passenger",
+   "artists": [
+    "Passenger"
+   ],
+   "album": "Whispers",
+   "year": 2014,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/8b42862959.m4a",
+   "cover": "library/covers/8b42862959.jpg",
+   "color": "#283966",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:26:58Z",
+   "mime": "audio/mp4",
+   "size": 3656690,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:NdmAVtiK8Ao",
+   "story": "library/stories/8b42862959.jpg"
+  },
+  {
+   "id": "103c8563ee",
+   "title": "Holes",
+   "artist": "Passenger",
+   "artists": [
+    "Passenger"
+   ],
+   "album": "All the Little Lights (Deluxe Version)",
+   "year": 2012,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 229.58,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/103c8563ee.m4a",
+   "cover": "library/covers/103c8563ee.jpg",
+   "color": "#a5bb44",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:26:47Z",
+   "mime": "audio/mp4",
+   "size": 3713785,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:_zQDsWtXd-U",
+   "story": "library/stories/103c8563ee.jpg"
+  },
+  {
+   "id": "574669ead3",
+   "title": "Black Friday",
+   "artist": "Tom Odell",
+   "artists": [
+    "Tom Odell"
+   ],
+   "album": "Black Friday",
+   "year": 2023,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/574669ead3.m4a",
+   "cover": "library/covers/574669ead3.jpg",
+   "color": "#5364ac",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:26:31Z",
+   "mime": "audio/mp4",
+   "size": 3584219,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:KZTYeNIxhGY",
+   "story": "library/stories/574669ead3.jpg"
+  },
+  {
+   "id": "cc7aa25f9e",
+   "title": "Best Day of My Life",
+   "artist": "Tom Odell",
+   "artists": [
+    "Tom Odell"
+   ],
+   "album": "Smiling All The Way Back Home",
+   "year": 2022,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 146.9,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/cc7aa25f9e.m4a",
+   "cover": "library/covers/cc7aa25f9e.jpg",
+   "color": "#364ca1",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T05:26:24Z",
+   "mime": "audio/mp4",
+   "size": 2377677,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:Q8kpPZzCuHs",
+   "story": "library/stories/cc7aa25f9e.jpg"
+  },
   {
    "id": "1fa6c867c1",
    "title": "If You Wanna Love Somebody (Single Version)",
