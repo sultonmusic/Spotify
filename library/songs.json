@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T13:18:46Z",
+ "updatedAt": "2026-11-30T13:29:58Z",
  "count": 1118,
  "site": {
   "admins": [
@@ -5510,7 +5510,24 @@
    "albums": 68,
    "ytPhotoChecked": "2026-11-27T00:06:18Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCm8Brkkx9u_4J7DALxg0n1w"
+   "youtubeMusic": "https://music.youtube.com/channel/UCm8Brkkx9u_4J7DALxg0n1w",
+   "bioChecked": "2026-11-30T13:26:44Z",
+   "bio": {
+    "en": "Roxette is a Swedish pop rock duo originally consisting of Marie Fredriksson and Per Gessle. Following Fredriksson's death in 2019, Roxette continued as a live act from 2024 onwards, with Lena Philipsson appearing as live vocalist. Fredriksson and Gessle were both established musicians in Sweden prior to the band's formation. Fredriksson released several successful solo albums, while Gessle was the lead singer and songwriter of Gyllene Tider, a band that had three number one albums in Sweden.",
+    "ru": "Roxette — шведская поп-рок-группа, лидерами которой были Пер Гессле и Мари Фредрикссон. Как и многие другие шведские музыканты, они исполняли свои песни на английском языке. Само название «Roxette» происходит от названия песни группы Dr. Feelgood.",
+    "uz": "Roxette shved pop-rok dueti bo'lib, dastlab Mari Fredriksson va Per Gessledan iborat. 2019 yilda Fredriksson vafotidan so'ng, Roxette 2024 yildan boshlab jonli ijroda davom etdi, Lena Philipsson jonli vokalchi sifatida paydo bo'ldi. Fredriksson va Gessle guruh tashkil etilishidan oldin Shvetsiyada musiqachilar bo'lgan. Fredriksson bir nechta muvaffaqiyatli yakkaxon albomlarini chiqardi, Gessle esa Shvetsiyada uchta birinchi albomga ega bo'lgan Gyllene Tider guruhining bosh qo'shiqchisi va qo'shiq muallifi edi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Roxette",
+    "ru": "https://ru.wikipedia.org/wiki/Roxette"
+   },
+   "desc": {
+    "en": "Swedish pop rock duo",
+    "ru": "шведская поп-рок-группа"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Scorpions": {
    "aliases": [],
@@ -5527,7 +5544,24 @@
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCL_jrFsNj-2iC9Obf5M8_uw",
    "itunesId": 602212,
-   "apple": "https://music.apple.com/us/artist/scorpions/602212"
+   "apple": "https://music.apple.com/us/artist/scorpions/602212",
+   "bioChecked": "2026-11-30T13:26:49Z",
+   "bio": {
+    "en": "The following is a comprehensive discography of Scorpions, a German rock band. The band have released 19 studio albums, six live albums, 14 video albums, 29 compilation albums, one cover album, 81 singles and 47 music videos. They have sold between 75 and 100 million records worldwide.",
+    "ru": "Дискография немецкой рок-группы Scorpions.",
+    "uz": "Quyida nemis rok guruhi Scorpionsning keng qamrovli diskografiyasi keltirilgan. Guruh 19 ta studiya albomi, oltita jonli albom, 14 ta videoalbom, 29 ta kompilyatsiya albomi, bitta muqovali albom, 81 ta singl va 47 ta musiqiy videoklipni chiqargan. Ular butun dunyo bo'ylab 75 dan 100 milliongacha yozuvlarni sotgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Scorpions_discography",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D1%81%D0%BA%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F_Scorpions"
+   },
+   "desc": {
+    "en": "Cataloging of published recordings by the German rock band Scorpions",
+    "ru": "перечень релизов Scorpions"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "SZA": {
    "aliases": [],
@@ -5544,7 +5578,24 @@
    "albums": 42,
    "ytPhotoChecked": "2026-11-27T00:06:21Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCeKDV9JgivrXehVluw5bKFA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCeKDV9JgivrXehVluw5bKFA",
+   "bioChecked": "2026-11-30T13:26:52Z",
+   "bio": {
+    "en": "Solána Imani Rowe, known professionally as SZA, is an American singer-songwriter. Known for her diaristic songwriting and genre explorations, she is regarded as a prominent figure in influencing contemporary R&B music and popularizing alternative R&B.",
+    "ru": "Солана Имани Роу, более известная как SZA , — афро-американская соул-певица, автор-исполнитель.",
+    "uz": "Solana Imani Rou, professional ravishda SZA nomi bilan tanilgan, amerikalik qo'shiqchi-qo'shiq muallifi. O'zining diaristik qo'shiq yozishi va janr izlanishlari bilan tanilgan, u zamonaviy R&B musiqasiga ta'sir o'tkazish va muqobil R&B ni ommalashtirishda taniqli shaxs sifatida tanilgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/SZA",
+    "ru": "https://ru.wikipedia.org/wiki/SZA"
+   },
+   "desc": {
+    "en": "American singer-songwriter (born 1989)",
+    "ru": "Американская певица"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Sting": {
    "aliases": [],
@@ -7613,7 +7664,8 @@
    "image": "library/artists/future-pop-stars-yt.jpg",
    "color": "#ba0c41",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCkh5KAf15YcuB3VilOrZD0g"
+   "youtubeMusic": "https://music.youtube.com/channel/UCkh5KAf15YcuB3VilOrZD0g",
+   "checked": "2026-11-30T13:26:31Z"
   },
   "UGK": {
    "aliases": [],
@@ -7637,7 +7689,8 @@
    "image": "library/artists/super-hot-all-stars-yt.jpg",
    "color": "#0605ac",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC7VKmKXRJX74QvDSylT__Vw"
+   "youtubeMusic": "https://music.youtube.com/channel/UC7VKmKXRJX74QvDSylT__Vw",
+   "checked": "2026-11-30T13:26:33Z"
   },
   "Mr. Hudson": {
    "aliases": [],
@@ -7646,7 +7699,8 @@
    "image": "library/artists/mr-hudson-yt.jpg",
    "color": "#7f6164",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC7UUVnnILodLwKiVcgpGmGQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UC7UUVnnILodLwKiVcgpGmGQ",
+   "checked": "2026-11-30T13:26:33Z"
   },
   "Kacy Hill": {
    "aliases": [],
@@ -7758,12 +7812,14 @@
   "Jacques Berman Webster": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-11-30T12:23:55Z"
+   "ytPhotoChecked": "2026-11-30T12:23:55Z",
+   "checked": "2026-11-30T13:26:34Z"
   },
   "RookieSubs": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-11-30T12:23:57Z"
+   "ytPhotoChecked": "2026-11-30T12:23:57Z",
+   "checked": "2026-11-30T13:26:35Z"
   },
   "December Rose": {
    "aliases": [],
@@ -7840,7 +7896,8 @@
    "image": "library/artists/cl-yt.jpg",
    "color": "#8b0419",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCh8J8zug9SHIUL1gR-uXxZg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCh8J8zug9SHIUL1gR-uXxZg",
+   "checked": "2026-11-30T13:26:35Z"
   },
   "PSYVideos": {
    "aliases": [],
@@ -8602,12 +8659,15 @@
    "itunesId": 261727947,
    "deezer": "https://www.deezer.com/artist/393",
    "apple": "https://music.apple.com/us/artist/the-game/261727947",
-   "image": "library/artists/the-game.jpg",
-   "color": "#9f7460",
+   "image": "library/artists/the-game-yt.jpg",
+   "color": "#976d57",
    "checked": "2026-11-30T13:18:15Z",
    "verifiedAt": "2026-11-30T13:18:15Z",
    "fans": 1935652,
-   "albums": 79
+   "albums": 79,
+   "ytPhotoChecked": "2026-11-30T13:26:36Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC5zGDJcAF5VkW70c8raD-Lw"
   },
   "Knoc 'Turn 'Al": {
    "aliases": [],
@@ -8618,19 +8678,23 @@
    "color": "#7c6a95",
    "checked": "2026-11-30T13:18:27Z",
    "verifiedAt": "2026-11-30T13:18:27Z",
-   "fans": 28
+   "fans": 28,
+   "ytPhotoChecked": "2026-11-30T13:26:38Z"
   },
   "Cover Love": {
    "aliases": [],
    "verified": true,
    "deezerId": 4317550,
    "deezer": "https://www.deezer.com/artist/4317550",
-   "image": "library/artists/cover-love.jpg",
-   "color": "#00008f",
+   "image": "library/artists/cover-love-yt.jpg",
+   "color": "#deeb14",
    "checked": "2026-11-30T13:18:44Z",
    "verifiedAt": "2026-11-30T13:18:44Z",
    "fans": 138,
-   "albums": 26
+   "albums": 26,
+   "ytPhotoChecked": "2026-11-30T13:26:38Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCgEaKYu_OAo3TxM_Hrhe5zA"
   }
  },
  "songs": [
