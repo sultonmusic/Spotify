@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T18:13:50Z",
- "count": 1941,
+ "updatedAt": "2026-11-30T21:28:17Z",
+ "count": 1943,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -12010,9 +12010,113 @@
    "verifiedAt": "2026-11-30T18:13:14Z",
    "fans": 848,
    "albums": 369
+  },
+  "Dj Glicirin": {
+   "aliases": [
+    "DJ GliciriN"
+   ],
+   "verified": true,
+   "deezerId": 4835468,
+   "itunesId": 1541465096,
+   "deezer": "https://www.deezer.com/artist/4835468",
+   "apple": "https://music.apple.com/us/artist/dj-glicirin/1541465096",
+   "image": "library/artists/dj-glicirin.jpg",
+   "color": "#c7b92a",
+   "checked": "2026-11-30T21:27:38Z",
+   "verifiedAt": "2026-11-30T21:27:38Z",
+   "fans": 2,
+   "albums": 47
+  },
+  "Gabriella Moon dances El Atlal": {
+   "aliases": [],
+   "verified": false
   }
  },
  "songs": [
+  {
+   "id": "263f6f402a",
+   "title": "Umm Kulthum الاطلال - ام كلثوم",
+   "artist": "Gabriella Moon dances El Atlal",
+   "artists": [
+    "Gabriella Moon dances El Atlal"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 292.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/263f6f402a.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T21:28:17Z",
+   "mime": "audio/mp4",
+   "size": 4725783,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:qGlZU2QtvFk",
+   "story": "library/stories/263f6f402a.jpg"
+  },
+  {
+   "id": "d58d90a69b",
+   "title": "Judas (Epic Version)",
+   "artist": "Dj Glicirin",
+   "artists": [
+    "Dj Glicirin"
+   ],
+   "album": "The Crucifixion",
+   "year": 2026,
+   "genre": "Electronic",
+   "subgenre": "House",
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 184.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d58d90a69b.m4a",
+   "cover": "library/covers/d58d90a69b.jpg",
+   "color": "#992f29",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T21:27:41Z",
+   "mime": "audio/mp4",
+   "size": 2981545,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:3N0-ZyxjX7o",
+   "story": "library/stories/d58d90a69b.jpg"
+  },
   {
    "id": "38af2afb56",
    "title": "I CAN'T STOP ME",
