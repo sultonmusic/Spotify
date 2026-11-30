@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T17:40:52Z",
- "count": 1930,
+ "updatedAt": "2026-11-30T18:13:50Z",
+ "count": 1941,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -11948,9 +11948,556 @@
    "verifiedAt": "2026-11-30T17:40:35Z",
    "fans": 192796,
    "albums": 40
+  },
+  "Milliy TV": {
+   "aliases": [],
+   "verified": false
+  },
+  "Arapça Şarkılar": {
+   "aliases": [],
+   "verified": false
+  },
+  "Kavita Krishnamurthy": {
+   "aliases": [],
+   "verified": false
+  },
+  "Amar Arshi": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 105114,
+   "itunesId": 18477127,
+   "deezer": "https://www.deezer.com/artist/105114",
+   "apple": "https://music.apple.com/us/artist/amar-arshi/18477127",
+   "image": "library/artists/amar-arshi.jpg",
+   "color": "#9b7154",
+   "checked": "2026-11-30T18:13:12Z",
+   "verifiedAt": "2026-11-30T18:13:12Z",
+   "fans": 555,
+   "albums": 77
+  },
+  "Indeep Bakshi": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4317036,
+   "deezer": "https://www.deezer.com/artist/4317036",
+   "image": "library/artists/indeep-bakshi.jpg",
+   "color": "#894859",
+   "checked": "2026-11-30T18:13:12Z",
+   "verifiedAt": "2026-11-30T18:13:12Z",
+   "fans": 1512,
+   "albums": 50
+  },
+  "Prem & Hardeep": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 55054002,
+   "deezer": "https://www.deezer.com/artist/55054002",
+   "image": "library/artists/prem-and-hardeep.jpg",
+   "color": "#ffff00",
+   "checked": "2026-11-30T18:13:13Z",
+   "verifiedAt": "2026-11-30T18:13:13Z",
+   "fans": 52,
+   "albums": 19
+  },
+  "Kumaar": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4451877,
+   "deezer": "https://www.deezer.com/artist/4451877",
+   "image": "library/artists/kumaar.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-11-30T18:13:14Z",
+   "verifiedAt": "2026-11-30T18:13:14Z",
+   "fans": 848,
+   "albums": 369
   }
  },
  "songs": [
+  {
+   "id": "38af2afb56",
+   "title": "I CAN'T STOP ME",
+   "artist": "TWICE",
+   "artists": [
+    "TWICE"
+   ],
+   "album": "Eyes wide open",
+   "year": 2020,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "energetic"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 205.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/38af2afb56.m4a",
+   "cover": "library/covers/38af2afb56.jpg",
+   "color": "#726b6b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T18:13:49Z",
+   "mime": "audio/mp4",
+   "size": 3325220,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:3d-D5bLDZSk",
+   "story": "library/stories/38af2afb56.jpg"
+  },
+  {
+   "id": "ad093e80a2",
+   "title": "Elevated",
+   "artist": "Shubh",
+   "artists": [
+    "Shubh"
+   ],
+   "album": "Elevated",
+   "year": 2021,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "tr",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 229.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ad093e80a2.m4a",
+   "cover": "library/covers/ad093e80a2.jpg",
+   "color": "#ab0303",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T18:13:39Z",
+   "mime": "audio/mp4",
+   "size": 3706621,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:drEgWONDeBE",
+   "story": "library/stories/ad093e80a2.jpg"
+  },
+  {
+   "id": "b8ae582ca8",
+   "title": "Kala Chashma",
+   "artist": "Amar Arshi, Badshah, Neha Kakkar, Indeep Bakshi, Prem & Hardeep, Kumaar",
+   "artists": [
+    "Amar Arshi",
+    "Badshah",
+    "Neha Kakkar",
+    "Indeep Bakshi",
+    "Prem & Hardeep",
+    "Kumaar"
+   ],
+   "album": "Baar Baar Dekho (Original Motion Picture Soundtrack)",
+   "year": 2016,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b8ae582ca8.m4a",
+   "cover": "library/covers/b8ae582ca8.jpg",
+   "color": "#3494a0",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T18:13:26Z",
+   "mime": "audio/mp4",
+   "size": 3026639,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:CK5dtbG19mo",
+   "story": "library/stories/b8ae582ca8.jpg"
+  },
+  {
+   "id": "85ddf97e49",
+   "title": "Bole Chudiyan",
+   "artist": "Kavita Krishnamurthy, Sonu Nigam, Alka Yagnik, Udit Narayan",
+   "artists": [
+    "Kavita Krishnamurthy",
+    "Sonu Nigam",
+    "Alka Yagnik",
+    "Udit Narayan"
+   ],
+   "album": "Kabhi Khushi Kabhie Gham (Original Motion Picture Soundtrack)",
+   "year": 2001,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 403.98,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/85ddf97e49.m4a",
+   "cover": "library/covers/85ddf97e49.jpg",
+   "color": "#b2794d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T18:13:08Z",
+   "mime": "audio/mp4",
+   "size": 6534403,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:IBvg3WeqP1U",
+   "story": "library/stories/85ddf97e49.jpg"
+  },
+  {
+   "id": "8c2dd2f8cb",
+   "title": "Bir Kulunu Çok Sevdim",
+   "artist": "İbrahim Tatlıses",
+   "artists": [
+    "İbrahim Tatlıses"
+   ],
+   "album": "İbrahim Tatlıses Box Set",
+   "year": 1995,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 240.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8c2dd2f8cb.m4a",
+   "cover": "library/covers/8c2dd2f8cb.jpg",
+   "color": "#3c038c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T18:12:50Z",
+   "mime": "audio/mp4",
+   "size": 3891426,
+   "storage": "release",
+   "lufs": -14.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:QGR7syWGev4",
+   "story": "library/stories/8c2dd2f8cb.jpg"
+  },
+  {
+   "id": "b0069fd7ba",
+   "title": "Ah W Noss",
+   "artist": "Nancy Ajram",
+   "artists": [
+    "Nancy Ajram"
+   ],
+   "album": "Greatest Hits",
+   "year": 1997,
+   "genre": "Folk",
+   "subgenre": "Arabic Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 142,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 281.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b0069fd7ba.m4a",
+   "cover": "library/covers/b0069fd7ba.jpg",
+   "color": "#0d1192",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T18:12:33Z",
+   "mime": "audio/mp4",
+   "size": 4547054,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:Qncea8NtFAE",
+   "story": "library/stories/b0069fd7ba.jpg"
+  },
+  {
+   "id": "cb106a53bc",
+   "title": "Umm Kulthum Seret el Hob *ام كلثوم سيرة الحب",
+   "artist": "Arapça Şarkılar",
+   "artists": [
+    "Arapça Şarkılar"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 195.98,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cb106a53bc.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T18:12:04Z",
+   "mime": "audio/mp4",
+   "size": 3170377,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:_OZkQanVgCA",
+   "story": "library/stories/cb106a53bc.jpg"
+  },
+  {
+   "id": "030b7aac17",
+   "title": "Endorphin",
+   "artist": "Andy Panda, Miyagi",
+   "artists": [
+    "Andy Panda",
+    "Miyagi"
+   ],
+   "album": "King Kong",
+   "year": 2019,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/030b7aac17.m4a",
+   "cover": "library/covers/030b7aac17.jpg",
+   "color": "#5a4d46",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T18:11:18Z",
+   "mime": "audio/mp4",
+   "size": 3135531,
+   "storage": "release",
+   "lufs": -5.9,
+   "gain": -8.1,
+   "via": "audio",
+   "fileKey": "yt:TlqPfDlTbqc",
+   "story": "library/stories/030b7aac17.jpg"
+  },
+  {
+   "id": "265d87bb05",
+   "title": "Медина",
+   "artist": "Jah Khalib",
+   "artists": [
+    "Jah Khalib"
+   ],
+   "album": "E.G.O.",
+   "year": 2018,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "sad",
+    "energetic",
+    "motivational"
+   ],
+   "language": "ru",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 176,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 245.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/265d87bb05.m4a",
+   "cover": "library/covers/265d87bb05.jpg",
+   "color": "#880717",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T18:11:02Z",
+   "mime": "audio/mp4",
+   "size": 3972507,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:jFBJnbTW_z8",
+   "story": "library/stories/265d87bb05.jpg"
+  },
+  {
+   "id": "d1610c6ece",
+   "title": "Sog'inadi yuragim",
+   "artist": "Manzura",
+   "artists": [
+    "Manzura"
+   ],
+   "album": "Sog'inadi yuragim",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 214.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d1610c6ece.m4a",
+   "cover": "library/covers/d1610c6ece.jpg",
+   "color": "#6f6f6f",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T18:10:43Z",
+   "mime": "audio/mp4",
+   "size": 3476076,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:jK72bt5VYks",
+   "story": "library/stories/d1610c6ece.jpg"
+  },
+  {
+   "id": "daa10332f4",
+   "title": "Munojat Yo‘lchiyeva - Talqini ushshoq (Retro)",
+   "artist": "Milliy TV",
+   "artists": [
+    "Milliy TV"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "uz",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 509.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/daa10332f4.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T18:10:28Z",
+   "mime": "audio/mp4",
+   "size": 8247021,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:klHXBXWXU1Q",
+   "story": "library/stories/daa10332f4.jpg"
+  },
   {
    "id": "b650b7dfe9",
    "title": "Return To Innocence",
