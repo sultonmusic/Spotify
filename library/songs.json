@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T09:46:51Z",
- "count": 804,
+ "updatedAt": "2026-11-30T10:17:59Z",
+ "count": 814,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -3406,7 +3406,9 @@
    "desc": {
     "en": "American rapper and actor (1971–1996)",
     "ru": "американский рэпер (1971–1996)"
-   }
+   },
+   "itunesId": 105998,
+   "apple": "https://music.apple.com/us/artist/2pac/105998"
   },
   "Talent": {
    "aliases": [],
@@ -7165,9 +7167,511 @@
    "verifiedAt": "2026-11-30T09:45:22Z",
    "fans": 5085,
    "albums": 124
+  },
+  "Roger Troutman": {
+   "aliases": [],
+   "verified": false
+  },
+  "Dr. Dre": {
+   "aliases": [],
+   "verified": false
+  },
+  "Outlawz": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 11767,
+   "deezer": "https://www.deezer.com/artist/11767",
+   "image": "library/artists/outlawz.jpg",
+   "color": "#4e6976",
+   "checked": "2026-11-30T10:15:28Z",
+   "verifiedAt": "2026-11-30T10:15:28Z",
+   "fans": 27132,
+   "albums": 49
+  },
+  "Danny Boy": {
+   "aliases": [],
+   "verified": false
+  },
+  "Big Syke": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 179055,
+   "deezer": "https://www.deezer.com/artist/179055",
+   "image": "library/artists/big-syke.jpg",
+   "color": "#4a418d",
+   "checked": "2026-11-30T10:17:46Z",
+   "verifiedAt": "2026-11-30T10:17:46Z",
+   "fans": 2709,
+   "albums": 9
   }
  },
  "songs": [
+  {
+   "id": "ab62ec03e2",
+   "title": "All Eyez On Me",
+   "artist": "2Pac, Big Syke",
+   "artists": [
+    "2Pac",
+    "Big Syke"
+   ],
+   "album": "All Eyez On Me",
+   "year": 1996,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "sad",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 307.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ab62ec03e2.m4a",
+   "cover": "library/covers/ab62ec03e2.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:17:58Z",
+   "mime": "audio/mp4",
+   "size": 4979660,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:zgZ52M4a_R0",
+   "story": "library/stories/ab62ec03e2.jpg"
+  },
+  {
+   "id": "4f7ea7f4f5",
+   "title": "I Ain't Mad At Cha",
+   "artist": "2Pac, Danny Boy",
+   "artists": [
+    "2Pac",
+    "Danny Boy"
+   ],
+   "album": "Greatest Hits",
+   "year": 1998,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "sad",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 170,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 293.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/4f7ea7f4f5.m4a",
+   "cover": "library/covers/4f7ea7f4f5.jpg",
+   "color": "#e7a418",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:17:21Z",
+   "mime": "audio/mp4",
+   "size": 4751334,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:LiCjD5qVV_U",
+   "story": "library/stories/4f7ea7f4f5.jpg"
+  },
+  {
+   "id": "e7b3622852",
+   "title": "Hail Mary",
+   "artist": "2Pac",
+   "artists": [
+    "2Pac"
+   ],
+   "album": "Greatest Hits",
+   "year": 1996,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 164,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 312.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e7b3622852.m4a",
+   "cover": "library/covers/e7b3622852.jpg",
+   "color": "#e7a418",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:16:35Z",
+   "mime": "audio/mp4",
+   "size": 5053739,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:_jGCL0CkXow",
+   "story": "library/stories/e7b3622852.jpg"
+  },
+  {
+   "id": "1d34d5a082",
+   "title": "Keep Ya Head Up",
+   "artist": "2Pac",
+   "artists": [
+    "2Pac"
+   ],
+   "album": "Greatest Hits",
+   "year": 1993,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 86,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 263.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/1d34d5a082.m4a",
+   "cover": "library/covers/1d34d5a082.jpg",
+   "color": "#e7a418",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:16:05Z",
+   "mime": "audio/mp4",
+   "size": 4258710,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:fAJfDP3b5_U",
+   "story": "library/stories/1d34d5a082.jpg"
+  },
+  {
+   "id": "841da88601",
+   "title": "Ambitionz Az A Ridah",
+   "artist": "2Pac",
+   "artists": [
+    "2Pac"
+   ],
+   "album": "All Eyez On Me",
+   "year": 1996,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 278.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/841da88601.m4a",
+   "cover": "library/covers/841da88601.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:15:51Z",
+   "mime": "audio/mp4",
+   "size": 4504185,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:6glk4oMbgKE",
+   "story": "library/stories/841da88601.jpg"
+  },
+  {
+   "id": "e19263dedb",
+   "title": "Hit Em Up",
+   "artist": "2Pac, Outlawz",
+   "artists": [
+    "2Pac",
+    "Outlawz"
+   ],
+   "album": "Greatest Hits",
+   "year": 1998,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "calm",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 315.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/e19263dedb.m4a",
+   "cover": "library/covers/e19263dedb.jpg",
+   "color": "#e7a418",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:15:38Z",
+   "mime": "audio/mp4",
+   "size": 5104678,
+   "storage": "release",
+   "lufs": -13.4,
+   "gain": -0.6,
+   "via": "audio",
+   "fileKey": "yt:xXkV6xbxMT8",
+   "story": "library/stories/e19263dedb.jpg"
+  },
+  {
+   "id": "5605611200",
+   "title": "Dear Mama",
+   "artist": "2Pac",
+   "artists": [
+    "2Pac"
+   ],
+   "album": "Greatest Hits",
+   "year": 1995,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.63,
+   "danceability": 0.68,
+   "bpm": 84,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 280.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/5605611200.m4a",
+   "cover": "library/covers/5605611200.jpg",
+   "color": "#e7a418",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:15:24Z",
+   "mime": "audio/mp4",
+   "size": 4530341,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:S0Zc8ofInSQ",
+   "story": "library/stories/5605611200.jpg"
+  },
+  {
+   "id": "c0d4876d9c",
+   "title": "California Love",
+   "artist": "2Pac, Roger Troutman, Dr. Dre",
+   "artists": [
+    "2Pac",
+    "Roger Troutman",
+    "Dr. Dre"
+   ],
+   "album": "Greatest Hits",
+   "year": 1995,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 284.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/c0d4876d9c.m4a",
+   "cover": "library/covers/c0d4876d9c.jpg",
+   "color": "#e7a418",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:13:54Z",
+   "mime": "audio/mp4",
+   "size": 4609710,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:LRt6TdSvHag",
+   "story": "library/stories/c0d4876d9c.jpg"
+  },
+  {
+   "id": "ddd43503d5",
+   "title": "Ayo Technology",
+   "artist": "50 Cent, Justin Timberlake, Timbaland",
+   "artists": [
+    "50 Cent",
+    "Justin Timberlake",
+    "Timbaland"
+   ],
+   "album": "Best of 50 Cent",
+   "year": 2007,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "party",
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 248.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/ddd43503d5.m4a",
+   "cover": "library/covers/ddd43503d5.jpg",
+   "color": "#616873",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T10:12:22Z",
+   "mime": "audio/mp4",
+   "size": 4025482,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:JJmsaYUReCo",
+   "story": "library/stories/ddd43503d5.jpg"
+  },
+  {
+   "id": "673bf23df7",
+   "title": "21 Questions",
+   "artist": "50 Cent, Nate Dogg",
+   "artists": [
+    "50 Cent",
+    "Nate Dogg"
+   ],
+   "album": "Get Rich or Die Tryin' (Bonus Track Version)",
+   "year": 2003,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 93,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 224.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library/673bf23df7.m4a",
+   "cover": "library/covers/673bf23df7.jpg",
+   "color": "#ae2a27",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-11-30T09:53:23Z",
+   "mime": "audio/mp4",
+   "size": 3625076,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:wuP7IuHEQpg",
+   "story": "library/stories/673bf23df7.jpg"
+  },
   {
    "id": "132c47cd37",
    "title": "Many Men (Wish Death)",
