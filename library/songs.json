@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-01T02:58:13Z",
- "count": 1943,
+ "updatedAt": "2026-12-01T08:20:11Z",
+ "count": 1945,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -12449,9 +12449,111 @@
   "Gabriella Moon dances El Atlal": {
    "aliases": [],
    "verified": false
+  },
+  "EK Team": {
+   "aliases": [],
+   "verified": false
+  },
+  "YOUZAPROD": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 322958731,
+   "itunesId": 1861022532,
+   "deezer": "https://www.deezer.com/artist/322958731",
+   "apple": "https://music.apple.com/us/artist/youzaprod/1861022532",
+   "image": "library/artists/youzaprod.jpg",
+   "color": "#8f0000",
+   "checked": "2026-12-01T08:20:09Z",
+   "verifiedAt": "2026-12-01T08:20:09Z",
+   "fans": 85,
+   "albums": 245
   }
  },
  "songs": [
+  {
+   "id": "b7d2fba0f0",
+   "title": "YOUZA & ZAZ - RAPPEL MOI SI JAMAIS OUBLIE",
+   "artist": "YOUZAPROD",
+   "artists": [
+    "YOUZAPROD"
+   ],
+   "album": "YOUZA & ZAZ - RAPPEL MOI SI JAMAIS OUBLIE",
+   "year": 2026,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b7d2fba0f0.m4a",
+   "cover": "library/covers/b7d2fba0f0.jpg",
+   "color": "#e79718",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-01T08:20:11Z",
+   "mime": "audio/mp4",
+   "size": 3129954,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:Bj73DMIQzro",
+   "story": "library/stories/b7d2fba0f0.jpg"
+  },
+  {
+   "id": "596231169c",
+   "title": "Егор Крид - Голос (ЛУЧШАЯ ВЕРСИЯ СНИППЕТА!)",
+   "artist": "EK Team",
+   "artists": [
+    "EK Team"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 14.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/596231169c.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-01T08:19:42Z",
+   "mime": "audio/mp4",
+   "size": 242369,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:MNd9IsoiDRs",
+   "story": "library/stories/596231169c.jpg"
+  },
   {
    "id": "263f6f402a",
    "title": "Umm Kulthum الاطلال - ام كلثوم",
