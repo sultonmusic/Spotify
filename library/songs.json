@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-01T08:20:11Z",
- "count": 1945,
+ "updatedAt": "2026-12-01T09:31:56Z",
+ "count": 1946,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -12467,9 +12467,52 @@
    "verifiedAt": "2026-12-01T08:20:09Z",
    "fans": 85,
    "albums": 245
+  },
+  "МаксМ555": {
+   "aliases": [],
+   "verified": false
   }
  },
  "songs": [
+  {
+   "id": "485f19045c",
+   "title": "Севара - Там нет меня (Проект Голос Full HD)",
+   "artist": "МаксМ555",
+   "artists": [
+    "МаксМ555"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 201.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/485f19045c.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-01T09:31:56Z",
+   "mime": "audio/mp4",
+   "size": 3266838,
+   "storage": "release",
+   "lufs": -17.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Cjm2rCvdQt0",
+   "story": "library/stories/485f19045c.jpg"
+  },
   {
    "id": "b7d2fba0f0",
    "title": "YOUZA & ZAZ - RAPPEL MOI SI JAMAIS OUBLIE",
