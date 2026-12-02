@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T06:23:52Z",
- "count": 2460,
+ "updatedAt": "2026-12-02T06:55:43Z",
+ "count": 2535,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -14319,9 +14319,3527 @@
    "verifiedAt": "2026-12-02T06:23:47Z",
    "fans": 6857841,
    "albums": 65
+  },
+  "Celtic Pink Floyd": {
+   "aliases": [],
+   "verified": true,
+   "itunesId": 427119094,
+   "apple": "https://music.apple.com/us/artist/celtic-pink-floyd/427119094",
+   "checked": "2026-12-02T06:43:51Z",
+   "verifiedAt": "2026-12-02T06:43:51Z"
+  },
+  "The Rolling Stones": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 11,
+   "itunesId": 1249595,
+   "deezer": "https://www.deezer.com/artist/11",
+   "apple": "https://music.apple.com/us/artist/the-rolling-stones/1249595",
+   "image": "library/artists/the-rolling-stones.jpg",
+   "color": "#b31a1e",
+   "checked": "2026-12-02T06:45:46Z",
+   "verifiedAt": "2026-12-02T06:45:46Z",
+   "fans": 7141643,
+   "albums": 128
+  },
+  "Fleetwood Mac": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 169,
+   "itunesId": 158038,
+   "deezer": "https://www.deezer.com/artist/169",
+   "apple": "https://music.apple.com/us/artist/fleetwood-mac/158038",
+   "image": "library/artists/fleetwood-mac.jpg",
+   "color": "#814d54",
+   "checked": "2026-12-02T06:47:24Z",
+   "verifiedAt": "2026-12-02T06:47:24Z",
+   "fans": 1701686,
+   "albums": 56
+  },
+  "U2": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 163,
+   "itunesId": 78500,
+   "deezer": "https://www.deezer.com/artist/163",
+   "apple": "https://music.apple.com/us/artist/u2/78500",
+   "image": "library/artists/u2.jpg",
+   "color": "#3b4e7e",
+   "checked": "2026-12-02T06:48:49Z",
+   "verifiedAt": "2026-12-02T06:48:49Z",
+   "fans": 7390598,
+   "albums": 105
+  },
+  "Depeche Mode": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 545,
+   "itunesId": 148377,
+   "deezer": "https://www.deezer.com/artist/545",
+   "apple": "https://music.apple.com/us/artist/depeche-mode/148377",
+   "image": "library/artists/depeche-mode.jpg",
+   "color": "#616161",
+   "checked": "2026-12-02T06:50:18Z",
+   "verifiedAt": "2026-12-02T06:50:18Z",
+   "fans": 3301832,
+   "albums": 92
+  },
+  "Agnetha Fältskog": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 8240,
+   "itunesId": 13118309,
+   "deezer": "https://www.deezer.com/artist/8240",
+   "apple": "https://music.apple.com/ru/artist/agnetha-f%C3%A4ltskog/13118309",
+   "image": "library/artists/agnetha-faltskog.jpg",
+   "color": "#846a6c",
+   "checked": "2026-12-02T06:51:48Z",
+   "verifiedAt": "2026-12-02T06:51:48Z",
+   "fans": 15772,
+   "albums": 29
+  },
+  "Gary Barlow": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 13893,
+   "deezer": "https://www.deezer.com/artist/13893",
+   "image": "library/artists/gary-barlow.jpg",
+   "color": "#7f341c",
+   "checked": "2026-12-02T06:52:55Z",
+   "verifiedAt": "2026-12-02T06:52:55Z",
+   "fans": 84753,
+   "albums": 26
+  },
+  "Vladimir Vysotskiy": {
+   "aliases": [
+    "Vladimir Vysotsky"
+   ],
+   "verified": true,
+   "itunesId": 79218585,
+   "apple": "https://music.apple.com/us/artist/vladimir-vysotsky/79218585",
+   "checked": "2026-12-02T06:53:14Z",
+   "verifiedAt": "2026-12-02T06:53:14Z",
+   "deezerId": 1230245,
+   "deezer": "https://www.deezer.com/artist/1230245",
+   "image": "library/artists/vladimir-vysotskiy.jpg",
+   "color": "#00ffff",
+   "fans": 54039,
+   "albums": 52
+  },
+  "satakieli.vladimir": {
+   "aliases": [],
+   "verified": false
+  },
+  "Priwieriedliwyj": {
+   "aliases": [],
+   "verified": false
+  },
+  "Ирина Шалаева": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 157662132,
+   "deezer": "https://www.deezer.com/artist/157662132",
+   "image": "library/artists/irina-shalaeva.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-12-02T06:54:04Z",
+   "verifiedAt": "2026-12-02T06:54:04Z",
+   "fans": 1
+  },
+  "RussianSongsEngSub": {
+   "aliases": [],
+   "verified": false
+  },
+  "SIINGERS MASKED": {
+   "aliases": [],
+   "verified": false
+  },
+  "Иннокентий Гудронов": {
+   "aliases": [],
+   "verified": false
+  },
+  "Union of Soviet Socialist Republics": {
+   "aliases": [],
+   "verified": false
+  },
+  "Alla Pugacheva | Archive": {
+   "aliases": [],
+   "verified": false
+  },
+  "Victor-Tsoi": {
+   "aliases": [],
+   "verified": false
+  },
+  "Leonid Agutin | Fan Channel": {
+   "aliases": [],
+   "verified": false
+  },
+  "Leonid Agutin": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1198437,
+   "itunesId": 47815497,
+   "deezer": "https://www.deezer.com/artist/1198437",
+   "apple": "https://music.apple.com/us/artist/leonid-agutin/47815497",
+   "image": "library/artists/leonid-agutin.jpg",
+   "color": "#195d76",
+   "checked": "2026-12-02T06:55:30Z",
+   "verifiedAt": "2026-12-02T06:55:30Z",
+   "fans": 2040,
+   "albums": 9
+  },
+  "Vladimir Presnyakov": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2673051,
+   "deezer": "https://www.deezer.com/artist/2673051",
+   "image": "library/artists/vladimir-presnyakov.jpg",
+   "color": "#7c6362",
+   "checked": "2026-12-02T06:55:31Z",
+   "verifiedAt": "2026-12-02T06:55:31Z",
+   "fans": 89
   }
  },
  "songs": [
+  {
+   "id": "4857b931a5",
+   "title": "Леонид Агутин – Я буду всегда с тобой / ОК с караоке",
+   "artist": "Leonid Agutin | Fan Channel",
+   "artists": [
+    "Leonid Agutin | Fan Channel"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 280.26,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4857b931a5.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:55:43Z",
+   "mime": "audio/mp4",
+   "size": 4533575,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:Lm0p5n-RoHQ",
+   "story": "library/stories/4857b931a5.jpg"
+  },
+  {
+   "id": "7719bfa965",
+   "title": "Аэропорты",
+   "artist": "Leonid Agutin, Vladimir Presnyakov",
+   "artists": [
+    "Leonid Agutin",
+    "Vladimir Presnyakov"
+   ],
+   "album": "Live at Laima Rendezvous",
+   "year": 2017,
+   "genre": "Other",
+   "subgenre": "Russian",
+   "moods": [
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 339.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7719bfa965.m4a",
+   "cover": "library/covers/7719bfa965.jpg",
+   "color": "#8f0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:55:36Z",
+   "mime": "audio/mp4",
+   "size": 5485800,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:-AYk9D0p7uI",
+   "story": "library/stories/7719bfa965.jpg"
+  },
+  {
+   "id": "5905ff1d6e",
+   "title": "Леонид Агутин - На сиреневой луне",
+   "artist": "Leonid Agutin | Fan Channel",
+   "artists": [
+    "Leonid Agutin | Fan Channel"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 400.06,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5905ff1d6e.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:55:24Z",
+   "mime": "audio/mp4",
+   "size": 6470842,
+   "storage": "release",
+   "lufs": -17.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:COy3bw0Lx7E",
+   "story": "library/stories/5905ff1d6e.jpg"
+  },
+  {
+   "id": "1d2edd4622",
+   "title": "Иглa & Кино | Закрой за мной дверь, я ухожу  电影《针》混剪",
+   "artist": "Victor-Tsoi",
+   "artists": [
+    "Victor-Tsoi"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 255.54,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1d2edd4622.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:55:10Z",
+   "mime": "audio/mp4",
+   "size": 4133618,
+   "storage": "release",
+   "lufs": -15.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:EYrBflfG9jQ",
+   "story": "library/stories/1d2edd4622.jpg"
+  },
+  {
+   "id": "9eb36a12c9",
+   "title": "Алла Пугачёва - Не отрекаются любя",
+   "artist": "Alla Pugacheva | Archive",
+   "artists": [
+    "Alla Pugacheva | Archive"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 253.14,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9eb36a12c9.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:55:00Z",
+   "mime": "audio/mp4",
+   "size": 4094919,
+   "storage": "release",
+   "lufs": -18.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:buER-8IfhpY",
+   "story": "library/stories/9eb36a12c9.jpg"
+  },
+  {
+   "id": "5ff7f219f9",
+   "title": "Айсберг - Алла Пугачева  Iceberg - Alla Pugacheva - Песня (84)",
+   "artist": "Union of Soviet Socialist Republics",
+   "artists": [
+    "Union of Soviet Socialist Republics"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 270.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5ff7f219f9.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:54:51Z",
+   "mime": "audio/mp4",
+   "size": 4374293,
+   "storage": "release",
+   "lufs": -17.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:o80gxctuIak",
+   "story": "library/stories/5ff7f219f9.jpg"
+  },
+  {
+   "id": "45af18fcb1",
+   "title": "Алла Пугачева.  Позови меня с собой.  Alla Pugacheva.  Take me with you.",
+   "artist": "Иннокентий Гудронов",
+   "artists": [
+    "Иннокентий Гудронов"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 261.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/45af18fcb1.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:54:41Z",
+   "mime": "audio/mp4",
+   "size": 4223397,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:0iwVJZwrSpw",
+   "story": "library/stories/45af18fcb1.jpg"
+  },
+  {
+   "id": "b91755851e",
+   "title": "Prima Without a Head sings “Арлекино” by Alla Pugacheva | MASQUERADE 🇺🇦 | SEASON 1",
+   "artist": "SIINGERS MASKED",
+   "artists": [
+    "SIINGERS MASKED"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 133.1,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b91755851e.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:54:33Z",
+   "mime": "audio/mp4",
+   "size": 2153797,
+   "storage": "release",
+   "lufs": -23.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:QWejyRVbVu4",
+   "story": "library/stories/b91755851e.jpg"
+  },
+  {
+   "id": "08af73d989",
+   "title": "Alla Pugacheva Million Scarlet Roses / Алла Пугачева Миллион Алых Роз",
+   "artist": "RussianSongsEngSub",
+   "artists": [
+    "RussianSongsEngSub"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 341.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/08af73d989.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:54:26Z",
+   "mime": "audio/mp4",
+   "size": 5518172,
+   "storage": "release",
+   "lufs": -22.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:jC6RoHkElWQ",
+   "story": "library/stories/08af73d989.jpg"
+  },
+  {
+   "id": "59a64445b2",
+   "title": "Песня о Земле",
+   "artist": "Vladimir Vysotskiy",
+   "artists": [
+    "Vladimir Vysotskiy"
+   ],
+   "album": "Владимир Высоцкий: Хоть немного ещё постою на краю",
+   "year": 1987,
+   "genre": "Other",
+   "subgenre": "Spoken Word",
+   "moods": [],
+   "language": "uz",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 134.14,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/59a64445b2.m4a",
+   "cover": "library/covers/59a64445b2.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:54:18Z",
+   "mime": "audio/mp4",
+   "size": 2170478,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:lPojP3RMUbE",
+   "story": "library/stories/59a64445b2.jpg"
+  },
+  {
+   "id": "132212ebb1",
+   "title": "Большой Каретный",
+   "artist": "Vladimir Vysotskiy, Ирина Шалаева",
+   "artists": [
+    "Vladimir Vysotskiy",
+    "Ирина Шалаева"
+   ],
+   "album": "Потеряю истинную веру",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 79.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/132212ebb1.m4a",
+   "cover": "library/covers/132212ebb1.jpg",
+   "color": "#6c6e68",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:54:09Z",
+   "mime": "audio/mp4",
+   "size": 1283841,
+   "storage": "release",
+   "lufs": -15.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:dKFxjgjITIg",
+   "story": "library/stories/132212ebb1.jpg"
+  },
+  {
+   "id": "6bc588c9a0",
+   "title": "Парус",
+   "artist": "Vladimir Vysotskiy",
+   "artists": [
+    "Vladimir Vysotskiy"
+   ],
+   "album": "Высоцкий 80",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 135.35,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6bc588c9a0.m4a",
+   "cover": "library/covers/6bc588c9a0.jpg",
+   "color": "#8c735f",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:53:56Z",
+   "mime": "audio/mp4",
+   "size": 2189916,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:lSpzHu18jwo",
+   "story": "library/stories/6bc588c9a0.jpg"
+  },
+  {
+   "id": "18c42bfcfb",
+   "title": "Только он не вернулся из боя",
+   "artist": "Vladimir Vysotskiy",
+   "artists": [
+    "Vladimir Vysotskiy"
+   ],
+   "album": "Высоцкий 80",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 154.18,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/18c42bfcfb.m4a",
+   "cover": "library/covers/18c42bfcfb.jpg",
+   "color": "#8c735f",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:53:47Z",
+   "mime": "audio/mp4",
+   "size": 2494503,
+   "storage": "release",
+   "lufs": -19.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:vFhiEsHmm4E",
+   "story": "library/stories/18c42bfcfb.jpg"
+  },
+  {
+   "id": "e2a2295457",
+   "title": "Купола - Владимир Высоцкий Vladimir Vysotsky Wysockij",
+   "artist": "Priwieriedliwyj",
+   "artists": [
+    "Priwieriedliwyj"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 278.62,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e2a2295457.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:53:40Z",
+   "mime": "audio/mp4",
+   "size": 4506859,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:WfxsqvPOBxE",
+   "story": "library/stories/e2a2295457.jpg"
+  },
+  {
+   "id": "95493b0ba4",
+   "title": "Владимир Высоцкий - Я не люблю (Нет, ребята, всё не так... Часть первая)",
+   "artist": "Vladimir Vysotskiy",
+   "artists": [
+    "Vladimir Vysotskiy"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 174.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/95493b0ba4.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:53:31Z",
+   "mime": "audio/mp4",
+   "size": 2815201,
+   "storage": "release",
+   "lufs": -15.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:DlYunCAvDZg",
+   "story": "library/stories/95493b0ba4.jpg"
+  },
+  {
+   "id": "887dde4005",
+   "title": "Владимир Высоцкий - Песня о друге (на русском и финском)",
+   "artist": "satakieli.vladimir",
+   "artists": [
+    "satakieli.vladimir"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ru",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 31.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/887dde4005.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:53:24Z",
+   "mime": "audio/mp4",
+   "size": 506233,
+   "storage": "release",
+   "lufs": -20.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:myB22ommRE8",
+   "story": "library/stories/887dde4005.jpg"
+  },
+  {
+   "id": "117fe58889",
+   "title": "9. Владимир Высоцкий - Кони привередливые",
+   "artist": "Vladimir Vysotskiy",
+   "artists": [
+    "Vladimir Vysotskiy"
+   ],
+   "album": "Высоцкий 80",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ru",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/117fe58889.m4a",
+   "cover": "library/covers/117fe58889.jpg",
+   "color": "#8c735f",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:53:17Z",
+   "mime": "audio/mp4",
+   "size": 3905372,
+   "storage": "release",
+   "lufs": -14.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:4hQQ4i7bf4U",
+   "story": "library/stories/117fe58889.jpg"
+  },
+  {
+   "id": "6640c59200",
+   "title": "Where Do We Go From Here?",
+   "artist": "Agnetha Fältskog",
+   "artists": [
+    "Agnetha Fältskog"
+   ],
+   "album": "Where Do We Go From Here?",
+   "year": 2023,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6640c59200.m4a",
+   "cover": "library/covers/6640c59200.jpg",
+   "color": "#a47e5b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:53:09Z",
+   "mime": "audio/mp4",
+   "size": 3137004,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:ZpxgYxm4GfU",
+   "story": "library/stories/6640c59200.jpg"
+  },
+  {
+   "id": "e0ae8332f2",
+   "title": "I Should've Followed You Home",
+   "artist": "Agnetha Fältskog, Gary Barlow",
+   "artists": [
+    "Agnetha Fältskog",
+    "Gary Barlow"
+   ],
+   "album": "I Should've Followed You Home (feat. Gary Barlow)",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "nostalgic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e0ae8332f2.m4a",
+   "cover": "library/covers/e0ae8332f2.jpg",
+   "color": "#177cb4",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:52:59Z",
+   "mime": "audio/mp4",
+   "size": 3949297,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:ewpNUBE2GHQ",
+   "story": "library/stories/e0ae8332f2.jpg"
+  },
+  {
+   "id": "8c11db872d",
+   "title": "Dance Your Pain Away",
+   "artist": "Agnetha Fältskog",
+   "artists": [
+    "Agnetha Fältskog"
+   ],
+   "album": "A",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 250.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8c11db872d.m4a",
+   "cover": "library/covers/8c11db872d.jpg",
+   "color": "#837066",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:52:50Z",
+   "mime": "audio/mp4",
+   "size": 4046487,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:vqrIqB1yUE8",
+   "story": "library/stories/8c11db872d.jpg"
+  },
+  {
+   "id": "ad90246bfe",
+   "title": "If I Thought You'd Ever Change Your Mind",
+   "artist": "Agnetha Fältskog",
+   "artists": [
+    "Agnetha Fältskog"
+   ],
+   "album": "My Colouring Book",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 195.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ad90246bfe.m4a",
+   "cover": "library/covers/ad90246bfe.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:52:39Z",
+   "mime": "audio/mp4",
+   "size": 3163943,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:dnWH0Sa8kEI",
+   "story": "library/stories/ad90246bfe.jpg"
+  },
+  {
+   "id": "9d073383e7",
+   "title": "When You Walk in the Room",
+   "artist": "Agnetha Fältskog",
+   "artists": [
+    "Agnetha Fältskog"
+   ],
+   "album": "My Colouring Book",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 216.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9d073383e7.m4a",
+   "cover": "library/covers/9d073383e7.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:52:30Z",
+   "mime": "audio/mp4",
+   "size": 3501571,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:DoZwON9zT1Y",
+   "story": "library/stories/9d073383e7.jpg"
+  },
+  {
+   "id": "d634b01318",
+   "title": "The One Who Loves You Now",
+   "artist": "Agnetha Fältskog",
+   "artists": [
+    "Agnetha Fältskog"
+   ],
+   "album": "A",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 210.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d634b01318.m4a",
+   "cover": "library/covers/d634b01318.jpg",
+   "color": "#837066",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:52:20Z",
+   "mime": "audio/mp4",
+   "size": 3405856,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:ddP5fQWM9UM",
+   "story": "library/stories/d634b01318.jpg"
+  },
+  {
+   "id": "86da8d13f4",
+   "title": "Wrap Your Arms Around Me",
+   "artist": "Agnetha Fältskog",
+   "artists": [
+    "Agnetha Fältskog"
+   ],
+   "album": "Wrap Your Arms Around Me",
+   "year": 1983,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [
+    "motivational",
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 316.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/86da8d13f4.m4a",
+   "cover": "library/covers/86da8d13f4.jpg",
+   "color": "#8c5143",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:52:12Z",
+   "mime": "audio/mp4",
+   "size": 5124664,
+   "storage": "release",
+   "lufs": -20.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:VQBU1zgxc-A",
+   "story": "library/stories/86da8d13f4.jpg"
+  },
+  {
+   "id": "6417fbae7a",
+   "title": "I Won't Let You Go",
+   "artist": "Agnetha Fältskog",
+   "artists": [
+    "Agnetha Fältskog"
+   ],
+   "album": "Eyes of a Woman",
+   "year": 1985,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6417fbae7a.m4a",
+   "cover": "library/covers/6417fbae7a.jpg",
+   "color": "#051d8a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:52:02Z",
+   "mime": "audio/mp4",
+   "size": 3546307,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:LM-xjy-sNl4",
+   "story": "library/stories/6417fbae7a.jpg"
+  },
+  {
+   "id": "72101625b7",
+   "title": "The Heat Is On",
+   "artist": "Agnetha Fältskog",
+   "artists": [
+    "Agnetha Fältskog"
+   ],
+   "album": "Wrap Your Arms Around Me",
+   "year": 1983,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/72101625b7.m4a",
+   "cover": "library/covers/72101625b7.jpg",
+   "color": "#8c5143",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:51:53Z",
+   "mime": "audio/mp4",
+   "size": 3806972,
+   "storage": "release",
+   "lufs": -18.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:3A8wgs0Evmo",
+   "story": "library/stories/72101625b7.jpg"
+  },
+  {
+   "id": "bb1005e04e",
+   "title": "Walking in My Shoes",
+   "artist": "Depeche Mode",
+   "artists": [
+    "Depeche Mode"
+   ],
+   "album": "Songs of Faith and Devotion (Deluxe)",
+   "year": 1993,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 326.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bb1005e04e.m4a",
+   "cover": "library/covers/bb1005e04e.jpg",
+   "color": "#751a41",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:51:43Z",
+   "mime": "audio/mp4",
+   "size": 5275594,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:lQL-lAo2DIs",
+   "story": "library/stories/bb1005e04e.jpg"
+  },
+  {
+   "id": "6138d4a384",
+   "title": "People Are People",
+   "artist": "Depeche Mode",
+   "artists": [
+    "Depeche Mode"
+   ],
+   "album": "Some Great Reward (Deluxe)",
+   "year": 1984,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6138d4a384.m4a",
+   "cover": "library/covers/6138d4a384.jpg",
+   "color": "#417d98",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:51:34Z",
+   "mime": "audio/mp4",
+   "size": 3753619,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:i_friC7j588",
+   "story": "library/stories/6138d4a384.jpg"
+  },
+  {
+   "id": "11bd745e6b",
+   "title": "Everything Counts",
+   "artist": "Depeche Mode",
+   "artists": [
+    "Depeche Mode"
+   ],
+   "album": "Construction Time Again (Deluxe)",
+   "year": 1983,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 261.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/11bd745e6b.m4a",
+   "cover": "library/covers/11bd745e6b.jpg",
+   "color": "#1295b5",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:51:25Z",
+   "mime": "audio/mp4",
+   "size": 4223793,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:Q9T3SB-L_ik",
+   "story": "library/stories/11bd745e6b.jpg"
+  },
+  {
+   "id": "a823f053ff",
+   "title": "Precious",
+   "artist": "Depeche Mode",
+   "artists": [
+    "Depeche Mode"
+   ],
+   "album": "Playing the Angel (Deluxe)",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 250.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a823f053ff.m4a",
+   "cover": "library/covers/a823f053ff.jpg",
+   "color": "#767578",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:51:15Z",
+   "mime": "audio/mp4",
+   "size": 4047806,
+   "storage": "release",
+   "lufs": -6.5,
+   "gain": -7.5,
+   "via": "audio",
+   "fileKey": "yt:vtvmVwoRCQA",
+   "story": "library/stories/a823f053ff.jpg"
+  },
+  {
+   "id": "c30cd4351b",
+   "title": "Strangelove",
+   "artist": "Depeche Mode",
+   "artists": [
+    "Depeche Mode"
+   ],
+   "album": "Music for the Masses (Deluxe Edition)",
+   "year": 1987,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 294.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c30cd4351b.m4a",
+   "cover": "library/covers/c30cd4351b.jpg",
+   "color": "#bc9643",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:51:08Z",
+   "mime": "audio/mp4",
+   "size": 4764491,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:7F4L5oXfGIA",
+   "story": "library/stories/c30cd4351b.jpg"
+  },
+  {
+   "id": "206fad1a06",
+   "title": "Never Let Me Down Again",
+   "artist": "Depeche Mode",
+   "artists": [
+    "Depeche Mode"
+   ],
+   "album": "Music for the Masses (Deluxe Edition)",
+   "year": 1987,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "party",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 288.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/206fad1a06.m4a",
+   "cover": "library/covers/206fad1a06.jpg",
+   "color": "#bc9643",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:50:58Z",
+   "mime": "audio/mp4",
+   "size": 4661636,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:TKHxp6VwwGY",
+   "story": "library/stories/206fad1a06.jpg"
+  },
+  {
+   "id": "9b52280b70",
+   "title": "Policy of Truth",
+   "artist": "Depeche Mode",
+   "artists": [
+    "Depeche Mode"
+   ],
+   "album": "Violator (Deluxe)",
+   "year": 1990,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 295.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9b52280b70.m4a",
+   "cover": "library/covers/9b52280b70.jpg",
+   "color": "#18008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:50:49Z",
+   "mime": "audio/mp4",
+   "size": 4777281,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:fPDo_OA5nJg",
+   "story": "library/stories/9b52280b70.jpg"
+  },
+  {
+   "id": "0a78b78f27",
+   "title": "Just Can't Get Enough",
+   "artist": "Depeche Mode",
+   "artists": [
+    "Depeche Mode"
+   ],
+   "album": "Speak and Spell (Deluxe)",
+   "year": 1981,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0a78b78f27.m4a",
+   "cover": "library/covers/0a78b78f27.jpg",
+   "color": "#bf3329",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:50:39Z",
+   "mime": "audio/mp4",
+   "size": 3574102,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:kcaEdOBAQXU",
+   "story": "library/stories/0a78b78f27.jpg"
+  },
+  {
+   "id": "ee83154fa3",
+   "title": "Personal Jesus",
+   "artist": "Depeche Mode",
+   "artists": [
+    "Depeche Mode"
+   ],
+   "album": "Violator (Deluxe)",
+   "year": 1989,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 295.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ee83154fa3.m4a",
+   "cover": "library/covers/ee83154fa3.jpg",
+   "color": "#18008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:50:31Z",
+   "mime": "audio/mp4",
+   "size": 4788146,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:pm3sP0n7F-M",
+   "story": "library/stories/ee83154fa3.jpg"
+  },
+  {
+   "id": "9050268c3c",
+   "title": "Enjoy the Silence",
+   "artist": "Depeche Mode",
+   "artists": [
+    "Depeche Mode"
+   ],
+   "album": "Violator  The 12\" Singles",
+   "year": 1990,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 113,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 255.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9050268c3c.m4a",
+   "cover": "library/covers/9050268c3c.jpg",
+   "color": "#ab1e2e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:50:22Z",
+   "mime": "audio/mp4",
+   "size": 4128276,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:ojvldIzbaMo",
+   "story": "library/stories/9050268c3c.jpg"
+  },
+  {
+   "id": "f2ded99366",
+   "title": "Stuck In A Moment You Can't Get Out Of",
+   "artist": "U2",
+   "artists": [
+    "U2"
+   ],
+   "album": "The Best of 1990-2000 & B-Sides",
+   "year": 2000,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 271.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f2ded99366.m4a",
+   "cover": "library/covers/f2ded99366.jpg",
+   "color": "#817e80",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:50:14Z",
+   "mime": "audio/mp4",
+   "size": 4398488,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:_6YxhlF8HRo",
+   "story": "library/stories/f2ded99366.jpg"
+  },
+  {
+   "id": "0c46c9cf53",
+   "title": "Elevation",
+   "artist": "U2",
+   "artists": [
+    "U2"
+   ],
+   "album": "All That You Can't Leave Behind",
+   "year": 2000,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0c46c9cf53.m4a",
+   "cover": "library/covers/0c46c9cf53.jpg",
+   "color": "#83837c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:49:59Z",
+   "mime": "audio/mp4",
+   "size": 3718655,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:Jq9NKeGhXww",
+   "story": "library/stories/0c46c9cf53.jpg"
+  },
+  {
+   "id": "ff18855de5",
+   "title": "Vertigo (Remastered 2024)",
+   "artist": "U2",
+   "artists": [
+    "U2"
+   ],
+   "album": "How To Dismantle An Atomic Bomb (Remastered 2024)",
+   "year": 2004,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.22,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ff18855de5.m4a",
+   "cover": "library/covers/ff18855de5.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:49:50Z",
+   "mime": "audio/mp4",
+   "size": 3077630,
+   "storage": "release",
+   "lufs": -6.1,
+   "gain": -7.9,
+   "via": "audio",
+   "fileKey": "yt:ApPfdq6mSIA",
+   "story": "library/stories/ff18855de5.jpg"
+  },
+  {
+   "id": "2870c2b89e",
+   "title": "Pride (In The Name Of Love)",
+   "artist": "U2",
+   "artists": [
+    "U2"
+   ],
+   "album": "The Unforgettable Fire",
+   "year": 1984,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2870c2b89e.m4a",
+   "cover": "library/covers/2870c2b89e.jpg",
+   "color": "#9f2645",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:49:41Z",
+   "mime": "audio/mp4",
+   "size": 3990928,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:nIPJ0TPf3sQ",
+   "story": "library/stories/2870c2b89e.jpg"
+  },
+  {
+   "id": "f9d9ca6205",
+   "title": "Where The Streets Have No Name",
+   "artist": "U2",
+   "artists": [
+    "U2"
+   ],
+   "album": "The Joshua Tree",
+   "year": 1987,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 336.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f9d9ca6205.m4a",
+   "cover": "library/covers/f9d9ca6205.jpg",
+   "color": "#82807d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:49:32Z",
+   "mime": "audio/mp4",
+   "size": 5445689,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:WfunypXsBO4",
+   "story": "library/stories/f9d9ca6205.jpg"
+  },
+  {
+   "id": "22ec8bebce",
+   "title": "Sunday Bloody Sunday",
+   "artist": "U2",
+   "artists": [
+    "U2"
+   ],
+   "album": "U218 Singles (Deluxe Edition)",
+   "year": 1983,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 279.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/22ec8bebce.m4a",
+   "cover": "library/covers/22ec8bebce.jpg",
+   "color": "#66574e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:49:22Z",
+   "mime": "audio/mp4",
+   "size": 4529422,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:D3bhT7Ke87g",
+   "story": "library/stories/22ec8bebce.jpg"
+  },
+  {
+   "id": "8c220fd816",
+   "title": "I Still Haven't Found What I'm Looking For",
+   "artist": "U2",
+   "artists": [
+    "U2"
+   ],
+   "album": "The Joshua Tree (30th Anniversary Super Deluxe Edition)",
+   "year": 1987,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 101,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 277.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8c220fd816.m4a",
+   "cover": "library/covers/8c220fd816.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:49:12Z",
+   "mime": "audio/mp4",
+   "size": 4489541,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:fo2Q-YH6vow",
+   "story": "library/stories/8c220fd816.jpg"
+  },
+  {
+   "id": "fd11c0cf72",
+   "title": "Beautiful Day",
+   "artist": "U2",
+   "artists": [
+    "U2"
+   ],
+   "album": "U218 Singles (Deluxe Edition)",
+   "year": 2000,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.86,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/fd11c0cf72.m4a",
+   "cover": "library/covers/fd11c0cf72.jpg",
+   "color": "#66574e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:49:03Z",
+   "mime": "audio/mp4",
+   "size": 3945006,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:V1j_MA3daLI",
+   "story": "library/stories/fd11c0cf72.jpg"
+  },
+  {
+   "id": "fcac37849a",
+   "title": "With Or Without You",
+   "artist": "U2",
+   "artists": [
+    "U2"
+   ],
+   "album": "U218 Singles (Deluxe Edition)",
+   "year": 1987,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 295.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/fcac37849a.m4a",
+   "cover": "library/covers/fcac37849a.jpg",
+   "color": "#66574e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:48:54Z",
+   "mime": "audio/mp4",
+   "size": 4781292,
+   "storage": "release",
+   "lufs": -13.8,
+   "gain": -0.2,
+   "via": "audio",
+   "fileKey": "yt:oNvWDP_GkiY",
+   "story": "library/stories/fcac37849a.jpg"
+  },
+  {
+   "id": "2a6029c9aa",
+   "title": "Sara",
+   "artist": "Fleetwood Mac",
+   "artists": [
+    "Fleetwood Mac"
+   ],
+   "album": "Greatest Hits",
+   "year": 1979,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 382.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2a6029c9aa.m4a",
+   "cover": "library/covers/2a6029c9aa.jpg",
+   "color": "#92835b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:48:44Z",
+   "mime": "audio/mp4",
+   "size": 6185711,
+   "storage": "release",
+   "lufs": -18.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:KOVyBhVsOV0",
+   "story": "library/stories/2a6029c9aa.jpg"
+  },
+  {
+   "id": "1df635fdb7",
+   "title": "Don't Stop (2004 Remaster)",
+   "artist": "Fleetwood Mac",
+   "artists": [
+    "Fleetwood Mac"
+   ],
+   "album": "Fleetwood Mac 1975 to 1987",
+   "year": 1977,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 119,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.35,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1df635fdb7.m4a",
+   "cover": "library/covers/1df635fdb7.jpg",
+   "color": "#672837",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:48:36Z",
+   "mime": "audio/mp4",
+   "size": 3129005,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:0hGhl7ki3HM",
+   "story": "library/stories/1df635fdb7.jpg"
+  },
+  {
+   "id": "3aa9380b01",
+   "title": "Gypsy",
+   "artist": "Fleetwood Mac",
+   "artists": [
+    "Fleetwood Mac"
+   ],
+   "album": "Mirage (Deluxe)",
+   "year": 1982,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 131,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 267.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3aa9380b01.m4a",
+   "cover": "library/covers/3aa9380b01.jpg",
+   "color": "#9b6559",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:48:26Z",
+   "mime": "audio/mp4",
+   "size": 4320489,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:_9FGx0hjmC8",
+   "story": "library/stories/3aa9380b01.jpg"
+  },
+  {
+   "id": "a835527c41",
+   "title": "Little Lies",
+   "artist": "Fleetwood Mac",
+   "artists": [
+    "Fleetwood Mac"
+   ],
+   "album": "The Very Best of Fleetwood Mac (Remastered)",
+   "year": 1987,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a835527c41.m4a",
+   "cover": "library/covers/a835527c41.jpg",
+   "color": "#8b8074",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:48:16Z",
+   "mime": "audio/mp4",
+   "size": 3576968,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:oe_WFO3O0yk",
+   "story": "library/stories/a835527c41.jpg"
+  },
+  {
+   "id": "192eec7631",
+   "title": "Everywhere",
+   "artist": "Fleetwood Mac",
+   "artists": [
+    "Fleetwood Mac"
+   ],
+   "album": "Greatest Hits",
+   "year": 1987,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 115,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/192eec7631.m4a",
+   "cover": "library/covers/192eec7631.jpg",
+   "color": "#92835b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:48:07Z",
+   "mime": "audio/mp4",
+   "size": 3667473,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:C7lbOiD_LpI",
+   "story": "library/stories/192eec7631.jpg"
+  },
+  {
+   "id": "168e04be2c",
+   "title": "Rhiannon",
+   "artist": "Fleetwood Mac",
+   "artists": [
+    "Fleetwood Mac"
+   ],
+   "album": "Fleetwood Mac",
+   "year": 1975,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 129,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 252.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/168e04be2c.m4a",
+   "cover": "library/covers/168e04be2c.jpg",
+   "color": "#6c6a6d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:47:57Z",
+   "mime": "audio/mp4",
+   "size": 4089667,
+   "storage": "release",
+   "lufs": -16.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:0xGPi-Al3zQ",
+   "story": "library/stories/168e04be2c.jpg"
+  },
+  {
+   "id": "fac81646f4",
+   "title": "Landslide",
+   "artist": "Fleetwood Mac",
+   "artists": [
+    "Fleetwood Mac"
+   ],
+   "album": "Fleetwood Mac",
+   "year": 1975,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/fac81646f4.m4a",
+   "cover": "library/covers/fac81646f4.jpg",
+   "color": "#6c6a6d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:47:48Z",
+   "mime": "audio/mp4",
+   "size": 3228239,
+   "storage": "release",
+   "lufs": -21.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:k4M53xndqiU",
+   "story": "library/stories/fac81646f4.jpg"
+  },
+  {
+   "id": "0448ae5b5a",
+   "title": "The Chain (2004 Remaster)",
+   "artist": "Fleetwood Mac",
+   "artists": [
+    "Fleetwood Mac"
+   ],
+   "album": "Fleetwood Mac 1975 to 1987",
+   "year": 1974,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 151,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0448ae5b5a.m4a",
+   "cover": "library/covers/0448ae5b5a.jpg",
+   "color": "#672837",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:47:39Z",
+   "mime": "audio/mp4",
+   "size": 4365401,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:FhgFtXESdPk",
+   "story": "library/stories/0448ae5b5a.jpg"
+  },
+  {
+   "id": "cf71a8ead9",
+   "title": "Go Your Own Way (2004 Remaster)",
+   "artist": "Fleetwood Mac",
+   "artists": [
+    "Fleetwood Mac"
+   ],
+   "album": "Fleetwood Mac 1975 to 1987",
+   "year": 1976,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cf71a8ead9.m4a",
+   "cover": "library/covers/cf71a8ead9.jpg",
+   "color": "#672837",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:47:29Z",
+   "mime": "audio/mp4",
+   "size": 3618051,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:MTIkFwMuiTw",
+   "story": "library/stories/cf71a8ead9.jpg"
+  },
+  {
+   "id": "22525f96bb",
+   "title": "You Can't Always Get What You Want",
+   "artist": "The Rolling Stones",
+   "artists": [
+    "The Rolling Stones"
+   ],
+   "album": "Hot Rocks 1964-1971",
+   "year": 1969,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 185,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 448.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/22525f96bb.m4a",
+   "cover": "library/covers/22525f96bb.jpg",
+   "color": "#001d8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:47:20Z",
+   "mime": "audio/mp4",
+   "size": 7258761,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:jv9sDn_2XkI",
+   "story": "library/stories/22525f96bb.jpg"
+  },
+  {
+   "id": "40101043d0",
+   "title": "Ruby Tuesday",
+   "artist": "The Rolling Stones",
+   "artists": [
+    "The Rolling Stones"
+   ],
+   "album": "Between the Buttons",
+   "year": 1967,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.55,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/40101043d0.m4a",
+   "cover": "library/covers/40101043d0.jpg",
+   "color": "#14afeb",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:47:09Z",
+   "mime": "audio/mp4",
+   "size": 3131730,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:mAyj9q2quYc",
+   "story": "library/stories/40101043d0.jpg"
+  },
+  {
+   "id": "cd6ccb725a",
+   "title": "Wild Horses (2005 Digital Remaster)",
+   "artist": "The Rolling Stones",
+   "artists": [
+    "The Rolling Stones"
+   ],
+   "album": "Made In The Shade (2005 Digital Remaster)",
+   "year": 2008,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.82,
+   "danceability": 0.87,
+   "bpm": 149,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 340.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cd6ccb725a.m4a",
+   "cover": "library/covers/cd6ccb725a.jpg",
+   "color": "#bd3b2c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:47:01Z",
+   "mime": "audio/mp4",
+   "size": 5508085,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:nY_GgPi5eCM",
+   "story": "library/stories/cd6ccb725a.jpg"
+  },
+  {
+   "id": "1068624ccf",
+   "title": "Start Me Up (Remastered 2009)",
+   "artist": "The Rolling Stones",
+   "artists": [
+    "The Rolling Stones"
+   ],
+   "album": "Forty Licks",
+   "year": 1981,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "sad",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 122,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1068624ccf.m4a",
+   "cover": "library/covers/1068624ccf.jpg",
+   "color": "#f5a20a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:46:51Z",
+   "mime": "audio/mp4",
+   "size": 3447554,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:VRwn2DeXhLs",
+   "story": "library/stories/1068624ccf.jpg"
+  },
+  {
+   "id": "3d17377331",
+   "title": "Miss You",
+   "artist": "The Rolling Stones",
+   "artists": [
+    "The Rolling Stones"
+   ],
+   "album": "Some Girls (Remastered 2011)",
+   "year": 1978,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 288.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3d17377331.m4a",
+   "cover": "library/covers/3d17377331.jpg",
+   "color": "#662937",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:46:41Z",
+   "mime": "audio/mp4",
+   "size": 4670618,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:PKVXSo9ROpg",
+   "story": "library/stories/3d17377331.jpg"
+  },
+  {
+   "id": "307fe93960",
+   "title": "Gimme Shelter",
+   "artist": "The Rolling Stones",
+   "artists": [
+    "The Rolling Stones"
+   ],
+   "album": "Hot Rocks 1964-1971",
+   "year": 1969,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 270.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/307fe93960.m4a",
+   "cover": "library/covers/307fe93960.jpg",
+   "color": "#001d8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:46:31Z",
+   "mime": "audio/mp4",
+   "size": 4370193,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:QeglgSWKSIY",
+   "story": "library/stories/307fe93960.jpg"
+  },
+  {
+   "id": "a4a63bdcdc",
+   "title": "Sympathy For The Devil (50th Anniversary Edition)",
+   "artist": "The Rolling Stones",
+   "artists": [
+    "The Rolling Stones"
+   ],
+   "album": "Sympathy for the Devil (Remix)",
+   "year": 1968,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 378.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a4a63bdcdc.m4a",
+   "cover": "library/covers/a4a63bdcdc.jpg",
+   "color": "#a96a38",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:46:22Z",
+   "mime": "audio/mp4",
+   "size": 6117168,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:uWepTCBBnLo",
+   "story": "library/stories/a4a63bdcdc.jpg"
+  },
+  {
+   "id": "c0683e4bdd",
+   "title": "(I Can't Get No) Satisfaction (Mono)",
+   "artist": "The Rolling Stones",
+   "artists": [
+    "The Rolling Stones"
+   ],
+   "album": "Hot Rocks 1964-1971",
+   "year": 1966,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c0683e4bdd.m4a",
+   "cover": "library/covers/c0683e4bdd.jpg",
+   "color": "#001d8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:46:10Z",
+   "mime": "audio/mp4",
+   "size": 3605275,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:eUpb-ALfUzc",
+   "story": "library/stories/c0683e4bdd.jpg"
+  },
+  {
+   "id": "b49b539601",
+   "title": "Angie (Remastered 2009)",
+   "artist": "The Rolling Stones",
+   "artists": [
+    "The Rolling Stones"
+   ],
+   "album": "Forty Licks",
+   "year": 1973,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 139,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 272.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b49b539601.m4a",
+   "cover": "library/covers/b49b539601.jpg",
+   "color": "#f5a20a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:46:00Z",
+   "mime": "audio/mp4",
+   "size": 4400632,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:aVLBF-UKevY",
+   "story": "library/stories/b49b539601.jpg"
+  },
+  {
+   "id": "a9b21d2f4e",
+   "title": "Paint It Black",
+   "artist": "The Rolling Stones",
+   "artists": [
+    "The Rolling Stones"
+   ],
+   "album": "Aftermath (US Version)",
+   "year": 1966,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 159,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 202.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a9b21d2f4e.m4a",
+   "cover": "library/covers/a9b21d2f4e.jpg",
+   "color": "#23536c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:45:50Z",
+   "mime": "audio/mp4",
+   "size": 3272934,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:170sceOWWXc",
+   "story": "library/stories/a9b21d2f4e.jpg"
+  },
+  {
+   "id": "c2e9731a29",
+   "title": "Eleanor Rigby (Remastered 2009)",
+   "artist": "The Beatles",
+   "artists": [
+    "The Beatles"
+   ],
+   "album": "Revolver (Remastered)",
+   "year": 1966,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.82,
+   "danceability": 0.87,
+   "bpm": 137,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 126.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c2e9731a29.m4a",
+   "cover": "library/covers/c2e9731a29.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:45:41Z",
+   "mime": "audio/mp4",
+   "size": 2048249,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:wbxTlxuECJA",
+   "story": "library/stories/c2e9731a29.jpg"
+  },
+  {
+   "id": "2645705973",
+   "title": "In My Life (Remastered 2009)",
+   "artist": "The Beatles",
+   "artists": [
+    "The Beatles"
+   ],
+   "album": "Rubber Soul (Remastered 2009)",
+   "year": 1965,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 146.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2645705973.m4a",
+   "cover": "library/covers/2645705973.jpg",
+   "color": "#0a8547",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:45:32Z",
+   "mime": "audio/mp4",
+   "size": 2368574,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:YBcdt6DsLQA",
+   "story": "library/stories/2645705973.jpg"
+  },
+  {
+   "id": "ed7d0d3572",
+   "title": "Us and Them",
+   "artist": "Pink Floyd",
+   "artists": [
+    "Pink Floyd"
+   ],
+   "album": "The Dark Side of the Moon (50th Anniversary) [Remastered]",
+   "year": 1973,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 459.5,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ed7d0d3572.m4a",
+   "cover": "library/covers/ed7d0d3572.jpg",
+   "color": "#3a544e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:45:25Z",
+   "mime": "audio/mp4",
+   "size": 7293676,
+   "storage": "release",
+   "lufs": -14.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:5wth9BScmGY",
+   "story": "library/stories/ed7d0d3572.jpg"
+  },
+  {
+   "id": "1f43ca1933",
+   "title": "Breathe (In the Air)",
+   "artist": "Pink Floyd",
+   "artists": [
+    "Pink Floyd"
+   ],
+   "album": "The Dark Side of the Moon (50th Anniversary) [Remastered]",
+   "year": 1973,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 242.79,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1f43ca1933.m4a",
+   "cover": "library/covers/1f43ca1933.jpg",
+   "color": "#3a544e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:45:09Z",
+   "mime": "audio/mp4",
+   "size": 3927852,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:_396y7Vk9NA",
+   "story": "library/stories/1f43ca1933.jpg"
+  },
+  {
+   "id": "c3d2d09d8b",
+   "title": "Hey You",
+   "artist": "Pink Floyd",
+   "artists": [
+    "Pink Floyd"
+   ],
+   "album": "The Wall",
+   "year": 1979,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 289.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c3d2d09d8b.m4a",
+   "cover": "library/covers/c3d2d09d8b.jpg",
+   "color": "#ff0080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:45:00Z",
+   "mime": "audio/mp4",
+   "size": 4678857,
+   "storage": "release",
+   "lufs": -13.6,
+   "gain": -0.4,
+   "via": "audio",
+   "fileKey": "yt:pPrte-OhUh4",
+   "story": "library/stories/c3d2d09d8b.jpg"
+  },
+  {
+   "id": "bd4f131eb3",
+   "title": "Money",
+   "artist": "Pink Floyd",
+   "artists": [
+    "Pink Floyd"
+   ],
+   "album": "Echoes: The Best of Pink Floyd",
+   "year": 1973,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 277.22,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bd4f131eb3.m4a",
+   "cover": "library/covers/bd4f131eb3.jpg",
+   "color": "#58606e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:44:46Z",
+   "mime": "audio/mp4",
+   "size": 4484358,
+   "storage": "release",
+   "lufs": -22.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:q9NtWkikVAE",
+   "story": "library/stories/bd4f131eb3.jpg"
+  },
+  {
+   "id": "5fc6198f43",
+   "title": "Shine On You Crazy Diamond (Pts. 1-5)",
+   "artist": "Pink Floyd",
+   "artists": [
+    "Pink Floyd"
+   ],
+   "album": "Wish You Were Here",
+   "year": 1975,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 813.02,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5fc6198f43.m4a",
+   "cover": "library/covers/5fc6198f43.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:44:36Z",
+   "mime": "audio/mp4",
+   "size": 13149565,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:Tu7oq3VNgpY",
+   "story": "library/stories/5fc6198f43.jpg"
+  },
+  {
+   "id": "daba998e5f",
+   "title": "High Hopes",
+   "artist": "Pink Floyd",
+   "artists": [
+    "Pink Floyd"
+   ],
+   "album": "The Division Bell",
+   "year": 1994,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 465.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/daba998e5f.m4a",
+   "cover": "library/covers/daba998e5f.jpg",
+   "color": "#35618f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:44:20Z",
+   "mime": "audio/mp4",
+   "size": 7535820,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:pCrQMvoMVHk",
+   "story": "library/stories/daba998e5f.jpg"
+  },
+  {
+   "id": "1c02fbcb19",
+   "title": "Time",
+   "artist": "Pink Floyd",
+   "artists": [
+    "Pink Floyd"
+   ],
+   "album": "Echoes: The Best of Pink Floyd",
+   "year": 1973,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 401.38,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1c02fbcb19.m4a",
+   "cover": "library/covers/1c02fbcb19.jpg",
+   "color": "#58606e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:44:05Z",
+   "mime": "audio/mp4",
+   "size": 6492279,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:80LhtHY_fHw",
+   "story": "library/stories/1c02fbcb19.jpg"
+  },
+  {
+   "id": "13c0c32095",
+   "title": "Another Brick in the Wall (Part 2)",
+   "artist": "Celtic Pink Floyd",
+   "artists": [
+    "Celtic Pink Floyd"
+   ],
+   "album": "Celtic Pink Floyd",
+   "year": 2011,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "sad",
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.35,
+   "danceability": 0.4,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/13c0c32095.m4a",
+   "cover": "library/covers/13c0c32095.jpg",
+   "color": "#5b5a5a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:43:55Z",
+   "mime": "audio/mp4",
+   "size": 3641332,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:5KreU8XZ7Kk",
+   "story": "library/stories/13c0c32095.jpg"
+  },
+  {
+   "id": "d256a26960",
+   "title": "Comfortably Numb",
+   "artist": "Pink Floyd",
+   "artists": [
+    "Pink Floyd"
+   ],
+   "album": "Echoes: The Best of Pink Floyd",
+   "year": 1979,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.82,
+   "danceability": 0.87,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 412.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d256a26960.m4a",
+   "cover": "library/covers/d256a26960.jpg",
+   "color": "#58606e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:43:47Z",
+   "mime": "audio/mp4",
+   "size": 6678263,
+   "storage": "release",
+   "lufs": -5.9,
+   "gain": -8.1,
+   "via": "audio",
+   "fileKey": "yt:4FLjT5V5Hog",
+   "story": "library/stories/d256a26960.jpg"
+  },
   {
    "id": "e91afa7fec",
    "title": "Wish You Were Here",
