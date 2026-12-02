@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-01T20:24:29Z",
- "count": 1946,
+ "updatedAt": "2026-12-02T02:11:49Z",
+ "count": 2004,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -7007,7 +7007,9 @@
    "albums": 166,
    "ytPhotoChecked": "2026-11-28T09:27:36Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCvY1eVE6lTebXsdFbbXUtkQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCvY1eVE6lTebXsdFbbXUtkQ",
+   "itunesId": 551695,
+   "apple": "https://music.apple.com/us/artist/david-bowie/551695"
   },
   "Kiki Dee": {
    "aliases": [],
@@ -12905,9 +12907,2682 @@
   "МаксМ555": {
    "aliases": [],
    "verified": false
+  },
+  "Prince": {
+   "aliases": [],
+   "verified": true,
+   "itunesId": 659587,
+   "apple": "https://music.apple.com/us/artist/prince-the-revolution/659587",
+   "checked": "2026-12-02T01:59:57Z",
+   "verifiedAt": "2026-12-02T01:59:57Z",
+   "deezerId": 1878,
+   "deezer": "https://www.deezer.com/artist/1878",
+   "image": "library/artists/prince.jpg",
+   "color": "#4f4f4f",
+   "fans": 1387035,
+   "albums": 96
+  },
+  "The Revolution": {
+   "aliases": [],
+   "verified": false
+  },
+  "Prince And The Revolution": {
+   "aliases": [],
+   "verified": false
+  },
+  "Mariah Carey": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 65,
+   "itunesId": 91853,
+   "deezer": "https://www.deezer.com/artist/65",
+   "apple": "https://music.apple.com/us/artist/mariah-carey/91853",
+   "image": "library/artists/mariah-carey.jpg",
+   "color": "#906f4c",
+   "checked": "2026-12-02T02:02:27Z",
+   "verifiedAt": "2026-12-02T02:02:27Z",
+   "fans": 3475082,
+   "albums": 123
+  },
+  "Karaoke - Celine Dion": {
+   "aliases": [],
+   "verified": false
   }
  },
  "songs": [
+  {
+   "id": "ec7b7d8c68",
+   "title": "Crazy In Love",
+   "artist": "Beyoncé, JAŸ-Z",
+   "artists": [
+    "Beyoncé",
+    "JAŸ-Z"
+   ],
+   "album": "Bridget Jones: The Edge of Reason (Original Motion Picture Soundtrack)",
+   "year": 2003,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ec7b7d8c68.m4a",
+   "cover": "library/covers/ec7b7d8c68.jpg",
+   "color": "#d2592d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:11:49Z",
+   "mime": "audio/mp4",
+   "size": 3820830,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:T6xbOPSUe8M",
+   "story": "library/stories/ec7b7d8c68.jpg"
+  },
+  {
+   "id": "8952fd495c",
+   "title": "Disturbia",
+   "artist": "Rihanna",
+   "artists": [
+    "Rihanna"
+   ],
+   "album": "Good Girl Gone Bad: Reloaded",
+   "year": 2008,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "party",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8952fd495c.m4a",
+   "cover": "library/covers/8952fd495c.jpg",
+   "color": "#609a9e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:11:34Z",
+   "mime": "audio/mp4",
+   "size": 3860986,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:wmGjajXDHKo",
+   "story": "library/stories/8952fd495c.jpg"
+  },
+  {
+   "id": "684f27f509",
+   "title": "Love On The Brain",
+   "artist": "Rihanna",
+   "artists": [
+    "Rihanna"
+   ],
+   "album": "ANTI",
+   "year": 2016,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 172,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 224.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/684f27f509.m4a",
+   "cover": "library/covers/684f27f509.jpg",
+   "color": "#e31c23",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:11:19Z",
+   "mime": "audio/mp4",
+   "size": 3624393,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:QMP-o8WXSPM",
+   "story": "library/stories/684f27f509.jpg"
+  },
+  {
+   "id": "154fb6a706",
+   "title": "Work",
+   "artist": "Rihanna, Drake",
+   "artists": [
+    "Rihanna",
+    "Drake"
+   ],
+   "album": "ANTI",
+   "year": 2016,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 184,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 219.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/154fb6a706.m4a",
+   "cover": "library/covers/154fb6a706.jpg",
+   "color": "#e31c23",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:11:08Z",
+   "mime": "audio/mp4",
+   "size": 3548532,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:QKPxNQfrtzU",
+   "story": "library/stories/154fb6a706.jpg"
+  },
+  {
+   "id": "43853923a7",
+   "title": "Only Girl (In The World)",
+   "artist": "Rihanna",
+   "artists": [
+    "Rihanna"
+   ],
+   "album": "Loud (Deluxe)",
+   "year": 2010,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/43853923a7.m4a",
+   "cover": "library/covers/43853923a7.jpg",
+   "color": "#b82170",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:10:55Z",
+   "mime": "audio/mp4",
+   "size": 3810491,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:JhCA0y_ya6w",
+   "story": "library/stories/43853923a7.jpg"
+  },
+  {
+   "id": "872ea7fe03",
+   "title": "We Found Love",
+   "artist": "Rihanna, Calvin Harris",
+   "artists": [
+    "Rihanna",
+    "Calvin Harris"
+   ],
+   "album": "Talk That Talk",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/872ea7fe03.m4a",
+   "cover": "library/covers/872ea7fe03.jpg",
+   "color": "#f0970f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:10:42Z",
+   "mime": "audio/mp4",
+   "size": 3482835,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:n6N1_sxlBU8",
+   "story": "library/stories/872ea7fe03.jpg"
+  },
+  {
+   "id": "48d0ec2a64",
+   "title": "What a Girl Wants",
+   "artist": "Christina Aguilera",
+   "artists": [
+    "Christina Aguilera"
+   ],
+   "album": "Christina Aguilera (Expanded Edition)",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 142,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/48d0ec2a64.m4a",
+   "cover": "library/covers/48d0ec2a64.jpg",
+   "color": "#8f5a50",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:10:32Z",
+   "mime": "audio/mp4",
+   "size": 3492242,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:_vLdHpLdwWo",
+   "story": "library/stories/48d0ec2a64.jpg"
+  },
+  {
+   "id": "3f468c7f38",
+   "title": "Come on over Baby (All I Want Is You) (Radio Version)",
+   "artist": "Christina Aguilera",
+   "artists": [
+    "Christina Aguilera"
+   ],
+   "album": "Christina Aguilera (Expanded Edition)",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 119,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 203.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3f468c7f38.m4a",
+   "cover": "library/covers/3f468c7f38.jpg",
+   "color": "#8f5a50",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:10:21Z",
+   "mime": "audio/mp4",
+   "size": 3290273,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:o_1m7ZFK60I",
+   "story": "library/stories/3f468c7f38.jpg"
+  },
+  {
+   "id": "ab0d20599b",
+   "title": "(God Must Have Spent) A Little More Time On You",
+   "artist": "*NSYNC",
+   "artists": [
+    "*NSYNC"
+   ],
+   "album": "Totally Hits",
+   "year": 1997,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 275.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ab0d20599b.m4a",
+   "cover": "library/covers/ab0d20599b.jpg",
+   "color": "#4b649c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:10:07Z",
+   "mime": "audio/mp4",
+   "size": 4454348,
+   "storage": "release",
+   "lufs": -16.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:X0puaQ_-zOk",
+   "story": "library/stories/ab0d20599b.jpg"
+  },
+  {
+   "id": "f07d22a5dc",
+   "title": "Drowning",
+   "artist": "Backstreet Boys",
+   "artists": [
+    "Backstreet Boys"
+   ],
+   "album": "The Hits - Chapter One",
+   "year": 2001,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 142,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 267.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f07d22a5dc.m4a",
+   "cover": "library/covers/f07d22a5dc.jpg",
+   "color": "#9f8060",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:09:56Z",
+   "mime": "audio/mp4",
+   "size": 4323631,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:QUdmuj-joCg",
+   "story": "library/stories/f07d22a5dc.jpg"
+  },
+  {
+   "id": "130846dff1",
+   "title": "Take A Chance On Me",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "ABBA: The Album",
+   "year": 1977,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 106,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/130846dff1.m4a",
+   "cover": "library/covers/130846dff1.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:09:42Z",
+   "mime": "audio/mp4",
+   "size": 3946930,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:DkkQ8dCPiwA",
+   "story": "library/stories/130846dff1.jpg"
+  },
+  {
+   "id": "5134decbdf",
+   "title": "Chiquitita",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "ABBA Gold: Greatest Hits",
+   "year": 1979,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 326.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5134decbdf.m4a",
+   "cover": "library/covers/5134decbdf.jpg",
+   "color": "#005a8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:09:27Z",
+   "mime": "audio/mp4",
+   "size": 5279198,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:8WyfVoFM9As",
+   "story": "library/stories/5134decbdf.jpg"
+  },
+  {
+   "id": "10fda1f99b",
+   "title": "Fernando",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "Arrival (Bonus Track Version)",
+   "year": 1976,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 252.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/10fda1f99b.m4a",
+   "cover": "library/covers/10fda1f99b.jpg",
+   "color": "#927656",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:09:15Z",
+   "mime": "audio/mp4",
+   "size": 4092939,
+   "storage": "release",
+   "lufs": -11.8,
+   "gain": -2.2,
+   "via": "audio",
+   "fileKey": "yt:b-U3-Sla8GM",
+   "story": "library/stories/10fda1f99b.jpg"
+  },
+  {
+   "id": "e7a0b802a5",
+   "title": "Waterloo",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "ABBA Gold: Greatest Hits",
+   "year": 1974,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 146,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 166.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e7a0b802a5.m4a",
+   "cover": "library/covers/e7a0b802a5.jpg",
+   "color": "#005a8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:08:48Z",
+   "mime": "audio/mp4",
+   "size": 2687101,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:9y-8ZiAJiQo",
+   "story": "library/stories/e7a0b802a5.jpg"
+  },
+  {
+   "id": "7781e33067",
+   "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "ABBA Gold: Greatest Hits",
+   "year": 1979,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 292.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7781e33067.m4a",
+   "cover": "library/covers/7781e33067.jpg",
+   "color": "#005a8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:08:32Z",
+   "mime": "audio/mp4",
+   "size": 4734380,
+   "storage": "release",
+   "lufs": -12.3,
+   "gain": -1.7,
+   "via": "audio",
+   "fileKey": "yt:pa2j0Bh83ms",
+   "story": "library/stories/7781e33067.jpg"
+  },
+  {
+   "id": "f2951c9f34",
+   "title": "The Winner Takes It All",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "ABBA Gold: Greatest Hits",
+   "year": 1980,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 294.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f2951c9f34.m4a",
+   "cover": "library/covers/f2951c9f34.jpg",
+   "color": "#005a8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:07:39Z",
+   "mime": "audio/mp4",
+   "size": 4768442,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:WbnG3eAGb6Y",
+   "story": "library/stories/f2951c9f34.jpg"
+  },
+  {
+   "id": "853d3b5ea2",
+   "title": "Mamma Mia",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "ABBA (Bonus Track Version)",
+   "year": 1975,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 137,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/853d3b5ea2.m4a",
+   "cover": "library/covers/853d3b5ea2.jpg",
+   "color": "#e9b616",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:07:27Z",
+   "mime": "audio/mp4",
+   "size": 3450914,
+   "storage": "release",
+   "lufs": -11.0,
+   "gain": -3.0,
+   "via": "audio",
+   "fileKey": "yt:KMViJKmAV4M",
+   "story": "library/stories/853d3b5ea2.jpg"
+  },
+  {
+   "id": "365e43675f",
+   "title": "Dancing Queen",
+   "artist": "ABBA",
+   "artists": [
+    "ABBA"
+   ],
+   "album": "ABBA Gold: Greatest Hits",
+   "year": 1976,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 201,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/365e43675f.m4a",
+   "cover": "library/covers/365e43675f.jpg",
+   "color": "#005a8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:07:15Z",
+   "mime": "audio/mp4",
+   "size": 3728049,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:YkLLcIKhJ64",
+   "story": "library/stories/365e43675f.jpg"
+  },
+  {
+   "id": "b9f09870a7",
+   "title": "The Show Must Go On",
+   "artist": "Queen",
+   "artists": [
+    "Queen"
+   ],
+   "album": "Innuendo (Deluxe Edition)",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 277.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b9f09870a7.m4a",
+   "cover": "library/covers/b9f09870a7.jpg",
+   "color": "#ff0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:07:05Z",
+   "mime": "audio/mp4",
+   "size": 4492999,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:AeDdPS6jrF8",
+   "story": "library/stories/b9f09870a7.jpg"
+  },
+  {
+   "id": "eeba9a52a7",
+   "title": "Radio Ga Ga",
+   "artist": "Queen",
+   "artists": [
+    "Queen"
+   ],
+   "album": "The Works (Deluxe Edition)",
+   "year": 1984,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "sad",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 371.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/eeba9a52a7.m4a",
+   "cover": "library/covers/eeba9a52a7.jpg",
+   "color": "#dbaa24",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:06:48Z",
+   "mime": "audio/mp4",
+   "size": 6003346,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:g9L-hOwKcHQ",
+   "story": "library/stories/eeba9a52a7.jpg"
+  },
+  {
+   "id": "d489cc8adf",
+   "title": "Another One Bites The Dust",
+   "artist": "Queen",
+   "artists": [
+    "Queen"
+   ],
+   "album": "The Game (Deluxe Edition)",
+   "year": 1980,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 214.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d489cc8adf.m4a",
+   "cover": "library/covers/d489cc8adf.jpg",
+   "color": "#817e80",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:06:37Z",
+   "mime": "audio/mp4",
+   "size": 3473455,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:b72gdhV_rXM",
+   "story": "library/stories/d489cc8adf.jpg"
+  },
+  {
+   "id": "d1f77ad2c5",
+   "title": "Somebody To Love",
+   "artist": "Queen",
+   "artists": [
+    "Queen"
+   ],
+   "album": "A Day At The Races (Deluxe Edition)",
+   "year": 1976,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 162.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d1f77ad2c5.m4a",
+   "cover": "library/covers/d1f77ad2c5.jpg",
+   "color": "#4d4b41",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:06:21Z",
+   "mime": "audio/mp4",
+   "size": 2634541,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:poobWJNbucs",
+   "story": "library/stories/d1f77ad2c5.jpg"
+  },
+  {
+   "id": "f76784e909",
+   "title": "We Will Rock You",
+   "artist": "Queen",
+   "artists": [
+    "Queen"
+   ],
+   "album": "News Of The World (Deluxe Edition)",
+   "year": 1977,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 128.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f76784e909.m4a",
+   "cover": "library/covers/f76784e909.jpg",
+   "color": "#6a8251",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:06:09Z",
+   "mime": "audio/mp4",
+   "size": 2071621,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:6eCIQSHY8UI",
+   "story": "library/stories/f76784e909.jpg"
+  },
+  {
+   "id": "240cad6e02",
+   "title": "China Girl",
+   "artist": "David Bowie",
+   "artists": [
+    "David Bowie"
+   ],
+   "album": "Let's Dance (2018 Remaster)",
+   "year": 1983,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 333.82,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/240cad6e02.m4a",
+   "cover": "library/covers/240cad6e02.jpg",
+   "color": "#8c3b28",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:05:59Z",
+   "mime": "audio/mp4",
+   "size": 5400483,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:wy8Q512awa4",
+   "story": "library/stories/240cad6e02.jpg"
+  },
+  {
+   "id": "9ca09362a5",
+   "title": "Ziggy Stardust",
+   "artist": "David Bowie",
+   "artists": [
+    "David Bowie"
+   ],
+   "album": "ChangesOneBowie (2016 Remaster)",
+   "year": 1972,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9ca09362a5.m4a",
+   "cover": "library/covers/9ca09362a5.jpg",
+   "color": "#827b79",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:05:48Z",
+   "mime": "audio/mp4",
+   "size": 3137368,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:7KEn0uOEILs",
+   "story": "library/stories/9ca09362a5.jpg"
+  },
+  {
+   "id": "38f13e6ecd",
+   "title": "Ashes to Ashes",
+   "artist": "David Bowie",
+   "artists": [
+    "David Bowie"
+   ],
+   "album": "Scary Monsters (And Super Creeps) [2017 Remaster]",
+   "year": 1980,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 266.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/38f13e6ecd.m4a",
+   "cover": "library/covers/38f13e6ecd.jpg",
+   "color": "#5d4a47",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:05:37Z",
+   "mime": "audio/mp4",
+   "size": 4306386,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:1uuorcrtmNY",
+   "story": "library/stories/38f13e6ecd.jpg"
+  },
+  {
+   "id": "5e6e4a484f",
+   "title": "Modern Love",
+   "artist": "David Bowie",
+   "artists": [
+    "David Bowie"
+   ],
+   "album": "Let's Dance (2018 Remaster)",
+   "year": 1983,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 288.34,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5e6e4a484f.m4a",
+   "cover": "library/covers/5e6e4a484f.jpg",
+   "color": "#8c3b28",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:05:26Z",
+   "mime": "audio/mp4",
+   "size": 4665077,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:YhVctfNeTgU",
+   "story": "library/stories/5e6e4a484f.jpg"
+  },
+  {
+   "id": "a989fd5293",
+   "title": "Starman",
+   "artist": "David Bowie",
+   "artists": [
+    "David Bowie"
+   ],
+   "album": "ChangesTwoBowie (2018 Remaster)",
+   "year": 1972,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 254.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a989fd5293.m4a",
+   "cover": "library/covers/a989fd5293.jpg",
+   "color": "#9d6a52",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:05:16Z",
+   "mime": "audio/mp4",
+   "size": 4114467,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:aBKEt3MhNMM",
+   "story": "library/stories/a989fd5293.jpg"
+  },
+  {
+   "id": "ce36f9b8ea",
+   "title": "Let's Dance",
+   "artist": "David Bowie",
+   "artists": [
+    "David Bowie"
+   ],
+   "album": "Let's Dance (2018 Remaster)",
+   "year": 1983,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 457.68,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ce36f9b8ea.m4a",
+   "cover": "library/covers/ce36f9b8ea.jpg",
+   "color": "#8c3b28",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:05:05Z",
+   "mime": "audio/mp4",
+   "size": 7403652,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:gHlwJvPv9C0",
+   "story": "library/stories/ce36f9b8ea.jpg"
+  },
+  {
+   "id": "446801b4f2",
+   "title": "Life on Mars?",
+   "artist": "David Bowie",
+   "artists": [
+    "David Bowie"
+   ],
+   "album": "Hunky Dory (2015 Remaster)",
+   "year": 1971,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/446801b4f2.m4a",
+   "cover": "library/covers/446801b4f2.jpg",
+   "color": "#d4442b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:04:48Z",
+   "mime": "audio/mp4",
+   "size": 3818440,
+   "storage": "release",
+   "lufs": -16.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Enzxdvo8NOk",
+   "story": "library/stories/446801b4f2.jpg"
+  },
+  {
+   "id": "ac40e4e442",
+   "title": "Space Oddity",
+   "artist": "David Bowie",
+   "artists": [
+    "David Bowie"
+   ],
+   "album": "Legacy (The Very Best of David Bowie) [Deluxe Edition]",
+   "year": 1969,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 318.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ac40e4e442.m4a",
+   "cover": "library/covers/ac40e4e442.jpg",
+   "color": "#ba2a21",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:04:37Z",
+   "mime": "audio/mp4",
+   "size": 5145250,
+   "storage": "release",
+   "lufs": -13.2,
+   "gain": -0.8,
+   "via": "audio",
+   "fileKey": "yt:5PgdZDXg0z0",
+   "story": "library/stories/ac40e4e442.jpg"
+  },
+  {
+   "id": "aeee7c8239",
+   "title": "\"Heroes\"",
+   "artist": "David Bowie",
+   "artists": [
+    "David Bowie"
+   ],
+   "album": "What Goes up - Original Motion Picture Soundtrack",
+   "year": 1977,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 371.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/aeee7c8239.m4a",
+   "cover": "library/covers/aeee7c8239.jpg",
+   "color": "#e3211c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:04:27Z",
+   "mime": "audio/mp4",
+   "size": 6008579,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:YLp2cW7ICCU",
+   "story": "library/stories/aeee7c8239.jpg"
+  },
+  {
+   "id": "8228e6f574",
+   "title": "Don't Let The Sun Go Down On Me (Remastered 1995)",
+   "artist": "Elton John",
+   "artists": [
+    "Elton John"
+   ],
+   "album": "Caribou (Remastered 1995)",
+   "year": 2007,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 336.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8228e6f574.m4a",
+   "cover": "library/covers/8228e6f574.jpg",
+   "color": "#2b8dc6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:04:16Z",
+   "mime": "audio/mp4",
+   "size": 5447855,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:TxipVM_0CBA",
+   "story": "library/stories/8228e6f574.jpg"
+  },
+  {
+   "id": "d730dde493",
+   "title": "Think Twice",
+   "artist": "Karaoke - Celine Dion",
+   "artists": [
+    "Karaoke - Celine Dion"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 263.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d730dde493.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:04:05Z",
+   "mime": "audio/mp4",
+   "size": 4267627,
+   "storage": "release",
+   "lufs": -20.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:zl5opqpaEPY",
+   "story": "library/stories/d730dde493.jpg"
+  },
+  {
+   "id": "b7c1b4b749",
+   "title": "Touch My Body",
+   "artist": "Mariah Carey",
+   "artists": [
+    "Mariah Carey"
+   ],
+   "album": "E=MC2 (Deluxe Version)",
+   "year": 2008,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b7c1b4b749.m4a",
+   "cover": "library/covers/b7c1b4b749.jpg",
+   "color": "#906081",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:03:53Z",
+   "mime": "audio/mp4",
+   "size": 3313174,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:8gQA4-1G5tc",
+   "story": "library/stories/b7c1b4b749.jpg"
+  },
+  {
+   "id": "02593c96eb",
+   "title": "My All",
+   "artist": "Mariah Carey",
+   "artists": [
+    "Mariah Carey"
+   ],
+   "album": "Butterfly",
+   "year": 1997,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "party",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 108,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/02593c96eb.m4a",
+   "cover": "library/covers/02593c96eb.jpg",
+   "color": "#875a34",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:03:40Z",
+   "mime": "audio/mp4",
+   "size": 3736684,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:3ZdbHUolTi8",
+   "story": "library/stories/02593c96eb.jpg"
+  },
+  {
+   "id": "e3c06e7a81",
+   "title": "Vision of Love",
+   "artist": "Mariah Carey",
+   "artists": [
+    "Mariah Carey"
+   ],
+   "album": "Mariah Carey",
+   "year": 1990,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 209.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e3c06e7a81.m4a",
+   "cover": "library/covers/e3c06e7a81.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:03:30Z",
+   "mime": "audio/mp4",
+   "size": 3386699,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:KjZHh_C7IEo",
+   "story": "library/stories/e3c06e7a81.jpg"
+  },
+  {
+   "id": "bc302c6974",
+   "title": "Dreamlover",
+   "artist": "Mariah Carey",
+   "artists": [
+    "Mariah Carey"
+   ],
+   "album": "Greatest Hits",
+   "year": 1993,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/bc302c6974.m4a",
+   "cover": "library/covers/bc302c6974.jpg",
+   "color": "#855226",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:03:19Z",
+   "mime": "audio/mp4",
+   "size": 3845573,
+   "storage": "release",
+   "lufs": -15.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:nNF_7UieFYQ",
+   "story": "library/stories/bc302c6974.jpg"
+  },
+  {
+   "id": "d26a464c06",
+   "title": "Emotions",
+   "artist": "Mariah Carey",
+   "artists": [
+    "Mariah Carey"
+   ],
+   "album": "Greatest Hits",
+   "year": 1991,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 115,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 248.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d26a464c06.m4a",
+   "cover": "library/covers/d26a464c06.jpg",
+   "color": "#855226",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:03:09Z",
+   "mime": "audio/mp4",
+   "size": 4014187,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:0BEf5AWLvJc",
+   "story": "library/stories/d26a464c06.jpg"
+  },
+  {
+   "id": "d1f408c3a2",
+   "title": "We Belong Together",
+   "artist": "Mariah Carey",
+   "artists": [
+    "Mariah Carey"
+   ],
+   "album": "The Emancipation Of Mimi",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 201.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d1f408c3a2.m4a",
+   "cover": "library/covers/d1f408c3a2.jpg",
+   "color": "#00478f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:02:58Z",
+   "mime": "audio/mp4",
+   "size": 3259039,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:PrRj_FXclKQ",
+   "story": "library/stories/d1f408c3a2.jpg"
+  },
+  {
+   "id": "c8733cf727",
+   "title": "Always Be My Baby",
+   "artist": "Mariah Carey",
+   "artists": [
+    "Mariah Carey"
+   ],
+   "album": "Daydream",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 158,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c8733cf727.m4a",
+   "cover": "library/covers/c8733cf727.jpg",
+   "color": "#8f0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:02:46Z",
+   "mime": "audio/mp4",
+   "size": 4176648,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:kkB4qTpRx_E",
+   "story": "library/stories/c8733cf727.jpg"
+  },
+  {
+   "id": "afe1b13001",
+   "title": "Fantasy",
+   "artist": "Mariah Carey",
+   "artists": [
+    "Mariah Carey"
+   ],
+   "album": "Greatest Hits",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 102,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/afe1b13001.m4a",
+   "cover": "library/covers/afe1b13001.jpg",
+   "color": "#855226",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:02:33Z",
+   "mime": "audio/mp4",
+   "size": 3939711,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:1Irny35dRJo",
+   "story": "library/stories/afe1b13001.jpg"
+  },
+  {
+   "id": "425128cc32",
+   "title": "Where Do Broken Hearts Go",
+   "artist": "Whitney Houston",
+   "artists": [
+    "Whitney Houston"
+   ],
+   "album": "Whitney",
+   "year": 1987,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "sad",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 277.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/425128cc32.m4a",
+   "cover": "library/covers/425128cc32.jpg",
+   "color": "#bb5744",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:02:21Z",
+   "mime": "audio/mp4",
+   "size": 4491382,
+   "storage": "release",
+   "lufs": -15.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:XxfYsZksPyw",
+   "story": "library/stories/425128cc32.jpg"
+  },
+  {
+   "id": "10dbe4e522",
+   "title": "Exhale (Shoop Shoop)",
+   "artist": "Whitney Houston",
+   "artists": [
+    "Whitney Houston"
+   ],
+   "album": "Exhale",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 138,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 201.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/10dbe4e522.m4a",
+   "cover": "library/covers/10dbe4e522.jpg",
+   "color": "#b15a4e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:02:10Z",
+   "mime": "audio/mp4",
+   "size": 3261654,
+   "storage": "release",
+   "lufs": -11.5,
+   "gain": -2.5,
+   "via": "audio",
+   "fileKey": "yt:6kcGKiCyC0s",
+   "story": "library/stories/10dbe4e522.jpg"
+  },
+  {
+   "id": "8d9aa20873",
+   "title": "Nothing Compares 2 U",
+   "artist": "Prince",
+   "artists": [
+    "Prince"
+   ],
+   "album": "Nothing Compares 2 U",
+   "year": 1993,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 123,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 280.74,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8d9aa20873.m4a",
+   "cover": "library/covers/8d9aa20873.jpg",
+   "color": "#2e2971",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:01:59Z",
+   "mime": "audio/mp4",
+   "size": 4542184,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:wyo74f6NWwY",
+   "story": "library/stories/8d9aa20873.jpg"
+  },
+  {
+   "id": "736d1fcf81",
+   "title": "Diamonds and Pearls",
+   "artist": "Prince",
+   "artists": [
+    "Prince"
+   ],
+   "album": "Diamonds and Pearls",
+   "year": 1991,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 293.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/736d1fcf81.m4a",
+   "cover": "library/covers/736d1fcf81.jpg",
+   "color": "#c66e39",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:01:47Z",
+   "mime": "audio/mp4",
+   "size": 4747959,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:abACpxkxJhY",
+   "story": "library/stories/736d1fcf81.jpg"
+  },
+  {
+   "id": "c3eede78cd",
+   "title": "Let's Go Crazy (Special Dance Mix)",
+   "artist": "Prince",
+   "artists": [
+    "Prince"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 455.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c3eede78cd.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:01:35Z",
+   "mime": "audio/mp4",
+   "size": 7361559,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:T6qS0ULoC2A",
+   "story": "library/stories/c3eede78cd.jpg"
+  },
+  {
+   "id": "9be268ef13",
+   "title": "Cream (Take 2)",
+   "artist": "Prince",
+   "artists": [
+    "Prince"
+   ],
+   "album": "Diamonds And Pearls (Super Deluxe Edition)",
+   "year": 1991,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 290.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9be268ef13.m4a",
+   "cover": "library/covers/9be268ef13.jpg",
+   "color": "#2d87d2",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:01:23Z",
+   "mime": "audio/mp4",
+   "size": 4700310,
+   "storage": "release",
+   "lufs": -14.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:0KD6M4jTrcQ",
+   "story": "library/stories/9be268ef13.jpg"
+  },
+  {
+   "id": "f40962d09a",
+   "title": "Raspberry Beret",
+   "artist": "Prince, Prince And The Revolution",
+   "artists": [
+    "Prince",
+    "Prince And The Revolution"
+   ],
+   "album": "Around The World In A Day",
+   "year": 1985,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/f40962d09a.m4a",
+   "cover": "library/covers/f40962d09a.jpg",
+   "color": "#416d90",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:01:13Z",
+   "mime": "audio/mp4",
+   "size": 3481741,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:mbi49VO_7ls",
+   "story": "library/stories/f40962d09a.jpg"
+  },
+  {
+   "id": "d0f42366af",
+   "title": "Little Red Corvette",
+   "artist": "Prince",
+   "artists": [
+    "Prince"
+   ],
+   "album": "1999 (2019 Remaster)",
+   "year": 1982,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "calm",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 303.54,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d0f42366af.m4a",
+   "cover": "library/covers/d0f42366af.jpg",
+   "color": "#563ec1",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:00:58Z",
+   "mime": "audio/mp4",
+   "size": 4910943,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:OUZyb7YeEYA",
+   "story": "library/stories/d0f42366af.jpg"
+  },
+  {
+   "id": "5318d67007",
+   "title": "1999",
+   "artist": "Prince",
+   "artists": [
+    "Prince"
+   ],
+   "album": "The Hits/The B-Sides",
+   "year": 1982,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "party",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5318d67007.m4a",
+   "cover": "library/covers/5318d67007.jpg",
+   "color": "#ee8811",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:00:42Z",
+   "mime": "audio/mp4",
+   "size": 3646543,
+   "storage": "release",
+   "lufs": -15.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:UWC4X_rTRsA",
+   "story": "library/stories/5318d67007.jpg"
+  },
+  {
+   "id": "e83ea74511",
+   "title": "When Doves Cry (2015 Paisley Park Remaster)",
+   "artist": "Prince, The Revolution",
+   "artists": [
+    "Prince",
+    "The Revolution"
+   ],
+   "album": "Purple Rain (Deluxe)",
+   "year": 1984,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 353.55,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/e83ea74511.m4a",
+   "cover": "library/covers/e83ea74511.jpg",
+   "color": "#976a68",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:00:28Z",
+   "mime": "audio/mp4",
+   "size": 5718721,
+   "storage": "release",
+   "lufs": -18.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:MtHV9ti4W34",
+   "story": "library/stories/e83ea74511.jpg"
+  },
+  {
+   "id": "4d33d34682",
+   "title": "A Kiss",
+   "artist": "Prince",
+   "artists": [
+    "Prince"
+   ],
+   "album": "Parade (Music from the Motion Picture Under the Cherry Moon)",
+   "year": 1986,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 111,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 293.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/4d33d34682.m4a",
+   "cover": "library/covers/4d33d34682.jpg",
+   "color": "#ffff00",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:00:16Z",
+   "mime": "audio/mp4",
+   "size": 4748233,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:AOTZt_LV6xI",
+   "story": "library/stories/4d33d34682.jpg"
+  },
+  {
+   "id": "3d7111f1d6",
+   "title": "Let's Go Crazy (From \"Purple Rain\")",
+   "artist": "Prince",
+   "artists": [
+    "Prince"
+   ],
+   "album": "Purple Rain (Deluxe Expanded Edition) [2015 Paisley Park Remaster]",
+   "year": 1984,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 283.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3d7111f1d6.m4a",
+   "cover": "library/covers/3d7111f1d6.jpg",
+   "color": "#866064",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:00:05Z",
+   "mime": "audio/mp4",
+   "size": 4582756,
+   "storage": "release",
+   "lufs": -15.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:d0lLDyknUjw",
+   "story": "library/stories/3d7111f1d6.jpg"
+  },
+  {
+   "id": "b25d2167b1",
+   "title": "Live to Tell",
+   "artist": "Madonna",
+   "artists": [
+    "Madonna"
+   ],
+   "album": "True Blue",
+   "year": 1986,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 351.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b25d2167b1.m4a",
+   "cover": "library/covers/b25d2167b1.jpg",
+   "color": "#3d3658",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T01:59:51Z",
+   "mime": "audio/mp4",
+   "size": 5693383,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:lWA2Lt4Se40",
+   "story": "library/stories/b25d2167b1.jpg"
+  },
+  {
+   "id": "b27439699a",
+   "title": "Express Yourself",
+   "artist": "Madonna",
+   "artists": [
+    "Madonna"
+   ],
+   "album": "The Immaculate Collection",
+   "year": 1989,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b27439699a.m4a",
+   "cover": "library/covers/b27439699a.jpg",
+   "color": "#785716",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T01:59:39Z",
+   "mime": "audio/mp4",
+   "size": 3950739,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:h_r620DGoiE",
+   "story": "library/stories/b27439699a.jpg"
+  },
+  {
+   "id": "1c0c07e4ae",
+   "title": "Human Nature",
+   "artist": "Michael Jackson",
+   "artists": [
+    "Michael Jackson"
+   ],
+   "album": "Thriller (25th Anniversary) [Deluxe Edition]",
+   "year": 1982,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1c0c07e4ae.m4a",
+   "cover": "library/covers/1c0c07e4ae.jpg",
+   "color": "#8f008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T01:59:28Z",
+   "mime": "audio/mp4",
+   "size": 3980804,
+   "storage": "release",
+   "lufs": -14.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:oqLpko9Gprs",
+   "story": "library/stories/1c0c07e4ae.jpg"
+  },
+  {
+   "id": "3887bf461d",
+   "title": "The Way You Make Me Feel",
+   "artist": "Michael Jackson",
+   "artists": [
+    "Michael Jackson"
+   ],
+   "album": "Bad",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 172,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 297.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3887bf461d.m4a",
+   "cover": "library/covers/3887bf461d.jpg",
+   "color": "#00ff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T01:59:17Z",
+   "mime": "audio/mp4",
+   "size": 4811726,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:T3FG_YQOW5k",
+   "story": "library/stories/3887bf461d.jpg"
+  },
   {
    "id": "485f19045c",
    "title": "Севара - Там нет меня (Проект Голос Full HD)",
