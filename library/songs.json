@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T06:11:56Z",
- "count": 2431,
+ "updatedAt": "2026-12-02T06:23:52Z",
+ "count": 2460,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -14262,10 +14262,1360 @@
    "itunesId": 264820404,
    "apple": "https://music.apple.com/us/artist/silent-circle/264820404",
    "checked": "2026-12-02T06:11:30Z",
-   "verifiedAt": "2026-12-02T06:11:30Z"
+   "verifiedAt": "2026-12-02T06:11:30Z",
+   "deezerId": 163417,
+   "deezer": "https://www.deezer.com/artist/163417",
+   "image": "library/artists/silent-circle.jpg",
+   "color": "#926174",
+   "fans": 15831,
+   "albums": 16
+  },
+  "MrBrightWave": {
+   "aliases": [],
+   "verified": false
+  },
+  "Rysiek18": {
+   "aliases": [],
+   "verified": false
+  },
+  "Chris Rea": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1809,
+   "itunesId": 771239,
+   "deezer": "https://www.deezer.com/artist/1809",
+   "apple": "https://music.apple.com/us/artist/chris-rea/771239",
+   "image": "library/artists/chris-rea.jpg",
+   "color": "#a88b57",
+   "checked": "2026-12-02T06:19:14Z",
+   "verifiedAt": "2026-12-02T06:19:14Z",
+   "fans": 203170,
+   "albums": 56
+  },
+  "Dire Straits": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 176,
+   "itunesId": 648427,
+   "deezer": "https://www.deezer.com/artist/176",
+   "apple": "https://music.apple.com/us/artist/dire-straits/648427",
+   "image": "library/artists/dire-straits.jpg",
+   "color": "#915e40",
+   "checked": "2026-12-02T06:20:48Z",
+   "verifiedAt": "2026-12-02T06:20:48Z",
+   "fans": 2321567,
+   "albums": 22
+  },
+  "Pink Floyd": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 860,
+   "itunesId": 487143,
+   "deezer": "https://www.deezer.com/artist/860",
+   "apple": "https://music.apple.com/us/artist/pink-floyd/487143",
+   "image": "library/artists/pink-floyd.jpg",
+   "color": "#ff0066",
+   "checked": "2026-12-02T06:23:47Z",
+   "verifiedAt": "2026-12-02T06:23:47Z",
+   "fans": 6857841,
+   "albums": 65
   }
  },
  "songs": [
+  {
+   "id": "e91afa7fec",
+   "title": "Wish You Were Here",
+   "artist": "Pink Floyd",
+   "artists": [
+    "Pink Floyd"
+   ],
+   "album": "A Foot In the Door: The Best of Pink Floyd",
+   "year": 1975,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 308.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e91afa7fec.m4a",
+   "cover": "library/covers/e91afa7fec.jpg",
+   "color": "#776869",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:23:52Z",
+   "mime": "audio/mp4",
+   "size": 4986816,
+   "storage": "release",
+   "lufs": -18.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:4K6cvc27_CE",
+   "story": "library/stories/e91afa7fec.jpg"
+  },
+  {
+   "id": "f12b284db9",
+   "title": "Your Latest Trick",
+   "artist": "Dire Straits",
+   "artists": [
+    "Dire Straits"
+   ],
+   "album": "Brothers In Arms",
+   "year": 1985,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 123,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 331.26,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f12b284db9.m4a",
+   "cover": "library/covers/f12b284db9.jpg",
+   "color": "#3578ca",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:23:41Z",
+   "mime": "audio/mp4",
+   "size": 5358183,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:DshGE-0EOAM",
+   "story": "library/stories/f12b284db9.jpg"
+  },
+  {
+   "id": "ffca782841",
+   "title": "Calling Elvis",
+   "artist": "Dire Straits",
+   "artists": [
+    "Dire Straits"
+   ],
+   "album": "On Every Stage - A Tribute To Dire Straits",
+   "year": 2012,
+   "genre": "Other",
+   "subgenre": "Tribute",
+   "moods": [
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 285.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ffca782841.m4a",
+   "cover": "library/covers/ffca782841.jpg",
+   "color": "#7a7771",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:23:25Z",
+   "mime": "audio/mp4",
+   "size": 4615425,
+   "storage": "release",
+   "lufs": -16.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ay4F-_LGiww",
+   "story": "library/stories/ffca782841.jpg"
+  },
+  {
+   "id": "d5773034ae",
+   "title": "Private Investigations",
+   "artist": "Dire Straits",
+   "artists": [
+    "Dire Straits"
+   ],
+   "album": "Private Investigations: The Best of Dire Straits & Mark Knopfler",
+   "year": 1998,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.68,
+   "danceability": 0.73,
+   "bpm": 84,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 348.86,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d5773034ae.m4a",
+   "cover": "library/covers/d5773034ae.jpg",
+   "color": "#8a2228",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:23:10Z",
+   "mime": "audio/mp4",
+   "size": 5642880,
+   "storage": "release",
+   "lufs": -16.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:YOKIyCtkLHw",
+   "story": "library/stories/d5773034ae.jpg"
+  },
+  {
+   "id": "24e58d9217",
+   "title": "So Far Away",
+   "artist": "Dire Straits",
+   "artists": [
+    "Dire Straits"
+   ],
+   "album": "On Every Stage - A Tribute To Dire Straits",
+   "year": 2012,
+   "genre": "Other",
+   "subgenre": "Tribute",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 114,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/24e58d9217.m4a",
+   "cover": "library/covers/24e58d9217.jpg",
+   "color": "#7a7771",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:22:50Z",
+   "mime": "audio/mp4",
+   "size": 3907190,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:kha75ibIArk",
+   "story": "library/stories/24e58d9217.jpg"
+  },
+  {
+   "id": "915d354ee6",
+   "title": "Tunnel of Love (Intro: The Carousel Waltz)",
+   "artist": "Dire Straits",
+   "artists": [
+    "Dire Straits"
+   ],
+   "album": "The Best of Dire Straits & Mark Knopfler: Private Investigations",
+   "year": 1980,
+   "genre": "Other",
+   "subgenre": "Рок",
+   "moods": [
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 138,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 491.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/915d354ee6.m4a",
+   "cover": "library/covers/915d354ee6.jpg",
+   "color": "#9d2e37",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:22:41Z",
+   "mime": "audio/mp4",
+   "size": 7947471,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:SG5XQqaSwbM",
+   "story": "library/stories/915d354ee6.jpg"
+  },
+  {
+   "id": "bb0a235b26",
+   "title": "Romeo and Juliet",
+   "artist": "Dire Straits",
+   "artists": [
+    "Dire Straits"
+   ],
+   "album": "Private Investigations: The Best of Dire Straits & Mark Knopfler",
+   "year": 1980,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 176,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 461.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bb0a235b26.mp3",
+   "cover": "library/covers/bb0a235b26.jpg",
+   "color": "#8a2228",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:22:23Z",
+   "mime": "audio/mpeg",
+   "size": 11068620,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:-nqxnXWtYVA",
+   "story": "library/stories/bb0a235b26.jpg"
+  },
+  {
+   "id": "23a3c68744",
+   "title": "Walk of Life",
+   "artist": "Dire Straits",
+   "artists": [
+    "Dire Straits"
+   ],
+   "album": "Brothers In Arms",
+   "year": 1985,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 172,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/23a3c68744.m4a",
+   "cover": "library/covers/23a3c68744.jpg",
+   "color": "#3578ca",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:21:23Z",
+   "mime": "audio/mp4",
+   "size": 3831309,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:hylE_GwLFCM",
+   "story": "library/stories/23a3c68744.jpg"
+  },
+  {
+   "id": "062bbad7b6",
+   "title": "Money for Nothing",
+   "artist": "Dire Straits",
+   "artists": [
+    "Dire Straits"
+   ],
+   "album": "Air (Amazon Original Motion Picture Soundtrack)",
+   "year": 1988,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 134,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 278.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/062bbad7b6.m4a",
+   "cover": "library/covers/062bbad7b6.jpg",
+   "color": "#78372a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:21:14Z",
+   "mime": "audio/mp4",
+   "size": 4512917,
+   "storage": "release",
+   "lufs": -16.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:T82VtnfKGd8",
+   "story": "library/stories/062bbad7b6.jpg"
+  },
+  {
+   "id": "c264ef48d8",
+   "title": "Brothers in Arms",
+   "artist": "Dire Straits",
+   "artists": [
+    "Dire Straits"
+   ],
+   "album": "Brothers in Arms",
+   "year": 1985,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.53,
+   "danceability": 0.58,
+   "bpm": 79,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 298.66,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c264ef48d8.m4a",
+   "cover": "library/covers/c264ef48d8.jpg",
+   "color": "#357cca",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:21:02Z",
+   "mime": "audio/mp4",
+   "size": 4830948,
+   "storage": "release",
+   "lufs": -15.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:mfmWvfU3dNw",
+   "story": "library/stories/c264ef48d8.jpg"
+  },
+  {
+   "id": "a1ff51f557",
+   "title": "Sultans Of Swing",
+   "artist": "Dire Straits",
+   "artists": [
+    "Dire Straits"
+   ],
+   "album": "Dire Straits",
+   "year": 1978,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 148,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 266.5,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a1ff51f557.m4a",
+   "cover": "library/covers/a1ff51f557.jpg",
+   "color": "#20ff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:20:53Z",
+   "mime": "audio/mp4",
+   "size": 4310851,
+   "storage": "release",
+   "lufs": -13.9,
+   "gain": -0.1,
+   "via": "audio",
+   "fileKey": "yt:xZatdZ_bqOc",
+   "story": "library/stories/a1ff51f557.jpg"
+  },
+  {
+   "id": "c993d1e753",
+   "title": "The Blue Cafe",
+   "artist": "Chris Rea",
+   "artists": [
+    "Chris Rea"
+   ],
+   "album": "The Blue Cafe",
+   "year": 1994,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 287.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c993d1e753.m4a",
+   "cover": "library/covers/c993d1e753.jpg",
+   "color": "#172e78",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:20:44Z",
+   "mime": "audio/mp4",
+   "size": 4646955,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:HB8KKBg8e6A",
+   "story": "library/stories/c993d1e753.jpg"
+  },
+  {
+   "id": "33ee52f793",
+   "title": "I Can Hear Your Heartbeat",
+   "artist": "Chris Rea",
+   "artists": [
+    "Chris Rea"
+   ],
+   "album": "The Works",
+   "year": 1983,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 123,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/33ee52f793.m4a",
+   "cover": "library/covers/33ee52f793.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:20:32Z",
+   "mime": "audio/mp4",
+   "size": 3416370,
+   "storage": "release",
+   "lufs": -11.8,
+   "gain": -2.2,
+   "via": "audio",
+   "fileKey": "yt:D2Nn_KVC410",
+   "story": "library/stories/33ee52f793.jpg"
+  },
+  {
+   "id": "98cc6ed9f6",
+   "title": "Julia",
+   "artist": "Chris Rea",
+   "artists": [
+    "Chris Rea"
+   ],
+   "album": "The Works",
+   "year": 1993,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 133,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/98cc6ed9f6.m4a",
+   "cover": "library/covers/98cc6ed9f6.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:20:23Z",
+   "mime": "audio/mp4",
+   "size": 3801258,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:mJ3VjITukGc",
+   "story": "library/stories/98cc6ed9f6.jpg"
+  },
+  {
+   "id": "7b6c5f3824",
+   "title": "Fool (If You Think It's Over)",
+   "artist": "Chris Rea",
+   "artists": [
+    "Chris Rea"
+   ],
+   "album": "Whatever Happened to Benny Santini?",
+   "year": 1978,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 106,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 284.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7b6c5f3824.m4a",
+   "cover": "library/covers/7b6c5f3824.jpg",
+   "color": "#cb2f26",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:20:15Z",
+   "mime": "audio/mp4",
+   "size": 4603421,
+   "storage": "release",
+   "lufs": -16.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:n9StXjCtYD8",
+   "story": "library/stories/7b6c5f3824.jpg"
+  },
+  {
+   "id": "3c061b6944",
+   "title": "Auberge",
+   "artist": "Chris Rea",
+   "artists": [
+    "Chris Rea"
+   ],
+   "album": "Auberge",
+   "year": 1991,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 85,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 437.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3c061b6944.m4a",
+   "cover": "library/covers/3c061b6944.jpg",
+   "color": "#296649",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:20:04Z",
+   "mime": "audio/mp4",
+   "size": 7084059,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:NR9JuMdRbRQ",
+   "story": "library/stories/3c061b6944.jpg"
+  },
+  {
+   "id": "46a56f3a76",
+   "title": "Looking for the Summer",
+   "artist": "Chris Rea",
+   "artists": [
+    "Chris Rea"
+   ],
+   "album": "Auberge",
+   "year": 1991,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 190,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 303.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/46a56f3a76.m4a",
+   "cover": "library/covers/46a56f3a76.jpg",
+   "color": "#296649",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:19:55Z",
+   "mime": "audio/mp4",
+   "size": 4911939,
+   "storage": "release",
+   "lufs": -14.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:sRjm5ZGNMLQ",
+   "story": "library/stories/46a56f3a76.jpg"
+  },
+  {
+   "id": "1c6d4644f5",
+   "title": "Driving Home for Christmas",
+   "artist": "Chris Rea",
+   "artists": [
+    "Chris Rea"
+   ],
+   "album": "The Very Best of Chris Rea",
+   "year": 1986,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 90,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1c6d4644f5.m4a",
+   "cover": "library/covers/1c6d4644f5.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:19:46Z",
+   "mime": "audio/mp4",
+   "size": 3909446,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:LVKB5Q8UAUk",
+   "story": "library/stories/1c6d4644f5.jpg"
+  },
+  {
+   "id": "d0c0578653",
+   "title": "On the Beach (Summer '88) (Summer '88; 2019 Remaster)",
+   "artist": "Chris Rea",
+   "artists": [
+    "Chris Rea"
+   ],
+   "album": "Dancing with Strangers (Deluxe Edition) [2019 Remaster]",
+   "year": 1986,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d0c0578653.m4a",
+   "cover": "library/covers/d0c0578653.jpg",
+   "color": "#7d616f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:19:37Z",
+   "mime": "audio/mp4",
+   "size": 3657150,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:sHXGj45Mvbk",
+   "story": "library/stories/d0c0578653.jpg"
+  },
+  {
+   "id": "07c34e3ee3",
+   "title": "Josephine",
+   "artist": "Chris Rea",
+   "artists": [
+    "Chris Rea"
+   ],
+   "album": "New Light Through Old Windows",
+   "year": 1988,
+   "genre": "Other",
+   "subgenre": "Adult Contemporary",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 191,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 274.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/07c34e3ee3.m4a",
+   "cover": "library/covers/07c34e3ee3.jpg",
+   "color": "#ccff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:19:28Z",
+   "mime": "audio/mp4",
+   "size": 4436605,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:CugWO1dXlto",
+   "story": "library/stories/07c34e3ee3.jpg"
+  },
+  {
+   "id": "743fcaf35f",
+   "title": "The Road to Hell Part 2",
+   "artist": "Chris Rea",
+   "artists": [
+    "Chris Rea"
+   ],
+   "album": "The Very Best of Chris Rea",
+   "year": 1989,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 270.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/743fcaf35f.m4a",
+   "cover": "library/covers/743fcaf35f.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:19:19Z",
+   "mime": "audio/mp4",
+   "size": 4369764,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:u1ygTDu9aJs",
+   "story": "library/stories/743fcaf35f.jpg"
+  },
+  {
+   "id": "fe43fc6c22",
+   "title": "Danger Danger (Racing Mix)",
+   "artist": "Silent Circle",
+   "artists": [
+    "Silent Circle"
+   ],
+   "album": "No. 1 Jubiläums Edition",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 361.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/fe43fc6c22.m4a",
+   "cover": "library/covers/fe43fc6c22.jpg",
+   "color": "#2e82b6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:19:08Z",
+   "mime": "audio/mp4",
+   "size": 5840375,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:x2YUbptzbDE",
+   "story": "library/stories/fe43fc6c22.jpg"
+  },
+  {
+   "id": "4b7c910dde",
+   "title": "Oh, don't lose your heart tonight (Maxi Version)",
+   "artist": "Silent Circle",
+   "artists": [
+    "Silent Circle"
+   ],
+   "album": "No. 1 Jubiläums Edition",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 121,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 352.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4b7c910dde.m4a",
+   "cover": "library/covers/4b7c910dde.jpg",
+   "color": "#2e82b6",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:18:59Z",
+   "mime": "audio/mp4",
+   "size": 5701080,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:hiwqdm79KXI",
+   "story": "library/stories/4b7c910dde.jpg"
+  },
+  {
+   "id": "ce75c2c02b",
+   "title": "Silent Circle - Forget The Stranger (Maxi Version)",
+   "artist": "Rysiek18",
+   "artists": [
+    "Rysiek18"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 301.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ce75c2c02b.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:18:49Z",
+   "mime": "audio/mp4",
+   "size": 4877489,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:RFf2ZiMe0r8",
+   "story": "library/stories/ce75c2c02b.jpg"
+  },
+  {
+   "id": "293f1ee48d",
+   "title": "Time for love (Super Action Mix)",
+   "artist": "Silent Circle",
+   "artists": [
+    "Silent Circle"
+   ],
+   "album": "No. 1 Jubiläums Edition",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 324.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/293f1ee48d.m4a",
+   "cover": "library/covers/293f1ee48d.jpg",
+   "color": "#2e82b6",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:18:40Z",
+   "mime": "audio/mp4",
+   "size": 5242551,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:gD8N-3b1ods",
+   "story": "library/stories/293f1ee48d.jpg"
+  },
+  {
+   "id": "aa838b35c9",
+   "title": "Anywhere tonight",
+   "artist": "Silent Circle",
+   "artists": [
+    "Silent Circle"
+   ],
+   "album": "No. 1 Jubiläums Edition",
+   "year": 1986,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/aa838b35c9.m4a",
+   "cover": "library/covers/aa838b35c9.jpg",
+   "color": "#2e82b6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:18:29Z",
+   "mime": "audio/mp4",
+   "size": 3248523,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:LQll_kHtTsE",
+   "story": "library/stories/aa838b35c9.jpg"
+  },
+  {
+   "id": "3d52fa16c9",
+   "title": "Love is just a word",
+   "artist": "Silent Circle",
+   "artists": [
+    "Silent Circle"
+   ],
+   "album": "No. 1 Jubiläums Edition",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3d52fa16c9.m4a",
+   "cover": "library/covers/3d52fa16c9.jpg",
+   "color": "#2e82b6",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:18:20Z",
+   "mime": "audio/mp4",
+   "size": 3225244,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:4MGgSKuW3ks",
+   "story": "library/stories/3d52fa16c9.jpg"
+  },
+  {
+   "id": "4057099af3",
+   "title": "Silent Circle - I Am Your Believer (1989)",
+   "artist": "MrBrightWave",
+   "artists": [
+    "MrBrightWave"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 344.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4057099af3.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:18:11Z",
+   "mime": "audio/mp4",
+   "size": 5566532,
+   "storage": "release",
+   "lufs": -13.9,
+   "gain": -0.1,
+   "via": "audio",
+   "fileKey": "yt:rJ0YOplPM3g",
+   "story": "library/stories/4057099af3.jpg"
+  },
+  {
+   "id": "688bedde11",
+   "title": "Moonlight affair",
+   "artist": "Silent Circle",
+   "artists": [
+    "Silent Circle"
+   ],
+   "album": "No. 1 Jubiläums Edition",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 206.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/688bedde11.m4a",
+   "cover": "library/covers/688bedde11.jpg",
+   "color": "#2e82b6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:18:02Z",
+   "mime": "audio/mp4",
+   "size": 3345312,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:l9UV8EIPvgc",
+   "story": "library/stories/688bedde11.jpg"
+  },
   {
    "id": "26098e0e8e",
    "title": "Stop the rain in the night",
