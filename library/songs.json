@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T02:23:53Z",
- "count": 2008,
+ "updatedAt": "2026-12-02T02:53:21Z",
+ "count": 2034,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -12947,9 +12947,1213 @@
   "Karaoke - Celine Dion": {
    "aliases": [],
    "verified": false
+  },
+  "Ricky Martin": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2789,
+   "itunesId": 217142,
+   "deezer": "https://www.deezer.com/artist/2789",
+   "apple": "https://music.apple.com/us/artist/ricky-martin/217142",
+   "image": "library/artists/ricky-martin.jpg",
+   "color": "#ae6e48",
+   "checked": "2026-12-02T02:53:05Z",
+   "verifiedAt": "2026-12-02T02:53:05Z",
+   "fans": 2222198,
+   "albums": 70
   }
  },
  "songs": [
+  {
+   "id": "1a26285fe5",
+   "title": "María",
+   "artist": "Ricky Martin",
+   "artists": [
+    "Ricky Martin"
+   ],
+   "album": "A Medio Vivir",
+   "year": 1995,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 101,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 262.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1a26285fe5.m4a",
+   "cover": "library/covers/1a26285fe5.jpg",
+   "color": "#596579",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:53:21Z",
+   "mime": "audio/mp4",
+   "size": 4248395,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:CHC15zf3lkk",
+   "story": "library/stories/1a26285fe5.jpg"
+  },
+  {
+   "id": "a10178c4c3",
+   "title": "Livin' la Vida Loca",
+   "artist": "Ricky Martin",
+   "artists": [
+    "Ricky Martin"
+   ],
+   "album": "Ricky Martin",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 178,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a10178c4c3.m4a",
+   "cover": "library/covers/a10178c4c3.jpg",
+   "color": "#9b6c53",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:53:10Z",
+   "mime": "audio/mp4",
+   "size": 3934223,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:98B9ZHOlk2E",
+   "story": "library/stories/a10178c4c3.jpg"
+  },
+  {
+   "id": "8acd68eb59",
+   "title": "Bailamos (From \"Wild Wild West\")",
+   "artist": "Enrique Iglesias",
+   "artists": [
+    "Enrique Iglesias"
+   ],
+   "album": "Greatest Hits",
+   "year": 1999,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "party",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8acd68eb59.m4a",
+   "cover": "library/covers/8acd68eb59.jpg",
+   "color": "#837b6c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:52:58Z",
+   "mime": "audio/mp4",
+   "size": 3742707,
+   "storage": "release",
+   "lufs": -16.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:_NbASTLrJu4",
+   "story": "library/stories/8acd68eb59.jpg"
+  },
+  {
+   "id": "16c0542341",
+   "title": "Beautiful Liar",
+   "artist": "Beyoncé, Shakira",
+   "artists": [
+    "Beyoncé",
+    "Shakira"
+   ],
+   "album": "B'DAY (20th ANNIVERSARY DELUXE EDITION)",
+   "year": 2007,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 92,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/16c0542341.m4a",
+   "cover": "library/covers/16c0542341.jpg",
+   "color": "#6d8362",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:52:38Z",
+   "mime": "audio/mp4",
+   "size": 3234318,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:MiSnhcolFGk",
+   "story": "library/stories/16c0542341.jpg"
+  },
+  {
+   "id": "6b55679426",
+   "title": "Chantaje",
+   "artist": "Shakira, Maluma",
+   "artists": [
+    "Shakira",
+    "Maluma"
+   ],
+   "album": "El Dorado",
+   "year": 2016,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 195.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/6b55679426.m4a",
+   "cover": "library/covers/6b55679426.jpg",
+   "color": "#a27e5d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:52:22Z",
+   "mime": "audio/mp4",
+   "size": 3168893,
+   "storage": "release",
+   "lufs": -6.4,
+   "gain": -7.6,
+   "via": "audio",
+   "fileKey": "yt:z0LqPKQYzEI",
+   "story": "library/stories/6b55679426.jpg"
+  },
+  {
+   "id": "aa802d7a70",
+   "title": "Treasure",
+   "artist": "Bruno Mars",
+   "artists": [
+    "Bruno Mars"
+   ],
+   "album": "Unorthodox Jukebox",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 178.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/aa802d7a70.m4a",
+   "cover": "library/covers/aa802d7a70.jpg",
+   "color": "#5f3e30",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:51:57Z",
+   "mime": "audio/mp4",
+   "size": 2889819,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:cy6Arnjp-hQ",
+   "story": "library/stories/aa802d7a70.jpg"
+  },
+  {
+   "id": "cc1b7f760f",
+   "title": "Eyes Closed",
+   "artist": "Ed Sheeran",
+   "artists": [
+    "Ed Sheeran"
+   ],
+   "album": "- (Deluxe)",
+   "year": 2023,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "calm",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.06,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/cc1b7f760f.m4a",
+   "cover": "library/covers/cc1b7f760f.jpg",
+   "color": "#f4d70b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:51:41Z",
+   "mime": "audio/mp4",
+   "size": 3479062,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:dopf-_6KkOQ",
+   "story": "library/stories/cc1b7f760f.jpg"
+  },
+  {
+   "id": "d4fda6abf1",
+   "title": "Shivers",
+   "artist": "Ed Sheeran",
+   "artists": [
+    "Ed Sheeran"
+   ],
+   "album": "=",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 207.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d4fda6abf1.m4a",
+   "cover": "library/covers/d4fda6abf1.jpg",
+   "color": "#cf0c1c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:45:16Z",
+   "mime": "audio/mp4",
+   "size": 3363397,
+   "storage": "release",
+   "lufs": -6.0,
+   "gain": -8.0,
+   "via": "audio",
+   "fileKey": "yt:G1ej5up7JG0",
+   "story": "library/stories/d4fda6abf1.jpg"
+  },
+  {
+   "id": "c0fc48050d",
+   "title": "Bad Habits",
+   "artist": "Ed Sheeran",
+   "artists": [
+    "Ed Sheeran"
+   ],
+   "album": "Bad Habits",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c0fc48050d.m4a",
+   "cover": "library/covers/c0fc48050d.jpg",
+   "color": "#c70909",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:45:05Z",
+   "mime": "audio/mp4",
+   "size": 3733567,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:hJWSZDJb-W4",
+   "story": "library/stories/c0fc48050d.jpg"
+  },
+  {
+   "id": "ea89cd7e7a",
+   "title": "Castle on the Hill",
+   "artist": "Ed Sheeran",
+   "artists": [
+    "Ed Sheeran"
+   ],
+   "album": "÷ (Deluxe)",
+   "year": 2017,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "nostalgic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 261.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ea89cd7e7a.m4a",
+   "cover": "library/covers/ea89cd7e7a.jpg",
+   "color": "#1692c9",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:44:54Z",
+   "mime": "audio/mp4",
+   "size": 4225517,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:wqlTrBCNRiY",
+   "story": "library/stories/ea89cd7e7a.jpg"
+  },
+  {
+   "id": "51471f2657",
+   "title": "The A Team",
+   "artist": "Ed Sheeran",
+   "artists": [
+    "Ed Sheeran"
+   ],
+   "album": "+ (Deluxe Version)",
+   "year": 2010,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 170,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/51471f2657.m4a",
+   "cover": "library/covers/51471f2657.jpg",
+   "color": "#c35f23",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:44:43Z",
+   "mime": "audio/mp4",
+   "size": 4180172,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:WYABDdnBu0w",
+   "story": "library/stories/51471f2657.jpg"
+  },
+  {
+   "id": "c3cdfbae30",
+   "title": "Photograph",
+   "artist": "Ed Sheeran",
+   "artists": [
+    "Ed Sheeran"
+   ],
+   "album": "x (Wembley Edition)",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 108,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c3cdfbae30.m4a",
+   "cover": "library/covers/c3cdfbae30.jpg",
+   "color": "#2aba52",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:44:31Z",
+   "mime": "audio/mp4",
+   "size": 4190535,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:SlbfAYvA_gI",
+   "story": "library/stories/c3cdfbae30.jpg"
+  },
+  {
+   "id": "1f69c421c7",
+   "title": "Thinking out Loud",
+   "artist": "Ed Sheeran",
+   "artists": [
+    "Ed Sheeran"
+   ],
+   "album": "x (Wembley Edition)",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 158,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 281.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/1f69c421c7.m4a",
+   "cover": "library/covers/1f69c421c7.jpg",
+   "color": "#2aba52",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:44:20Z",
+   "mime": "audio/mp4",
+   "size": 4555646,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:fdz_cabS9BU",
+   "story": "library/stories/1f69c421c7.jpg"
+  },
+  {
+   "id": "274d7a1b88",
+   "title": "Shape of You",
+   "artist": "Ed Sheeran",
+   "artists": [
+    "Ed Sheeran"
+   ],
+   "album": "÷ (Deluxe)",
+   "year": 2017,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 96,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/274d7a1b88.m4a",
+   "cover": "library/covers/274d7a1b88.jpg",
+   "color": "#1692c9",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:44:09Z",
+   "mime": "audio/mp4",
+   "size": 3781618,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:xTvyyoF_LZY",
+   "story": "library/stories/274d7a1b88.jpg"
+  },
+  {
+   "id": "53b4620585",
+   "title": "Rumour Has It",
+   "artist": "Adele",
+   "artists": [
+    "Adele"
+   ],
+   "album": "21",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/53b4620585.m4a",
+   "cover": "library/covers/53b4620585.jpg",
+   "color": "#7a7c80",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:43:58Z",
+   "mime": "audio/mp4",
+   "size": 3612368,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:A8IRqCJVkOo",
+   "story": "library/stories/53b4620585.jpg"
+  },
+  {
+   "id": "463be09377",
+   "title": "When We Were Young",
+   "artist": "Adele",
+   "artists": [
+    "Adele"
+   ],
+   "album": "25",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 290.9,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/463be09377.m4a",
+   "cover": "library/covers/463be09377.jpg",
+   "color": "#8c8373",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:43:47Z",
+   "mime": "audio/mp4",
+   "size": 4706277,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:Xpc8mAJ_2nM",
+   "story": "library/stories/463be09377.jpg"
+  },
+  {
+   "id": "79f21180ae",
+   "title": "All Too Well (10 Minute Version) [Taylor's Version] [From The Vault]",
+   "artist": "Taylor Swift",
+   "artists": [
+    "Taylor Swift"
+   ],
+   "album": "Red (Taylor’s Version) (+ A Message from Taylor)",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 613.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/79f21180ae.m4a",
+   "cover": "library/covers/79f21180ae.jpg",
+   "color": "#81200e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:43:35Z",
+   "mime": "audio/mp4",
+   "size": 9915593,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:7SqC7_f_-0M",
+   "story": "library/stories/79f21180ae.jpg"
+  },
+  {
+   "id": "d261300733",
+   "title": "Style",
+   "artist": "Taylor Swift",
+   "artists": [
+    "Taylor Swift"
+   ],
+   "album": "1989 (Deluxe Edition)",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/d261300733.m4a",
+   "cover": "library/covers/d261300733.jpg",
+   "color": "#a78858",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:43:17Z",
+   "mime": "audio/mp4",
+   "size": 3931570,
+   "storage": "release",
+   "lufs": -13.6,
+   "gain": -0.4,
+   "via": "audio",
+   "fileKey": "yt:hYt5NSjWKds",
+   "story": "library/stories/d261300733.jpg"
+  },
+  {
+   "id": "917370e2ea",
+   "title": "Cruel Summer",
+   "artist": "Taylor Swift",
+   "artists": [
+    "Taylor Swift"
+   ],
+   "album": "Lover",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 170,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 178.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/917370e2ea.m4a",
+   "cover": "library/covers/917370e2ea.jpg",
+   "color": "#fa6b05",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:43:06Z",
+   "mime": "audio/mp4",
+   "size": 2887246,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:aC9HkZW2hZk",
+   "story": "library/stories/917370e2ea.jpg"
+  },
+  {
+   "id": "b875fc9d7c",
+   "title": "Anti-Hero",
+   "artist": "Taylor Swift",
+   "artists": [
+    "Taylor Swift"
+   ],
+   "album": "Midnights",
+   "year": 2022,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.06,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b875fc9d7c.m4a",
+   "cover": "library/covers/b875fc9d7c.jpg",
+   "color": "#7d4446",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:42:55Z",
+   "mime": "audio/mp4",
+   "size": 3301065,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:3YgtjHZyCIQ",
+   "story": "library/stories/b875fc9d7c.jpg"
+  },
+  {
+   "id": "0d96050caa",
+   "title": "Shake It Off",
+   "artist": "Taylor Swift",
+   "artists": [
+    "Taylor Swift"
+   ],
+   "album": "1989 (Deluxe Edition)",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0d96050caa.m4a",
+   "cover": "library/covers/0d96050caa.jpg",
+   "color": "#a78858",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:42:40Z",
+   "mime": "audio/mp4",
+   "size": 3909046,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:1nFxMuPYeKA",
+   "story": "library/stories/0d96050caa.jpg"
+  },
+  {
+   "id": "429645f910",
+   "title": "You Belong With Me",
+   "artist": "Taylor Swift",
+   "artists": [
+    "Taylor Swift"
+   ],
+   "album": "Fearless",
+   "year": 2008,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/429645f910.m4a",
+   "cover": "library/covers/429645f910.jpg",
+   "color": "#795229",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:42:22Z",
+   "mime": "audio/mp4",
+   "size": 3696872,
+   "storage": "release",
+   "lufs": -22.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:wKoHR305w_c",
+   "story": "library/stories/429645f910.jpg"
+  },
+  {
+   "id": "0c527c380f",
+   "title": "Alejandro",
+   "artist": "Lady Gaga",
+   "artists": [
+    "Lady Gaga"
+   ],
+   "album": "The Fame Monster (Deluxe Edition)",
+   "year": 2009,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 99,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 274.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/0c527c380f.m4a",
+   "cover": "library/covers/0c527c380f.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:42:00Z",
+   "mime": "audio/mp4",
+   "size": 4436542,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:e6NIlIMSVdg",
+   "story": "library/stories/0c527c380f.jpg"
+  },
+  {
+   "id": "598a0d0a44",
+   "title": "BREAK MY SOUL",
+   "artist": "Beyoncé",
+   "artists": [
+    "Beyoncé"
+   ],
+   "album": "RENAISSANCE",
+   "year": 2022,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 267.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/598a0d0a44.m4a",
+   "cover": "library/covers/598a0d0a44.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:41:48Z",
+   "mime": "audio/mp4",
+   "size": 4323351,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:y6dw-v4BH-Y",
+   "story": "library/stories/598a0d0a44.jpg"
+  },
+  {
+   "id": "8013483870",
+   "title": "Love On Top",
+   "artist": "Beyoncé",
+   "artists": [
+    "Beyoncé"
+   ],
+   "album": "4 (Expanded Edition)",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 94,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 267.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/8013483870.m4a",
+   "cover": "library/covers/8013483870.jpg",
+   "color": "#442b64",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:41:35Z",
+   "mime": "audio/mp4",
+   "size": 4326629,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:n0R5uUEjjCk",
+   "story": "library/stories/8013483870.jpg"
+  },
+  {
+   "id": "c7bd2fe7f9",
+   "title": "Formation",
+   "artist": "Beyoncé",
+   "artists": [
+    "Beyoncé"
+   ],
+   "album": "Lemonade",
+   "year": 2016,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 206.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c7bd2fe7f9.m4a",
+   "cover": "library/covers/c7bd2fe7f9.jpg",
+   "color": "#567769",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:41:18Z",
+   "mime": "audio/mp4",
+   "size": 3334489,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:sj9q5ve6bh0",
+   "story": "library/stories/c7bd2fe7f9.jpg"
+  },
   {
    "id": "03f03c17c4",
    "title": "Run the World (Girls)",
