@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T03:30:23Z",
- "count": 2101,
+ "updatedAt": "2026-12-02T04:23:07Z",
+ "count": 2181,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -13174,9 +13174,3873 @@
    "albums": 85,
    "itunesId": 954266,
    "apple": "https://music.apple.com/us/artist/green-day/954266"
+  },
+  "Red Hot Chili Peppers": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 182,
+   "itunesId": 889780,
+   "deezer": "https://www.deezer.com/artist/182",
+   "apple": "https://music.apple.com/us/artist/red-hot-chili-peppers/889780",
+   "image": "library/artists/red-hot-chili-peppers.jpg",
+   "color": "#8b1c17",
+   "checked": "2026-12-02T04:03:01Z",
+   "verifiedAt": "2026-12-02T04:03:01Z",
+   "fans": 7753463,
+   "albums": 52
+  },
+  "Juice WRLD": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 14456487,
+   "deezer": "https://www.deezer.com/artist/14456487",
+   "image": "library/artists/juice-wrld.jpg",
+   "color": "#75221a",
+   "checked": "2026-12-02T04:04:48Z",
+   "verifiedAt": "2026-12-02T04:04:48Z",
+   "fans": 2517760,
+   "albums": 42
+  },
+  "The Notorious B.I.G": {
+   "aliases": [
+    "The Notorious B.I.G."
+   ],
+   "verified": true,
+   "deezerId": 2519,
+   "deezer": "https://www.deezer.com/artist/2519",
+   "image": "library/artists/the-notorious-b-i-g.jpg",
+   "color": "#603e2f",
+   "checked": "2026-12-02T04:05:18Z",
+   "verifiedAt": "2026-12-02T04:05:18Z",
+   "fans": 1973340,
+   "albums": 41,
+   "itunesId": 5499810,
+   "apple": "https://music.apple.com/us/artist/the-notorious-b-i-g/5499810"
+  },
+  "Mase": {
+   "aliases": [],
+   "verified": false
+  },
+  "Puff Daddy": {
+   "aliases": [],
+   "verified": false
+  },
+  "112": {
+   "aliases": [],
+   "verified": false
+  },
+  "B-Real": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 170208,
+   "deezer": "https://www.deezer.com/artist/170208",
+   "image": "library/artists/b-real.jpg",
+   "color": "#696969",
+   "checked": "2026-12-02T04:07:07Z",
+   "verifiedAt": "2026-12-02T04:07:07Z",
+   "fans": 28906,
+   "albums": 49
+  },
+  "R. Kelly": {
+   "aliases": [],
+   "verified": false
+  },
+  "Master P": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 9250,
+   "deezer": "https://www.deezer.com/artist/9250",
+   "image": "library/artists/master-p.jpg",
+   "color": "#2ea0d1",
+   "checked": "2026-12-02T04:07:34Z",
+   "verifiedAt": "2026-12-02T04:07:34Z",
+   "fans": 98213,
+   "albums": 59
+  },
+  "Butch Cassidy": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 272259,
+   "deezer": "https://www.deezer.com/artist/272259",
+   "image": "library/artists/butch-cassidy.jpg",
+   "color": "#345d5e",
+   "checked": "2026-12-02T04:07:35Z",
+   "verifiedAt": "2026-12-02T04:07:35Z",
+   "fans": 3766,
+   "albums": 17
+  },
+  "Tha Eastsidaz": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 13391,
+   "deezer": "https://www.deezer.com/artist/13391",
+   "image": "library/artists/tha-eastsidaz.jpg",
+   "color": "#2c3963",
+   "checked": "2026-12-02T04:07:35Z",
+   "verifiedAt": "2026-12-02T04:07:35Z",
+   "fans": 33507,
+   "albums": 9
+  },
+  "Alicia Keys": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 268174452,
+   "deezer": "https://www.deezer.com/artist/268174452",
+   "image": "library/artists/alicia-keys.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-12-02T04:11:40Z",
+   "verifiedAt": "2026-12-02T04:11:40Z",
+   "fans": 4088,
+   "albums": 1,
+   "itunesId": 316069,
+   "apple": "https://music.apple.com/us/artist/alicia-keys/316069"
+  },
+  "Tony! Toni! Tone!": {
+   "aliases": [
+    "Tony! Toni! Toné!"
+   ],
+   "verified": true,
+   "deezerId": 6668,
+   "deezer": "https://www.deezer.com/artist/6668",
+   "image": "library/artists/tony-toni-tone.jpg",
+   "color": "#8c7367",
+   "checked": "2026-12-02T04:13:09Z",
+   "verifiedAt": "2026-12-02T04:13:09Z",
+   "fans": 40282,
+   "albums": 10
+  },
+  "Jermaine Paul": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 610408,
+   "deezer": "https://www.deezer.com/artist/610408",
+   "image": "library/artists/jermaine-paul.jpg",
+   "color": "#d6031a",
+   "checked": "2026-12-02T04:13:10Z",
+   "verifiedAt": "2026-12-02T04:13:10Z",
+   "fans": 1702,
+   "albums": 14
+  },
+  "Robbie Williams": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 212,
+   "itunesId": 17973,
+   "deezer": "https://www.deezer.com/artist/212",
+   "apple": "https://music.apple.com/us/artist/robbie-williams/17973",
+   "image": "library/artists/robbie-williams.jpg",
+   "color": "#7a1529",
+   "checked": "2026-12-02T04:14:15Z",
+   "verifiedAt": "2026-12-02T04:14:15Z",
+   "fans": 1924694,
+   "albums": 103
+  },
+  "Phil Collins": {
+   "aliases": [],
+   "verified": true,
+   "itunesId": 153718,
+   "apple": "https://music.apple.com/us/artist/phil-collins/153718",
+   "checked": "2026-12-02T04:16:12Z",
+   "verifiedAt": "2026-12-02T04:16:12Z",
+   "deezerId": 186,
+   "deezer": "https://www.deezer.com/artist/186",
+   "image": "library/artists/phil-collins.jpg",
+   "color": "#707c8f",
+   "fans": 2869513,
+   "albums": 36
+  },
+  "Philip Bailey": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 13095,
+   "itunesId": 462798,
+   "deezer": "https://www.deezer.com/artist/13095",
+   "apple": "https://music.apple.com/us/artist/philip-bailey/462798",
+   "image": "library/artists/philip-bailey.jpg",
+   "color": "#068854",
+   "checked": "2026-12-02T04:17:11Z",
+   "verifiedAt": "2026-12-02T04:17:11Z",
+   "fans": 48360,
+   "albums": 14
+  },
+  "Enya": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 487,
+   "itunesId": 160847,
+   "deezer": "https://www.deezer.com/artist/487",
+   "apple": "https://music.apple.com/us/artist/enya/160847",
+   "image": "library/artists/enya.jpg",
+   "color": "#7c3e13",
+   "checked": "2026-12-02T04:18:19Z",
+   "verifiedAt": "2026-12-02T04:18:19Z",
+   "fans": 465733,
+   "albums": 35
+  },
+  "Sarah Brightman": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 363,
+   "itunesId": 132517,
+   "deezer": "https://www.deezer.com/artist/363",
+   "apple": "https://music.apple.com/us/artist/sarah-brightman/132517",
+   "image": "library/artists/sarah-brightman.jpg",
+   "color": "#6b3624",
+   "checked": "2026-12-02T04:20:02Z",
+   "verifiedAt": "2026-12-02T04:20:02Z",
+   "fans": 271659,
+   "albums": 51
+  },
+  "Andrew Lloyd Webber": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2571,
+   "deezer": "https://www.deezer.com/artist/2571",
+   "image": "library/artists/andrew-lloyd-webber.jpg",
+   "color": "#5b4234",
+   "checked": "2026-12-02T04:20:02Z",
+   "verifiedAt": "2026-12-02T04:20:02Z",
+   "fans": 50765,
+   "albums": 54
+  },
+  "Cliff Richard": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2416,
+   "deezer": "https://www.deezer.com/artist/2416",
+   "image": "library/artists/cliff-richard.jpg",
+   "color": "#33465c",
+   "checked": "2026-12-02T04:20:03Z",
+   "verifiedAt": "2026-12-02T04:20:03Z",
+   "fans": 86275,
+   "albums": 82
   }
  },
  "songs": [
+  {
+   "id": "ed003f1d27",
+   "title": "La Luna",
+   "artist": "Sarah Brightman",
+   "artists": [
+    "Sarah Brightman"
+   ],
+   "album": "Classics",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 298.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ed003f1d27.m4a",
+   "cover": "library/covers/ed003f1d27.jpg",
+   "color": "#00aaff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:23:06Z",
+   "mime": "audio/mp4",
+   "size": 4836200,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:vZxCi2xxBdo",
+   "story": "library/stories/ed003f1d27.jpg"
+  },
+  {
+   "id": "525dac9463",
+   "title": "Scarborough Fair",
+   "artist": "Sarah Brightman",
+   "artists": [
+    "Sarah Brightman"
+   ],
+   "album": "La Luna",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": "Vocal",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 250.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/525dac9463.m4a",
+   "cover": "library/covers/525dac9463.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:22:35Z",
+   "mime": "audio/mp4",
+   "size": 4046103,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:dblr9Y1DOPE",
+   "story": "library/stories/525dac9463.jpg"
+  },
+  {
+   "id": "8221080fe5",
+   "title": "Dust In The Wind",
+   "artist": "Sarah Brightman",
+   "artists": [
+    "Sarah Brightman"
+   ],
+   "album": "Eden",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": "Vocal",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 170,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8221080fe5.m4a",
+   "cover": "library/covers/8221080fe5.jpg",
+   "color": "#8e0108",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:21:34Z",
+   "mime": "audio/mp4",
+   "size": 3599608,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:wRGcsKYgVDE",
+   "story": "library/stories/8221080fe5.jpg"
+  },
+  {
+   "id": "852b7d59dd",
+   "title": "A Question of Honour",
+   "artist": "Sarah Brightman",
+   "artists": [
+    "Sarah Brightman"
+   ],
+   "album": "A Question of Honour",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 320.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/852b7d59dd.m4a",
+   "cover": "library/covers/852b7d59dd.jpg",
+   "color": "#137d76",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:21:24Z",
+   "mime": "audio/mp4",
+   "size": 5184331,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:OJuaeY30a4I",
+   "story": "library/stories/852b7d59dd.jpg"
+  },
+  {
+   "id": "b5a6d9a7ce",
+   "title": "Eden",
+   "artist": "Sarah Brightman",
+   "artists": [
+    "Sarah Brightman"
+   ],
+   "album": "Eden",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": "Vocal",
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 166,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.82,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b5a6d9a7ce.m4a",
+   "cover": "library/covers/b5a6d9a7ce.jpg",
+   "color": "#8e0108",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:20:42Z",
+   "mime": "audio/mp4",
+   "size": 3879547,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:1VxoVVE534E",
+   "story": "library/stories/b5a6d9a7ce.jpg"
+  },
+  {
+   "id": "45285a0976",
+   "title": "Nella Fantasia",
+   "artist": "Sarah Brightman",
+   "artists": [
+    "Sarah Brightman"
+   ],
+   "album": "Eden",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": "Vocal",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 96,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 218.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/45285a0976.m4a",
+   "cover": "library/covers/45285a0976.jpg",
+   "color": "#8e0108",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:20:33Z",
+   "mime": "audio/mp4",
+   "size": 3532771,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:OA8AAFt0Gjg",
+   "story": "library/stories/45285a0976.jpg"
+  },
+  {
+   "id": "115273c168",
+   "title": "Harem (Cancao Do Mar)",
+   "artist": "Sarah Brightman",
+   "artists": [
+    "Sarah Brightman"
+   ],
+   "album": "Harem",
+   "year": 2003,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 345.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/115273c168.m4a",
+   "cover": "library/covers/115273c168.jpg",
+   "color": "#1f4070",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:20:17Z",
+   "mime": "audio/mp4",
+   "size": 5585000,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:U2EE3fWBaVg",
+   "story": "library/stories/115273c168.jpg"
+  },
+  {
+   "id": "2671488b8d",
+   "title": "All I Ask of You (From \"The Phantom of the Opera\")",
+   "artist": "Sarah Brightman, Andrew Lloyd Webber, Cliff Richard",
+   "artists": [
+    "Sarah Brightman",
+    "Andrew Lloyd Webber",
+    "Cliff Richard"
+   ],
+   "album": "The Andrew Lloyd Webber Collection",
+   "year": 1989,
+   "genre": "Other",
+   "subgenre": "Musicals",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 249.1,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2671488b8d.m4a",
+   "cover": "library/covers/2671488b8d.jpg",
+   "color": "#5a4135",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:20:07Z",
+   "mime": "audio/mp4",
+   "size": 4029679,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:UVXezR__GW4",
+   "story": "library/stories/2671488b8d.jpg"
+  },
+  {
+   "id": "20790bfadd",
+   "title": "Storms in Africa (2009 Remaster)",
+   "artist": "Enya",
+   "artists": [
+    "Enya"
+   ],
+   "album": "Storms in Africa (Pt. II) [2009 Remaster]",
+   "year": 1988,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/20790bfadd.m4a",
+   "cover": "library/covers/20790bfadd.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:19:57Z",
+   "mime": "audio/mp4",
+   "size": 3956401,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:vWeU-lKBvBg",
+   "story": "library/stories/20790bfadd.jpg"
+  },
+  {
+   "id": "82a6f10004",
+   "title": "Wild Child",
+   "artist": "Enya",
+   "artists": [
+    "Enya"
+   ],
+   "album": "A Day Without Rain",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 227.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/82a6f10004.m4a",
+   "cover": "library/covers/82a6f10004.jpg",
+   "color": "#7d8d70",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:19:48Z",
+   "mime": "audio/mp4",
+   "size": 3680725,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:72jDP9mBmLQ",
+   "story": "library/stories/82a6f10004.jpg"
+  },
+  {
+   "id": "cd77798db7",
+   "title": "Echoes in Rain",
+   "artist": "Enya",
+   "artists": [
+    "Enya"
+   ],
+   "album": "Dark Sky Island (Deluxe)",
+   "year": 2015,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 94,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cd77798db7.m4a",
+   "cover": "library/covers/cd77798db7.jpg",
+   "color": "#0d3782",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:19:39Z",
+   "mime": "audio/mp4",
+   "size": 3486216,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:oSVg3umy8_Q",
+   "story": "library/stories/cd77798db7.jpg"
+  },
+  {
+   "id": "f2a8cff9d1",
+   "title": "Amarantine",
+   "artist": "Enya",
+   "artists": [
+    "Enya"
+   ],
+   "album": "Amarantine (Christmas Edition)",
+   "year": 2006,
+   "genre": "Other",
+   "subgenre": "Christmas",
+   "moods": [
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.38,
+   "danceability": 0.43,
+   "bpm": 80,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 191.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f2a8cff9d1.m4a",
+   "cover": "library/covers/f2a8cff9d1.jpg",
+   "color": "#05548a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:19:30Z",
+   "mime": "audio/mp4",
+   "size": 3099056,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:hLSbHOYbOEE",
+   "story": "library/stories/f2a8cff9d1.jpg"
+  },
+  {
+   "id": "dcf63b544e",
+   "title": "Anywhere Is",
+   "artist": "Enya",
+   "artists": [
+    "Enya"
+   ],
+   "album": "The Memory of Trees",
+   "year": 1995,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/dcf63b544e.m4a",
+   "cover": "library/covers/dcf63b544e.jpg",
+   "color": "#e6b119",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:19:20Z",
+   "mime": "audio/mp4",
+   "size": 3645393,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:AeyUIyAIGoQ",
+   "story": "library/stories/dcf63b544e.jpg"
+  },
+  {
+   "id": "2bb2ed92d4",
+   "title": "Book of Days",
+   "artist": "Enya",
+   "artists": [
+    "Enya"
+   ],
+   "album": "Shepherd Moons",
+   "year": 1991,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 175.78,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2bb2ed92d4.m4a",
+   "cover": "library/covers/2bb2ed92d4.jpg",
+   "color": "#12477d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:19:05Z",
+   "mime": "audio/mp4",
+   "size": 2843678,
+   "storage": "release",
+   "lufs": -19.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:X_D4N_RBM_U",
+   "story": "library/stories/2bb2ed92d4.jpg"
+  },
+  {
+   "id": "1665299f76",
+   "title": "Caribbean Blue (2009 Remaster)",
+   "artist": "Enya",
+   "artists": [
+    "Enya"
+   ],
+   "album": "Shepherd Moons",
+   "year": 1991,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 158,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1665299f76.m4a",
+   "cover": "library/covers/1665299f76.jpg",
+   "color": "#26446a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:18:57Z",
+   "mime": "audio/mp4",
+   "size": 3866623,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:T5vdZKGiDiE",
+   "story": "library/stories/1665299f76.jpg"
+  },
+  {
+   "id": "13f712051a",
+   "title": "May It Be",
+   "artist": "Enya",
+   "artists": [
+    "Enya"
+   ],
+   "album": "May It Be",
+   "year": 2001,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 209.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/13f712051a.m4a",
+   "cover": "library/covers/13f712051a.jpg",
+   "color": "#048b76",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:18:47Z",
+   "mime": "audio/mp4",
+   "size": 3393067,
+   "storage": "release",
+   "lufs": -14.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:wLeP2kTBJlU",
+   "story": "library/stories/13f712051a.jpg"
+  },
+  {
+   "id": "165693741a",
+   "title": "Orinoco Flow (2009 Remaster)",
+   "artist": "Enya",
+   "artists": [
+    "Enya"
+   ],
+   "album": "The Very Best of Enya (Deluxe Edition)",
+   "year": 2009,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 115,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 268.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/165693741a.m4a",
+   "cover": "library/covers/165693741a.jpg",
+   "color": "#a22625",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:18:37Z",
+   "mime": "audio/mp4",
+   "size": 4345060,
+   "storage": "release",
+   "lufs": -11.5,
+   "gain": -2.5,
+   "via": "audio",
+   "fileKey": "yt:JSwQ-b3zE1M",
+   "story": "library/stories/165693741a.jpg"
+  },
+  {
+   "id": "bfa129f2da",
+   "title": "Only Time",
+   "artist": "Enya",
+   "artists": [
+    "Enya"
+   ],
+   "album": "A Day Without Rain",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.53,
+   "danceability": 0.58,
+   "bpm": 83,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 218.55,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bfa129f2da.m4a",
+   "cover": "library/covers/bfa129f2da.jpg",
+   "color": "#7d8d70",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:18:23Z",
+   "mime": "audio/mp4",
+   "size": 3536149,
+   "storage": "release",
+   "lufs": -11.8,
+   "gain": -2.2,
+   "via": "audio",
+   "fileKey": "yt:YArQ641o8V8",
+   "story": "library/stories/bfa129f2da.jpg"
+  },
+  {
+   "id": "5f64e94cab",
+   "title": "Seven Days",
+   "artist": "Sting",
+   "artists": [
+    "Sting"
+   ],
+   "album": "Ten Summoner's Tales",
+   "year": 1993,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "nostalgic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 184,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 278.18,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5f64e94cab.m4a",
+   "cover": "library/covers/5f64e94cab.jpg",
+   "color": "#ebc914",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:18:14Z",
+   "mime": "audio/mp4",
+   "size": 4499732,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:zGykQ7PnkII",
+   "story": "library/stories/5f64e94cab.jpg"
+  },
+  {
+   "id": "35b6c233b7",
+   "title": "Here I Am (Classic Version)",
+   "artist": "Bryan Adams",
+   "artists": [
+    "Bryan Adams"
+   ],
+   "album": "Classic",
+   "year": 2022,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 276.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/35b6c233b7.m4a",
+   "cover": "library/covers/35b6c233b7.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:17:48Z",
+   "mime": "audio/mp4",
+   "size": 4474591,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:P6ClF44vGj4",
+   "story": "library/stories/35b6c233b7.jpg"
+  },
+  {
+   "id": "e1cacd65f7",
+   "title": "I Wish It Would Rain Down",
+   "artist": "Phil Collins",
+   "artists": [
+    "Phil Collins"
+   ],
+   "album": "The Singles (Remastered)",
+   "year": 1989,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "calm",
+    "motivational",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 327.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e1cacd65f7.m4a",
+   "cover": "library/covers/e1cacd65f7.jpg",
+   "color": "#576a72",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:17:33Z",
+   "mime": "audio/mp4",
+   "size": 5302535,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:JGb_E3UzDXk",
+   "story": "library/stories/e1cacd65f7.jpg"
+  },
+  {
+   "id": "93b81e81ba",
+   "title": "A Groovy Kind of Love (Original Soundtrack from \"Buster\")",
+   "artist": "Phil Collins",
+   "artists": [
+    "Phil Collins"
+   ],
+   "album": "Buster (The Original Motion Picture Soundtrack)",
+   "year": 1988,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/93b81e81ba.m4a",
+   "cover": "library/covers/93b81e81ba.jpg",
+   "color": "#00ffff",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:17:24Z",
+   "mime": "audio/mp4",
+   "size": 3898609,
+   "storage": "release",
+   "lufs": -26.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:p2fgx3c7v4o",
+   "story": "library/stories/93b81e81ba.jpg"
+  },
+  {
+   "id": "3be6a1fb67",
+   "title": "Easy Lover",
+   "artist": "Philip Bailey, Phil Collins",
+   "artists": [
+    "Philip Bailey",
+    "Phil Collins"
+   ],
+   "album": "Chinese Wall (Bonus Track)",
+   "year": 1984,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 129,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 305.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3be6a1fb67.m4a",
+   "cover": "library/covers/3be6a1fb67.jpg",
+   "color": "#ea9c15",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:17:16Z",
+   "mime": "audio/mp4",
+   "size": 4948513,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:88QVKw7SFJA",
+   "story": "library/stories/3be6a1fb67.jpg"
+  },
+  {
+   "id": "ff18188365",
+   "title": "Sussudio",
+   "artist": "Phil Collins",
+   "artists": [
+    "Phil Collins"
+   ],
+   "album": "The Singles (Remastered)",
+   "year": 1985,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 263.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ff18188365.m4a",
+   "cover": "library/covers/ff18188365.jpg",
+   "color": "#576a72",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:17:06Z",
+   "mime": "audio/mp4",
+   "size": 4257076,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:IlKT2nrd7BM",
+   "story": "library/stories/ff18188365.jpg"
+  },
+  {
+   "id": "a8a95d3807",
+   "title": "Take Me Home",
+   "artist": "Phil Collins",
+   "artists": [
+    "Phil Collins"
+   ],
+   "album": "The Singles (Remastered)",
+   "year": 1985,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 353.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a8a95d3807.m4a",
+   "cover": "library/covers/a8a95d3807.jpg",
+   "color": "#576a72",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:16:56Z",
+   "mime": "audio/mp4",
+   "size": 5719820,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:rnjAqU1e_4o",
+   "story": "library/stories/a8a95d3807.jpg"
+  },
+  {
+   "id": "3caf1230dd",
+   "title": "You'll Be In My Heart (From \"Tarzan\"/Soundtrack Version)",
+   "artist": "Phil Collins, Disney",
+   "artists": [
+    "Phil Collins",
+    "Disney"
+   ],
+   "album": "Tarzan (Banda Sonora Original)",
+   "year": 2015,
+   "genre": "Soundtrack",
+   "subgenre": "Films/Games",
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 97,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3caf1230dd.m4a",
+   "cover": "library/covers/3caf1230dd.jpg",
+   "color": "#a96931",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:16:46Z",
+   "mime": "audio/mp4",
+   "size": 4174230,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:EfHLHdSxQA0",
+   "story": "library/stories/3caf1230dd.jpg"
+  },
+  {
+   "id": "36646217bd",
+   "title": "Another Day in Paradise",
+   "artist": "Phil Collins",
+   "artists": [
+    "Phil Collins"
+   ],
+   "album": "The Singles (Remastered)",
+   "year": 1989,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 323.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/36646217bd.m4a",
+   "cover": "library/covers/36646217bd.jpg",
+   "color": "#576a72",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:16:36Z",
+   "mime": "audio/mp4",
+   "size": 5226693,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:x_XS5q0EUQs",
+   "story": "library/stories/36646217bd.jpg"
+  },
+  {
+   "id": "7f31375017",
+   "title": "Against All Odds (Demo)",
+   "artist": "Phil Collins",
+   "artists": [
+    "Phil Collins"
+   ],
+   "album": "Face Value (Deluxe Edition)",
+   "year": 1981,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 178.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7f31375017.m4a",
+   "cover": "library/covers/7f31375017.jpg",
+   "color": "#808080",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:16:26Z",
+   "mime": "audio/mp4",
+   "size": 2890659,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:jvsgEG_TnAM",
+   "story": "library/stories/7f31375017.jpg"
+  },
+  {
+   "id": "1a2526db60",
+   "title": "In the Air Tonight",
+   "artist": "Phil Collins",
+   "artists": [
+    "Phil Collins"
+   ],
+   "album": "Face Value (Deluxe Edition)",
+   "year": 1981,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 335.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1a2526db60.m4a",
+   "cover": "library/covers/1a2526db60.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:16:16Z",
+   "mime": "audio/mp4",
+   "size": 5435450,
+   "storage": "release",
+   "lufs": -16.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:NX39p_UMJ_0",
+   "story": "library/stories/1a2526db60.jpg"
+  },
+  {
+   "id": "ed273c24df",
+   "title": "Advertising Space",
+   "artist": "Robbie Williams",
+   "artists": [
+    "Robbie Williams"
+   ],
+   "album": "In And Out Of Consciousness: Greatest Hits 1990 - 2010",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 112,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 277.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ed273c24df.m4a",
+   "cover": "library/covers/ed273c24df.jpg",
+   "color": "#2a9ba1",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:16:07Z",
+   "mime": "audio/mp4",
+   "size": 4489875,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:PozVPAfYias",
+   "story": "library/stories/ed273c24df.jpg"
+  },
+  {
+   "id": "0c99d51f41",
+   "title": "Come Undone",
+   "artist": "Robbie Williams",
+   "artists": [
+    "Robbie Williams"
+   ],
+   "album": "Come Undone",
+   "year": 2003,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 275.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0c99d51f41.m4a",
+   "cover": "library/covers/0c99d51f41.jpg",
+   "color": "#187718",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:15:57Z",
+   "mime": "audio/mp4",
+   "size": 4454546,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:ISRUzFLpNKU",
+   "story": "library/stories/0c99d51f41.jpg"
+  },
+  {
+   "id": "0d6520dfde",
+   "title": "Better Man",
+   "artist": "Robbie Williams",
+   "artists": [
+    "Robbie Williams"
+   ],
+   "album": "Sing When You're Winning",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 202.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0d6520dfde.m4a",
+   "cover": "library/covers/0d6520dfde.jpg",
+   "color": "#2c4d91",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:15:48Z",
+   "mime": "audio/mp4",
+   "size": 3279217,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:2FnsJ_Dm4As",
+   "story": "library/stories/0d6520dfde.jpg"
+  },
+  {
+   "id": "25dc6849a9",
+   "title": "She's The One",
+   "artist": "Robbie Williams",
+   "artists": [
+    "Robbie Williams"
+   ],
+   "album": "I've Been Expecting You",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 165,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/25dc6849a9.m4a",
+   "cover": "library/covers/25dc6849a9.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:15:38Z",
+   "mime": "audio/mp4",
+   "size": 4174844,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:wp1m1MAFkk4",
+   "story": "library/stories/25dc6849a9.jpg"
+  },
+  {
+   "id": "b91dc3b897",
+   "title": "Millennium",
+   "artist": "Robbie Williams",
+   "artists": [
+    "Robbie Williams"
+   ],
+   "album": "I've Been Expecting You",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "calm",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 91,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 248.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b91dc3b897.m4a",
+   "cover": "library/covers/b91dc3b897.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:15:18Z",
+   "mime": "audio/mp4",
+   "size": 4014578,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:sGDzkz3rKV4",
+   "story": "library/stories/b91dc3b897.jpg"
+  },
+  {
+   "id": "c960450d0d",
+   "title": "Supreme",
+   "artist": "Robbie Williams",
+   "artists": [
+    "Robbie Williams"
+   ],
+   "album": "Sing When You're Winning",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c960450d0d.m4a",
+   "cover": "library/covers/c960450d0d.jpg",
+   "color": "#2c4d91",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:14:53Z",
+   "mime": "audio/mp4",
+   "size": 4180555,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:VrtjHK8c6Ec",
+   "story": "library/stories/c960450d0d.jpg"
+  },
+  {
+   "id": "1fe7051565",
+   "title": "Let Me Entertain You",
+   "artist": "Robbie Williams",
+   "artists": [
+    "Robbie Williams"
+   ],
+   "album": "Life Thru a Lens",
+   "year": 1997,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 262.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1fe7051565.m4a",
+   "cover": "library/covers/1fe7051565.jpg",
+   "color": "#6a646d",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:14:44Z",
+   "mime": "audio/mp4",
+   "size": 4238766,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:kzeK0V0amPQ",
+   "story": "library/stories/1fe7051565.jpg"
+  },
+  {
+   "id": "912c82cf13",
+   "title": "Rock DJ",
+   "artist": "Robbie Williams",
+   "artists": [
+    "Robbie Williams"
+   ],
+   "album": "Sing When You're Winning",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/912c82cf13.m4a",
+   "cover": "library/covers/912c82cf13.jpg",
+   "color": "#2c4d91",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:14:29Z",
+   "mime": "audio/mp4",
+   "size": 4183184,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:GPa8mjPq03Q",
+   "story": "library/stories/912c82cf13.jpg"
+  },
+  {
+   "id": "44c0d57697",
+   "title": "Angels",
+   "artist": "Robbie Williams",
+   "artists": [
+    "Robbie Williams"
+   ],
+   "album": "Angels",
+   "year": 1997,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 265.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/44c0d57697.m4a",
+   "cover": "library/covers/44c0d57697.jpg",
+   "color": "#b0714f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:14:20Z",
+   "mime": "audio/mp4",
+   "size": 4292820,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:ezvBR_jakk0",
+   "story": "library/stories/44c0d57697.jpg"
+  },
+  {
+   "id": "cf1b819bf1",
+   "title": "Please Don't Leave Me (Originally Performed By Pink) [Full Vocal Version]",
+   "artist": "Chart Collective",
+   "artists": [
+    "Chart Collective"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.66,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cf1b819bf1.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:14:10Z",
+   "mime": "audio/mp4",
+   "size": 3813217,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:yoYDGkoFT-g",
+   "story": "library/stories/cf1b819bf1.jpg"
+  },
+  {
+   "id": "24f8bee98d",
+   "title": "Family Portrait (In The Style Of Pink)",
+   "artist": "Karaoke - Ameritz",
+   "artists": [
+    "Karaoke - Ameritz"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 305.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/24f8bee98d.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:14:02Z",
+   "mime": "audio/mp4",
+   "size": 4939818,
+   "storage": "release",
+   "lufs": -20.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:tEKE-iUnmvI",
+   "story": "library/stories/24f8bee98d.jpg"
+  },
+  {
+   "id": "44f6523616",
+   "title": "Already Gone",
+   "artist": "Kelly Clarkson",
+   "artists": [
+    "Kelly Clarkson"
+   ],
+   "album": "All I Ever Wanted",
+   "year": 2009,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 148,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 281.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/44f6523616.m4a",
+   "cover": "library/covers/44f6523616.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:13:54Z",
+   "mime": "audio/mp4",
+   "size": 4555324,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:hWnW-c3Cwxg",
+   "story": "library/stories/44f6523616.jpg"
+  },
+  {
+   "id": "1472a5c6eb",
+   "title": "Head Above Water",
+   "artist": "Avril Lavigne",
+   "artists": [
+    "Avril Lavigne"
+   ],
+   "album": "Head Above Water",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1472a5c6eb.m4a",
+   "cover": "library/covers/1472a5c6eb.jpg",
+   "color": "#6e6861",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:13:44Z",
+   "mime": "audio/mp4",
+   "size": 3573339,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:s5x8x8Jdt5A",
+   "story": "library/stories/1472a5c6eb.jpg"
+  },
+  {
+   "id": "1e9695a4e7",
+   "title": "Try Sleeping with a Broken Heart",
+   "artist": "Alicia Keys",
+   "artists": [
+    "Alicia Keys"
+   ],
+   "album": "The Element of Freedom",
+   "year": 2009,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "party",
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 167,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 249.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1e9695a4e7.m4a",
+   "cover": "library/covers/1e9695a4e7.jpg",
+   "color": "#9d7762",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:13:35Z",
+   "mime": "audio/mp4",
+   "size": 4029145,
+   "storage": "release",
+   "lufs": -6.8,
+   "gain": -7.2,
+   "via": "audio",
+   "fileKey": "yt:5SXLVga2CmU",
+   "story": "library/stories/1e9695a4e7.jpg"
+  },
+  {
+   "id": "c1f3fb502f",
+   "title": "Empire State of Mind (Part II) Broken Down",
+   "artist": "Alicia Keys",
+   "artists": [
+    "Alicia Keys"
+   ],
+   "album": "O Melhor do Pop Internacional",
+   "year": 2009,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 93,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 216.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c1f3fb502f.m4a",
+   "cover": "library/covers/c1f3fb502f.jpg",
+   "color": "#6a01fe",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:13:25Z",
+   "mime": "audio/mp4",
+   "size": 3503035,
+   "storage": "release",
+   "lufs": -11.5,
+   "gain": -2.5,
+   "via": "audio",
+   "fileKey": "yt:_W44NZvHc9I",
+   "story": "library/stories/c1f3fb502f.jpg"
+  },
+  {
+   "id": "b8170612fc",
+   "title": "Diary",
+   "artist": "Alicia Keys, Tony! Toni! Tone!, Jermaine Paul",
+   "artists": [
+    "Alicia Keys",
+    "Tony! Toni! Tone!",
+    "Jermaine Paul"
+   ],
+   "album": "The Diary of Alicia Keys",
+   "year": 2003,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 284.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b8170612fc.m4a",
+   "cover": "library/covers/b8170612fc.jpg",
+   "color": "#976643",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:13:15Z",
+   "mime": "audio/mp4",
+   "size": 4597752,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:vBl42mCnRGA",
+   "story": "library/stories/b8170612fc.jpg"
+  },
+  {
+   "id": "34f6719c84",
+   "title": "Un-thinkable (I'm Ready)",
+   "artist": "Alicia Keys",
+   "artists": [
+    "Alicia Keys"
+   ],
+   "album": "The Element of Freedom",
+   "year": 2009,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 86,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 249.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/34f6719c84.m4a",
+   "cover": "library/covers/34f6719c84.jpg",
+   "color": "#9d7762",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:13:05Z",
+   "mime": "audio/mp4",
+   "size": 4032885,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:vHLZdxaT3jI",
+   "story": "library/stories/34f6719c84.jpg"
+  },
+  {
+   "id": "00acfc6caa",
+   "title": "You Don't Know My Name",
+   "artist": "Alicia Keys",
+   "artists": [
+    "Alicia Keys"
+   ],
+   "album": "The Diary of Alicia Keys",
+   "year": 2003,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 366.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/00acfc6caa.m4a",
+   "cover": "library/covers/00acfc6caa.jpg",
+   "color": "#976643",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:12:55Z",
+   "mime": "audio/mp4",
+   "size": 5932747,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:wyaA5Hooh1o",
+   "story": "library/stories/00acfc6caa.jpg"
+  },
+  {
+   "id": "d24ea46c31",
+   "title": "A Woman's Worth",
+   "artist": "Alicia Keys",
+   "artists": [
+    "Alicia Keys"
+   ],
+   "album": "Songs In A Minor",
+   "year": 2001,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 303.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d24ea46c31.m4a",
+   "cover": "library/covers/d24ea46c31.jpg",
+   "color": "#8d786c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:12:39Z",
+   "mime": "audio/mp4",
+   "size": 4907724,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:O2mqgD4rcW0",
+   "story": "library/stories/d24ea46c31.jpg"
+  },
+  {
+   "id": "2e5609db73",
+   "title": "Girl on Fire",
+   "artist": "Alicia Keys",
+   "artists": [
+    "Alicia Keys"
+   ],
+   "album": "Girl On Fire (Remixes)",
+   "year": 2012,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "sad",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 93,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 224.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2e5609db73.m4a",
+   "cover": "library/covers/2e5609db73.jpg",
+   "color": "#bc5d43",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:12:27Z",
+   "mime": "audio/mp4",
+   "size": 3639431,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:mVuSfxqpZa4",
+   "story": "library/stories/2e5609db73.jpg"
+  },
+  {
+   "id": "16ea19ff5f",
+   "title": "No One",
+   "artist": "Alicia Keys",
+   "artists": [
+    "Alicia Keys"
+   ],
+   "album": "As I Am (Expanded Edition)",
+   "year": 2007,
+   "genre": "R&B",
+   "subgenre": "Contemporary R&B",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 90,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 253.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/16ea19ff5f.m4a",
+   "cover": "library/covers/16ea19ff5f.jpg",
+   "color": "#6a6b6a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:12:17Z",
+   "mime": "audio/mp4",
+   "size": 4106862,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:6NU-th_NJNs",
+   "story": "library/stories/16ea19ff5f.jpg"
+  },
+  {
+   "id": "f3b81cb8c7",
+   "title": "If I Ain't Got You",
+   "artist": "Alicia Keys",
+   "artists": [
+    "Alicia Keys"
+   ],
+   "album": "The Diary of Alicia Keys",
+   "year": 2003,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f3b81cb8c7.m4a",
+   "cover": "library/covers/f3b81cb8c7.jpg",
+   "color": "#976643",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:12:07Z",
+   "mime": "audio/mp4",
+   "size": 3701014,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:-mAGQUsV6Nw",
+   "story": "library/stories/f3b81cb8c7.jpg"
+  },
+  {
+   "id": "5cefe3aefb",
+   "title": "Fallin'",
+   "artist": "Alicia Keys",
+   "artists": [
+    "Alicia Keys"
+   ],
+   "album": "Songs In A Minor",
+   "year": 2001,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 96,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 210.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5cefe3aefb.m4a",
+   "cover": "library/covers/5cefe3aefb.jpg",
+   "color": "#8d786c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:11:58Z",
+   "mime": "audio/mp4",
+   "size": 3401518,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:j0RpfTEZZYc",
+   "story": "library/stories/5cefe3aefb.jpg"
+  },
+  {
+   "id": "fef0bbbc81",
+   "title": "My Boo",
+   "artist": "Usher, Alicia Keys",
+   "artists": [
+    "Usher",
+    "Alicia Keys"
+   ],
+   "album": "Confessions (20th Anniversary Edition)",
+   "year": 2004,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 86,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/fef0bbbc81.m4a",
+   "cover": "library/covers/fef0bbbc81.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:11:48Z",
+   "mime": "audio/mp4",
+   "size": 3615635,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:EDxR5OzuKgE",
+   "story": "library/stories/fef0bbbc81.jpg"
+  },
+  {
+   "id": "9b92061fb7",
+   "title": "U Remind Me",
+   "artist": "Usher",
+   "artists": [
+    "Usher"
+   ],
+   "album": "8701",
+   "year": 2001,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 94,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 266.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9b92061fb7.m4a",
+   "cover": "library/covers/9b92061fb7.jpg",
+   "color": "#b65c2f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:11:33Z",
+   "mime": "audio/mp4",
+   "size": 4318576,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:mbKeWdC50ls",
+   "story": "library/stories/9b92061fb7.jpg"
+  },
+  {
+   "id": "63be4cca64",
+   "title": "Lay Low",
+   "artist": "Snoop Dogg, Master P, Butch Cassidy, Tha Eastsidaz, Nate Dogg",
+   "artists": [
+    "Snoop Dogg",
+    "Master P",
+    "Butch Cassidy",
+    "Tha Eastsidaz",
+    "Nate Dogg"
+   ],
+   "album": "The Best of Snoop Dogg",
+   "year": 2005,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 223.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/63be4cca64.m4a",
+   "cover": "library/covers/63be4cca64.jpg",
+   "color": "#f6a709",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:07:37Z",
+   "mime": "audio/mp4",
+   "size": 3608662,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:yJoDSPgwGGA",
+   "story": "library/stories/63be4cca64.jpg"
+  },
+  {
+   "id": "d48475cb6f",
+   "title": "That's That Shit",
+   "artist": "Snoop Dogg, R. Kelly",
+   "artists": [
+    "Snoop Dogg",
+    "R. Kelly"
+   ],
+   "album": "Once Upon a Time in 2006",
+   "year": 2015,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "motivational",
+    "party",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.73,
+   "danceability": 0.78,
+   "bpm": 82,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 260.06,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d48475cb6f.m4a",
+   "cover": "library/covers/d48475cb6f.jpg",
+   "color": "#a25c8a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:07:29Z",
+   "mime": "audio/mp4",
+   "size": 4206851,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:mUnTj18typU",
+   "story": "library/stories/d48475cb6f.jpg"
+  },
+  {
+   "id": "832e86bc2b",
+   "title": "Vato",
+   "artist": "Snoop Dogg, B-Real",
+   "artists": [
+    "Snoop Dogg",
+    "B-Real"
+   ],
+   "album": "Tha Blue Carpet Treatment",
+   "year": 2006,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 91,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 284.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/832e86bc2b.m4a",
+   "cover": "library/covers/832e86bc2b.jpg",
+   "color": "#3f586c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:07:16Z",
+   "mime": "audio/mp4",
+   "size": 4605436,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:Inw7B2F6_Hc",
+   "story": "library/stories/832e86bc2b.jpg"
+  },
+  {
+   "id": "65e8a7348a",
+   "title": "Ten Crack Commandments",
+   "artist": "The Notorious B.I.G",
+   "artists": [
+    "The Notorious B.I.G"
+   ],
+   "album": "Greatest Hits",
+   "year": 1997,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/65e8a7348a.m4a",
+   "cover": "library/covers/65e8a7348a.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:07:01Z",
+   "mime": "audio/mp4",
+   "size": 3301860,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:-Q8x82IBvCM",
+   "story": "library/stories/65e8a7348a.jpg"
+  },
+  {
+   "id": "d88f362370",
+   "title": "Going Back to Cali",
+   "artist": "The Notorious B.I.G",
+   "artists": [
+    "The Notorious B.I.G"
+   ],
+   "album": "Life After Death [Amended Version] (2014 Remaster)",
+   "year": 1997,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 307.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d88f362370.m4a",
+   "cover": "library/covers/d88f362370.jpg",
+   "color": "#6c534e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:06:49Z",
+   "mime": "audio/mp4",
+   "size": 4974045,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:lcABgACLyjc",
+   "story": "library/stories/d88f362370.jpg"
+  },
+  {
+   "id": "c46350ff27",
+   "title": "Who Shot Ya?",
+   "artist": "The Notorious B.I.G",
+   "artists": [
+    "The Notorious B.I.G"
+   ],
+   "album": "Ready To Die the Remaster",
+   "year": 1994,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "calm",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 319.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c46350ff27.m4a",
+   "cover": "library/covers/c46350ff27.jpg",
+   "color": "#00ff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:06:36Z",
+   "mime": "audio/mp4",
+   "size": 5166621,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:U4Md8ZGtUN8",
+   "story": "library/stories/c46350ff27.jpg"
+  },
+  {
+   "id": "6ba76abce6",
+   "title": "Sky's the Limit",
+   "artist": "The Notorious B.I.G, 112",
+   "artists": [
+    "The Notorious B.I.G",
+    "112"
+   ],
+   "album": "Life After Death [Amended Version] (2014 Remaster)",
+   "year": 1997,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 329.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6ba76abce6.m4a",
+   "cover": "library/covers/6ba76abce6.jpg",
+   "color": "#6c534e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:06:23Z",
+   "mime": "audio/mp4",
+   "size": 5329697,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:34gRAYGFwzc",
+   "story": "library/stories/6ba76abce6.jpg"
+  },
+  {
+   "id": "b5f3814d0f",
+   "title": "One More Chance / Stay with Me (2005 Remaster)",
+   "artist": "The Notorious B.I.G",
+   "artists": [
+    "The Notorious B.I.G"
+   ],
+   "album": "Bad Boy Greatest Hits Vol. 1",
+   "year": 2005,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 91,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 277.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b5f3814d0f.m4a",
+   "cover": "library/covers/b5f3814d0f.jpg",
+   "color": "#64403b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:06:07Z",
+   "mime": "audio/mp4",
+   "size": 4488494,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:mlQdv1qflmo",
+   "story": "library/stories/b5f3814d0f.jpg"
+  },
+  {
+   "id": "d0caabc8d7",
+   "title": "Mo Money Mo Problems",
+   "artist": "The Notorious B.I.G, Mase, Puff Daddy",
+   "artists": [
+    "The Notorious B.I.G",
+    "Mase",
+    "Puff Daddy"
+   ],
+   "album": "Life After Death [Amended Version] (2014 Remaster)",
+   "year": 1997,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 257.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d0caabc8d7.m4a",
+   "cover": "library/covers/d0caabc8d7.jpg",
+   "color": "#6c534e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:05:53Z",
+   "mime": "audio/mp4",
+   "size": 4164738,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:ioYkj7SjhbY",
+   "story": "library/stories/d0caabc8d7.jpg"
+  },
+  {
+   "id": "f2d296f46b",
+   "title": "Hypnotize",
+   "artist": "The Notorious B.I.G",
+   "artists": [
+    "The Notorious B.I.G"
+   ],
+   "album": "Greatest Hits",
+   "year": 1997,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f2d296f46b.m4a",
+   "cover": "library/covers/f2d296f46b.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:05:40Z",
+   "mime": "audio/mp4",
+   "size": 3719138,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:H9NuWEeODew",
+   "story": "library/stories/f2d296f46b.jpg"
+  },
+  {
+   "id": "da641a3c86",
+   "title": "Big Poppa (2007 Remaster)",
+   "artist": "The Notorious B.I.G",
+   "artists": [
+    "The Notorious B.I.G"
+   ],
+   "album": "Greatest Hits",
+   "year": 2007,
+   "genre": "Hip-Hop",
+   "subgenre": "Rap/Hip Hop",
+   "moods": [
+    "romantic",
+    "motivational",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.63,
+   "danceability": 0.68,
+   "bpm": 84,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 249.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/da641a3c86.m4a",
+   "cover": "library/covers/da641a3c86.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:05:28Z",
+   "mime": "audio/mp4",
+   "size": 4038730,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:Zs8nbZAVRrY",
+   "story": "library/stories/da641a3c86.jpg"
+  },
+  {
+   "id": "ea36cc9410",
+   "title": "Ghetto Gospel",
+   "artist": "2Pac, Elton John",
+   "artists": [
+    "2Pac",
+    "Elton John"
+   ],
+   "album": "The Best of 2Pac, Pt. 2: Life",
+   "year": 2004,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "calm",
+    "nostalgic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 161,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 238.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ea36cc9410.m4a",
+   "cover": "library/covers/ea36cc9410.jpg",
+   "color": "#6b6e6f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:05:13Z",
+   "mime": "audio/mp4",
+   "size": 3851846,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:EyBwEbdI0H0",
+   "story": "library/stories/ea36cc9410.jpg"
+  },
+  {
+   "id": "d7fc3fa488",
+   "title": "Godzilla",
+   "artist": "Eminem, Juice WRLD",
+   "artists": [
+    "Eminem",
+    "Juice WRLD"
+   ],
+   "album": "Music To Be Murdered By",
+   "year": 2020,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "party",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 166,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 210.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d7fc3fa488.m4a",
+   "cover": "library/covers/d7fc3fa488.jpg",
+   "color": "#ae0f25",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:05:00Z",
+   "mime": "audio/mp4",
+   "size": 3411463,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:nbqMIBYJlvk",
+   "story": "library/stories/d7fc3fa488.jpg"
+  },
+  {
+   "id": "5abc6f0e12",
+   "title": "Give It Away",
+   "artist": "Red Hot Chili Peppers",
+   "artists": [
+    "Red Hot Chili Peppers"
+   ],
+   "album": "Blood Sugar Sex Magik (Deluxe Edition)",
+   "year": 1991,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 183,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 282.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5abc6f0e12.m4a",
+   "cover": "library/covers/5abc6f0e12.jpg",
+   "color": "#6b5c5b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:04:42Z",
+   "mime": "audio/mp4",
+   "size": 4577546,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:XhjqmAoBKCQ",
+   "story": "library/stories/5abc6f0e12.jpg"
+  },
+  {
+   "id": "47b7a9309a",
+   "title": "Dark Necessities",
+   "artist": "Red Hot Chili Peppers",
+   "artists": [
+    "Red Hot Chili Peppers"
+   ],
+   "album": "The Getaway",
+   "year": 2016,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 184,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 302.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/47b7a9309a.m4a",
+   "cover": "library/covers/47b7a9309a.jpg",
+   "color": "#704d4d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:04:30Z",
+   "mime": "audio/mp4",
+   "size": 4886122,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:ZICUilv4KF0",
+   "story": "library/stories/47b7a9309a.jpg"
+  },
+  {
+   "id": "0c5ca92373",
+   "title": "By the Way",
+   "artist": "Red Hot Chili Peppers",
+   "artists": [
+    "Red Hot Chili Peppers"
+   ],
+   "album": "By the Way",
+   "year": 2002,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "party",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0c5ca92373.m4a",
+   "cover": "library/covers/0c5ca92373.jpg",
+   "color": "#6c7292",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:04:20Z",
+   "mime": "audio/mp4",
+   "size": 3517377,
+   "storage": "release",
+   "lufs": -16.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:O-A7It0bZ2w",
+   "story": "library/stories/0c5ca92373.jpg"
+  },
+  {
+   "id": "88da3f2a2a",
+   "title": "Can't Stop",
+   "artist": "Red Hot Chili Peppers",
+   "artists": [
+    "Red Hot Chili Peppers"
+   ],
+   "album": "By the Way (Deluxe Edition)",
+   "year": 2002,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 183,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 278.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/88da3f2a2a.m4a",
+   "cover": "library/covers/88da3f2a2a.jpg",
+   "color": "#6c7292",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:04:11Z",
+   "mime": "audio/mp4",
+   "size": 4497152,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:D4INE2zO9OU",
+   "story": "library/stories/88da3f2a2a.jpg"
+  },
+  {
+   "id": "b4cf482631",
+   "title": "Snow (Hey Oh)",
+   "artist": "Red Hot Chili Peppers",
+   "artists": [
+    "Red Hot Chili Peppers"
+   ],
+   "album": "Snow (Hey Oh)",
+   "year": 2006,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 334.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b4cf482631.m4a",
+   "cover": "library/covers/b4cf482631.jpg",
+   "color": "#009fff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:03:54Z",
+   "mime": "audio/mp4",
+   "size": 5414487,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:s6GIT4RhFv0",
+   "story": "library/stories/b4cf482631.jpg"
+  },
+  {
+   "id": "bc181a8e2d",
+   "title": "Dani California",
+   "artist": "Red Hot Chili Peppers",
+   "artists": [
+    "Red Hot Chili Peppers"
+   ],
+   "album": "Stadium Arcadium",
+   "year": 2006,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "calm",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 96,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 282.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bc181a8e2d.m4a",
+   "cover": "library/covers/bc181a8e2d.jpg",
+   "color": "#4b5a84",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:03:46Z",
+   "mime": "audio/mp4",
+   "size": 4565322,
+   "storage": "release",
+   "lufs": -6.3,
+   "gain": -7.7,
+   "via": "audio",
+   "fileKey": "yt:4FkfyssnHqU",
+   "story": "library/stories/bc181a8e2d.jpg"
+  },
+  {
+   "id": "a93d6ff244",
+   "title": "Otherside",
+   "artist": "Red Hot Chili Peppers",
+   "artists": [
+    "Red Hot Chili Peppers"
+   ],
+   "album": "Californication (Deluxe Edition)",
+   "year": 1999,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 257.74,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a93d6ff244.m4a",
+   "cover": "library/covers/a93d6ff244.jpg",
+   "color": "#1375b4",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:03:36Z",
+   "mime": "audio/mp4",
+   "size": 4169299,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:8901V1M5lDk",
+   "story": "library/stories/a93d6ff244.jpg"
+  },
+  {
+   "id": "1cdaeba23d",
+   "title": "Scar Tissue",
+   "artist": "Red Hot Chili Peppers",
+   "artists": [
+    "Red Hot Chili Peppers"
+   ],
+   "album": "Californication (Remastered)",
+   "year": 1999,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "sad",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 179,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.98,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1cdaeba23d.m4a",
+   "cover": "library/covers/1cdaeba23d.jpg",
+   "color": "#1375b4",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:03:26Z",
+   "mime": "audio/mp4",
+   "size": 3574850,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:tpYdGgzCW-M",
+   "story": "library/stories/1cdaeba23d.jpg"
+  },
+  {
+   "id": "5ddda8073f",
+   "title": "Under the Bridge",
+   "artist": "Red Hot Chili Peppers",
+   "artists": [
+    "Red Hot Chili Peppers"
+   ],
+   "album": "Blood Sugar Sex Magik (Deluxe Edition)",
+   "year": 1991,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 264.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5ddda8073f.m4a",
+   "cover": "library/covers/5ddda8073f.jpg",
+   "color": "#6b5c5b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:03:17Z",
+   "mime": "audio/mp4",
+   "size": 4276690,
+   "storage": "release",
+   "lufs": -18.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:4UnU3r0M3zg",
+   "story": "library/stories/5ddda8073f.jpg"
+  },
+  {
+   "id": "efb9b8eda6",
+   "title": "Californication",
+   "artist": "Red Hot Chili Peppers",
+   "artists": [
+    "Red Hot Chili Peppers"
+   ],
+   "album": "Californication (Remastered)",
+   "year": 1999,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 97,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 321.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/efb9b8eda6.m4a",
+   "cover": "library/covers/efb9b8eda6.jpg",
+   "color": "#1375b4",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:03:06Z",
+   "mime": "audio/mp4",
+   "size": 5194332,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:A__cH65WRvE",
+   "story": "library/stories/efb9b8eda6.jpg"
+  },
+  {
+   "id": "d02144ba65",
+   "title": "Warning",
+   "artist": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "album": "Warning:",
+   "year": 2000,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 121,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d02144ba65.m4a",
+   "cover": "library/covers/d02144ba65.jpg",
+   "color": "#616b5a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:02:56Z",
+   "mime": "audio/mp4",
+   "size": 3586464,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:U51OB-jIwXM",
+   "story": "library/stories/d02144ba65.jpg"
+  },
+  {
+   "id": "7927dfc966",
+   "title": "Good Riddance (Time of Your Life)",
+   "artist": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "album": "Nimrod",
+   "year": 1997,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 153.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7927dfc966.m4a",
+   "cover": "library/covers/7927dfc966.jpg",
+   "color": "#c0b23f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:02:47Z",
+   "mime": "audio/mp4",
+   "size": 2483958,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:X2TYH_qTGv8",
+   "story": "library/stories/7927dfc966.jpg"
+  },
+  {
+   "id": "e56379a745",
+   "title": "When I Come Around",
+   "artist": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "album": "Dookie",
+   "year": 1994,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 193,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 178.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e56379a745.m4a",
+   "cover": "library/covers/e56379a745.jpg",
+   "color": "#89685e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:02:38Z",
+   "mime": "audio/mp4",
+   "size": 2880793,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:06HcqK2vvlw",
+   "story": "library/stories/e56379a745.jpg"
+  },
   {
    "id": "9058bb7445",
    "title": "Basket Case",
