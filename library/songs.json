@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T05:09:46Z",
- "count": 2248,
+ "updatedAt": "2026-12-02T05:35:08Z",
+ "count": 2350,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -13692,9 +13692,4865 @@
    "verifiedAt": "2026-12-02T05:07:50Z",
    "fans": 15,
    "albums": 4
+  },
+  "Kishore Kumar": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 97141,
+   "deezer": "https://www.deezer.com/artist/97141",
+   "image": "library/artists/kishore-kumar.jpg",
+   "color": "#bd422d",
+   "checked": "2026-12-02T05:15:20Z",
+   "verifiedAt": "2026-12-02T05:15:20Z",
+   "fans": 36225,
+   "albums": 486,
+   "itunesId": 14291581,
+   "apple": "https://music.apple.com/us/artist/kishore-kumar/14291581"
+  },
+  "DJ Harshit Shah": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 92232222,
+   "deezer": "https://www.deezer.com/artist/92232222",
+   "image": "library/artists/dj-harshit-shah.jpg",
+   "color": "#661c83",
+   "checked": "2026-12-02T05:17:11Z",
+   "verifiedAt": "2026-12-02T05:17:11Z",
+   "fans": 15,
+   "albums": 199
+  },
+  "DJ MHD IND": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 174854767,
+   "deezer": "https://www.deezer.com/artist/174854767",
+   "image": "library/artists/dj-mhd-ind.jpg",
+   "color": "#0a3185",
+   "checked": "2026-12-02T05:17:11Z",
+   "verifiedAt": "2026-12-02T05:17:11Z",
+   "fans": 6,
+   "albums": 45
+  },
+  "Yuvraj Soundalagi Patil": {
+   "aliases": [],
+   "verified": false
+  },
+  "Majrooh Sultanpuri": {
+   "aliases": [],
+   "verified": false
+  },
+  "Pixel Melodies": {
+   "aliases": [],
+   "verified": false
+  },
+  "gta  nasim": {
+   "aliases": [],
+   "verified": false
+  },
+  "Ryuichi Sakamoto": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 62996,
+   "itunesId": 271593168,
+   "deezer": "https://www.deezer.com/artist/62996",
+   "apple": "https://music.apple.com/us/artist/ryuichi-sakamoto/271593168",
+   "image": "library/artists/ryuichi-sakamoto.jpg",
+   "color": "#00ffff",
+   "checked": "2026-12-02T05:19:37Z",
+   "verifiedAt": "2026-12-02T05:19:37Z",
+   "fans": 82257,
+   "albums": 103
+  },
+  "Hikaru Utada": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 211217,
+   "deezer": "https://www.deezer.com/artist/211217",
+   "image": "library/artists/hikaru-utada.jpg",
+   "color": "#30246b",
+   "checked": "2026-12-02T05:22:49Z",
+   "verifiedAt": "2026-12-02T05:22:49Z",
+   "fans": 42174,
+   "albums": 79,
+   "itunesId": 18756224,
+   "apple": "https://music.apple.com/us/artist/hikaru-utada/18756224"
+  },
+  "Columbia Music Box": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 360536662,
+   "deezer": "https://www.deezer.com/artist/360536662",
+   "image": "library/artists/columbia-music-box.jpg",
+   "color": "#b3bc43",
+   "checked": "2026-12-02T05:25:13Z",
+   "verifiedAt": "2026-12-02T05:25:13Z",
+   "fans": 2,
+   "albums": 19
+  },
+  "FJ channel AKA fujoshijanuary": {
+   "aliases": [],
+   "verified": false
+  },
+  "Monica": {
+   "aliases": [],
+   "verified": false
+  },
+  "Vega Orgel": {
+   "aliases": [],
+   "verified": false
+  },
+  "fuyuka hiiragi": {
+   "aliases": [],
+   "verified": false
+  },
+  "Ahmad Izzat": {
+   "aliases": [],
+   "verified": false
+  },
+  "JAPAN": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 969,
+   "itunesId": 254545979,
+   "deezer": "https://www.deezer.com/artist/969",
+   "apple": "https://music.apple.com/us/artist/x-japan/254545979",
+   "image": "library/artists/japan.jpg",
+   "color": "#12257c",
+   "checked": "2026-12-02T05:26:20Z",
+   "verifiedAt": "2026-12-02T05:26:20Z",
+   "fans": 36233,
+   "albums": 23
+  },
+  "X Japan": {
+   "aliases": [],
+   "verified": false
+  },
+  "YOSHIKI": {
+   "aliases": [
+    "Yoshiki"
+   ],
+   "verified": true,
+   "deezerId": 1337,
+   "deezer": "https://www.deezer.com/artist/1337",
+   "image": "library/artists/yoshiki.jpg",
+   "color": "#865933",
+   "checked": "2026-12-02T05:27:00Z",
+   "verifiedAt": "2026-12-02T05:27:00Z",
+   "fans": 62811,
+   "albums": 23
+  },
+  "Cesária Evora": {
+   "aliases": [
+    "Cesária Évora"
+   ],
+   "verified": true,
+   "deezerId": 4086,
+   "itunesId": 27458425,
+   "deezer": "https://www.deezer.com/artist/4086",
+   "apple": "https://music.apple.com/us/artist/ces%C3%A1ria-evora/27458425",
+   "image": "library/artists/cesaria-evora.jpg",
+   "color": "#475a8d",
+   "checked": "2026-12-02T05:27:59Z",
+   "verifiedAt": "2026-12-02T05:27:59Z",
+   "fans": 344430,
+   "albums": 25
+  },
+  "Bonga": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1426,
+   "deezer": "https://www.deezer.com/artist/1426",
+   "image": "library/artists/bonga.jpg",
+   "color": "#12697d",
+   "checked": "2026-12-02T05:27:59Z",
+   "verifiedAt": "2026-12-02T05:27:59Z",
+   "fans": 59095,
+   "albums": 41
+  },
+  "Pedro Guerra": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4344,
+   "deezer": "https://www.deezer.com/artist/4344",
+   "image": "library/artists/pedro-guerra.jpg",
+   "color": "#682733",
+   "checked": "2026-12-02T05:29:09Z",
+   "verifiedAt": "2026-12-02T05:29:09Z",
+   "fans": 16984,
+   "albums": 43
+  },
+  "Manu chao": {
+   "aliases": [
+    "Manu Chao"
+   ],
+   "verified": true,
+   "deezerId": 6,
+   "itunesId": 2398554,
+   "deezer": "https://www.deezer.com/artist/6",
+   "apple": "https://music.apple.com/us/artist/manu-chao/2398554",
+   "image": "library/artists/manu-chao.jpg",
+   "color": "#b92449",
+   "checked": "2026-12-02T05:29:17Z",
+   "verifiedAt": "2026-12-02T05:29:17Z",
+   "fans": 1549083,
+   "albums": 51
+  },
+  "Juanes": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 70,
+   "itunesId": 103856,
+   "deezer": "https://www.deezer.com/artist/70",
+   "apple": "https://music.apple.com/us/artist/juanes/103856",
+   "image": "library/artists/juanes.jpg",
+   "color": "#830c19",
+   "checked": "2026-12-02T05:30:46Z",
+   "verifiedAt": "2026-12-02T05:30:46Z",
+   "fans": 1627025,
+   "albums": 107
+  },
+  "Nelly Furtado": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 133,
+   "deezer": "https://www.deezer.com/artist/133",
+   "image": "library/artists/nelly-furtado.jpg",
+   "color": "#6c6c6c",
+   "checked": "2026-12-02T05:31:19Z",
+   "verifiedAt": "2026-12-02T05:31:19Z",
+   "fans": 1472611,
+   "albums": 66
+  },
+  "Julieta Venegas": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4477,
+   "itunesId": 302960,
+   "deezer": "https://www.deezer.com/artist/4477",
+   "apple": "https://music.apple.com/us/artist/julieta-venegas/302960",
+   "image": "library/artists/julieta-venegas.jpg",
+   "color": "#917663",
+   "checked": "2026-12-02T05:32:11Z",
+   "verifiedAt": "2026-12-02T05:32:11Z",
+   "fans": 586175,
+   "albums": 49
+  },
+  "Anita Tijoux": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 466533,
+   "deezer": "https://www.deezer.com/artist/466533",
+   "image": "library/artists/anita-tijoux.jpg",
+   "color": "#b21505",
+   "checked": "2026-12-02T05:32:37Z",
+   "verifiedAt": "2026-12-02T05:32:37Z",
+   "fans": 83388,
+   "albums": 45
+  },
+  "Ana Tijoux": {
+   "aliases": [],
+   "verified": false
+  },
+  "Buena Vista Social Club": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2799,
+   "itunesId": 5620149,
+   "deezer": "https://www.deezer.com/artist/2799",
+   "apple": "https://music.apple.com/us/artist/buena-vista-social-club/5620149",
+   "image": "library/artists/buena-vista-social-club.jpg",
+   "color": "#e4a01b",
+   "checked": "2026-12-02T05:33:48Z",
+   "verifiedAt": "2026-12-02T05:33:48Z",
+   "fans": 628111,
+   "albums": 7
+  },
+  "Original Broadway Cast of Buena Vista Social Club": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 328304431,
+   "itunesId": 1817170656,
+   "deezer": "https://www.deezer.com/artist/328304431",
+   "apple": "https://music.apple.com/us/artist/original-broadway-cast-of-buena-vista-social-club/1817170656",
+   "image": "library/artists/original-broadway-cast-of-buena-vista-so.jpg",
+   "color": "#f07d02",
+   "checked": "2026-12-02T05:35:02Z",
+   "verifiedAt": "2026-12-02T05:35:02Z",
+   "fans": 40,
+   "albums": 1
+  },
+  "Mel Semé": {
+   "aliases": [
+    "Mel Seme"
+   ],
+   "verified": true,
+   "deezerId": 6095462,
+   "deezer": "https://www.deezer.com/artist/6095462",
+   "image": "library/artists/mel-seme.jpg",
+   "color": "#b16730",
+   "checked": "2026-12-02T05:35:02Z",
+   "verifiedAt": "2026-12-02T05:35:02Z",
+   "fans": 35,
+   "albums": 12
+  },
+  "Natalie Venetia Belcon": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5231765,
+   "deezer": "https://www.deezer.com/artist/5231765",
+   "image": "library/artists/natalie-venetia-belcon.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-12-02T05:35:03Z",
+   "verifiedAt": "2026-12-02T05:35:03Z",
+   "fans": 107
+  },
+  "Isa Antonetti": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 328304461,
+   "deezer": "https://www.deezer.com/artist/328304461",
+   "image": "library/artists/isa-antonetti.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-12-02T05:35:03Z",
+   "verifiedAt": "2026-12-02T05:35:03Z",
+   "fans": 0
+  },
+  "Wesley Wray": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 328304481,
+   "deezer": "https://www.deezer.com/artist/328304481",
+   "image": "library/artists/wesley-wray.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-12-02T05:35:03Z",
+   "verifiedAt": "2026-12-02T05:35:03Z",
+   "fans": 11
   }
  },
  "songs": [
+  {
+   "id": "86056ebe47",
+   "title": "Silencio",
+   "artist": "Original Broadway Cast of Buena Vista Social Club, Mel Semé, Natalie Venetia Belcon, Isa Antonetti, Wesley Wray",
+   "artists": [
+    "Original Broadway Cast of Buena Vista Social Club",
+    "Mel Semé",
+    "Natalie Venetia Belcon",
+    "Isa Antonetti",
+    "Wesley Wray"
+   ],
+   "album": "Buena Vista Social Club (Original Broadway Cast Recording)",
+   "year": 2025,
+   "genre": "Other",
+   "subgenre": "Musicals",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 265.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/86056ebe47.m4a",
+   "cover": "library/covers/86056ebe47.jpg",
+   "color": "#f17d01",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:35:08Z",
+   "mime": "audio/mp4",
+   "size": 4292973,
+   "storage": "release",
+   "lufs": -15.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:8H1e77h8H8I",
+   "story": "library/stories/86056ebe47.jpg"
+  },
+  {
+   "id": "b89596a186",
+   "title": "Orgullecida",
+   "artist": "Buena Vista Social Club",
+   "artists": [
+    "Buena Vista Social Club"
+   ],
+   "album": "Buena Vista Social Club",
+   "year": 1997,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b89596a186.m4a",
+   "cover": "library/covers/b89596a186.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:34:57Z",
+   "mime": "audio/mp4",
+   "size": 3225155,
+   "storage": "release",
+   "lufs": -16.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:zHPxwpqgAtI",
+   "story": "library/stories/b89596a186.jpg"
+  },
+  {
+   "id": "5309415a2b",
+   "title": "El Carretero",
+   "artist": "Buena Vista Social Club",
+   "artists": [
+    "Buena Vista Social Club"
+   ],
+   "album": "Buena Vista Social Club",
+   "year": 1997,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 210.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5309415a2b.m4a",
+   "cover": "library/covers/5309415a2b.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:34:49Z",
+   "mime": "audio/mp4",
+   "size": 3400466,
+   "storage": "release",
+   "lufs": -16.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:I4dUKxHuTV4",
+   "story": "library/stories/5309415a2b.jpg"
+  },
+  {
+   "id": "11b7f703a8",
+   "title": "Veinte Años",
+   "artist": "Buena Vista Social Club",
+   "artists": [
+    "Buena Vista Social Club"
+   ],
+   "album": "Buena Vista Social Club",
+   "year": 1997,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/11b7f703a8.m4a",
+   "cover": "library/covers/11b7f703a8.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:34:41Z",
+   "mime": "audio/mp4",
+   "size": 3426792,
+   "storage": "release",
+   "lufs": -17.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:dagGCUYVnmQ",
+   "story": "library/stories/11b7f703a8.jpg"
+  },
+  {
+   "id": "10bf56cb13",
+   "title": "De Camino a la Vereda",
+   "artist": "Buena Vista Social Club",
+   "artists": [
+    "Buena Vista Social Club"
+   ],
+   "album": "Buena Vista Social Club",
+   "year": 1997,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 303.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/10bf56cb13.m4a",
+   "cover": "library/covers/10bf56cb13.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:34:32Z",
+   "mime": "audio/mp4",
+   "size": 4917950,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:bp7rinliGqI",
+   "story": "library/stories/10bf56cb13.jpg"
+  },
+  {
+   "id": "abfd35a2e9",
+   "title": "Candela",
+   "artist": "Buena Vista Social Club",
+   "artists": [
+    "Buena Vista Social Club"
+   ],
+   "album": "Buena Vista Social Club",
+   "year": 1997,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 329.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/abfd35a2e9.m4a",
+   "cover": "library/covers/abfd35a2e9.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:34:24Z",
+   "mime": "audio/mp4",
+   "size": 5325905,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:E6COiEmuhWU",
+   "story": "library/stories/abfd35a2e9.jpg"
+  },
+  {
+   "id": "3c50ba94d6",
+   "title": "El Cuarto de Tula",
+   "artist": "Buena Vista Social Club",
+   "artists": [
+    "Buena Vista Social Club"
+   ],
+   "album": "Buena Vista Social Club",
+   "year": 1997,
+   "genre": "Other",
+   "subgenre": "Caribbean",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 445.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3c50ba94d6.m4a",
+   "cover": "library/covers/3c50ba94d6.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:34:11Z",
+   "mime": "audio/mp4",
+   "size": 7205599,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:rtGSLV2sNKE",
+   "story": "library/stories/3c50ba94d6.jpg"
+  },
+  {
+   "id": "d88e0b3ee2",
+   "title": "Dos Gardenias",
+   "artist": "Buena Vista Social Club",
+   "artists": [
+    "Buena Vista Social Club"
+   ],
+   "album": "Buena Vista Social Club",
+   "year": 1997,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 184.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d88e0b3ee2.m4a",
+   "cover": "library/covers/d88e0b3ee2.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:34:01Z",
+   "mime": "audio/mp4",
+   "size": 2978055,
+   "storage": "release",
+   "lufs": -16.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:YxWM3bB5j9M",
+   "story": "library/stories/d88e0b3ee2.jpg"
+  },
+  {
+   "id": "6f90de83ab",
+   "title": "Chan Chan",
+   "artist": "Buena Vista Social Club",
+   "artists": [
+    "Buena Vista Social Club"
+   ],
+   "album": "Buena Vista Social Club",
+   "year": 1997,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6f90de83ab.m4a",
+   "cover": "library/covers/6f90de83ab.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:33:52Z",
+   "mime": "audio/mp4",
+   "size": 4185739,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:V0FoYUcq9FQ",
+   "story": "library/stories/6f90de83ab.jpg"
+  },
+  {
+   "id": "af521e008e",
+   "title": "Oleada",
+   "artist": "Julieta Venegas",
+   "artists": [
+    "Julieta Venegas"
+   ],
+   "album": "Sí",
+   "year": 2003,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/af521e008e.m4a",
+   "cover": "library/covers/af521e008e.jpg",
+   "color": "#a75868",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:33:38Z",
+   "mime": "audio/mp4",
+   "size": 3313077,
+   "storage": "release",
+   "lufs": -17.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:VMTANPH40iU",
+   "story": "library/stories/af521e008e.jpg"
+  },
+  {
+   "id": "156b1beec3",
+   "title": "Despedida",
+   "artist": "Julieta Venegas",
+   "artists": [
+    "Julieta Venegas"
+   ],
+   "album": "Otra Cosa (Deluxe Version)",
+   "year": 2010,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 203.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/156b1beec3.m4a",
+   "cover": "library/covers/156b1beec3.jpg",
+   "color": "#53495b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:33:30Z",
+   "mime": "audio/mp4",
+   "size": 3293960,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:C8mmQUIuwx0",
+   "story": "library/stories/156b1beec3.jpg"
+  },
+  {
+   "id": "b106972d4d",
+   "title": "Bien o Mal",
+   "artist": "Julieta Venegas",
+   "artists": [
+    "Julieta Venegas"
+   ],
+   "album": "Otra Cosa (Deluxe Version)",
+   "year": 2010,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 99,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 177.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b106972d4d.m4a",
+   "cover": "library/covers/b106972d4d.jpg",
+   "color": "#53495b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:33:21Z",
+   "mime": "audio/mp4",
+   "size": 2866992,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:HC4sjineKes",
+   "story": "library/stories/b106972d4d.jpg"
+  },
+  {
+   "id": "a8375bc399",
+   "title": "El Presente (Unplugged) (En Vivo)",
+   "artist": "Julieta Venegas",
+   "artists": [
+    "Julieta Venegas"
+   ],
+   "album": "Julieta Venegas - MTV Unplugged",
+   "year": 2008,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a8375bc399.m4a",
+   "cover": "library/covers/a8375bc399.jpg",
+   "color": "#60443b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:33:13Z",
+   "mime": "audio/mp4",
+   "size": 3575622,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:DMI1V5ChoFc",
+   "story": "library/stories/a8375bc399.jpg"
+  },
+  {
+   "id": "9b7c47e430",
+   "title": "Algo Está Cambiando",
+   "artist": "Julieta Venegas",
+   "artists": [
+    "Julieta Venegas"
+   ],
+   "album": "Sí",
+   "year": 2003,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9b7c47e430.m4a",
+   "cover": "library/covers/9b7c47e430.jpg",
+   "color": "#a75868",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:33:04Z",
+   "mime": "audio/mp4",
+   "size": 4147647,
+   "storage": "release",
+   "lufs": -16.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:xD-oFL1spcw",
+   "story": "library/stories/9b7c47e430.jpg"
+  },
+  {
+   "id": "798c85d29a",
+   "title": "Lento",
+   "artist": "Julieta Venegas",
+   "artists": [
+    "Julieta Venegas"
+   ],
+   "album": "Realmente Lo Mejor",
+   "year": 2003,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 144,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 249.38,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/798c85d29a.m4a",
+   "cover": "library/covers/798c85d29a.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:32:50Z",
+   "mime": "audio/mp4",
+   "size": 4034089,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:ZSIzwYzCkHQ",
+   "story": "library/stories/798c85d29a.jpg"
+  },
+  {
+   "id": "9076d0e84b",
+   "title": "Eres para Mí",
+   "artist": "Julieta Venegas, Anita Tijoux, Ana Tijoux",
+   "artists": [
+    "Julieta Venegas",
+    "Anita Tijoux",
+    "Ana Tijoux"
+   ],
+   "album": "Limón y Sal",
+   "year": 2006,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 97,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9076d0e84b.m4a",
+   "cover": "library/covers/9076d0e84b.jpg",
+   "color": "#7d3851",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:32:42Z",
+   "mime": "audio/mp4",
+   "size": 3119356,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:gvjjheYHfO0",
+   "story": "library/stories/9076d0e84b.jpg"
+  },
+  {
+   "id": "ddc3a7353e",
+   "title": "Andar Conmigo",
+   "artist": "Julieta Venegas",
+   "artists": [
+    "Julieta Venegas"
+   ],
+   "album": "Sí",
+   "year": 2003,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 117,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ddc3a7353e.m4a",
+   "cover": "library/covers/ddc3a7353e.jpg",
+   "color": "#a75868",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:32:33Z",
+   "mime": "audio/mp4",
+   "size": 3655183,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:w8LwqGRxqaU",
+   "story": "library/stories/ddc3a7353e.jpg"
+  },
+  {
+   "id": "12407bd548",
+   "title": "Limón y Sal",
+   "artist": "Julieta Venegas",
+   "artists": [
+    "Julieta Venegas"
+   ],
+   "album": "Limón y Sal",
+   "year": 2006,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 111,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 205.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/12407bd548.m4a",
+   "cover": "library/covers/12407bd548.jpg",
+   "color": "#7d3851",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:32:23Z",
+   "mime": "audio/mp4",
+   "size": 3323996,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:NbclpUNzJsQ",
+   "story": "library/stories/12407bd548.jpg"
+  },
+  {
+   "id": "9bb267c783",
+   "title": "Me Voy",
+   "artist": "Julieta Venegas",
+   "artists": [
+    "Julieta Venegas"
+   ],
+   "album": "Limón y Sal",
+   "year": 2006,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 108,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9bb267c783.m4a",
+   "cover": "library/covers/9bb267c783.jpg",
+   "color": "#7d3851",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:32:16Z",
+   "mime": "audio/mp4",
+   "size": 3034681,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:-UZWm5bhPVc",
+   "story": "library/stories/9bb267c783.jpg"
+  },
+  {
+   "id": "5b2bab6386",
+   "title": "Fuego",
+   "artist": "Juanes",
+   "artists": [
+    "Juanes"
+   ],
+   "album": "Fuego",
+   "year": 2016,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 167.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5b2bab6386.m4a",
+   "cover": "library/covers/5b2bab6386.jpg",
+   "color": "#de2921",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:32:07Z",
+   "mime": "audio/mp4",
+   "size": 2709990,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:MQz_Z7azCgA",
+   "story": "library/stories/5b2bab6386.jpg"
+  },
+  {
+   "id": "1132751a6d",
+   "title": "La Paga",
+   "artist": "Juanes",
+   "artists": [
+    "Juanes"
+   ],
+   "album": "Un Día Normal",
+   "year": 2002,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 205.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1132751a6d.m4a",
+   "cover": "library/covers/1132751a6d.jpg",
+   "color": "#019ed5",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:31:59Z",
+   "mime": "audio/mp4",
+   "size": 3320223,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:TvutpDiyxmw",
+   "story": "library/stories/1132751a6d.jpg"
+  },
+  {
+   "id": "d01ea38f32",
+   "title": "Para Tu Amor",
+   "artist": "Juanes",
+   "artists": [
+    "Juanes"
+   ],
+   "album": "Mi Sangre",
+   "year": 1988,
+   "genre": "Latin",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 249.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d01ea38f32.m4a",
+   "cover": "library/covers/d01ea38f32.jpg",
+   "color": "#f68609",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:31:49Z",
+   "mime": "audio/mp4",
+   "size": 4028828,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:GLfn_Y3wI20",
+   "story": "library/stories/d01ea38f32.jpg"
+  },
+  {
+   "id": "66b374a2bd",
+   "title": "Nada Valgo Sin Tu Amor",
+   "artist": "Juanes",
+   "artists": [
+    "Juanes"
+   ],
+   "album": "Mi Sangre",
+   "year": 2004,
+   "genre": "Latin",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 154,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 196.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/66b374a2bd.m4a",
+   "cover": "library/covers/66b374a2bd.jpg",
+   "color": "#f68609",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:31:41Z",
+   "mime": "audio/mp4",
+   "size": 3177532,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:CM2nA0zZQ54",
+   "story": "library/stories/66b374a2bd.jpg"
+  },
+  {
+   "id": "af26896351",
+   "title": "Volverte A Ver",
+   "artist": "Juanes",
+   "artists": [
+    "Juanes"
+   ],
+   "album": "Mi Sangre - Tour Edition / 2005",
+   "year": 2004,
+   "genre": "Latin",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 170,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/af26896351.m4a",
+   "cover": "library/covers/af26896351.jpg",
+   "color": "#00478f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:31:33Z",
+   "mime": "audio/mp4",
+   "size": 3520411,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:NhFXgemJofg",
+   "story": "library/stories/af26896351.jpg"
+  },
+  {
+   "id": "ac47fb0995",
+   "title": "Fotografía",
+   "artist": "Juanes, Nelly Furtado",
+   "artists": [
+    "Juanes",
+    "Nelly Furtado"
+   ],
+   "album": "Un Día Normal",
+   "year": 2002,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 170,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ac47fb0995.m4a",
+   "cover": "library/covers/ac47fb0995.jpg",
+   "color": "#019ed5",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:31:24Z",
+   "mime": "audio/mp4",
+   "size": 3853281,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:pVUNjdYNWtE",
+   "story": "library/stories/ac47fb0995.jpg"
+  },
+  {
+   "id": "5ed2c934d7",
+   "title": "Me Enamora",
+   "artist": "Juanes",
+   "artists": [
+    "Juanes"
+   ],
+   "album": "La Vída…Es Un Ratico (Bonus Track Version)",
+   "year": 2007,
+   "genre": "Latin",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 188,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5ed2c934d7.m4a",
+   "cover": "library/covers/5ed2c934d7.jpg",
+   "color": "#8b7a74",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:31:15Z",
+   "mime": "audio/mp4",
+   "size": 3116722,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:XHbQvTQPHNw",
+   "story": "library/stories/5ed2c934d7.jpg"
+  },
+  {
+   "id": "45f7e67af2",
+   "title": "Es Por Ti",
+   "artist": "Juanes",
+   "artists": [
+    "Juanes"
+   ],
+   "album": "Un Día Normal",
+   "year": 2002,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 250.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/45f7e67af2.m4a",
+   "cover": "library/covers/45f7e67af2.jpg",
+   "color": "#019ed5",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:31:06Z",
+   "mime": "audio/mp4",
+   "size": 4056267,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:5aq0NdXYrMY",
+   "story": "library/stories/45f7e67af2.jpg"
+  },
+  {
+   "id": "f7ab42c798",
+   "title": "A Dios Le Pido",
+   "artist": "Juanes",
+   "artists": [
+    "Juanes"
+   ],
+   "album": "Un Día Normal",
+   "year": 2002,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 97,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 205.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f7ab42c798.m4a",
+   "cover": "library/covers/f7ab42c798.jpg",
+   "color": "#019ed5",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:30:58Z",
+   "mime": "audio/mp4",
+   "size": 3323585,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:t_M5BS6-H6s",
+   "story": "library/stories/f7ab42c798.jpg"
+  },
+  {
+   "id": "83a4372078",
+   "title": "La Camisa Negra",
+   "artist": "Juanes",
+   "artists": [
+    "Juanes"
+   ],
+   "album": "Mi Sangre",
+   "year": 2004,
+   "genre": "Latin",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 97,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 216.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/83a4372078.m4a",
+   "cover": "library/covers/83a4372078.jpg",
+   "color": "#f68609",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:30:50Z",
+   "mime": "audio/mp4",
+   "size": 3506484,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:7fwUH0oRmkQ",
+   "story": "library/stories/83a4372078.jpg"
+  },
+  {
+   "id": "0bf16e3e7b",
+   "title": "La Primavera",
+   "artist": "Manu chao",
+   "artists": [
+    "Manu chao"
+   ],
+   "album": "Próxima Estación: Esperanza",
+   "year": 2001,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 88,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 112.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0bf16e3e7b.m4a",
+   "cover": "library/covers/0bf16e3e7b.jpg",
+   "color": "#f0d10f",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:30:41Z",
+   "mime": "audio/mp4",
+   "size": 1822170,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:1sXmDwRR2VE",
+   "story": "library/stories/0bf16e3e7b.jpg"
+  },
+  {
+   "id": "ea2d22ce02",
+   "title": "Merry Blues",
+   "artist": "Manu chao",
+   "artists": [
+    "Manu chao"
+   ],
+   "album": "Próxima Estación: Esperanza",
+   "year": 2001,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 164,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 216.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ea2d22ce02.m4a",
+   "cover": "library/covers/ea2d22ce02.jpg",
+   "color": "#f0d10f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:30:33Z",
+   "mime": "audio/mp4",
+   "size": 3496249,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:mSHIsEmVM64",
+   "story": "library/stories/ea2d22ce02.jpg"
+  },
+  {
+   "id": "2246b4ffc2",
+   "title": "Mr Bobby",
+   "artist": "Manu chao",
+   "artists": [
+    "Manu chao"
+   ],
+   "album": "Próxima Estación: Esperanza",
+   "year": 2001,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "party",
+    "motivational",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2246b4ffc2.m4a",
+   "cover": "library/covers/2246b4ffc2.jpg",
+   "color": "#f0d10f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:30:22Z",
+   "mime": "audio/mp4",
+   "size": 3711571,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:sHcAdEyRJw0",
+   "story": "library/stories/2246b4ffc2.jpg"
+  },
+  {
+   "id": "60bd5c242a",
+   "title": "Rainin In Paradize",
+   "artist": "Manu chao",
+   "artists": [
+    "Manu chao"
+   ],
+   "album": "La Radiolina",
+   "year": 2007,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 180,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/60bd5c242a.m4a",
+   "cover": "library/covers/60bd5c242a.jpg",
+   "color": "#e5d21a",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:30:14Z",
+   "mime": "audio/mp4",
+   "size": 3581914,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:Wuwunxq2q8I",
+   "story": "library/stories/60bd5c242a.jpg"
+  },
+  {
+   "id": "6665f4f35f",
+   "title": "La Vida Tombola",
+   "artist": "Manu chao",
+   "artists": [
+    "Manu chao"
+   ],
+   "album": "La Radiolina",
+   "year": 1994,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 188,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 196.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6665f4f35f.m4a",
+   "cover": "library/covers/6665f4f35f.jpg",
+   "color": "#e5d21a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:30:06Z",
+   "mime": "audio/mp4",
+   "size": 3173005,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:r3XsLHwirwU",
+   "story": "library/stories/6665f4f35f.jpg"
+  },
+  {
+   "id": "fae6ccc3c3",
+   "title": "Je ne t'aime plus",
+   "artist": "Manu chao",
+   "artists": [
+    "Manu chao"
+   ],
+   "album": "Clandestino",
+   "year": 1998,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 122.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/fae6ccc3c3.m4a",
+   "cover": "library/covers/fae6ccc3c3.jpg",
+   "color": "#a64c3b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:29:57Z",
+   "mime": "audio/mp4",
+   "size": 1987537,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:k5kumRZnWQs",
+   "story": "library/stories/fae6ccc3c3.jpg"
+  },
+  {
+   "id": "edc97c1eab",
+   "title": "Desaparecido",
+   "artist": "Manu chao",
+   "artists": [
+    "Manu chao"
+   ],
+   "album": "Clandestino",
+   "year": 1998,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 192,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 227.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/edc97c1eab.m4a",
+   "cover": "library/covers/edc97c1eab.jpg",
+   "color": "#a64c3b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:29:47Z",
+   "mime": "audio/mp4",
+   "size": 3675900,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:kQlLVwuq7vA",
+   "story": "library/stories/edc97c1eab.jpg"
+  },
+  {
+   "id": "6dd8654d93",
+   "title": "Bongo Bong",
+   "artist": "Manu chao",
+   "artists": [
+    "Manu chao"
+   ],
+   "album": "Clandestino",
+   "year": 1998,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 158.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6dd8654d93.m4a",
+   "cover": "library/covers/6dd8654d93.jpg",
+   "color": "#a64c3b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:29:39Z",
+   "mime": "audio/mp4",
+   "size": 2564374,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:BKgU_LQfac0",
+   "story": "library/stories/6dd8654d93.jpg"
+  },
+  {
+   "id": "7d9d31c4fb",
+   "title": "Clandestino",
+   "artist": "Manu chao",
+   "artists": [
+    "Manu chao"
+   ],
+   "album": "Clandestino",
+   "year": 1998,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 170,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 149.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7d9d31c4fb.m4a",
+   "cover": "library/covers/7d9d31c4fb.jpg",
+   "color": "#a64c3b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:29:31Z",
+   "mime": "audio/mp4",
+   "size": 2414608,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:JHm-C_iew84",
+   "story": "library/stories/7d9d31c4fb.jpg"
+  },
+  {
+   "id": "aea87efcfe",
+   "title": "Me Gustas Tu",
+   "artist": "Manu chao",
+   "artists": [
+    "Manu chao"
+   ],
+   "album": "Próxima Estación: Esperanza",
+   "year": 2001,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 176,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/aea87efcfe.m4a",
+   "cover": "library/covers/aea87efcfe.jpg",
+   "color": "#f0d10f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:29:23Z",
+   "mime": "audio/mp4",
+   "size": 3883000,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:JmHXXf3p9lI",
+   "story": "library/stories/aea87efcfe.jpg"
+  },
+  {
+   "id": "bde64df089",
+   "title": "Tiempo y Silencio",
+   "artist": "Cesária Evora, Pedro Guerra",
+   "artists": [
+    "Cesária Evora",
+    "Pedro Guerra"
+   ],
+   "album": "Sao Vicente Di Longe",
+   "year": 2001,
+   "genre": "Other",
+   "subgenre": "Brazilian",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 198.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bde64df089.m4a",
+   "cover": "library/covers/bde64df089.jpg",
+   "color": "#804e44",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:29:14Z",
+   "mime": "audio/mp4",
+   "size": 3203850,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:sQiqFI9thDI",
+   "story": "library/stories/bde64df089.jpg"
+  },
+  {
+   "id": "2c0863e749",
+   "title": "Cinturão Tem Mele (versão carnaval)",
+   "artist": "Cesária Evora",
+   "artists": [
+    "Cesária Evora"
+   ],
+   "album": "Carnaval de Mindelo",
+   "year": 2018,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 261.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2c0863e749.m4a",
+   "cover": "library/covers/2c0863e749.jpg",
+   "color": "#7c5047",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:29:05Z",
+   "mime": "audio/mp4",
+   "size": 4235030,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:-naSkAF-Ff4",
+   "story": "library/stories/2c0863e749.jpg"
+  },
+  {
+   "id": "b558e29019",
+   "title": "Nutridinha",
+   "artist": "Cesária Evora",
+   "artists": [
+    "Cesária Evora"
+   ],
+   "album": "Sao Vicente Di Longe",
+   "year": 2001,
+   "genre": "Other",
+   "subgenre": "Brazilian",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b558e29019.m4a",
+   "cover": "library/covers/b558e29019.jpg",
+   "color": "#804e44",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:28:56Z",
+   "mime": "audio/mp4",
+   "size": 3075022,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:fb8kAaHRMXI",
+   "story": "library/stories/b558e29019.jpg"
+  },
+  {
+   "id": "4ed71acb83",
+   "title": "Mar Azul",
+   "artist": "Cesária Evora",
+   "artists": [
+    "Cesária Evora"
+   ],
+   "album": "Radio Mindelo - Early Recordings",
+   "year": 2008,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 123,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 267.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4ed71acb83.m4a",
+   "cover": "library/covers/4ed71acb83.jpg",
+   "color": "#6a6e59",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:28:47Z",
+   "mime": "audio/mp4",
+   "size": 4326645,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:JzuD6Fsi29E",
+   "story": "library/stories/4ed71acb83.jpg"
+  },
+  {
+   "id": "27fc14cc52",
+   "title": "E Nos Cabo Verde",
+   "artist": "Cesária Evora",
+   "artists": [
+    "Cesária Evora"
+   ],
+   "album": "Mãe Carinhosa",
+   "year": 2013,
+   "genre": "Other",
+   "subgenre": "Música tropical",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 316.68,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/27fc14cc52.m4a",
+   "cover": "library/covers/27fc14cc52.jpg",
+   "color": "#364b5e",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:28:34Z",
+   "mime": "audio/mp4",
+   "size": 5123124,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:xATFQefhe08",
+   "story": "library/stories/27fc14cc52.jpg"
+  },
+  {
+   "id": "391341e7dc",
+   "title": "Angola",
+   "artist": "Cesária Evora",
+   "artists": [
+    "Cesária Evora"
+   ],
+   "album": "Angola",
+   "year": 2026,
+   "genre": "Electronic",
+   "subgenre": "Afro House",
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 106,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/391341e7dc.m4a",
+   "cover": "library/covers/391341e7dc.jpg",
+   "color": "#7eb847",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:28:20Z",
+   "mime": "audio/mp4",
+   "size": 3689730,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:pdFqIssSbK4",
+   "story": "library/stories/391341e7dc.jpg"
+  },
+  {
+   "id": "b3847a04e0",
+   "title": "Petit pays",
+   "artist": "Cesária Evora",
+   "artists": [
+    "Cesária Evora"
+   ],
+   "album": "Anthologie / Mornas & Coladeras",
+   "year": 1990,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 156,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 224.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b3847a04e0.m4a",
+   "cover": "library/covers/b3847a04e0.jpg",
+   "color": "#8b5d3c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:28:12Z",
+   "mime": "audio/mp4",
+   "size": 3632682,
+   "storage": "release",
+   "lufs": -14.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:LK8hUsxPUMU",
+   "story": "library/stories/b3847a04e0.jpg"
+  },
+  {
+   "id": "bd9a5bb9d5",
+   "title": "Sodade",
+   "artist": "Cesária Evora, Bonga",
+   "artists": [
+    "Cesária Evora",
+    "Bonga"
+   ],
+   "album": "Adventures in Afropea 3: Telling Stories to the Sea",
+   "year": 1995,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 161,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.7,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bd9a5bb9d5.m4a",
+   "cover": "library/covers/bd9a5bb9d5.jpg",
+   "color": "#9b8364",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:28:04Z",
+   "mime": "audio/mp4",
+   "size": 3602668,
+   "storage": "release",
+   "lufs": -15.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:xBpUo-VHXHQ",
+   "story": "library/stories/bd9a5bb9d5.jpg"
+  },
+  {
+   "id": "63e83e2668",
+   "title": "DAHLIA",
+   "artist": "JAPAN, YOSHIKI",
+   "artists": [
+    "JAPAN",
+    "YOSHIKI"
+   ],
+   "album": "DAHLIA",
+   "year": 1996,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 476.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/63e83e2668.m4a",
+   "cover": "library/covers/63e83e2668.jpg",
+   "color": "#78756c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:27:55Z",
+   "mime": "audio/mp4",
+   "size": 7713062,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:TkEMx7OapSQ",
+   "story": "library/stories/63e83e2668.jpg"
+  },
+  {
+   "id": "7999e70bba",
+   "title": "Week End",
+   "artist": "JAPAN, X Japan",
+   "artists": [
+    "JAPAN",
+    "X Japan"
+   ],
+   "album": "Blue Blood",
+   "year": 1989,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 345.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7999e70bba.m4a",
+   "cover": "library/covers/7999e70bba.jpg",
+   "color": "#4471aa",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:27:45Z",
+   "mime": "audio/mp4",
+   "size": 5585767,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:mhNXNDo-rc4",
+   "story": "library/stories/7999e70bba.jpg"
+  },
+  {
+   "id": "47cba1e373",
+   "title": "Say Anything",
+   "artist": "JAPAN, X Japan",
+   "artists": [
+    "JAPAN",
+    "X Japan"
+   ],
+   "album": "Jealousy",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 522.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/47cba1e373.m4a",
+   "cover": "library/covers/47cba1e373.jpg",
+   "color": "#5a4235",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:27:35Z",
+   "mime": "audio/mp4",
+   "size": 8446858,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:tNwTgcXymbA",
+   "story": "library/stories/47cba1e373.jpg"
+  },
+  {
+   "id": "8fcd8f5698",
+   "title": "Silent Jealousy",
+   "artist": "JAPAN, X Japan",
+   "artists": [
+    "JAPAN",
+    "X Japan"
+   ],
+   "album": "Jealousy",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.82,
+   "danceability": 0.87,
+   "bpm": 183,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 438.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8fcd8f5698.m4a",
+   "cover": "library/covers/8fcd8f5698.jpg",
+   "color": "#5a4235",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:27:25Z",
+   "mime": "audio/mp4",
+   "size": 7098344,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:-iN4ibO9beU",
+   "story": "library/stories/8fcd8f5698.jpg"
+  },
+  {
+   "id": "c6242af76f",
+   "title": "Art of Life (Studio Version)",
+   "artist": "JAPAN, YOSHIKI, X Japan",
+   "artists": [
+    "JAPAN",
+    "YOSHIKI",
+    "X Japan"
+   ],
+   "album": "We Are X (Original Soundtrack)",
+   "year": 2017,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 279.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c6242af76f.m4a",
+   "cover": "library/covers/c6242af76f.jpg",
+   "color": "#0454a9",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:27:16Z",
+   "mime": "audio/mp4",
+   "size": 4514787,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:ig0Hi82Pk0M",
+   "story": "library/stories/c6242af76f.jpg"
+  },
+  {
+   "id": "72c577956a",
+   "title": "Rusty Nail",
+   "artist": "JAPAN, YOSHIKI, X Japan",
+   "artists": [
+    "JAPAN",
+    "YOSHIKI",
+    "X Japan"
+   ],
+   "album": "DAHLIA",
+   "year": 1994,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 328.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/72c577956a.m4a",
+   "cover": "library/covers/72c577956a.jpg",
+   "color": "#78756c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:27:05Z",
+   "mime": "audio/mp4",
+   "size": 5306641,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:cyjGWywCLg4",
+   "story": "library/stories/72c577956a.jpg"
+  },
+  {
+   "id": "4f4ce175a3",
+   "title": "紅 - KURENAI (シングル・ロングバージョン - Single Long Version) - Kurenai (Long version)",
+   "artist": "JAPAN",
+   "artists": [
+    "JAPAN"
+   ],
+   "album": "X Singles (2014 Remaster)",
+   "year": 1993,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 414.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4f4ce175a3.m4a",
+   "cover": "library/covers/4f4ce175a3.jpg",
+   "color": "#625248",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:26:55Z",
+   "mime": "audio/mp4",
+   "size": 6697384,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:dApxUMZXsIs",
+   "story": "library/stories/4f4ce175a3.jpg"
+  },
+  {
+   "id": "a434d76274",
+   "title": "Tears",
+   "artist": "JAPAN, YOSHIKI",
+   "artists": [
+    "JAPAN",
+    "YOSHIKI"
+   ],
+   "album": "DAHLIA",
+   "year": 1993,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 627.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a434d76274.m4a",
+   "cover": "library/covers/a434d76274.jpg",
+   "color": "#78756c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:26:46Z",
+   "mime": "audio/mp4",
+   "size": 10157699,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:14G_2AMh62Q",
+   "story": "library/stories/a434d76274.jpg"
+  },
+  {
+   "id": "d684d86620",
+   "title": "Forever Love",
+   "artist": "JAPAN, YOSHIKI",
+   "artists": [
+    "JAPAN",
+    "YOSHIKI"
+   ],
+   "album": "Forever Love",
+   "year": 1996,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 518.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d684d86620.m4a",
+   "cover": "library/covers/d684d86620.jpg",
+   "color": "#887962",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:26:35Z",
+   "mime": "audio/mp4",
+   "size": 8386040,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:Ud9ftZ5lPLc",
+   "story": "library/stories/d684d86620.jpg"
+  },
+  {
+   "id": "724d5a92ce",
+   "title": "Endless Rain",
+   "artist": "JAPAN, X Japan",
+   "artists": [
+    "JAPAN",
+    "X Japan"
+   ],
+   "album": "Blue Blood",
+   "year": 1989,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "calm",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 155,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 396.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/724d5a92ce.m4a",
+   "cover": "library/covers/724d5a92ce.jpg",
+   "color": "#4471aa",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:26:26Z",
+   "mime": "audio/mp4",
+   "size": 6409265,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:f-xpMS7YMsE",
+   "story": "library/stories/724d5a92ce.jpg"
+  },
+  {
+   "id": "cdf4006191",
+   "title": "NEVER END 2001 Namie Amuro",
+   "artist": "fuyuka hiiragi",
+   "artists": [
+    "fuyuka hiiragi"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 167.3,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cdf4006191.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:26:11Z",
+   "mime": "audio/mp4",
+   "size": 2706574,
+   "storage": "release",
+   "lufs": -13.6,
+   "gain": -0.4,
+   "via": "audio",
+   "fileKey": "yt:1Z_bU8e_jQQ",
+   "story": "library/stories/cdf4006191.jpg"
+  },
+  {
+   "id": "582b22b5e2",
+   "title": "Four Seasons 2014 Namie Amuro",
+   "artist": "fuyuka hiiragi",
+   "artists": [
+    "fuyuka hiiragi"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/582b22b5e2.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:26:05Z",
+   "mime": "audio/mp4",
+   "size": 3769676,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:4IDK52daREY",
+   "story": "library/stories/582b22b5e2.jpg"
+  },
+  {
+   "id": "ebc4362d3f",
+   "title": "Namie Amuro (安室奈美恵) - New Look 4K",
+   "artist": "Ahmad Izzat",
+   "artists": [
+    "Ahmad Izzat"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 245.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ebc4362d3f.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:25:58Z",
+   "mime": "audio/mp4",
+   "size": 3978851,
+   "storage": "release",
+   "lufs": -11.8,
+   "gain": -2.2,
+   "via": "audio",
+   "fileKey": "yt:wvCCqGKyTK8",
+   "story": "library/stories/ebc4362d3f.jpg"
+  },
+  {
+   "id": "8e6262a6ca",
+   "title": "Hide & Seek 2008 Namie Amuro",
+   "artist": "fuyuka hiiragi",
+   "artists": [
+    "fuyuka hiiragi"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.58,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8e6262a6ca.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:25:46Z",
+   "mime": "audio/mp4",
+   "size": 4360746,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:q3OXojfrUuc",
+   "story": "library/stories/8e6262a6ca.jpg"
+  },
+  {
+   "id": "b3a0465e62",
+   "title": "Get Myself Back (安室奈美恵) - Get Myself Back (Namie Amuro)",
+   "artist": "Vega Orgel",
+   "artists": [
+    "Vega Orgel"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 251.9,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b3a0465e62.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:25:40Z",
+   "mime": "audio/mp4",
+   "size": 4075389,
+   "storage": "release",
+   "lufs": -15.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:MCrslLzqD8U",
+   "story": "library/stories/b3a0465e62.jpg"
+  },
+  {
+   "id": "dd14885802",
+   "title": "Namie Amuro 安室奈美恵 - Chase the Chance",
+   "artist": "Monica",
+   "artists": [
+    "Monica"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 283.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/dd14885802.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:25:33Z",
+   "mime": "audio/mp4",
+   "size": 4582313,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:6UpzNe2HuaM",
+   "story": "library/stories/dd14885802.jpg"
+  },
+  {
+   "id": "643cb72457",
+   "title": "Namie Amuro - Baby Don't Cry (Romaji/English)",
+   "artist": "FJ channel AKA fujoshijanuary",
+   "artists": [
+    "FJ channel AKA fujoshijanuary"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 325.66,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/643cb72457.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:25:22Z",
+   "mime": "audio/mp4",
+   "size": 5267669,
+   "storage": "release",
+   "lufs": -16.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:iGMOdB1XFis",
+   "story": "library/stories/643cb72457.jpg"
+  },
+  {
+   "id": "08864919cd",
+   "title": "CAN YOU CELEBRATE? (2013 ver.) [安室奈美恵] - Can You Celebrate? (2013 Ver.) [Namie Amuro]",
+   "artist": "Columbia Music Box",
+   "artists": [
+    "Columbia Music Box"
+   ],
+   "album": "Best of Heisei Era Hits on Music Box",
+   "year": 2019,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 264.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/08864919cd.m4a",
+   "cover": "library/covers/08864919cd.jpg",
+   "color": "#9b253e",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:25:15Z",
+   "mime": "audio/mp4",
+   "size": 4281689,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:AXfXG4aE3bg",
+   "story": "library/stories/08864919cd.jpg"
+  },
+  {
+   "id": "2bc4e825bd",
+   "title": "Prisoner Of Love (2024 Mix)",
+   "artist": "Hikaru Utada",
+   "artists": [
+    "Hikaru Utada"
+   ],
+   "album": "SCIENCE FICTION",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": "J-Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 285.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2bc4e825bd.m4a",
+   "cover": "library/covers/2bc4e825bd.jpg",
+   "color": "#5508f7",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:24:59Z",
+   "mime": "audio/mp4",
+   "size": 4612031,
+   "storage": "release",
+   "lufs": -23.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:7JDBsXWRFUE",
+   "story": "library/stories/2bc4e825bd.jpg"
+  },
+  {
+   "id": "371010098c",
+   "title": "Can You Keep A Secret? (2024 Mix)",
+   "artist": "Hikaru Utada",
+   "artists": [
+    "Hikaru Utada"
+   ],
+   "album": "SCIENCE FICTION",
+   "year": 2024,
+   "genre": "Folk",
+   "subgenre": "Asian Music",
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 308.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/371010098c.m4a",
+   "cover": "library/covers/371010098c.jpg",
+   "color": "#5508f7",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:24:26Z",
+   "mime": "audio/mp4",
+   "size": 4990561,
+   "storage": "release",
+   "lufs": -23.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:m-6JaLDsOqM",
+   "story": "library/stories/371010098c.jpg"
+  },
+  {
+   "id": "8e42d94dd5",
+   "title": "One Last Kiss",
+   "artist": "Hikaru Utada",
+   "artists": [
+    "Hikaru Utada"
+   ],
+   "album": "One Last Kiss",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": "J-Pop",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 252.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8e42d94dd5.m4a",
+   "cover": "library/covers/8e42d94dd5.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:24:11Z",
+   "mime": "audio/mp4",
+   "size": 4077972,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:GYeOVn0PhSk",
+   "story": "library/stories/8e42d94dd5.jpg"
+  },
+  {
+   "id": "a79f3fe75f",
+   "title": "traveling (Re-Recording)",
+   "artist": "Hikaru Utada",
+   "artists": [
+    "Hikaru Utada"
+   ],
+   "album": "SCIENCE FICTION",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": "J-Pop",
+   "moods": [
+    "party",
+    "motivational",
+    "happy"
+   ],
+   "language": "tr",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 122.18,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a79f3fe75f.m4a",
+   "cover": "library/covers/a79f3fe75f.jpg",
+   "color": "#5508f7",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:23:47Z",
+   "mime": "audio/mp4",
+   "size": 1976985,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:-PG1Rnqic8g",
+   "story": "library/stories/a79f3fe75f.jpg"
+  },
+  {
+   "id": "8e5646f1e0",
+   "title": "Beautiful World (2024 Mix)",
+   "artist": "Hikaru Utada",
+   "artists": [
+    "Hikaru Utada"
+   ],
+   "album": "SCIENCE FICTION",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": "J-Pop",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 358.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8e5646f1e0.m4a",
+   "cover": "library/covers/8e5646f1e0.jpg",
+   "color": "#5508f7",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:23:37Z",
+   "mime": "audio/mp4",
+   "size": 5806193,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:N2tSDKngeoY",
+   "story": "library/stories/8e5646f1e0.jpg"
+  },
+  {
+   "id": "f1ea2ebe89",
+   "title": "Flavor Of Life (Ballad Version / 2024 Mix)",
+   "artist": "Hikaru Utada",
+   "artists": [
+    "Hikaru Utada"
+   ],
+   "album": "SCIENCE FICTION",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": "J-Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 337.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f1ea2ebe89.m4a",
+   "cover": "library/covers/f1ea2ebe89.jpg",
+   "color": "#5508f7",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:23:23Z",
+   "mime": "audio/mp4",
+   "size": 5458095,
+   "storage": "release",
+   "lufs": -22.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:_N8Zkfpfcig",
+   "story": "library/stories/f1ea2ebe89.jpg"
+  },
+  {
+   "id": "d622f019cd",
+   "title": "Automatic (2024 Mix)",
+   "artist": "Hikaru Utada",
+   "artists": [
+    "Hikaru Utada"
+   ],
+   "album": "SCIENCE FICTION",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": "J-Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 294.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d622f019cd.m4a",
+   "cover": "library/covers/d622f019cd.jpg",
+   "color": "#5508f7",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:23:08Z",
+   "mime": "audio/mp4",
+   "size": 4763370,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:KZrx_5QOwEA",
+   "story": "library/stories/d622f019cd.jpg"
+  },
+  {
+   "id": "e1303ddaf7",
+   "title": "First Love (2022 Mix)",
+   "artist": "Hikaru Utada",
+   "artists": [
+    "Hikaru Utada"
+   ],
+   "album": "First Love (2022 Mix)",
+   "year": 2022,
+   "genre": "Folk",
+   "subgenre": "Asian Music",
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 257.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e1303ddaf7.m4a",
+   "cover": "library/covers/e1303ddaf7.jpg",
+   "color": "#60799f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:22:54Z",
+   "mime": "audio/mp4",
+   "size": 4167413,
+   "storage": "release",
+   "lufs": -25.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:t21dyImwINM",
+   "story": "library/stories/e1303ddaf7.jpg"
+  },
+  {
+   "id": "2e3ec7ba3e",
+   "title": "Mizu no Naka no Bagatelle",
+   "artist": "Ryuichi Sakamoto",
+   "artists": [
+    "Ryuichi Sakamoto"
+   ],
+   "album": "Opus",
+   "year": 2024,
+   "genre": "Classical",
+   "subgenre": "Classical Crossover",
+   "moods": [
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.25,
+   "danceability": 0.3,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.79,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2e3ec7ba3e.m4a",
+   "cover": "library/covers/2e3ec7ba3e.jpg",
+   "color": "#545454",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:22:40Z",
+   "mime": "audio/mp4",
+   "size": 3653569,
+   "storage": "release",
+   "lufs": -22.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:gxXZilNApTg",
+   "story": "library/stories/2e3ec7ba3e.jpg"
+  },
+  {
+   "id": "bf801225f2",
+   "title": "Thousand Knives (2016 Re-Mastered)",
+   "artist": "Ryuichi Sakamoto",
+   "artists": [
+    "Ryuichi Sakamoto"
+   ],
+   "album": "Thousand Knives (2016 Re-Mastered)",
+   "year": 1978,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 575.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bf801225f2.m4a",
+   "cover": "library/covers/bf801225f2.jpg",
+   "color": "#9b6951",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:22:34Z",
+   "mime": "audio/mp4",
+   "size": 9310449,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:IKz0NNemy8M",
+   "story": "library/stories/bf801225f2.jpg"
+  },
+  {
+   "id": "8c93d98aaa",
+   "title": "Solitude",
+   "artist": "Ryuichi Sakamoto",
+   "artists": [
+    "Ryuichi Sakamoto"
+   ],
+   "album": "Tony Takitani",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": "J-Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 294.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8c93d98aaa.m4a",
+   "cover": "library/covers/8c93d98aaa.jpg",
+   "color": "#669599",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:22:22Z",
+   "mime": "audio/mp4",
+   "size": 4760919,
+   "storage": "release",
+   "lufs": -17.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:uoClzOZCAz4",
+   "story": "library/stories/8c93d98aaa.jpg"
+  },
+  {
+   "id": "70880891dd",
+   "title": "andata",
+   "artist": "Ryuichi Sakamoto",
+   "artists": [
+    "Ryuichi Sakamoto"
+   ],
+   "album": "async",
+   "year": 2017,
+   "genre": "Classical",
+   "subgenre": "Classical Crossover",
+   "moods": [
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.25,
+   "danceability": 0.3,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 278.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/70880891dd.m4a",
+   "cover": "library/covers/70880891dd.jpg",
+   "color": "#00ffff",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:22:05Z",
+   "mime": "audio/mp4",
+   "size": 4508236,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:WpaZjSPre68",
+   "story": "library/stories/70880891dd.jpg"
+  },
+  {
+   "id": "a809c208f6",
+   "title": "Aqua",
+   "artist": "Ryuichi Sakamoto",
+   "artists": [
+    "Ryuichi Sakamoto"
+   ],
+   "album": "BTTB - 20th Anniversary Edition",
+   "year": 1998,
+   "genre": "Classical",
+   "subgenre": null,
+   "moods": [
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.25,
+   "danceability": 0.3,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 270.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a809c208f6.m4a",
+   "cover": "library/covers/a809c208f6.jpg",
+   "color": "#808080",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:22:00Z",
+   "mime": "audio/mp4",
+   "size": 4372836,
+   "storage": "release",
+   "lufs": -17.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:IHhJURATDQI",
+   "story": "library/stories/a809c208f6.jpg"
+  },
+  {
+   "id": "064cff435c",
+   "title": "The Last Emperor (Theme)",
+   "artist": "Ryuichi Sakamoto",
+   "artists": [
+    "Ryuichi Sakamoto"
+   ],
+   "album": "The Last Emperor (Original Soundtrack)",
+   "year": 2008,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 156,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 354.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/064cff435c.m4a",
+   "cover": "library/covers/064cff435c.jpg",
+   "color": "#fdc302",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:21:33Z",
+   "mime": "audio/mp4",
+   "size": 5729548,
+   "storage": "release",
+   "lufs": -22.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:fTtCXTry0DU",
+   "story": "library/stories/064cff435c.jpg"
+  },
+  {
+   "id": "bce2acce10",
+   "title": "Rain",
+   "artist": "Ryuichi Sakamoto",
+   "artists": [
+    "Ryuichi Sakamoto"
+   ],
+   "album": "1996 (Re-Mastered)",
+   "year": 1996,
+   "genre": "Classical",
+   "subgenre": "Classical Crossover",
+   "moods": [
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.25,
+   "danceability": 0.3,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bce2acce10.m4a",
+   "cover": "library/covers/bce2acce10.jpg",
+   "color": "#464947",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:20:50Z",
+   "mime": "audio/mp4",
+   "size": 3568890,
+   "storage": "release",
+   "lufs": -16.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:PY5LQQlvWLE",
+   "story": "library/stories/bce2acce10.jpg"
+  },
+  {
+   "id": "3a566a55dd",
+   "title": "Bibo No Aozora",
+   "artist": "Ryuichi Sakamoto",
+   "artists": [
+    "Ryuichi Sakamoto"
+   ],
+   "album": "1996 (Re-Mastered)",
+   "year": 1996,
+   "genre": "Classical",
+   "subgenre": "Classical Crossover",
+   "moods": [
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.25,
+   "danceability": 0.3,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 399.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3a566a55dd.m4a",
+   "cover": "library/covers/3a566a55dd.jpg",
+   "color": "#464947",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:20:40Z",
+   "mime": "audio/mp4",
+   "size": 6467729,
+   "storage": "release",
+   "lufs": -18.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:wku3rL_Tf4A",
+   "story": "library/stories/3a566a55dd.jpg"
+  },
+  {
+   "id": "43ceecb7b3",
+   "title": "energy flow",
+   "artist": "Ryuichi Sakamoto",
+   "artists": [
+    "Ryuichi Sakamoto"
+   ],
+   "album": "BTTB - 20th Anniversary Edition",
+   "year": 1998,
+   "genre": "Classical",
+   "subgenre": null,
+   "moods": [
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.25,
+   "danceability": 0.3,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 272.5,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/43ceecb7b3.m4a",
+   "cover": "library/covers/43ceecb7b3.jpg",
+   "color": "#808080",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:20:16Z",
+   "mime": "audio/mp4",
+   "size": 4408905,
+   "storage": "release",
+   "lufs": -17.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:XbQBSErCjbs",
+   "story": "library/stories/43ceecb7b3.jpg"
+  },
+  {
+   "id": "7ae075d562",
+   "title": "Merry Christmas Mr. Lawrence",
+   "artist": "Ryuichi Sakamoto",
+   "artists": [
+    "Ryuichi Sakamoto"
+   ],
+   "album": "1996 (Re-Mastered)",
+   "year": 1996,
+   "genre": "Classical",
+   "subgenre": "Classical Crossover",
+   "moods": [
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.25,
+   "danceability": 0.3,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 288.66,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7ae075d562.m4a",
+   "cover": "library/covers/7ae075d562.jpg",
+   "color": "#464947",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:19:39Z",
+   "mime": "audio/mp4",
+   "size": 4670154,
+   "storage": "release",
+   "lufs": -16.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:af9B2NH2Wvs",
+   "story": "library/stories/7ae075d562.jpg"
+  },
+  {
+   "id": "415e1bce8a",
+   "title": "IDOL",
+   "artist": "BTS",
+   "artists": [
+    "BTS"
+   ],
+   "album": "Love Yourself 結 'Answer'",
+   "year": 2018,
+   "genre": "K-Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "ko",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/415e1bce8a.m4a",
+   "cover": "library/covers/415e1bce8a.jpg",
+   "color": "#d92670",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:18:11Z",
+   "mime": "audio/mp4",
+   "size": 3603746,
+   "storage": "release",
+   "lufs": -6.8,
+   "gain": -7.2,
+   "via": "audio",
+   "fileKey": "yt:9IVhjh15ofo",
+   "story": "library/stories/415e1bce8a.jpg"
+  },
+  {
+   "id": "51a900056d",
+   "title": "Jhoome Jo Pathaan | Shah Rukh Khan | Pathaan Movie Song #song #bollywoodsongs #Pathansong",
+   "artist": "gta  nasim",
+   "artists": [
+    "gta  nasim"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/51a900056d.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:18:01Z",
+   "mime": "audio/mp4",
+   "size": 3084449,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:FfjJZvjWjNo",
+   "story": "library/stories/51a900056d.jpg"
+  },
+  {
+   "id": "4ba2979344",
+   "title": "Shah Rukh Khan Evergreen Songs | Tujhe Dekha To | Kal Ho Naa Ho | Timeless Bollywood Hits",
+   "artist": "Pixel Melodies",
+   "artists": [
+    "Pixel Melodies"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 180.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4ba2979344.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:17:46Z",
+   "mime": "audio/mp4",
+   "size": 2913548,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:xrW4dGvd2fU",
+   "story": "library/stories/4ba2979344.jpg"
+  },
+  {
+   "id": "35579db69e",
+   "title": "Commentry Tabassum And Humen Tumse Pyar Kitna",
+   "artist": "Kishore Kumar, Majrooh Sultanpuri",
+   "artists": [
+    "Kishore Kumar",
+    "Majrooh Sultanpuri"
+   ],
+   "album": "Flash Back - Kishore Kumar with Tabassum",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 240.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/35579db69e.m4a",
+   "cover": "library/covers/35579db69e.jpg",
+   "color": "#656566",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:17:39Z",
+   "mime": "audio/mp4",
+   "size": 3887722,
+   "storage": "release",
+   "lufs": -13.8,
+   "gain": -0.2,
+   "via": "audio",
+   "fileKey": "yt:G9svb85Eskw",
+   "story": "library/stories/35579db69e.jpg"
+  },
+  {
+   "id": "cf61f1885e",
+   "title": "Neele Neele Ambar Par (Male Version)",
+   "artist": "Kishore Kumar",
+   "artists": [
+    "Kishore Kumar"
+   ],
+   "album": "Kalaakaar (Original Motion Picture Soundtrack)",
+   "year": 1983,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 320.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cf61f1885e.m4a",
+   "cover": "library/covers/cf61f1885e.jpg",
+   "color": "#d47a2a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:17:31Z",
+   "mime": "audio/mp4",
+   "size": 5176863,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:9Eg4d56rt-U",
+   "story": "library/stories/cf61f1885e.jpg"
+  },
+  {
+   "id": "d7ad6c0f1c",
+   "title": "khaike paan banaras wala | Khaike pan banaraswala | kishore kumar | Don | Rajesh Iyer #don",
+   "artist": "Yuvraj Soundalagi Patil",
+   "artists": [
+    "Yuvraj Soundalagi Patil"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 206.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d7ad6c0f1c.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:17:22Z",
+   "mime": "audio/mp4",
+   "size": 3345583,
+   "storage": "release",
+   "lufs": -16.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:yirU0nethtw",
+   "story": "library/stories/d7ad6c0f1c.jpg"
+  },
+  {
+   "id": "6f0bd85e28",
+   "title": "Ek Ajnabee Haseena Se",
+   "artist": "Kishore Kumar, DJ Harshit Shah, DJ MHD IND",
+   "artists": [
+    "Kishore Kumar",
+    "DJ Harshit Shah",
+    "DJ MHD IND"
+   ],
+   "album": "Ajanabee (Original Motion Picture Soundtrack)",
+   "year": 1974,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 266.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6f0bd85e28.m4a",
+   "cover": "library/covers/6f0bd85e28.jpg",
+   "color": "#e39f1c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:17:16Z",
+   "mime": "audio/mp4",
+   "size": 4313679,
+   "storage": "release",
+   "lufs": -15.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:EYE61OWUUm8",
+   "story": "library/stories/6f0bd85e28.jpg"
+  },
+  {
+   "id": "3059146e4b",
+   "title": "O Saathi Re",
+   "artist": "Kishore Kumar",
+   "artists": [
+    "Kishore Kumar"
+   ],
+   "album": "Coffee Aur Kishore",
+   "year": 1978,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3059146e4b.m4a",
+   "cover": "library/covers/3059146e4b.jpg",
+   "color": "#a88a4f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:17:07Z",
+   "mime": "audio/mp4",
+   "size": 4363834,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:JVVs-qR7IrU",
+   "story": "library/stories/3059146e4b.jpg"
+  },
+  {
+   "id": "de446caf65",
+   "title": "Chingari Koi Bhadke",
+   "artist": "Kishore Kumar",
+   "artists": [
+    "Kishore Kumar"
+   ],
+   "album": "Amar Prem (Original Motion Picture Soundtrack)",
+   "year": 1971,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 338.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/de446caf65.m4a",
+   "cover": "library/covers/de446caf65.jpg",
+   "color": "#d69229",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:16:57Z",
+   "mime": "audio/mp4",
+   "size": 5470494,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:xWq-hOjtmyA",
+   "story": "library/stories/de446caf65.jpg"
+  },
+  {
+   "id": "2d0eed1237",
+   "title": "Zindagi Ek Safar Hai Suhana",
+   "artist": "Kishore Kumar",
+   "artists": [
+    "Kishore Kumar"
+   ],
+   "album": "Kishore Da - All Rounder",
+   "year": 1972,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 117,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 261.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2d0eed1237.m4a",
+   "cover": "library/covers/2d0eed1237.jpg",
+   "color": "#dd4c0d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:16:48Z",
+   "mime": "audio/mp4",
+   "size": 4233146,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:KgyOAgq7EvE",
+   "story": "library/stories/2d0eed1237.jpg"
+  },
+  {
+   "id": "7052709a38",
+   "title": "Mere Sapnon Ki Rani",
+   "artist": "Kishore Kumar",
+   "artists": [
+    "Kishore Kumar"
+   ],
+   "album": "Kishore Da - All Rounder",
+   "year": 1969,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 300.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7052709a38.m4a",
+   "cover": "library/covers/7052709a38.jpg",
+   "color": "#dd4c0d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:16:40Z",
+   "mime": "audio/mp4",
+   "size": 4864026,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:RVeLrwoB_xw",
+   "story": "library/stories/7052709a38.jpg"
+  },
+  {
+   "id": "62b4dfe30c",
+   "title": "Pal Pal Dil Ke Paas (from Blackmail)",
+   "artist": "Kishore Kumar",
+   "artists": [
+    "Kishore Kumar"
+   ],
+   "album": "Chalte Chalte... Kishore Da’s Greatest Hits",
+   "year": 1973,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "dreamy",
+    "calm"
+   ],
+   "language": "uz",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 329.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/62b4dfe30c.m4a",
+   "cover": "library/covers/62b4dfe30c.jpg",
+   "color": "#912023",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:16:31Z",
+   "mime": "audio/mp4",
+   "size": 5324017,
+   "storage": "release",
+   "lufs": -13.8,
+   "gain": -0.2,
+   "via": "audio",
+   "fileKey": "yt:d0JpdfOLXI0",
+   "story": "library/stories/62b4dfe30c.jpg"
+  },
+  {
+   "id": "17e16d34ad",
+   "title": "Roop Tera Mastana",
+   "artist": "Kishore Kumar",
+   "artists": [
+    "Kishore Kumar"
+   ],
+   "album": "Baarishein, Chai Aur Kishore",
+   "year": 1969,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 167,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/17e16d34ad.m4a",
+   "cover": "library/covers/17e16d34ad.jpg",
+   "color": "#001b8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:16:23Z",
+   "mime": "audio/mp4",
+   "size": 3643990,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:_R-am90uCh0",
+   "story": "library/stories/17e16d34ad.jpg"
+  },
+  {
+   "id": "448405e722",
+   "title": "Tujhse Naraz Nahin Zindagi - Lata Mangeshkar",
+   "artist": "Lata Mangeshkar, Gulzar",
+   "artists": [
+    "Lata Mangeshkar",
+    "Gulzar"
+   ],
+   "album": "Gulzar Lata",
+   "year": 1983,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 97,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/448405e722.m4a",
+   "cover": "library/covers/448405e722.jpg",
+   "color": "#c4713b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:16:12Z",
+   "mime": "audio/mp4",
+   "size": 3561356,
+   "storage": "release",
+   "lufs": -16.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:DOObtX20bJ4",
+   "story": "library/stories/448405e722.jpg"
+  },
+  {
+   "id": "77407aef1e",
+   "title": "Luka Chuppi",
+   "artist": "A. R. Rahman, Lata Mangeshkar",
+   "artists": [
+    "A. R. Rahman",
+    "Lata Mangeshkar"
+   ],
+   "album": "Rang De Basanti (Original Motion Picture Soundtrack)",
+   "year": 2005,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 396.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/77407aef1e.m4a",
+   "cover": "library/covers/77407aef1e.jpg",
+   "color": "#958162",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:16:02Z",
+   "mime": "audio/mp4",
+   "size": 6414204,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:D9zidy7SxPE",
+   "story": "library/stories/77407aef1e.jpg"
+  },
+  {
+   "id": "8af5fd3c58",
+   "title": "Satyam Shivam Sundaram",
+   "artist": "Lata Mangeshkar",
+   "artists": [
+    "Lata Mangeshkar"
+   ],
+   "album": "Remembering Lata Didi",
+   "year": 1978,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 175,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 375.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8af5fd3c58.m4a",
+   "cover": "library/covers/8af5fd3c58.jpg",
+   "color": "#4d7d86",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:15:53Z",
+   "mime": "audio/mp4",
+   "size": 6074694,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:wgNi5bFUca4",
+   "story": "library/stories/8af5fd3c58.jpg"
+  },
+  {
+   "id": "a0070a4e46",
+   "title": "Aayega Aanewala",
+   "artist": "Lata Mangeshkar",
+   "artists": [
+    "Lata Mangeshkar"
+   ],
+   "album": "Mahal (Original Motion Picture Soundtrack)",
+   "year": 1949,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 114,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 405.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a0070a4e46.m4a",
+   "cover": "library/covers/a0070a4e46.jpg",
+   "color": "#940508",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:15:44Z",
+   "mime": "audio/mp4",
+   "size": 6559459,
+   "storage": "release",
+   "lufs": -19.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:vl2j3rs7xWQ",
+   "story": "library/stories/a0070a4e46.jpg"
+  },
+  {
+   "id": "40688a0c18",
+   "title": "Aap Ki Nazron Ne Samjha",
+   "artist": "Lata Mangeshkar",
+   "artists": [
+    "Lata Mangeshkar"
+   ],
+   "album": "Anpadh (Original Motion Picture Soundtrack)",
+   "year": 1949,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/40688a0c18.m4a",
+   "cover": "library/covers/40688a0c18.jpg",
+   "color": "#ac8253",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:15:34Z",
+   "mime": "audio/mp4",
+   "size": 3800857,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:r2yk5WkkOlk",
+   "story": "library/stories/40688a0c18.jpg"
+  },
+  {
+   "id": "01e4e96c03",
+   "title": "Tere Bina Zindagi Se",
+   "artist": "Lata Mangeshkar, Kishore Kumar",
+   "artists": [
+    "Lata Mangeshkar",
+    "Kishore Kumar"
+   ],
+   "album": "Aandhi (Original Motion Picture Soundtrack)",
+   "year": 1975,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 92,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 354.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/01e4e96c03.m4a",
+   "cover": "library/covers/01e4e96c03.jpg",
+   "color": "#086bf7",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:15:25Z",
+   "mime": "audio/mp4",
+   "size": 5726988,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:z30aULXvV2w",
+   "story": "library/stories/01e4e96c03.jpg"
+  },
   {
    "id": "1e6bc4e32a",
    "title": "Pyar Kiya To Darna Kya",
