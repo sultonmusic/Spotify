@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T12:20:10Z",
+ "updatedAt": "2026-12-02T16:22:24Z",
  "count": 2543,
  "site": {
   "admins": [
@@ -1188,7 +1188,7 @@
   "Walter Tee": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-01T20:41:28Z",
+   "checked": "2026-12-02T16:16:16Z",
    "bioChecked": "2026-10-02T18:25:29Z",
    "ytPhotoChecked": "2026-11-26T20:52:22Z",
    "image": "library/artists/walter-tee-yt.jpg",
@@ -5889,7 +5889,23 @@
    "albums": 7,
    "ytPhotoChecked": "2026-11-27T08:19:41Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC0YEe09RyRkDPpEwkGbuHaA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC0YEe09RyRkDPpEwkGbuHaA",
+   "bioChecked": "2026-12-02T16:19:10Z",
+   "bio": {
+    "en": "Nelust Wyclef Jean is a Haitian rapper, singer, songwriter and music producer. He gained fame as a founding member of the hip hop trio the Fugees. Their second album The Score (1996) became one of the best-selling albums of all time. He launched a solo career with Wyclef Jean Presents The Carnival (1997), featuring the single \"We Trying to Stay Alive\", the Grammy-nominated \"Guantanamera\" featuring Celia Cruz and Lauryn Hill, and the top ten hit \"Gone till November\".",
+    "ru": "Нель Юст Ва́йклеф Жан — американский исполнитель хип-хопа, род. 17 октября 1969 года в Гаити.",
+    "uz": "Nelust Wyclef Jean - Gaitilik reper, qo'shiqchi, qo'shiq muallifi va musiqa prodyuseri. U \"Fugees\" hip-hop triosining asoschisi sifatida shuhrat qozondi. Ularning ikkinchi albomi The Score (1996) barcha davrlarning eng ko'p sotilgan albomlaridan biriga aylandi. U Wyclef Jean Presents The Carnival (1997) bilan yakkaxon karerasini boshladi, unda \"We Trying to Stay Alive\" singli, Seliya Kruz va Lorin Xill ishtirokidagi Grammy mukofotiga nomzod bo'lgan \"Guantanamera\" va eng yaxshi o'nta hit \"Noyabrgacha ketdi\"."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Wyclef_Jean",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%96%D0%B0%D0%BD%2C_%D0%92%D0%B0%D0%B9%D0%BA%D0%BB%D0%B5%D1%84"
+   },
+   "desc": {
+    "en": "Haitian rapper (born 1969)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Alejandro Sanz": {
    "aliases": [],
@@ -5903,7 +5919,24 @@
    "color": "#808080",
    "ytPhotoChecked": "2026-11-27T08:19:43Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCGe3279ZI3YLoCWCd7wB0pg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCGe3279ZI3YLoCWCd7wB0pg",
+   "bioChecked": "2026-12-02T16:19:16Z",
+   "bio": {
+    "en": "Alejandro Sánchez Pizarro, better known as Alejandro Sanz, is a Spanish musician, singer and composer. He has won four Grammy Awards and twenty-four Latin Grammy Awards, including three Latin Grammy Award for Album of the Year and Person of the Year in 2017. The singer is notable for his flamenco-influenced ballads, and has also experimented with several other genres including pop, rock, funk, R&B and jazz.",
+    "ru": "Алехандро Санс — испанский певец и композитор, обладатель премии «Грэмми».",
+    "uz": "Alejandro Sanches Pizarro, Alejandro Sanz nomi bilan tanilgan, ispan musiqachisi, qo'shiqchisi va bastakoridir. U to'rtta Grammy mukofotini va yigirma to'rtta Lotin Grammy mukofotini qo'lga kiritdi, shu jumladan 2017 yilda \"Yil albomi\" va \"Yil odami\" uchun uchta Lotin Grammy mukofoti. Qo'shiqchi o'zining flamenko ta'siridagi balladalari bilan ajralib turadi, shuningdek, pop, rok, fank, R&B va jazz kabi boshqa janrlarda ham tajriba o'tkazgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Alejandro_Sanz",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BD%D1%81%2C_%D0%90%D0%BB%D0%B5%D1%85%D0%B0%D0%BD%D0%B4%D1%80%D0%BE"
+   },
+   "desc": {
+    "en": "Spanish musician (born 1968)",
+    "ru": "испанский певец и композитор"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "El Cata": {
    "aliases": [],
@@ -5918,7 +5951,23 @@
    "albums": 39,
    "ytPhotoChecked": "2026-11-27T08:19:44Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC5-ZkeKFmtZYe-pUKAOFK6g"
+   "youtubeMusic": "https://music.youtube.com/channel/UC5-ZkeKFmtZYe-pUKAOFK6g",
+   "bioChecked": "2026-12-02T16:19:20Z",
+   "bio": {
+    "en": "Edward E. Bello Pou, better known by his stage name El Cata, is a Dominican singer and songwriter, who emerged in the music scene in 1999, born and raised in Barahona, Dominican Republic.",
+    "uz": "Edvard E. Bello Pou, El Kata sahna nomi bilan mashhur, Dominikanlik qo'shiqchi va qo'shiq yozuvchisi, 1999 yilda musiqa sahnasida paydo bo'lgan, Dominikan Respublikasining Barahona shahrida tug'ilib o'sgan.",
+    "ru": "Эдвард Э. Белло Поу, более известный под своим сценическим псевдонимом Эль Ката, — доминиканский певец и автор песен, появившийся на музыкальной сцене в 1999 году, родившийся и выросший в Бараоне, Доминиканская Республика."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/El_Cata"
+   },
+   "desc": {
+    "en": "Dominican singer"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Nefera DeNile": {
    "aliases": [],
@@ -9158,7 +9207,8 @@
   "RapSamarkand": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:52:56Z"
+   "ytPhotoChecked": "2026-12-01T02:52:56Z",
+   "checked": "2026-12-02T16:16:17Z"
   },
   "Dilso'z": {
    "aliases": [],
@@ -9194,12 +9244,14 @@
   "UZTHEATERMIX": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:52:59Z"
+   "ytPhotoChecked": "2026-12-01T02:52:59Z",
+   "checked": "2026-12-02T16:16:18Z"
   },
   "Production House": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:00Z"
+   "ytPhotoChecked": "2026-12-01T02:53:00Z",
+   "checked": "2026-12-02T16:16:18Z"
   },
   "Ulug'bek Rahmatullayev": {
    "aliases": [
@@ -9227,12 +9279,14 @@
    "image": "library/artists/dilmurod-sharipov-yt.jpg",
    "color": "#90836f",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCtXE75E-zqJPYMOiiD_CSyA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCtXE75E-zqJPYMOiiD_CSyA",
+   "checked": "2026-12-02T16:16:19Z"
   },
   "NevoMusic": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:03Z"
+   "ytPhotoChecked": "2026-12-01T02:53:03Z",
+   "checked": "2026-12-02T16:16:20Z"
   },
   "Shaxri": {
    "aliases": [],
@@ -12248,12 +12302,15 @@
    "verified": true,
    "deezerId": 109107,
    "deezer": "https://www.deezer.com/artist/109107",
-   "image": "library/artists/chitra.jpg",
-   "color": "#77738c",
+   "image": "library/artists/chitra-yt.jpg",
+   "color": "#905948",
    "checked": "2026-11-30T16:33:58Z",
    "verifiedAt": "2026-11-30T16:33:58Z",
    "fans": 1861,
-   "albums": 77
+   "albums": 77,
+   "ytPhotoChecked": "2026-12-02T16:16:20Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCqal_s07qdOSPJerhZTcicQ"
   },
   "Ibrahim Ashq": {
    "aliases": [],
@@ -12265,7 +12322,8 @@
    "checked": "2026-11-30T16:33:58Z",
    "verifiedAt": "2026-11-30T16:33:58Z",
    "fans": 4,
-   "albums": 2
+   "albums": 2,
+   "ytPhotoChecked": "2026-12-02T16:16:22Z"
   },
   "Badshah": {
    "aliases": [
@@ -12276,118 +12334,155 @@
    "itunesId": 214832525,
    "deezer": "https://www.deezer.com/artist/1093616",
    "apple": "https://music.apple.com/us/artist/badshah/214832525",
-   "image": "library/artists/badshah.jpg",
-   "color": "#0c0c83",
+   "image": "library/artists/badshah-yt.jpg",
+   "color": "#8f0005",
    "checked": "2026-11-30T16:34:32Z",
    "verifiedAt": "2026-11-30T16:34:32Z",
    "fans": 76866,
-   "albums": 293
+   "albums": 293,
+   "ytPhotoChecked": "2026-12-02T16:16:22Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCVfSAUepe_FzP6ge6WexO5Q"
   },
   "Aastha Gill": {
    "aliases": [],
    "verified": true,
    "deezerId": 8185380,
    "deezer": "https://www.deezer.com/artist/8185380",
-   "image": "library/artists/aastha-gill.jpg",
-   "color": "#0c833b",
+   "image": "library/artists/aastha-gill-yt.jpg",
+   "color": "#b68149",
    "checked": "2026-11-30T16:34:32Z",
    "verifiedAt": "2026-11-30T16:34:32Z",
    "fans": 8373,
-   "albums": 69
+   "albums": 69,
+   "ytPhotoChecked": "2026-12-02T16:16:23Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCiNBLkQdwFxMuXJ0kFYD-xQ"
   },
   "Payal Dev": {
    "aliases": [],
    "verified": true,
    "deezerId": 5283058,
    "deezer": "https://www.deezer.com/artist/5283058",
-   "image": "library/artists/payal-dev.jpg",
-   "color": "#701f35",
+   "image": "library/artists/payal-dev-yt.jpg",
+   "color": "#701e35",
    "checked": "2026-11-30T16:34:43Z",
    "verifiedAt": "2026-11-30T16:34:43Z",
    "fans": 2734,
-   "albums": 225
+   "albums": 225,
+   "ytPhotoChecked": "2026-12-02T16:16:24Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCNCeXZaux7uxrtldS7vP2TQ"
   },
   "AASTHA": {
    "aliases": [
     "Aastha"
    ],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:16:26Z",
+   "image": "library/artists/aastha-yt.jpg",
+   "color": "#d5652a",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCjljWAgmLxjnDN4g3TkhS0g"
   },
   "Nikhita Gandhi": {
    "aliases": [],
    "verified": true,
    "deezerId": 7099947,
    "deezer": "https://www.deezer.com/artist/7099947",
-   "image": "library/artists/nixita-gandhi.jpg",
-   "color": "#836d5b",
+   "image": "library/artists/nixita-gandhi-yt.jpg",
+   "color": "#152aea",
    "checked": "2026-11-30T16:35:25Z",
    "verifiedAt": "2026-11-30T16:35:25Z",
    "fans": 574,
-   "albums": 209
+   "albums": 209,
+   "ytPhotoChecked": "2026-12-02T16:16:27Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCZ3bAw2GF0A_VVI6uHqMC5g"
   },
   "Jacqueline Fernandez": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:16:28Z",
+   "image": "library/artists/jacqueline-fernandez-yt.jpg",
+   "color": "#9e6b50",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC08f1Fl3PtV-IgBy6DOlJCg"
   },
   "Amaal Mallik": {
    "aliases": [],
    "verified": true,
    "deezerId": 7269486,
    "deezer": "https://www.deezer.com/artist/7269486",
-   "image": "library/artists/amaal-mallik.jpg",
-   "color": "#062b89",
+   "image": "library/artists/amaal-mallik-yt.jpg",
+   "color": "#737373",
    "checked": "2026-11-30T16:41:53Z",
    "verifiedAt": "2026-11-30T16:41:53Z",
    "fans": 10045,
-   "albums": 173
+   "albums": 173,
+   "ytPhotoChecked": "2026-12-02T16:16:29Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCnSPyVAlKXkdkXzqHf-J93g"
   },
   "Fazilpuria": {
    "aliases": [],
    "verified": true,
    "deezerId": 5897297,
    "deezer": "https://www.deezer.com/artist/5897297",
-   "image": "library/artists/fazilpuria.jpg",
-   "color": "#772018",
+   "image": "library/artists/fazilpuria-yt.jpg",
+   "color": "#00ffff",
    "checked": "2026-11-30T16:41:53Z",
    "verifiedAt": "2026-11-30T16:41:53Z",
    "fans": 1739,
-   "albums": 37
+   "albums": 37,
+   "ytPhotoChecked": "2026-12-02T16:16:30Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC8eHKRlWZ_GXSImdonH250g"
   },
   "Sukriti Kakar": {
    "aliases": [],
    "verified": true,
    "deezerId": 5301816,
    "deezer": "https://www.deezer.com/artist/5301816",
-   "image": "library/artists/sukriti-kakar.jpg",
-   "color": "#755441",
+   "image": "library/artists/sukriti-kakar-yt.jpg",
+   "color": "#b75044",
    "checked": "2026-11-30T16:41:53Z",
    "verifiedAt": "2026-11-30T16:41:53Z",
    "fans": 4060,
-   "albums": 54
+   "albums": 54,
+   "ytPhotoChecked": "2026-12-02T16:16:31Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCmXA9buYa5HeKA73CeoAaUw"
   },
   "Neha Kakkar": {
    "aliases": [],
    "verified": true,
    "deezerId": 129846,
    "deezer": "https://www.deezer.com/artist/129846",
-   "image": "library/artists/neha-kakkar.jpg",
-   "color": "#ab6d2c",
+   "image": "library/artists/neha-kakkar-yt.jpg",
+   "color": "#18aee7",
    "checked": "2026-11-30T16:41:54Z",
    "verifiedAt": "2026-11-30T16:41:54Z",
    "fans": 75067,
-   "albums": 309
+   "albums": 309,
+   "ytPhotoChecked": "2026-12-02T16:16:32Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCsmm-jjSLILh12mZ2aR6Qrg"
   },
   "Lakhwinder Wadali": {
    "aliases": [],
    "verified": true,
    "deezerId": 1643611,
    "deezer": "https://www.deezer.com/artist/1643611",
-   "image": "library/artists/laxwinder-wadali.jpg",
-   "color": "#927148",
+   "image": "library/artists/laxwinder-wadali-yt.jpg",
+   "color": "#eaa015",
    "checked": "2026-11-30T16:42:05Z",
    "verifiedAt": "2026-11-30T16:42:05Z",
    "fans": 236,
-   "albums": 95
+   "albums": 95,
+   "ytPhotoChecked": "2026-12-02T16:16:33Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCzgo05IcTdI8cBeTjodIQXg"
   },
   "Lucky Noor": {
    "aliases": [],
@@ -12398,11 +12493,13 @@
    "color": "#49699c",
    "checked": "2026-11-30T16:42:05Z",
    "verifiedAt": "2026-11-30T16:42:05Z",
-   "fans": 2
+   "fans": 2,
+   "ytPhotoChecked": "2026-12-02T16:16:34Z"
   },
   "AS Music Ltd": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:16:35Z"
   },
   "YO YO HONEY SINGH": {
    "aliases": [
@@ -12413,32 +12510,40 @@
    "itunesId": 479406160,
    "deezer": "https://www.deezer.com/artist/1511979",
    "apple": "https://music.apple.com/us/artist/yo-yo-honey-singh/479406160",
-   "image": "library/artists/yo-yo-honey-singh.jpg",
-   "color": "#aaff00",
+   "image": "library/artists/yo-yo-honey-singh-yt.jpg",
+   "color": "#ffff00",
    "checked": "2026-11-30T16:42:24Z",
    "verifiedAt": "2026-11-30T16:42:24Z",
    "fans": 112280,
-   "albums": 248
+   "albums": 248,
+   "ytPhotoChecked": "2026-12-02T16:16:36Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCGPCYz1FTl_dvFFnzQTQzjw"
   },
   "LILL GOLLU": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:16:37Z"
   },
   "Planet Recordz": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:16:38Z"
   },
   "Singhsta": {
    "aliases": [],
    "verified": true,
    "deezerId": 8436574,
    "deezer": "https://www.deezer.com/artist/8436574",
-   "image": "library/artists/singhsta.jpg",
-   "color": "#84533f",
+   "image": "library/artists/singhsta-yt.jpg",
+   "color": "#95020e",
    "checked": "2026-11-30T16:43:35Z",
    "verifiedAt": "2026-11-30T16:43:35Z",
    "fans": 22,
-   "albums": 26
+   "albums": 26,
+   "ytPhotoChecked": "2026-12-02T16:16:39Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCA0CJa8N8C07BnbKW1hY_fg"
   },
   "Pinaki": {
    "aliases": [],
@@ -12450,31 +12555,38 @@
    "checked": "2026-11-30T16:43:36Z",
    "verifiedAt": "2026-11-30T16:43:36Z",
    "fans": 2,
-   "albums": 5
+   "albums": 5,
+   "ytPhotoChecked": "2026-12-02T16:16:40Z"
   },
   "Sean": {
    "aliases": [],
    "verified": true,
    "deezerId": 408768462,
    "deezer": "https://www.deezer.com/artist/408768462",
-   "image": "library/artists/sean.jpg",
-   "color": "#7d3232",
+   "image": "library/artists/sean-yt.jpg",
+   "color": "#833f32",
    "checked": "2026-11-30T16:43:36Z",
    "verifiedAt": "2026-11-30T16:43:36Z",
    "fans": 0,
-   "albums": 3
+   "albums": 3,
+   "ytPhotoChecked": "2026-12-02T16:16:41Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCqhgKmFus4b_w0cq8h-8R_A"
   },
   "Allistair": {
    "aliases": [],
    "verified": true,
    "deezerId": 4349181,
    "deezer": "https://www.deezer.com/artist/4349181",
-   "image": "library/artists/allistair.jpg",
-   "color": "#82100c",
+   "image": "library/artists/allistair-yt.jpg",
+   "color": "#474747",
    "checked": "2026-11-30T16:43:36Z",
    "verifiedAt": "2026-11-30T16:43:36Z",
    "fans": 95,
-   "albums": 16
+   "albums": 16,
+   "ytPhotoChecked": "2026-12-02T16:16:42Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCS-vdMT9h7UYFcZeyDy7RQQ"
   },
   "AP Dhillon": {
    "aliases": [
@@ -12485,64 +12597,80 @@
    "itunesId": 1484701109,
    "deezer": "https://www.deezer.com/artist/76708242",
    "apple": "https://music.apple.com/us/artist/ap-dhillon/1484701109",
-   "image": "library/artists/ap-dhillon.jpg",
-   "color": "#56413a",
+   "image": "library/artists/ap-dhillon-yt.jpg",
+   "color": "#99467f",
    "checked": "2026-11-30T16:43:58Z",
    "verifiedAt": "2026-11-30T16:43:58Z",
    "fans": 29037,
-   "albums": 48
+   "albums": 48,
+   "ytPhotoChecked": "2026-12-02T16:16:43Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCQmNiXx378nooDuZPA2fTAg"
   },
   "Gurinder Gill": {
    "aliases": [],
    "verified": true,
    "deezerId": 77743632,
    "deezer": "https://www.deezer.com/artist/77743632",
-   "image": "library/artists/gurinder-gill.jpg",
-   "color": "#897569",
+   "image": "library/artists/gurinder-gill-yt.jpg",
+   "color": "#12767d",
    "checked": "2026-11-30T16:43:58Z",
    "verifiedAt": "2026-11-30T16:43:58Z",
    "fans": 9668,
-   "albums": 27
+   "albums": 27,
+   "ytPhotoChecked": "2026-12-02T16:16:44Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCJVJFU9cGdj8GCQiP00uPkA"
   },
   "Shinda Kahlon": {
    "aliases": [],
    "verified": true,
    "deezerId": 76708272,
    "deezer": "https://www.deezer.com/artist/76708272",
-   "image": "library/artists/shinda-kahlon.jpg",
-   "color": "#7c7c7a",
+   "image": "library/artists/shinda-kahlon-yt.jpg",
+   "color": "#8f4f26",
    "checked": "2026-11-30T16:43:59Z",
    "verifiedAt": "2026-11-30T16:43:59Z",
    "fans": 3725,
-   "albums": 12
+   "albums": 12,
+   "ytPhotoChecked": "2026-12-02T16:16:46Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCTOmbdtVviWlIk24ef_F9kQ"
   },
   "Gminxr": {
    "aliases": [],
    "verified": true,
    "deezerId": 76708252,
    "deezer": "https://www.deezer.com/artist/76708252",
-   "image": "library/artists/gminxr.jpg",
-   "color": "#9a7c65",
+   "image": "library/artists/gminxr-yt.jpg",
+   "color": "#ffff00",
    "checked": "2026-11-30T16:43:59Z",
    "verifiedAt": "2026-11-30T16:43:59Z",
    "fans": 2739,
-   "albums": 23
+   "albums": 23,
+   "ytPhotoChecked": "2026-12-02T16:16:47Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCDQnrZkO1H2jZ1V8MSqJheA"
   },
   "Intense": {
    "aliases": [],
    "verified": true,
    "deezerId": 97110,
    "deezer": "https://www.deezer.com/artist/97110",
-   "image": "library/artists/intense.jpg",
-   "color": "#7c5a4b",
+   "image": "library/artists/intense-yt.jpg",
+   "color": "#b4231a",
    "checked": "2026-11-30T16:44:10Z",
    "verifiedAt": "2026-11-30T16:44:10Z",
    "fans": 3853,
-   "albums": 109
+   "albums": 109,
+   "ytPhotoChecked": "2026-12-02T16:16:48Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCqzKB0jSgi4pd9bhpE0FZwg"
   },
   "Gurinder Gill | AP Dhillon new song": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:16:49Z"
   },
   "Sidhu Moose Wala": {
    "aliases": [],
@@ -12551,12 +12679,15 @@
    "itunesId": 1257856923,
    "deezer": "https://www.deezer.com/artist/12423322",
    "apple": "https://music.apple.com/us/artist/sidhu-moose-wala/1257856923",
-   "image": "library/artists/sidhu-moose-wala.jpg",
-   "color": "#c9b936",
+   "image": "library/artists/sidhu-moose-wala-yt.jpg",
+   "color": "#7c7c83",
    "checked": "2026-11-30T16:47:52Z",
    "verifiedAt": "2026-11-30T16:47:52Z",
    "fans": 37787,
-   "albums": 121
+   "albums": 121,
+   "ytPhotoChecked": "2026-12-02T16:16:50Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCIOXXUXQ8y5ivei97JkiBAw"
   },
   "Bohemia": {
    "aliases": [],
@@ -12565,28 +12696,35 @@
    "itunesId": 6616234,
    "deezer": "https://www.deezer.com/artist/891590",
    "apple": "https://music.apple.com/us/artist/bohemia/6616234",
-   "image": "library/artists/bohemia.jpg",
-   "color": "#c92722",
+   "image": "library/artists/bohemia-yt.jpg",
+   "color": "#1ac6cd",
    "checked": "2026-11-30T16:50:11Z",
    "verifiedAt": "2026-11-30T16:50:11Z",
    "fans": 10755,
-   "albums": 156
+   "albums": 156,
+   "ytPhotoChecked": "2026-12-02T16:16:51Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCH-xu7Yzoa2a1B-bUdwupRg"
   },
   "Sunny Malton": {
    "aliases": [],
    "verified": true,
    "deezerId": 5511125,
    "deezer": "https://www.deezer.com/artist/5511125",
-   "image": "library/artists/sunny-malton.jpg",
-   "color": "#7c7b7b",
+   "image": "library/artists/sunny-malton-yt.jpg",
+   "color": "#a78258",
    "checked": "2026-11-30T16:50:51Z",
    "verifiedAt": "2026-11-30T16:50:51Z",
    "fans": 1340,
-   "albums": 40
+   "albums": 40,
+   "ytPhotoChecked": "2026-12-02T16:16:51Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC9VVEs9sREIZK2M-Nt_lb-A"
   },
   "Moose wala": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:16:52Z"
   },
   "Amrit Maan": {
    "aliases": [],
@@ -12595,12 +12733,15 @@
    "itunesId": 662129804,
    "deezer": "https://www.deezer.com/artist/5368682",
    "apple": "https://music.apple.com/us/artist/amrit-maan/662129804",
-   "image": "library/artists/amrit-maan.jpg",
-   "color": "#db5724",
+   "image": "library/artists/amrit-maan-yt.jpg",
+   "color": "#a2745d",
    "checked": "2026-11-30T16:52:31Z",
    "verifiedAt": "2026-11-30T16:52:31Z",
    "fans": 9134,
-   "albums": 144
+   "albums": 144,
+   "ytPhotoChecked": "2026-12-02T16:16:53Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCVS6hZxkuygm-EzXHxWKbJQ"
   },
   "Prem Dhillon": {
    "aliases": [],
@@ -12609,36 +12750,45 @@
    "itunesId": 1362328913,
    "deezer": "https://www.deezer.com/artist/14393879",
    "apple": "https://music.apple.com/us/artist/prem-dhillon/1362328913",
-   "image": "library/artists/prem-dhillon.jpg",
-   "color": "#7e5f58",
+   "image": "library/artists/prem-dhillon-yt.jpg",
+   "color": "#795d34",
    "checked": "2026-11-30T16:53:05Z",
    "verifiedAt": "2026-11-30T16:53:05Z",
    "fans": 4406,
-   "albums": 75
+   "albums": 75,
+   "ytPhotoChecked": "2026-12-02T16:16:55Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCW9eEpBfH_gWRc4ac70tj7w"
   },
   "Naseeb": {
    "aliases": [],
    "verified": true,
    "deezerId": 227635745,
    "deezer": "https://www.deezer.com/artist/227635745",
-   "image": "library/artists/naseeb.jpg",
-   "color": "#7c6a95",
+   "image": "library/artists/naseeb-yt.jpg",
+   "color": "#474747",
    "checked": "2026-11-30T16:53:06Z",
    "verifiedAt": "2026-11-30T16:53:06Z",
    "fans": 0,
-   "albums": 11
+   "albums": 11,
+   "ytPhotoChecked": "2026-12-02T16:16:56Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCH6J7rjfa4ORZRt_ycQVHMw"
   },
   "Wazir Patar": {
    "aliases": [],
    "verified": true,
    "deezerId": 11964499,
    "deezer": "https://www.deezer.com/artist/11964499",
-   "image": "library/artists/wazir-patar.jpg",
-   "color": "#741b1b",
+   "image": "library/artists/wazir-patar-yt.jpg",
+   "color": "#945014",
    "checked": "2026-11-30T16:53:54Z",
    "verifiedAt": "2026-11-30T16:53:54Z",
    "fans": 406,
-   "albums": 90
+   "albums": 90,
+   "ytPhotoChecked": "2026-12-02T16:16:57Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCqGsXqU824tSEP1u5GyVgkw"
   },
   "Shubh": {
    "aliases": [],
@@ -12647,12 +12797,15 @@
    "itunesId": 1585737475,
    "deezer": "https://www.deezer.com/artist/14499793",
    "apple": "https://music.apple.com/us/artist/shubh/1585737475",
-   "image": "library/artists/shubh.jpg",
-   "color": "#545555",
+   "image": "library/artists/shubh-yt.jpg",
+   "color": "#a1885e",
    "checked": "2026-11-30T16:54:19Z",
    "verifiedAt": "2026-11-30T16:54:19Z",
    "fans": 16306,
-   "albums": 133
+   "albums": 133,
+   "ytPhotoChecked": "2026-12-02T16:16:58Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCDoxhZGShhNvN4Bc3nWZptg"
   },
   "TWICE": {
    "aliases": [],
@@ -12661,12 +12814,15 @@
    "itunesId": 1203816887,
    "deezer": "https://www.deezer.com/artist/161553",
    "apple": "https://music.apple.com/us/artist/twice/1203816887",
-   "image": "library/artists/twice.jpg",
-   "color": "#8f7e5a",
+   "image": "library/artists/twice-yt.jpg",
+   "color": "#00008f",
    "checked": "2026-11-30T17:12:00Z",
    "verifiedAt": "2026-11-30T17:12:00Z",
    "fans": 1366757,
-   "albums": 93
+   "albums": 93,
+   "ytPhotoChecked": "2026-12-02T16:16:59Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCAq0pFGa2w9SjxOq0ZxKVIw"
   },
   "BIGBANG": {
    "aliases": [],
@@ -12675,12 +12831,15 @@
    "itunesId": 318754656,
    "deezer": "https://www.deezer.com/artist/65209",
    "apple": "https://music.apple.com/us/artist/bigbang/318754656",
-   "image": "library/artists/bigbang.jpg",
-   "color": "#7b5b17",
+   "image": "library/artists/bigbang-yt.jpg",
+   "color": "#775c18",
    "checked": "2026-11-30T17:16:28Z",
    "verifiedAt": "2026-11-30T17:16:28Z",
    "fans": 729899,
-   "albums": 34
+   "albums": 34,
+   "ytPhotoChecked": "2026-12-02T16:17:01Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCI5OIwx9z32Zurb8t4Umzwg"
   },
   "EXO": {
    "aliases": [],
@@ -12689,12 +12848,15 @@
    "itunesId": 657630070,
    "deezer": "https://www.deezer.com/artist/88684",
    "apple": "https://music.apple.com/us/artist/exo/657630070",
-   "image": "library/artists/exo.jpg",
-   "color": "#425773",
+   "image": "library/artists/exo-yt.jpg",
+   "color": "#445774",
    "checked": "2026-11-30T17:18:30Z",
    "verifiedAt": "2026-11-30T17:18:30Z",
    "fans": 444394,
-   "albums": 35
+   "albums": 35,
+   "ytPhotoChecked": "2026-12-02T16:17:03Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCEUX9tUYqTFfPQdAgVNsKTA"
   },
   "Stray Kids": {
    "aliases": [],
@@ -12703,12 +12865,15 @@
    "itunesId": 1304823362,
    "deezer": "https://www.deezer.com/artist/13923487",
    "apple": "https://music.apple.com/us/artist/stray-kids/1304823362",
-   "image": "library/artists/stray-kids.jpg",
-   "color": "#3e4b56",
+   "image": "library/artists/stray-kids-yt.jpg",
+   "color": "#627178",
    "checked": "2026-11-30T17:20:36Z",
    "verifiedAt": "2026-11-30T17:20:36Z",
    "fans": 1288143,
-   "albums": 90
+   "albums": 90,
+   "ytPhotoChecked": "2026-12-02T16:17:04Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCIMmuidNJdncfMEelOU08Fg"
   },
   "NewJeans": {
    "aliases": [],
@@ -12717,12 +12882,15 @@
    "itunesId": 1635469693,
    "deezer": "https://www.deezer.com/artist/178008437",
    "apple": "https://music.apple.com/us/artist/newjeans/1635469693",
-   "image": "library/artists/newjeans.jpg",
-   "color": "#d7dd20",
+   "image": "library/artists/newjeans-yt.jpg",
+   "color": "#2c4f63",
    "checked": "2026-11-30T17:22:37Z",
    "verifiedAt": "2026-11-30T17:22:37Z",
    "fans": 360179,
-   "albums": 13
+   "albums": 13,
+   "ytPhotoChecked": "2026-12-02T16:17:05Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCxOqS3cYg4FaHbobICo7nFQ"
   },
   "IVE": {
    "aliases": [],
@@ -12731,12 +12899,15 @@
    "itunesId": 1594159996,
    "deezer": "https://www.deezer.com/artist/153042292",
    "apple": "https://music.apple.com/us/artist/ive/1594159996",
-   "image": "library/artists/ive.jpg",
-   "color": "#4084bf",
+   "image": "library/artists/ive-yt.jpg",
+   "color": "#3f86c0",
    "checked": "2026-11-30T17:24:38Z",
    "verifiedAt": "2026-11-30T17:24:38Z",
    "fans": 276724,
-   "albums": 42
+   "albums": 42,
+   "ytPhotoChecked": "2026-12-02T16:17:07Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC_4Y1QqJr60C5Z7-eQWy-mw"
   },
   "SEVENTEEN": {
    "aliases": [],
@@ -12745,12 +12916,15 @@
    "itunesId": 999644772,
    "deezer": "https://www.deezer.com/artist/240582",
    "apple": "https://music.apple.com/us/artist/seventeen/999644772",
-   "image": "library/artists/seventeen.jpg",
-   "color": "#3c6995",
+   "image": "library/artists/seventeen-yt.jpg",
+   "color": "#0371a2",
    "checked": "2026-11-30T17:26:50Z",
    "verifiedAt": "2026-11-30T17:26:50Z",
    "fans": 647865,
-   "albums": 46
+   "albums": 46,
+   "ytPhotoChecked": "2026-12-02T16:17:08Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC0gpUnoyhu44aS3-NxYs7rg"
   },
   "Tlhogiiey Seventeen": {
    "aliases": [],
@@ -12758,19 +12932,31 @@
    "itunesId": 1697357453,
    "apple": "https://music.apple.com/us/artist/tlhogiiey-seventeen/1697357453",
    "checked": "2026-11-30T17:27:13Z",
-   "verifiedAt": "2026-11-30T17:27:13Z"
+   "verifiedAt": "2026-11-30T17:27:13Z",
+   "ytPhotoChecked": "2026-12-02T16:17:09Z",
+   "image": "library/artists/tlhogiiey-seventeen-yt.jpg",
+   "color": "#862509",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCYw1leZBcD6N4O-yAgcMtEA"
   },
   "Durha King": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:17:11Z"
   },
   "Super King": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:17:11Z",
+   "image": "library/artists/super-king-yt.jpg",
+   "color": "#4777b8",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC70BAKjnBZQISiIY6vWlpeA"
   },
   "SEVENTEEN(세븐틴)": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:17:13Z"
   },
   "Modern Talking": {
    "aliases": [],
@@ -12779,12 +12965,15 @@
    "itunesId": 19109505,
    "deezer": "https://www.deezer.com/artist/3311",
    "apple": "https://music.apple.com/us/artist/modern-talking/19109505",
-   "image": "library/artists/modern-talking.jpg",
-   "color": "#805854",
+   "image": "library/artists/modern-talking-yt.jpg",
+   "color": "#265169",
    "checked": "2026-11-30T17:30:45Z",
    "verifiedAt": "2026-11-30T17:30:45Z",
    "fans": 333272,
-   "albums": 54
+   "albums": 54,
+   "ytPhotoChecked": "2026-12-02T16:17:13Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCoQve3vhvnrr_n8GboFptdQ"
   },
   "t.A.T.u": {
    "aliases": [
@@ -12795,12 +12984,15 @@
    "itunesId": 352317,
    "deezer": "https://www.deezer.com/artist/37",
    "apple": "https://music.apple.com/us/artist/t-a-t-u/352317",
-   "image": "library/artists/t-a-t-u.jpg",
-   "color": "#744836",
+   "image": "library/artists/t-a-t-u-yt.jpg",
+   "color": "#8c6250",
    "checked": "2026-11-30T17:38:38Z",
    "verifiedAt": "2026-11-30T17:38:38Z",
    "fans": 206714,
-   "albums": 22
+   "albums": 22,
+   "ytPhotoChecked": "2026-12-02T16:17:14Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UChTBSId6VeDfiIEuRvqTO6A"
   },
   "Enigma": {
    "aliases": [],
@@ -12809,20 +13001,25 @@
    "itunesId": 3218461,
    "deezer": "https://www.deezer.com/artist/2402",
    "apple": "https://music.apple.com/us/artist/enigma/3218461",
-   "image": "library/artists/enigma.jpg",
-   "color": "#00258f",
+   "image": "library/artists/enigma-yt.jpg",
+   "color": "#856d6c",
    "checked": "2026-11-30T17:40:35Z",
    "verifiedAt": "2026-11-30T17:40:35Z",
    "fans": 192796,
-   "albums": 40
+   "albums": 40,
+   "ytPhotoChecked": "2026-12-02T16:17:16Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCixGKfkLmxymyGeEkrajIkQ"
   },
   "Milliy TV": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:17:17Z"
   },
   "Arapça Şarkılar": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:17:18Z"
   },
   "Kavita Krishnamurthy": {
    "aliases": [],
@@ -12831,12 +13028,15 @@
    "itunesId": 14291615,
    "deezer": "https://www.deezer.com/artist/106729",
    "apple": "https://music.apple.com/ru/artist/kavita-krishnamurthy/14291615",
-   "image": "library/artists/kavita-krishnamurthy.jpg",
-   "color": "#757067",
+   "image": "library/artists/kavita-krishnamurthy-yt.jpg",
+   "color": "#8f000e",
    "checked": "2026-12-02T05:03:55Z",
    "verifiedAt": "2026-12-02T05:03:55Z",
    "fans": 15132,
-   "albums": 414
+   "albums": 414,
+   "ytPhotoChecked": "2026-12-02T16:17:19Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC9zDx294XYTU45hW04d0yQg"
   },
   "Amar Arshi": {
    "aliases": [],
@@ -12845,48 +13045,60 @@
    "itunesId": 18477127,
    "deezer": "https://www.deezer.com/artist/105114",
    "apple": "https://music.apple.com/us/artist/amar-arshi/18477127",
-   "image": "library/artists/amar-arshi.jpg",
-   "color": "#9b7154",
+   "image": "library/artists/amar-arshi-yt.jpg",
+   "color": "#b41b18",
    "checked": "2026-11-30T18:13:12Z",
    "verifiedAt": "2026-11-30T18:13:12Z",
    "fans": 555,
-   "albums": 77
+   "albums": 77,
+   "ytPhotoChecked": "2026-12-02T16:17:20Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC5KISX0tpbhuU4pCpldgLMQ"
   },
   "Indeep Bakshi": {
    "aliases": [],
    "verified": true,
    "deezerId": 4317036,
    "deezer": "https://www.deezer.com/artist/4317036",
-   "image": "library/artists/indeep-bakshi.jpg",
-   "color": "#894859",
+   "image": "library/artists/indeep-bakshi-yt.jpg",
+   "color": "#767676",
    "checked": "2026-11-30T18:13:12Z",
    "verifiedAt": "2026-11-30T18:13:12Z",
    "fans": 1512,
-   "albums": 50
+   "albums": 50,
+   "ytPhotoChecked": "2026-12-02T16:17:21Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCEAEX58wR8nHItoL5DPRkAg"
   },
   "Prem & Hardeep": {
    "aliases": [],
    "verified": true,
    "deezerId": 55054002,
    "deezer": "https://www.deezer.com/artist/55054002",
-   "image": "library/artists/prem-and-hardeep.jpg",
-   "color": "#ffff00",
+   "image": "library/artists/prem-and-hardeep-yt.jpg",
+   "color": "#fc031f",
    "checked": "2026-11-30T18:13:13Z",
    "verifiedAt": "2026-11-30T18:13:13Z",
    "fans": 52,
-   "albums": 19
+   "albums": 19,
+   "ytPhotoChecked": "2026-12-02T16:17:22Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC057xILx6d2LS2DdUAl5RbQ"
   },
   "Kumaar": {
    "aliases": [],
    "verified": true,
    "deezerId": 4451877,
    "deezer": "https://www.deezer.com/artist/4451877",
-   "image": "library/artists/kumaar.jpg",
-   "color": "#7c6a95",
+   "image": "library/artists/kumaar-yt.jpg",
+   "color": "#6f2c1f",
    "checked": "2026-11-30T18:13:14Z",
    "verifiedAt": "2026-11-30T18:13:14Z",
    "fans": 848,
-   "albums": 369
+   "albums": 369,
+   "ytPhotoChecked": "2026-12-02T16:17:23Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCrLyx_mZBvXD1Xt6UG7kYBg"
   },
   "Dj Glicirin": {
    "aliases": [
@@ -12897,20 +13109,25 @@
    "itunesId": 1541465096,
    "deezer": "https://www.deezer.com/artist/4835468",
    "apple": "https://music.apple.com/us/artist/dj-glicirin/1541465096",
-   "image": "library/artists/dj-glicirin.jpg",
-   "color": "#c7b92a",
+   "image": "library/artists/dj-glicirin-yt.jpg",
+   "color": "#c20814",
    "checked": "2026-11-30T21:27:38Z",
    "verifiedAt": "2026-11-30T21:27:38Z",
    "fans": 2,
-   "albums": 47
+   "albums": 47,
+   "ytPhotoChecked": "2026-12-02T16:17:24Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC_OLWLRZ61M0GMZa3J8OEsw"
   },
   "Gabriella Moon dances El Atlal": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:17:25Z"
   },
   "EK Team": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:17:26Z"
   },
   "YOUZAPROD": {
    "aliases": [],
@@ -12919,16 +13136,20 @@
    "itunesId": 1861022532,
    "deezer": "https://www.deezer.com/artist/322958731",
    "apple": "https://music.apple.com/us/artist/youzaprod/1861022532",
-   "image": "library/artists/youzaprod.jpg",
-   "color": "#8f0000",
+   "image": "library/artists/youzaprod-yt.jpg",
+   "color": "#5b5248",
    "checked": "2026-12-01T08:20:09Z",
    "verifiedAt": "2026-12-01T08:20:09Z",
    "fans": 85,
-   "albums": 245
+   "albums": 245,
+   "ytPhotoChecked": "2026-12-02T16:17:27Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC2pv0u2C8XCDx_Z4blikmpQ"
   },
   "МаксМ555": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:17:28Z"
   },
   "Prince": {
    "aliases": [],
@@ -12939,18 +13160,27 @@
    "verifiedAt": "2026-12-02T01:59:57Z",
    "deezerId": 1878,
    "deezer": "https://www.deezer.com/artist/1878",
-   "image": "library/artists/prince.jpg",
-   "color": "#4f4f4f",
+   "image": "library/artists/prince-yt.jpg",
+   "color": "#808080",
    "fans": 1387035,
-   "albums": 96
+   "albums": 96,
+   "ytPhotoChecked": "2026-12-02T16:17:29Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCPIZb3A7k6zLefVNtaAmvGg"
   },
   "The Revolution": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:17:30Z",
+   "image": "library/artists/the-revolution-yt.jpg",
+   "color": "#aa7955",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCbwG1z_ZU6XvEU1QGeRIRTA"
   },
   "Prince And The Revolution": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:17:31Z"
   },
   "Mariah Carey": {
    "aliases": [],
@@ -12959,16 +13189,20 @@
    "itunesId": 91853,
    "deezer": "https://www.deezer.com/artist/65",
    "apple": "https://music.apple.com/us/artist/mariah-carey/91853",
-   "image": "library/artists/mariah-carey.jpg",
-   "color": "#906f4c",
+   "image": "library/artists/mariah-carey-yt.jpg",
+   "color": "#ba2a76",
    "checked": "2026-12-02T02:02:27Z",
    "verifiedAt": "2026-12-02T02:02:27Z",
    "fans": 3475082,
-   "albums": 123
+   "albums": 123,
+   "ytPhotoChecked": "2026-12-02T16:17:32Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCKRnq8aBOCanYlffje7HyvA"
   },
   "Karaoke - Celine Dion": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:17:33Z"
   },
   "Ricky Martin": {
    "aliases": [],
@@ -12977,24 +13211,30 @@
    "itunesId": 217142,
    "deezer": "https://www.deezer.com/artist/2789",
    "apple": "https://music.apple.com/us/artist/ricky-martin/217142",
-   "image": "library/artists/ricky-martin.jpg",
-   "color": "#ae6e48",
+   "image": "library/artists/ricky-martin-yt.jpg",
+   "color": "#915940",
    "checked": "2026-12-02T02:53:05Z",
    "verifiedAt": "2026-12-02T02:53:05Z",
    "fans": 2222198,
-   "albums": 70
+   "albums": 70,
+   "ytPhotoChecked": "2026-12-02T16:17:34Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC2rtpKv9X9pfwCuaEt9wsrQ"
   },
   "Meja": {
    "aliases": [],
    "verified": true,
    "deezerId": 6991,
    "deezer": "https://www.deezer.com/artist/6991",
-   "image": "library/artists/meja.jpg",
-   "color": "#b0834f",
+   "image": "library/artists/meja-yt.jpg",
+   "color": "#87695b",
    "checked": "2026-12-02T03:11:24Z",
    "verifiedAt": "2026-12-02T03:11:24Z",
    "fans": 1756,
-   "albums": 58
+   "albums": 58,
+   "ytPhotoChecked": "2026-12-02T16:17:35Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCkc9pDJsiMQdoXslOnT7EWg"
   },
   "Julio Iglesias": {
    "aliases": [],
@@ -13003,24 +13243,30 @@
    "itunesId": 540287,
    "deezer": "https://www.deezer.com/artist/8750",
    "apple": "https://music.apple.com/us/artist/julio-iglesias/540287",
-   "image": "library/artists/julio-iglesias.jpg",
-   "color": "#7e7e7e",
+   "image": "library/artists/julio-iglesias-yt.jpg",
+   "color": "#505050",
    "checked": "2026-12-02T03:11:56Z",
    "verifiedAt": "2026-12-02T03:11:56Z",
    "fans": 543446,
-   "albums": 55
+   "albums": 55,
+   "ytPhotoChecked": "2026-12-02T16:17:36Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC5jcyfv-J8R1RGlapR_x1Cg"
   },
   "Willie Nelson": {
    "aliases": [],
    "verified": true,
    "deezerId": 2947,
    "deezer": "https://www.deezer.com/artist/2947",
-   "image": "library/artists/willie-nelson.jpg",
-   "color": "#184376",
+   "image": "library/artists/willie-nelson-yt.jpg",
+   "color": "#584b3e",
    "checked": "2026-12-02T03:12:06Z",
    "verifiedAt": "2026-12-02T03:12:06Z",
    "fans": 372665,
-   "albums": 141
+   "albums": 141,
+   "ytPhotoChecked": "2026-12-02T16:17:37Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCPmpbAuktEPbIVpwGrY_c4g"
   },
   "Andrea Bocelli": {
    "aliases": [],
@@ -13029,60 +13275,75 @@
    "itunesId": 217015,
    "deezer": "https://www.deezer.com/artist/3201",
    "apple": "https://music.apple.com/us/artist/andrea-bocelli/217015",
-   "image": "library/artists/andrea-bocelli.jpg",
-   "color": "#8f0000",
+   "image": "library/artists/andrea-bocelli-yt.jpg",
+   "color": "#827168",
    "checked": "2026-12-02T03:14:48Z",
    "verifiedAt": "2026-12-02T03:14:48Z",
    "fans": 1236363,
-   "albums": 122
+   "albums": 122,
+   "ytPhotoChecked": "2026-12-02T16:17:39Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCN0yeXZgAizy8VhiLj0-tIg"
   },
   "Matteo Bocelli": {
    "aliases": [],
    "verified": true,
    "deezerId": 51450992,
    "deezer": "https://www.deezer.com/artist/51450992",
-   "image": "library/artists/matteo-bocelli.jpg",
-   "color": "#784a17",
+   "image": "library/artists/matteo-bocelli-yt.jpg",
+   "color": "#6e7891",
    "checked": "2026-12-02T03:15:08Z",
    "verifiedAt": "2026-12-02T03:15:08Z",
    "fans": 31902,
-   "albums": 36
+   "albums": 36,
+   "ytPhotoChecked": "2026-12-02T16:17:39Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCMS8xRalYk1dIY6yZQZseKA"
   },
   "Hans Zimmer": {
    "aliases": [],
    "verified": true,
    "deezerId": 419586152,
    "deezer": "https://www.deezer.com/artist/419586152",
-   "image": "library/artists/hans-zimmer.jpg",
-   "color": "#6d2f22",
+   "image": "library/artists/hans-zimmer-yt.jpg",
+   "color": "#7d5a4d",
    "checked": "2026-12-02T03:15:09Z",
    "verifiedAt": "2026-12-02T03:15:09Z",
    "fans": 33,
-   "albums": 3
+   "albums": 3,
+   "ytPhotoChecked": "2026-12-02T16:17:41Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCfCNL5oajlQBAlyjWv1ChVw"
   },
   "Giorgia": {
    "aliases": [],
    "verified": true,
    "deezerId": 2296,
    "deezer": "https://www.deezer.com/artist/2296",
-   "image": "library/artists/giorgia.jpg",
-   "color": "#9a7056",
+   "image": "library/artists/giorgia-yt.jpg",
+   "color": "#782022",
    "checked": "2026-12-02T03:15:20Z",
    "verifiedAt": "2026-12-02T03:15:20Z",
    "fans": 102182,
-   "albums": 44
+   "albums": 44,
+   "ytPhotoChecked": "2026-12-02T16:17:42Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCF5ZKLB6uV8zIAHjJ2o9NHg"
   },
   "The Tabernacle Choir at Temple Square": {
    "aliases": [],
    "verified": true,
    "deezerId": 59416972,
    "deezer": "https://www.deezer.com/artist/59416972",
-   "image": "library/artists/the-tabernacle-choir-at-temple-square.jpg",
-   "color": "#975f42",
+   "image": "library/artists/the-tabernacle-choir-at-temple-square-yt.jpg",
+   "color": "#863b32",
    "checked": "2026-12-02T03:15:30Z",
    "verifiedAt": "2026-12-02T03:15:30Z",
    "fans": 1803,
-   "albums": 88
+   "albums": 88,
+   "ytPhotoChecked": "2026-12-02T16:17:43Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCKIWi0AHXL1mOsqCBJCu3gA"
   },
   "Eros Ramazzotti": {
    "aliases": [],
@@ -13091,24 +13352,30 @@
    "itunesId": 6487241,
    "deezer": "https://www.deezer.com/artist/938",
    "apple": "https://music.apple.com/us/artist/eros-ramazzotti/6487241",
-   "image": "library/artists/eros-ramazzotti.jpg",
-   "color": "#d1711c",
+   "image": "library/artists/eros-ramazzotti-yt.jpg",
+   "color": "#7a7f84",
    "checked": "2026-12-02T03:16:38Z",
    "verifiedAt": "2026-12-02T03:16:38Z",
    "fans": 918821,
-   "albums": 83
+   "albums": 83,
+   "ytPhotoChecked": "2026-12-02T16:17:44Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCxYCtNOdDsR1zVp4qpj2JFA"
   },
   "Tina Turner": {
    "aliases": [],
    "verified": true,
    "deezerId": 1454,
    "deezer": "https://www.deezer.com/artist/1454",
-   "image": "library/artists/tina-turner.jpg",
-   "color": "#987057",
+   "image": "library/artists/tina-turner-yt.jpg",
+   "color": "#2d3f62",
    "checked": "2026-12-02T03:16:39Z",
    "verifiedAt": "2026-12-02T03:16:39Z",
    "fans": 1669442,
-   "albums": 67
+   "albums": 67,
+   "ytPhotoChecked": "2026-12-02T16:17:45Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC3XcDooUnwiaiTPlICV6-ig"
   },
   "Humberto Gatica": {
    "aliases": [],
@@ -13119,19 +13386,23 @@
    "color": "#4f0e81",
    "checked": "2026-12-02T03:22:02Z",
    "verifiedAt": "2026-12-02T03:22:02Z",
-   "fans": 32
+   "fans": 32,
+   "ytPhotoChecked": "2026-12-02T16:17:46Z"
   },
   "Anastacia": {
    "aliases": [],
    "verified": true,
    "deezerId": 718,
    "deezer": "https://www.deezer.com/artist/718",
-   "image": "library/artists/anastacia.jpg",
-   "color": "#38809d",
+   "image": "library/artists/anastacia-yt.jpg",
+   "color": "#8b6a4d",
    "checked": "2026-12-02T03:22:28Z",
    "verifiedAt": "2026-12-02T03:22:28Z",
    "fans": 124295,
-   "albums": 56
+   "albums": 56,
+   "ytPhotoChecked": "2026-12-02T16:17:47Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCopRMsCdNTfe7Yy2WndlcIQ"
   },
   "Jon Bon Jovi": {
    "aliases": [],
@@ -13145,57 +13416,70 @@
    "checked": "2026-12-02T03:25:21Z",
    "verifiedAt": "2026-12-02T03:25:21Z",
    "fans": 535870,
-   "albums": 5
+   "albums": 5,
+   "ytPhotoChecked": "2026-12-02T16:17:49Z"
   },
   "League Of Legends": {
    "aliases": [],
    "verified": true,
    "deezerId": 7402526,
    "deezer": "https://www.deezer.com/artist/7402526",
-   "image": "library/artists/league-of-legends.jpg",
-   "color": "#334664",
+   "image": "library/artists/league-of-legends-yt.jpg",
+   "color": "#e81787",
    "checked": "2026-12-02T03:28:02Z",
    "verifiedAt": "2026-12-02T03:28:02Z",
    "fans": 420260,
-   "albums": 174
+   "albums": 174,
+   "ytPhotoChecked": "2026-12-02T16:17:50Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCNQmUMv2OIDAfgIa1-ih0hA"
   },
   "JID": {
    "aliases": [],
    "verified": true,
    "deezerId": 8409650,
    "deezer": "https://www.deezer.com/artist/8409650",
-   "image": "library/artists/jid.jpg",
-   "color": "#7d7e82",
+   "image": "library/artists/jid-yt.jpg",
+   "color": "#063c88",
    "checked": "2026-12-02T03:28:03Z",
    "verifiedAt": "2026-12-02T03:28:03Z",
    "fans": 185485,
-   "albums": 39
+   "albums": 39,
+   "ytPhotoChecked": "2026-12-02T16:17:51Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCRlGNubLJBgW9VRCuiUnuYw"
   },
   "Arcane": {
    "aliases": [],
    "verified": true,
    "deezerId": 563816,
    "deezer": "https://www.deezer.com/artist/563816",
-   "image": "library/artists/arcane.jpg",
-   "color": "#971b2a",
+   "image": "library/artists/arcane-yt.jpg",
+   "color": "#153a86",
    "checked": "2026-12-02T03:28:04Z",
    "verifiedAt": "2026-12-02T03:28:04Z",
    "fans": 199752,
-   "albums": 20
+   "albums": 20,
+   "ytPhotoChecked": "2026-12-02T16:17:52Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCzOl6cqzC5PQLPkwRZ_HRzQ"
   },
   "Green Day": {
    "aliases": [],
    "verified": true,
    "deezerId": 52,
    "deezer": "https://www.deezer.com/artist/52",
-   "image": "library/artists/green-day.jpg",
-   "color": "#956140",
+   "image": "library/artists/green-day-yt.jpg",
+   "color": "#966143",
    "checked": "2026-12-02T03:28:52Z",
    "verifiedAt": "2026-12-02T03:28:52Z",
    "fans": 5263722,
    "albums": 85,
    "itunesId": 954266,
-   "apple": "https://music.apple.com/us/artist/green-day/954266"
+   "apple": "https://music.apple.com/us/artist/green-day/954266",
+   "ytPhotoChecked": "2026-12-02T16:17:54Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC4JNeITH4P7G51C1hJoG6vQ"
   },
   "Red Hot Chili Peppers": {
    "aliases": [],
@@ -13204,24 +13488,30 @@
    "itunesId": 889780,
    "deezer": "https://www.deezer.com/artist/182",
    "apple": "https://music.apple.com/us/artist/red-hot-chili-peppers/889780",
-   "image": "library/artists/red-hot-chili-peppers.jpg",
-   "color": "#8b1c17",
+   "image": "library/artists/red-hot-chili-peppers-yt.jpg",
+   "color": "#304583",
    "checked": "2026-12-02T04:03:01Z",
    "verifiedAt": "2026-12-02T04:03:01Z",
    "fans": 7753463,
-   "albums": 52
+   "albums": 52,
+   "ytPhotoChecked": "2026-12-02T16:17:55Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCrSorX845CEWXzU4Z7BojjA"
   },
   "Juice WRLD": {
    "aliases": [],
    "verified": true,
    "deezerId": 14456487,
    "deezer": "https://www.deezer.com/artist/14456487",
-   "image": "library/artists/juice-wrld.jpg",
-   "color": "#75221a",
+   "image": "library/artists/juice-wrld-yt.jpg",
+   "color": "#555555",
    "checked": "2026-12-02T04:04:48Z",
    "verifiedAt": "2026-12-02T04:04:48Z",
    "fans": 2517760,
-   "albums": 42
+   "albums": 42,
+   "ytPhotoChecked": "2026-12-02T16:17:56Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCbn0GRdgsQtl9hlV-IqxFGg"
   },
   "The Notorious B.I.G": {
    "aliases": [
@@ -13230,92 +13520,126 @@
    "verified": true,
    "deezerId": 2519,
    "deezer": "https://www.deezer.com/artist/2519",
-   "image": "library/artists/the-notorious-b-i-g.jpg",
-   "color": "#603e2f",
+   "image": "library/artists/the-notorious-b-i-g-yt.jpg",
+   "color": "#673e28",
    "checked": "2026-12-02T04:05:18Z",
    "verifiedAt": "2026-12-02T04:05:18Z",
    "fans": 1973340,
    "albums": 41,
    "itunesId": 5499810,
-   "apple": "https://music.apple.com/us/artist/the-notorious-b-i-g/5499810"
+   "apple": "https://music.apple.com/us/artist/the-notorious-b-i-g/5499810",
+   "ytPhotoChecked": "2026-12-02T16:17:57Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCczXQ2ehGOS2U2UnR8rY3Hg"
   },
   "Mase": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:17:58Z",
+   "image": "library/artists/mase-yt.jpg",
+   "color": "#eb7814",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC5gdSVYYBOKPgOdVdRG-Vdg"
   },
   "Puff Daddy": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:17:59Z"
   },
   "112": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:00Z",
+   "image": "library/artists/112-yt.jpg",
+   "color": "#90776f",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCouQztNVI51U1I_urVmuHXw"
   },
   "B-Real": {
    "aliases": [],
    "verified": true,
    "deezerId": 170208,
    "deezer": "https://www.deezer.com/artist/170208",
-   "image": "library/artists/b-real.jpg",
-   "color": "#696969",
+   "image": "library/artists/b-real-yt.jpg",
+   "color": "#8e7c71",
    "checked": "2026-12-02T04:07:07Z",
    "verifiedAt": "2026-12-02T04:07:07Z",
    "fans": 28906,
-   "albums": 49
+   "albums": 49,
+   "ytPhotoChecked": "2026-12-02T16:18:01Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCxOdj4gRmXIOQg4jsNnbYLQ"
   },
   "R. Kelly": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:03Z",
+   "image": "library/artists/r-kelly-yt.jpg",
+   "color": "#aa183b",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCNRcoQxfabvUAULNbIy7qPg"
   },
   "Master P": {
    "aliases": [],
    "verified": true,
    "deezerId": 9250,
    "deezer": "https://www.deezer.com/artist/9250",
-   "image": "library/artists/master-p.jpg",
-   "color": "#2ea0d1",
+   "image": "library/artists/master-p-yt.jpg",
+   "color": "#ffff00",
    "checked": "2026-12-02T04:07:34Z",
    "verifiedAt": "2026-12-02T04:07:34Z",
    "fans": 98213,
-   "albums": 59
+   "albums": 59,
+   "ytPhotoChecked": "2026-12-02T16:18:05Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCsL502N4hh1saDlvL-oR2IQ"
   },
   "Butch Cassidy": {
    "aliases": [],
    "verified": true,
    "deezerId": 272259,
    "deezer": "https://www.deezer.com/artist/272259",
-   "image": "library/artists/butch-cassidy.jpg",
-   "color": "#345d5e",
+   "image": "library/artists/butch-cassidy-yt.jpg",
+   "color": "#325c5d",
    "checked": "2026-12-02T04:07:35Z",
    "verifiedAt": "2026-12-02T04:07:35Z",
    "fans": 3766,
-   "albums": 17
+   "albums": 17,
+   "ytPhotoChecked": "2026-12-02T16:18:06Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCD9Ufb4bibFdl1wuOeUCK9g"
   },
   "Tha Eastsidaz": {
    "aliases": [],
    "verified": true,
    "deezerId": 13391,
    "deezer": "https://www.deezer.com/artist/13391",
-   "image": "library/artists/tha-eastsidaz.jpg",
-   "color": "#2c3963",
+   "image": "library/artists/tha-eastsidaz-yt.jpg",
+   "color": "#627690",
    "checked": "2026-12-02T04:07:35Z",
    "verifiedAt": "2026-12-02T04:07:35Z",
    "fans": 33507,
-   "albums": 9
+   "albums": 9,
+   "ytPhotoChecked": "2026-12-02T16:18:07Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCRF0D6To-BslcynlB3fZ-nQ"
   },
   "Alicia Keys": {
    "aliases": [],
    "verified": true,
    "deezerId": 268174452,
    "deezer": "https://www.deezer.com/artist/268174452",
-   "image": "library/artists/alicia-keys.jpg",
-   "color": "#7c6a95",
+   "image": "library/artists/alicia-keys-yt.jpg",
+   "color": "#c26d3d",
    "checked": "2026-12-02T04:11:40Z",
    "verifiedAt": "2026-12-02T04:11:40Z",
    "fans": 4088,
    "albums": 1,
    "itunesId": 316069,
-   "apple": "https://music.apple.com/us/artist/alicia-keys/316069"
+   "apple": "https://music.apple.com/us/artist/alicia-keys/316069",
+   "ytPhotoChecked": "2026-12-02T16:18:08Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCvaP3izVIy3fieneHVV6Drw"
   },
   "Tony! Toni! Tone!": {
    "aliases": [
@@ -13324,24 +13648,30 @@
    "verified": true,
    "deezerId": 6668,
    "deezer": "https://www.deezer.com/artist/6668",
-   "image": "library/artists/tony-toni-tone.jpg",
-   "color": "#8c7367",
+   "image": "library/artists/tony-toni-tone-yt.jpg",
+   "color": "#717171",
    "checked": "2026-12-02T04:13:09Z",
    "verifiedAt": "2026-12-02T04:13:09Z",
    "fans": 40282,
-   "albums": 10
+   "albums": 10,
+   "ytPhotoChecked": "2026-12-02T16:18:10Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCIG3muhnLoV3cqhwpYemODQ"
   },
   "Jermaine Paul": {
    "aliases": [],
    "verified": true,
    "deezerId": 610408,
    "deezer": "https://www.deezer.com/artist/610408",
-   "image": "library/artists/jermaine-paul.jpg",
-   "color": "#d6031a",
+   "image": "library/artists/jermaine-paul-yt.jpg",
+   "color": "#7a3d14",
    "checked": "2026-12-02T04:13:10Z",
    "verifiedAt": "2026-12-02T04:13:10Z",
    "fans": 1702,
-   "albums": 14
+   "albums": 14,
+   "ytPhotoChecked": "2026-12-02T16:18:11Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCM6Btqj6sTFwBAb-LcOt5ag"
   },
   "Robbie Williams": {
    "aliases": [],
@@ -13350,12 +13680,15 @@
    "itunesId": 17973,
    "deezer": "https://www.deezer.com/artist/212",
    "apple": "https://music.apple.com/us/artist/robbie-williams/17973",
-   "image": "library/artists/robbie-williams.jpg",
-   "color": "#7a1529",
+   "image": "library/artists/robbie-williams-yt.jpg",
+   "color": "#3b7bc4",
    "checked": "2026-12-02T04:14:15Z",
    "verifiedAt": "2026-12-02T04:14:15Z",
    "fans": 1924694,
-   "albums": 103
+   "albums": 103,
+   "ytPhotoChecked": "2026-12-02T16:18:12Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCmAgTXAlnckJJBFmqYlHnNA"
   },
   "Phil Collins": {
    "aliases": [],
@@ -13366,10 +13699,13 @@
    "verifiedAt": "2026-12-02T04:16:12Z",
    "deezerId": 186,
    "deezer": "https://www.deezer.com/artist/186",
-   "image": "library/artists/phil-collins.jpg",
-   "color": "#707c8f",
+   "image": "library/artists/phil-collins-yt.jpg",
+   "color": "#7f7e81",
    "fans": 2869513,
-   "albums": 36
+   "albums": 36,
+   "ytPhotoChecked": "2026-12-02T16:18:13Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCzt9gB3XNQYs_2UHvolUZog"
   },
   "Philip Bailey": {
    "aliases": [],
@@ -13378,12 +13714,15 @@
    "itunesId": 462798,
    "deezer": "https://www.deezer.com/artist/13095",
    "apple": "https://music.apple.com/us/artist/philip-bailey/462798",
-   "image": "library/artists/philip-bailey.jpg",
-   "color": "#068854",
+   "image": "library/artists/philip-bailey-yt.jpg",
+   "color": "#da2c25",
    "checked": "2026-12-02T04:17:11Z",
    "verifiedAt": "2026-12-02T04:17:11Z",
    "fans": 48360,
-   "albums": 14
+   "albums": 14,
+   "ytPhotoChecked": "2026-12-02T16:18:14Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCbOnsnfAPyF0DDw3YpsNudg"
   },
   "Enya": {
    "aliases": [],
@@ -13392,12 +13731,15 @@
    "itunesId": 160847,
    "deezer": "https://www.deezer.com/artist/487",
    "apple": "https://music.apple.com/us/artist/enya/160847",
-   "image": "library/artists/enya.jpg",
-   "color": "#7c3e13",
+   "image": "library/artists/enya-yt.jpg",
+   "color": "#486889",
    "checked": "2026-12-02T04:18:19Z",
    "verifiedAt": "2026-12-02T04:18:19Z",
    "fans": 465733,
-   "albums": 35
+   "albums": 35,
+   "ytPhotoChecked": "2026-12-02T16:18:15Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCoj_-F4-Rl6aB6U5fbl8Rhg"
   },
   "Sarah Brightman": {
    "aliases": [],
@@ -13406,36 +13748,45 @@
    "itunesId": 132517,
    "deezer": "https://www.deezer.com/artist/363",
    "apple": "https://music.apple.com/us/artist/sarah-brightman/132517",
-   "image": "library/artists/sarah-brightman.jpg",
-   "color": "#6b3624",
+   "image": "library/artists/sarah-brightman-yt.jpg",
+   "color": "#777c85",
    "checked": "2026-12-02T04:20:02Z",
    "verifiedAt": "2026-12-02T04:20:02Z",
    "fans": 271659,
-   "albums": 51
+   "albums": 51,
+   "ytPhotoChecked": "2026-12-02T16:18:16Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC0Ri-H48bj2hSa9VfwNkCiQ"
   },
   "Andrew Lloyd Webber": {
    "aliases": [],
    "verified": true,
    "deezerId": 2571,
    "deezer": "https://www.deezer.com/artist/2571",
-   "image": "library/artists/andrew-lloyd-webber.jpg",
-   "color": "#5b4234",
+   "image": "library/artists/andrew-lloyd-webber-yt.jpg",
+   "color": "#7f6e62",
    "checked": "2026-12-02T04:20:02Z",
    "verifiedAt": "2026-12-02T04:20:02Z",
    "fans": 50765,
-   "albums": 54
+   "albums": 54,
+   "ytPhotoChecked": "2026-12-02T16:18:17Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UChAdXNWPReg8yVnUWfUURBg"
   },
   "Cliff Richard": {
    "aliases": [],
    "verified": true,
    "deezerId": 2416,
    "deezer": "https://www.deezer.com/artist/2416",
-   "image": "library/artists/cliff-richard.jpg",
-   "color": "#33465c",
+   "image": "library/artists/cliff-richard-yt.jpg",
+   "color": "#787878",
    "checked": "2026-12-02T04:20:03Z",
    "verifiedAt": "2026-12-02T04:20:03Z",
    "fans": 86275,
-   "albums": 82
+   "albums": 82,
+   "ytPhotoChecked": "2026-12-02T16:18:18Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCLWvuBsHK4ogfmXYvvovR6Q"
   },
   "Yanni": {
    "aliases": [],
@@ -13446,14 +13797,18 @@
    "verifiedAt": "2026-12-02T04:43:15Z",
    "deezerId": 494,
    "deezer": "https://www.deezer.com/artist/494",
-   "image": "library/artists/yanni.jpg",
-   "color": "#9c7163",
+   "image": "library/artists/yanni-yt.jpg",
+   "color": "#4e4e4e",
    "fans": 171150,
-   "albums": 38
+   "albums": 38,
+   "ytPhotoChecked": "2026-12-02T16:18:19Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCqqUmh0roLCMGLEr9APB8rg"
   },
   "Arash Ghamkhar": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:21Z"
   },
   "Arash": {
    "aliases": [],
@@ -13462,12 +13817,15 @@
    "itunesId": 49315081,
    "deezer": "https://www.deezer.com/artist/593",
    "apple": "https://music.apple.com/us/artist/arash/49315081",
-   "image": "library/artists/arash.jpg",
-   "color": "#bd6642",
+   "image": "library/artists/arash-yt.jpg",
+   "color": "#9b654a",
    "checked": "2026-12-02T04:48:02Z",
    "verifiedAt": "2026-12-02T04:48:02Z",
    "fans": 111839,
-   "albums": 45
+   "albums": 45,
+   "ytPhotoChecked": "2026-12-02T16:18:21Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCl4GU_wFWx3RnoZ8p6Z3lNw"
   },
   "Helena": {
    "aliases": [
@@ -13476,24 +13834,30 @@
    "verified": true,
    "deezerId": 16966,
    "deezer": "https://www.deezer.com/artist/16966",
-   "image": "library/artists/helena.jpg",
-   "color": "#7c6a95",
+   "image": "library/artists/helena-yt.jpg",
+   "color": "#855b4b",
    "checked": "2026-12-02T04:48:13Z",
    "verifiedAt": "2026-12-02T04:48:13Z",
    "fans": 5467,
-   "albums": 64
+   "albums": 64,
+   "ytPhotoChecked": "2026-12-02T16:18:22Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCIYGgGwuMSQOCVLWL6syJ5Q"
   },
   "Shaggy": {
    "aliases": [],
    "verified": true,
    "deezerId": 461,
    "deezer": "https://www.deezer.com/artist/461",
-   "image": "library/artists/shaggy.jpg",
-   "color": "#886964",
+   "image": "library/artists/shaggy-yt.jpg",
+   "color": "#3f7173",
    "checked": "2026-12-02T04:49:15Z",
    "verifiedAt": "2026-12-02T04:49:15Z",
    "fans": 877804,
-   "albums": 141
+   "albums": 141,
+   "ytPhotoChecked": "2026-12-02T16:18:24Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCUqmn42LCN5JJ6-0lQl0vPg"
   },
   "Rebecca": {
    "aliases": [
@@ -13507,27 +13871,33 @@
    "checked": "2026-12-02T04:49:26Z",
    "verifiedAt": "2026-12-02T04:49:26Z",
    "fans": 280,
-   "albums": 139
+   "albums": 139,
+   "ytPhotoChecked": "2026-12-02T16:18:26Z"
   },
   "Bshara Shammas": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:27Z"
   },
   "Ihab's": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:27Z"
   },
   "Mohamed El Abassy": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:28Z"
   },
   "CHAABI - World Mix": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:29Z"
   },
   "Saad Lamjarred Ghaltana": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:30Z"
   },
   "VISHAL BHARDWAJ": {
    "aliases": [
@@ -13536,28 +13906,39 @@
    "verified": true,
    "deezerId": 114545,
    "deezer": "https://www.deezer.com/artist/114545",
-   "image": "library/artists/vishal-bhardwaj.jpg",
-   "color": "#24127d",
+   "image": "library/artists/vishal-bhardwaj-yt.jpg",
+   "color": "#b4634b",
    "checked": "2026-12-02T05:02:58Z",
    "verifiedAt": "2026-12-02T05:02:58Z",
    "fans": 690,
-   "albums": 147
+   "albums": 147,
+   "ytPhotoChecked": "2026-12-02T16:18:30Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCpIm8TPkbnFiljqzJbmiZyw"
   },
   "Sajid-Wajid": {
    "aliases": [],
    "verified": true,
    "deezerId": 4694401,
    "deezer": "https://www.deezer.com/artist/4694401",
-   "image": "library/artists/sajid-wajid.jpg",
-   "color": "#7c6a95",
+   "image": "library/artists/sajid-wajid-yt.jpg",
+   "color": "#c1753e",
    "checked": "2026-12-02T05:03:08Z",
    "verifiedAt": "2026-12-02T05:03:08Z",
    "fans": 146,
-   "albums": 116
+   "albums": 116,
+   "ytPhotoChecked": "2026-12-02T16:18:31Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCDyiNpqXpLpLWkdtf1vciMQ"
   },
   "Amitabh Bhattacharya": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:32Z",
+   "image": "library/artists/amitabh-bhattacharya-yt.jpg",
+   "color": "#95706a",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCRQmZ4lsrzXAyvKRV1DSMYA"
   },
   "K.K": {
    "aliases": [
@@ -13566,60 +13947,75 @@
    "verified": true,
    "deezerId": 194882,
    "deezer": "https://www.deezer.com/artist/194882",
-   "image": "library/artists/k-k.jpg",
-   "color": "#0d4d82",
+   "image": "library/artists/k-k-yt.jpg",
+   "color": "#984d0b",
    "checked": "2026-12-02T05:03:55Z",
    "verifiedAt": "2026-12-02T05:03:55Z",
    "fans": 6849,
-   "albums": 137
+   "albums": 137,
+   "ytPhotoChecked": "2026-12-02T16:18:33Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCeBxx7m7yrwSyvpVpKcMI8w"
   },
   "The Pussycat Dolls": {
    "aliases": [],
    "verified": true,
    "deezerId": 83,
    "deezer": "https://www.deezer.com/artist/83",
-   "image": "library/artists/the-pussycat-dolls.jpg",
-   "color": "#8f0084",
+   "image": "library/artists/the-pussycat-dolls-yt.jpg",
+   "color": "#8f0000",
    "checked": "2026-12-02T05:04:52Z",
    "verifiedAt": "2026-12-02T05:04:52Z",
    "fans": 1129778,
-   "albums": 28
+   "albums": 28,
+   "ytPhotoChecked": "2026-12-02T16:18:36Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCRjEjH_Xj7sQNJ9A_RU-RiA"
   },
   "Javed Ali": {
    "aliases": [],
    "verified": true,
    "deezerId": 291752,
    "deezer": "https://www.deezer.com/artist/291752",
-   "image": "library/artists/javed-ali.jpg",
-   "color": "#90756d",
+   "image": "library/artists/javed-ali-yt.jpg",
+   "color": "#ab7d54",
    "checked": "2026-12-02T05:05:13Z",
    "verifiedAt": "2026-12-02T05:05:13Z",
    "fans": 12333,
-   "albums": 493
+   "albums": 493,
+   "ytPhotoChecked": "2026-12-02T16:18:37Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCyZRiSFMKQW5gM-Eq1EzJGA"
   },
   "Chinmayi": {
    "aliases": [],
    "verified": true,
    "deezerId": 438298,
    "deezer": "https://www.deezer.com/artist/438298",
-   "image": "library/artists/chinmayi.jpg",
-   "color": "#886d58",
+   "image": "library/artists/chinmayi-yt.jpg",
+   "color": "#db6b24",
    "checked": "2026-12-02T05:05:24Z",
    "verifiedAt": "2026-12-02T05:05:24Z",
    "fans": 6828,
-   "albums": 130
+   "albums": 130,
+   "ytPhotoChecked": "2026-12-02T16:18:39Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCz087dh7lLqMBb0CipRYNjA"
   },
   "Murtuza Khan": {
    "aliases": [],
    "verified": true,
    "deezerId": 4682842,
    "deezer": "https://www.deezer.com/artist/4682842",
-   "image": "library/artists/murtuza-xan.jpg",
-   "color": "#c600ff",
+   "image": "library/artists/murtuza-xan-yt.jpg",
+   "color": "#4091bf",
    "checked": "2026-12-02T05:05:24Z",
    "verifiedAt": "2026-12-02T05:05:24Z",
    "fans": 41,
-   "albums": 5
+   "albums": 5,
+   "ytPhotoChecked": "2026-12-02T16:18:40Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCxNUqj56g7Dtm7A8exKJMjQ"
   },
   "Qadir Khan": {
    "aliases": [],
@@ -13631,121 +14027,162 @@
    "checked": "2026-12-02T05:05:25Z",
    "verifiedAt": "2026-12-02T05:05:25Z",
    "fans": 142,
-   "albums": 7
+   "albums": 7,
+   "ytPhotoChecked": "2026-12-02T16:18:41Z"
   },
   "Anuradha": {
    "aliases": [],
    "verified": true,
    "deezerId": 4281024,
    "deezer": "https://www.deezer.com/artist/4281024",
-   "image": "library/artists/anuradha.jpg",
-   "color": "#fbe804",
+   "image": "library/artists/anuradha-yt.jpg",
+   "color": "#e1c11e",
    "checked": "2026-12-02T05:05:36Z",
    "verifiedAt": "2026-12-02T05:05:36Z",
    "fans": 159,
-   "albums": 75
+   "albums": 75,
+   "ytPhotoChecked": "2026-12-02T16:18:42Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCGYAcs6Y5Bm0Q6PQIif9EfQ"
   },
   "Anupama": {
    "aliases": [],
    "verified": true,
    "deezerId": 455733,
    "deezer": "https://www.deezer.com/artist/455733",
-   "image": "library/artists/anupama.jpg",
-   "color": "#745848",
+   "image": "library/artists/anupama-yt.jpg",
+   "color": "#e5b41a",
    "checked": "2026-12-02T05:05:36Z",
    "verifiedAt": "2026-12-02T05:05:36Z",
    "fans": 48,
-   "albums": 112
+   "albums": 112,
+   "ytPhotoChecked": "2026-12-02T16:18:43Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCXmd-Twr64I9pfyqxbz5L8w"
   },
   "Music Remastered ♪": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:45Z"
   },
   "S.P. Balasubrahmanyam": {
    "aliases": [],
    "verified": true,
    "deezerId": 99385,
    "deezer": "https://www.deezer.com/artist/99385",
-   "image": "library/artists/s-p-balasubrahmanyam.jpg",
-   "color": "#b34e30",
+   "image": "library/artists/s-p-balasubrahmanyam-yt.jpg",
+   "color": "#d98826",
    "checked": "2026-12-02T05:06:24Z",
    "verifiedAt": "2026-12-02T05:06:24Z",
    "fans": 2399,
-   "albums": 193
+   "albums": 193,
+   "ytPhotoChecked": "2026-12-02T16:18:45Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCl4iPtukwe7m0kIxUMskkgA"
   },
   "Suresh Peters": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:47Z",
+   "image": "library/artists/suresh-peters-yt.jpg",
+   "color": "#985627",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCnudrjh0jAxf_gm74kda3rg"
   },
   "Shahul Hameed": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:48Z",
+   "image": "library/artists/shahul-hameed-yt.jpg",
+   "color": "#634a41",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCtY9nRiXdFq60IwvZ82na2w"
   },
   "Noel James": {
    "aliases": [],
    "verified": true,
    "deezerId": 542336,
    "deezer": "https://www.deezer.com/artist/542336",
-   "image": "library/artists/noel-james.jpg",
-   "color": "#9418cf",
+   "image": "library/artists/noel-james-yt.jpg",
+   "color": "#ff8000",
    "checked": "2026-12-02T05:07:50Z",
    "verifiedAt": "2026-12-02T05:07:50Z",
    "fans": 15,
-   "albums": 4
+   "albums": 4,
+   "ytPhotoChecked": "2026-12-02T16:18:49Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCsS6oWnZ0QHgqSMtJjiODew"
   },
   "Kishore Kumar": {
    "aliases": [],
    "verified": true,
    "deezerId": 97141,
    "deezer": "https://www.deezer.com/artist/97141",
-   "image": "library/artists/kishore-kumar.jpg",
-   "color": "#bd422d",
+   "image": "library/artists/kishore-kumar-yt.jpg",
+   "color": "#d67729",
    "checked": "2026-12-02T05:15:20Z",
    "verifiedAt": "2026-12-02T05:15:20Z",
    "fans": 36225,
    "albums": 486,
    "itunesId": 14291581,
-   "apple": "https://music.apple.com/us/artist/kishore-kumar/14291581"
+   "apple": "https://music.apple.com/us/artist/kishore-kumar/14291581",
+   "ytPhotoChecked": "2026-12-02T16:18:50Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC84y82gFQuX0jeqRSrkdERQ"
   },
   "DJ Harshit Shah": {
    "aliases": [],
    "verified": true,
    "deezerId": 92232222,
    "deezer": "https://www.deezer.com/artist/92232222",
-   "image": "library/artists/dj-harshit-shah.jpg",
-   "color": "#661c83",
+   "image": "library/artists/dj-harshit-shah-yt.jpg",
+   "color": "#e2751d",
    "checked": "2026-12-02T05:17:11Z",
    "verifiedAt": "2026-12-02T05:17:11Z",
    "fans": 15,
-   "albums": 199
+   "albums": 199,
+   "ytPhotoChecked": "2026-12-02T16:18:51Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC331r0OIjKp_WetlXTRWXqA"
   },
   "DJ MHD IND": {
    "aliases": [],
    "verified": true,
    "deezerId": 174854767,
    "deezer": "https://www.deezer.com/artist/174854767",
-   "image": "library/artists/dj-mhd-ind.jpg",
-   "color": "#0a3185",
+   "image": "library/artists/dj-mhd-ind-yt.jpg",
+   "color": "#3fb382",
    "checked": "2026-12-02T05:17:11Z",
    "verifiedAt": "2026-12-02T05:17:11Z",
    "fans": 6,
-   "albums": 45
+   "albums": 45,
+   "ytPhotoChecked": "2026-12-02T16:18:52Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UChwjM12vt8huCnpqVptT5Mw"
   },
   "Yuvraj Soundalagi Patil": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:53Z"
   },
   "Majrooh Sultanpuri": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:54Z",
+   "image": "library/artists/majrooh-sultanpuri-yt.jpg",
+   "color": "#093e86",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCmiS3FsqKmFSL0C0xyMoQrw"
   },
   "Pixel Melodies": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:55Z"
   },
   "gta  nasim": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:18:56Z"
   },
   "Ryuichi Sakamoto": {
    "aliases": [],
@@ -13754,12 +14191,15 @@
    "itunesId": 271593168,
    "deezer": "https://www.deezer.com/artist/62996",
    "apple": "https://music.apple.com/us/artist/ryuichi-sakamoto/271593168",
-   "image": "library/artists/ryuichi-sakamoto.jpg",
-   "color": "#00ffff",
+   "image": "library/artists/ryuichi-sakamoto-yt.jpg",
+   "color": "#707070",
    "checked": "2026-12-02T05:19:37Z",
    "verifiedAt": "2026-12-02T05:19:37Z",
    "fans": 82257,
-   "albums": 103
+   "albums": 103,
+   "ytPhotoChecked": "2026-12-02T16:18:57Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCfWELfxrSN1ryuNWZtXqR3g"
   },
   "Hikaru Utada": {
    "aliases": [],
@@ -13773,39 +14213,56 @@
    "fans": 42174,
    "albums": 79,
    "itunesId": 18756224,
-   "apple": "https://music.apple.com/us/artist/hikaru-utada/18756224"
+   "apple": "https://music.apple.com/us/artist/hikaru-utada/18756224",
+   "ytPhotoChecked": "2026-12-02T16:18:58Z"
   },
   "Columbia Music Box": {
    "aliases": [],
    "verified": true,
    "deezerId": 360536662,
    "deezer": "https://www.deezer.com/artist/360536662",
-   "image": "library/artists/columbia-music-box.jpg",
-   "color": "#b3bc43",
+   "image": "library/artists/columbia-music-box-yt.jpg",
+   "color": "#ffea00",
    "checked": "2026-12-02T05:25:13Z",
    "verifiedAt": "2026-12-02T05:25:13Z",
    "fans": 2,
-   "albums": 19
+   "albums": 19,
+   "ytPhotoChecked": "2026-12-02T16:18:59Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC6gr6pTvAwSPIeqSUYdxVdQ"
   },
   "FJ channel AKA fujoshijanuary": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:19:00Z"
   },
   "Monica": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:19:01Z",
+   "image": "library/artists/monica-yt.jpg",
+   "color": "#830c1b",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCUnkCfh0kAFNIDpZ9WwAitA"
   },
   "Vega Orgel": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:19:02Z",
+   "image": "library/artists/vega-orgel-yt.jpg",
+   "color": "#4488bb",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCKz0UKYudGAA7zpbHLWmphg"
   },
   "fuyuka hiiragi": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:19:03Z"
   },
   "Ahmad Izzat": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-02T16:19:04Z"
   },
   "JAPAN": {
    "aliases": [],
@@ -13814,12 +14271,15 @@
    "itunesId": 254545979,
    "deezer": "https://www.deezer.com/artist/969",
    "apple": "https://music.apple.com/us/artist/x-japan/254545979",
-   "image": "library/artists/japan.jpg",
-   "color": "#12257c",
+   "image": "library/artists/japan-yt.jpg",
+   "color": "#e01820",
    "checked": "2026-12-02T05:26:20Z",
    "verifiedAt": "2026-12-02T05:26:20Z",
    "fans": 36233,
-   "albums": 23
+   "albums": 23,
+   "ytPhotoChecked": "2026-12-02T16:19:05Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCA0zF67KBy_ife011scu6-A"
   },
   "X Japan": {
    "aliases": [],
