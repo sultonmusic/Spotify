@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T02:53:21Z",
- "count": 2034,
+ "updatedAt": "2026-12-02T03:30:23Z",
+ "count": 2101,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -12961,9 +12961,3262 @@
    "verifiedAt": "2026-12-02T02:53:05Z",
    "fans": 2222198,
    "albums": 70
+  },
+  "Meja": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 6991,
+   "deezer": "https://www.deezer.com/artist/6991",
+   "image": "library/artists/meja.jpg",
+   "color": "#b0834f",
+   "checked": "2026-12-02T03:11:24Z",
+   "verifiedAt": "2026-12-02T03:11:24Z",
+   "fans": 1756,
+   "albums": 58
+  },
+  "Julio Iglesias": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 8750,
+   "itunesId": 540287,
+   "deezer": "https://www.deezer.com/artist/8750",
+   "apple": "https://music.apple.com/us/artist/julio-iglesias/540287",
+   "image": "library/artists/julio-iglesias.jpg",
+   "color": "#7e7e7e",
+   "checked": "2026-12-02T03:11:56Z",
+   "verifiedAt": "2026-12-02T03:11:56Z",
+   "fans": 543446,
+   "albums": 55
+  },
+  "Willie Nelson": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2947,
+   "deezer": "https://www.deezer.com/artist/2947",
+   "image": "library/artists/willie-nelson.jpg",
+   "color": "#184376",
+   "checked": "2026-12-02T03:12:06Z",
+   "verifiedAt": "2026-12-02T03:12:06Z",
+   "fans": 372665,
+   "albums": 141
+  },
+  "Andrea Bocelli": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 3201,
+   "itunesId": 217015,
+   "deezer": "https://www.deezer.com/artist/3201",
+   "apple": "https://music.apple.com/us/artist/andrea-bocelli/217015",
+   "image": "library/artists/andrea-bocelli.jpg",
+   "color": "#8f0000",
+   "checked": "2026-12-02T03:14:48Z",
+   "verifiedAt": "2026-12-02T03:14:48Z",
+   "fans": 1236363,
+   "albums": 122
+  },
+  "Matteo Bocelli": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 51450992,
+   "deezer": "https://www.deezer.com/artist/51450992",
+   "image": "library/artists/matteo-bocelli.jpg",
+   "color": "#784a17",
+   "checked": "2026-12-02T03:15:08Z",
+   "verifiedAt": "2026-12-02T03:15:08Z",
+   "fans": 31902,
+   "albums": 36
+  },
+  "Hans Zimmer": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 419586152,
+   "deezer": "https://www.deezer.com/artist/419586152",
+   "image": "library/artists/hans-zimmer.jpg",
+   "color": "#6d2f22",
+   "checked": "2026-12-02T03:15:09Z",
+   "verifiedAt": "2026-12-02T03:15:09Z",
+   "fans": 33,
+   "albums": 3
+  },
+  "Giorgia": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2296,
+   "deezer": "https://www.deezer.com/artist/2296",
+   "image": "library/artists/giorgia.jpg",
+   "color": "#9a7056",
+   "checked": "2026-12-02T03:15:20Z",
+   "verifiedAt": "2026-12-02T03:15:20Z",
+   "fans": 102182,
+   "albums": 44
+  },
+  "The Tabernacle Choir at Temple Square": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 59416972,
+   "deezer": "https://www.deezer.com/artist/59416972",
+   "image": "library/artists/the-tabernacle-choir-at-temple-square.jpg",
+   "color": "#975f42",
+   "checked": "2026-12-02T03:15:30Z",
+   "verifiedAt": "2026-12-02T03:15:30Z",
+   "fans": 1803,
+   "albums": 88
+  },
+  "Eros Ramazzotti": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 938,
+   "itunesId": 6487241,
+   "deezer": "https://www.deezer.com/artist/938",
+   "apple": "https://music.apple.com/us/artist/eros-ramazzotti/6487241",
+   "image": "library/artists/eros-ramazzotti.jpg",
+   "color": "#d1711c",
+   "checked": "2026-12-02T03:16:38Z",
+   "verifiedAt": "2026-12-02T03:16:38Z",
+   "fans": 918821,
+   "albums": 83
+  },
+  "Tina Turner": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1454,
+   "deezer": "https://www.deezer.com/artist/1454",
+   "image": "library/artists/tina-turner.jpg",
+   "color": "#987057",
+   "checked": "2026-12-02T03:16:39Z",
+   "verifiedAt": "2026-12-02T03:16:39Z",
+   "fans": 1669442,
+   "albums": 67
+  },
+  "Humberto Gatica": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4435615,
+   "deezer": "https://www.deezer.com/artist/4435615",
+   "image": "library/artists/humberto-gatica.jpg",
+   "color": "#4f0e81",
+   "checked": "2026-12-02T03:22:02Z",
+   "verifiedAt": "2026-12-02T03:22:02Z",
+   "fans": 32
+  },
+  "Anastacia": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 718,
+   "deezer": "https://www.deezer.com/artist/718",
+   "image": "library/artists/anastacia.jpg",
+   "color": "#38809d",
+   "checked": "2026-12-02T03:22:28Z",
+   "verifiedAt": "2026-12-02T03:22:28Z",
+   "fans": 124295,
+   "albums": 56
+  },
+  "Jon Bon Jovi": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 144474,
+   "itunesId": 1333519160,
+   "deezer": "https://www.deezer.com/artist/144474",
+   "apple": "https://music.apple.com/us/artist/jon-bon-jovi/1333519160",
+   "image": "library/artists/jon-bon-jovi.jpg",
+   "color": "#861409",
+   "checked": "2026-12-02T03:25:21Z",
+   "verifiedAt": "2026-12-02T03:25:21Z",
+   "fans": 535870,
+   "albums": 5
+  },
+  "League Of Legends": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 7402526,
+   "deezer": "https://www.deezer.com/artist/7402526",
+   "image": "library/artists/league-of-legends.jpg",
+   "color": "#334664",
+   "checked": "2026-12-02T03:28:02Z",
+   "verifiedAt": "2026-12-02T03:28:02Z",
+   "fans": 420260,
+   "albums": 174
+  },
+  "JID": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 8409650,
+   "deezer": "https://www.deezer.com/artist/8409650",
+   "image": "library/artists/jid.jpg",
+   "color": "#7d7e82",
+   "checked": "2026-12-02T03:28:03Z",
+   "verifiedAt": "2026-12-02T03:28:03Z",
+   "fans": 185485,
+   "albums": 39
+  },
+  "Arcane": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 563816,
+   "deezer": "https://www.deezer.com/artist/563816",
+   "image": "library/artists/arcane.jpg",
+   "color": "#971b2a",
+   "checked": "2026-12-02T03:28:04Z",
+   "verifiedAt": "2026-12-02T03:28:04Z",
+   "fans": 199752,
+   "albums": 20
+  },
+  "Green Day": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 52,
+   "deezer": "https://www.deezer.com/artist/52",
+   "image": "library/artists/green-day.jpg",
+   "color": "#956140",
+   "checked": "2026-12-02T03:28:52Z",
+   "verifiedAt": "2026-12-02T03:28:52Z",
+   "fans": 5263722,
+   "albums": 85,
+   "itunesId": 954266,
+   "apple": "https://music.apple.com/us/artist/green-day/954266"
   }
  },
  "songs": [
+  {
+   "id": "9058bb7445",
+   "title": "Basket Case",
+   "artist": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "album": "Dookie",
+   "year": 1994,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 175,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 181.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9058bb7445.m4a",
+   "cover": "library/covers/9058bb7445.jpg",
+   "color": "#89685e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:30:23Z",
+   "mime": "audio/mp4",
+   "size": 2937866,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:gS86jipcKzw",
+   "story": "library/stories/9058bb7445.jpg"
+  },
+  {
+   "id": "9d1ab183b0",
+   "title": "21 Guns",
+   "artist": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "album": "21st Century Breakdown (Deluxe Edition)",
+   "year": 2009,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 163,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 321.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9d1ab183b0.m4a",
+   "cover": "library/covers/9d1ab183b0.jpg",
+   "color": "#a73c0a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:30:03Z",
+   "mime": "audio/mp4",
+   "size": 5194749,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:U0XcqF7rqHk",
+   "story": "library/stories/9d1ab183b0.jpg"
+  },
+  {
+   "id": "a9db580bd3",
+   "title": "American Idiot",
+   "artist": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "album": "American Idiot (Deluxe)",
+   "year": 2004,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 186,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 174.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a9db580bd3.m4a",
+   "cover": "library/covers/a9db580bd3.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:29:37Z",
+   "mime": "audio/mp4",
+   "size": 2820987,
+   "storage": "release",
+   "lufs": -5.9,
+   "gain": -8.1,
+   "via": "audio",
+   "fileKey": "yt:VyV54YwPAkk",
+   "story": "library/stories/a9db580bd3.jpg"
+  },
+  {
+   "id": "efe7fcefe2",
+   "title": "Wake Me up When September Ends",
+   "artist": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "album": "Greatest Hits: God's Favorite Band",
+   "year": 2004,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 285.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/efe7fcefe2.m4a",
+   "cover": "library/covers/efe7fcefe2.jpg",
+   "color": "#88514c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:29:18Z",
+   "mime": "audio/mp4",
+   "size": 4621655,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:ulRXvH8VOl8",
+   "story": "library/stories/efe7fcefe2.jpg"
+  },
+  {
+   "id": "70be722457",
+   "title": "Boulevard of Broken Dreams",
+   "artist": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "album": "Greatest Hits: God's Favorite Band",
+   "year": 2017,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "sad",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 167,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 261.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/70be722457.m4a",
+   "cover": "library/covers/70be722457.jpg",
+   "color": "#88524a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:28:57Z",
+   "mime": "audio/mp4",
+   "size": 4227433,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:FPrHuDvXEBw",
+   "story": "library/stories/70be722457.jpg"
+  },
+  {
+   "id": "7f88560f34",
+   "title": "Stop And Stare",
+   "artist": "OneRepublic",
+   "artists": [
+    "OneRepublic"
+   ],
+   "album": "Dreaming Out Loud (Deluxe Edition)",
+   "year": 2007,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 92,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 294.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7f88560f34.m4a",
+   "cover": "library/covers/7f88560f34.jpg",
+   "color": "#6a7695",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:28:37Z",
+   "mime": "audio/mp4",
+   "size": 4757010,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:qcXyXXOCiqQ",
+   "story": "library/stories/7f88560f34.jpg"
+  },
+  {
+   "id": "0b6ab82d68",
+   "title": "Enemy (From the series Arcane League of Legends)",
+   "artist": "Imagine Dragons, League Of Legends, JID, Arcane",
+   "artists": [
+    "Imagine Dragons",
+    "League Of Legends",
+    "JID",
+    "Arcane"
+   ],
+   "album": "Enemy (From the series \"Arcane League of Legends\")",
+   "year": 2021,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 173.38,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0b6ab82d68.m4a",
+   "cover": "library/covers/0b6ab82d68.jpg",
+   "color": "#9f1c2a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:28:11Z",
+   "mime": "audio/mp4",
+   "size": 2805876,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:vxa8ShIm9yw",
+   "story": "library/stories/0b6ab82d68.jpg"
+  },
+  {
+   "id": "ac1dc247ea",
+   "title": "Natural",
+   "artist": "Imagine Dragons",
+   "artists": [
+    "Imagine Dragons"
+   ],
+   "album": "Origins (Deluxe Edition)",
+   "year": 2018,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ac1dc247ea.m4a",
+   "cover": "library/covers/ac1dc247ea.jpg",
+   "color": "#2d6244",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:27:47Z",
+   "mime": "audio/mp4",
+   "size": 3066159,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:pXu6JC6-d_o",
+   "story": "library/stories/ac1dc247ea.jpg"
+  },
+  {
+   "id": "7a1481670c",
+   "title": "Bad Liar",
+   "artist": "Imagine Dragons",
+   "artists": [
+    "Imagine Dragons"
+   ],
+   "album": "Origins (Deluxe Edition)",
+   "year": 2018,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 89,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 260.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7a1481670c.m4a",
+   "cover": "library/covers/7a1481670c.jpg",
+   "color": "#2d6244",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:27:40Z",
+   "mime": "audio/mp4",
+   "size": 4219237,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:I203G1sMGDg",
+   "story": "library/stories/7a1481670c.jpg"
+  },
+  {
+   "id": "28974b5b21",
+   "title": "Whatever It Takes",
+   "artist": "Imagine Dragons",
+   "artists": [
+    "Imagine Dragons"
+   ],
+   "album": "Evolve",
+   "year": 2017,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 201.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/28974b5b21.m4a",
+   "cover": "library/covers/28974b5b21.jpg",
+   "color": "#255a6a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:27:28Z",
+   "mime": "audio/mp4",
+   "size": 3256408,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:cnRB2CgUpSw",
+   "story": "library/stories/28974b5b21.jpg"
+  },
+  {
+   "id": "ed15268473",
+   "title": "Thunder",
+   "artist": "Imagine Dragons",
+   "artists": [
+    "Imagine Dragons"
+   ],
+   "album": "Evolve",
+   "year": 2017,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ed15268473.m4a",
+   "cover": "library/covers/ed15268473.jpg",
+   "color": "#255a6a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:27:20Z",
+   "mime": "audio/mp4",
+   "size": 3028442,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:9ssQKlLxBdQ",
+   "story": "library/stories/ed15268473.jpg"
+  },
+  {
+   "id": "b5c0f94915",
+   "title": "Radioactive",
+   "artist": "Imagine Dragons, Kendrick Lamar",
+   "artists": [
+    "Imagine Dragons",
+    "Kendrick Lamar"
+   ],
+   "album": "iTunes Session",
+   "year": 2013,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 261.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b5c0f94915.m4a",
+   "cover": "library/covers/b5c0f94915.jpg",
+   "color": "#722b2e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:27:11Z",
+   "mime": "audio/mp4",
+   "size": 4223368,
+   "storage": "release",
+   "lufs": -17.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:3Yb2-CWjrME",
+   "story": "library/stories/b5c0f94915.jpg"
+  },
+  {
+   "id": "7fc015fcb5",
+   "title": "Hymn for the Weekend",
+   "artist": "Coldplay",
+   "artists": [
+    "Coldplay"
+   ],
+   "album": "A Head Full of Dreams",
+   "year": 2015,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 90,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7fc015fcb5.m4a",
+   "cover": "library/covers/7fc015fcb5.jpg",
+   "color": "#804351",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:27:02Z",
+   "mime": "audio/mp4",
+   "size": 4178682,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:H3Kzh6RrnMc",
+   "story": "library/stories/7fc015fcb5.jpg"
+  },
+  {
+   "id": "826f80dcec",
+   "title": "Adventure of a Lifetime",
+   "artist": "Coldplay",
+   "artists": [
+    "Coldplay"
+   ],
+   "album": "A Head Full of Dreams",
+   "year": 2015,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 112,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 263.79,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/826f80dcec.m4a",
+   "cover": "library/covers/826f80dcec.jpg",
+   "color": "#804351",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:26:52Z",
+   "mime": "audio/mp4",
+   "size": 4268016,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:XsMpXczOIPs",
+   "story": "library/stories/826f80dcec.jpg"
+  },
+  {
+   "id": "0aedb9982e",
+   "title": "A Sky Full of Stars",
+   "artist": "Coldplay",
+   "artists": [
+    "Coldplay"
+   ],
+   "album": "Ghost Stories",
+   "year": 2014,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 267.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0aedb9982e.m4a",
+   "cover": "library/covers/0aedb9982e.jpg",
+   "color": "#23446c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:26:42Z",
+   "mime": "audio/mp4",
+   "size": 4334032,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:KWuyx6yZ21U",
+   "story": "library/stories/0aedb9982e.jpg"
+  },
+  {
+   "id": "f756890407",
+   "title": "Paradise",
+   "artist": "Coldplay",
+   "artists": [
+    "Coldplay"
+   ],
+   "album": "Mylo Xyloto",
+   "year": 2011,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 278.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f756890407.m4a",
+   "cover": "library/covers/f756890407.jpg",
+   "color": "#632c38",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:26:33Z",
+   "mime": "audio/mp4",
+   "size": 4509371,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:Q0TEUMPIhk8",
+   "story": "library/stories/f756890407.jpg"
+  },
+  {
+   "id": "1fc5804fc5",
+   "title": "Clocks",
+   "artist": "Coldplay",
+   "artists": [
+    "Coldplay"
+   ],
+   "album": "A Rush of Blood to the Head",
+   "year": 2002,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 131,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 307.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1fc5804fc5.m4a",
+   "cover": "library/covers/1fc5804fc5.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:26:24Z",
+   "mime": "audio/mp4",
+   "size": 4980788,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:8Xv_Hg8o1fw",
+   "story": "library/stories/1fc5804fc5.jpg"
+  },
+  {
+   "id": "f9b97db035",
+   "title": "The Scientist",
+   "artist": "Coldplay",
+   "artists": [
+    "Coldplay"
+   ],
+   "album": "A Rush of Blood to the Head",
+   "year": 2002,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 309.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f9b97db035.m4a",
+   "cover": "library/covers/f9b97db035.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:26:14Z",
+   "mime": "audio/mp4",
+   "size": 5008889,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:gm-Y9idMMQ4",
+   "story": "library/stories/f9b97db035.jpg"
+  },
+  {
+   "id": "bd00fc61e8",
+   "title": "Fix You",
+   "artist": "Coldplay",
+   "artists": [
+    "Coldplay"
+   ],
+   "album": "X&Y",
+   "year": 2005,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "sad",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 295.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bd00fc61e8.m4a",
+   "cover": "library/covers/bd00fc61e8.jpg",
+   "color": "#005d8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:26:04Z",
+   "mime": "audio/mp4",
+   "size": 4781364,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:Oncu0bgdcXU",
+   "story": "library/stories/bd00fc61e8.jpg"
+  },
+  {
+   "id": "c416a9a8cd",
+   "title": "Yellow",
+   "artist": "Coldplay",
+   "artists": [
+    "Coldplay"
+   ],
+   "album": "Parachutes",
+   "year": 2000,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 87,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 266.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c416a9a8cd.m4a",
+   "cover": "library/covers/c416a9a8cd.jpg",
+   "color": "#c7700d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:25:54Z",
+   "mime": "audio/mp4",
+   "size": 4316393,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:9qnqYL0eNNI",
+   "story": "library/stories/c416a9a8cd.jpg"
+  },
+  {
+   "id": "d6c980eaf0",
+   "title": "CASTLE OF GLASS",
+   "artist": "Linkin Park",
+   "artists": [
+    "Linkin Park"
+   ],
+   "album": "LIVING THINGS",
+   "year": 2012,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 108,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 205.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d6c980eaf0.m4a",
+   "cover": "library/covers/d6c980eaf0.jpg",
+   "color": "#7b7577",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:25:44Z",
+   "mime": "audio/mp4",
+   "size": 3323904,
+   "storage": "release",
+   "lufs": -6.1,
+   "gain": -7.9,
+   "via": "audio",
+   "fileKey": "yt:x2umzqh8r4g",
+   "story": "library/stories/d6c980eaf0.jpg"
+  },
+  {
+   "id": "61bace2753",
+   "title": "Bleed It Out",
+   "artist": "Linkin Park",
+   "artists": [
+    "Linkin Park"
+   ],
+   "album": "Minutes to Midnight (Deluxe Edition)",
+   "year": 2007,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "party",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 164.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/61bace2753.m4a",
+   "cover": "library/covers/61bace2753.jpg",
+   "color": "#ffaa00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:25:35Z",
+   "mime": "audio/mp4",
+   "size": 2661101,
+   "storage": "release",
+   "lufs": -6.8,
+   "gain": -7.2,
+   "via": "audio",
+   "fileKey": "yt:PIidgyl8U9s",
+   "story": "library/stories/61bace2753.jpg"
+  },
+  {
+   "id": "143c3128f3",
+   "title": "Blaze Of Glory (From \"Young Guns II\" Soundtrack)",
+   "artist": "Jon Bon Jovi",
+   "artists": [
+    "Jon Bon Jovi"
+   ],
+   "album": "Blaze of Glory (Inspired by the Film \"Young Guns II\")",
+   "year": 1990,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 335.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/143c3128f3.m4a",
+   "cover": "library/covers/143c3128f3.jpg",
+   "color": "#bf7a40",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:25:26Z",
+   "mime": "audio/mp4",
+   "size": 5423624,
+   "storage": "release",
+   "lufs": -14.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:gBf0fNo5NXI",
+   "story": "library/stories/143c3128f3.jpg"
+  },
+  {
+   "id": "dc4b7a3d1a",
+   "title": "Until It Sleeps",
+   "artist": "Metallica",
+   "artists": [
+    "Metallica"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/dc4b7a3d1a.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:25:16Z",
+   "mime": "audio/mp4",
+   "size": 4361425,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:U1S1AShYXLg",
+   "story": "library/stories/dc4b7a3d1a.jpg"
+  },
+  {
+   "id": "71462e818e",
+   "title": "The Zoo",
+   "artist": "Scorpions",
+   "artists": [
+    "Scorpions"
+   ],
+   "album": "Animal Magnetism",
+   "year": 1980,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 329.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/71462e818e.m4a",
+   "cover": "library/covers/71462e818e.jpg",
+   "color": "#826454",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:25:07Z",
+   "mime": "audio/mp4",
+   "size": 5326251,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:4NOXxkGpDME",
+   "story": "library/stories/71462e818e.jpg"
+  },
+  {
+   "id": "05dca274d6",
+   "title": "Ohne dich",
+   "artist": "Rammstein",
+   "artists": [
+    "Rammstein"
+   ],
+   "album": "Reise, Reise",
+   "year": 2004,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 271.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/05dca274d6.m4a",
+   "cover": "library/covers/05dca274d6.jpg",
+   "color": "#e15a1e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:24:57Z",
+   "mime": "audio/mp4",
+   "size": 4387456,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:60ZFYYqIzIQ",
+   "story": "library/stories/05dca274d6.jpg"
+  },
+  {
+   "id": "30b58cf5fa",
+   "title": "Feuer frei!",
+   "artist": "Rammstein",
+   "artists": [
+    "Rammstein"
+   ],
+   "album": "Mutter",
+   "year": 2001,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 188.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/30b58cf5fa.m4a",
+   "cover": "library/covers/30b58cf5fa.jpg",
+   "color": "#827e68",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:24:11Z",
+   "mime": "audio/mp4",
+   "size": 3051722,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:bUXoDvioAuE",
+   "story": "library/stories/30b58cf5fa.jpg"
+  },
+  {
+   "id": "7f442ea41d",
+   "title": "Mein Herz brennt",
+   "artist": "Rammstein",
+   "artists": [
+    "Rammstein"
+   ],
+   "album": "Mutter",
+   "year": 2001,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 166,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 279.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7f442ea41d.m4a",
+   "cover": "library/covers/7f442ea41d.jpg",
+   "color": "#827e68",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:24:00Z",
+   "mime": "audio/mp4",
+   "size": 4528562,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:Cp31A_iqoDw",
+   "story": "library/stories/7f442ea41d.jpg"
+  },
+  {
+   "id": "dd39496bcc",
+   "title": "Il faut savoir (Remasterisé en 2001)",
+   "artist": "Charles Aznavour",
+   "artists": [
+    "Charles Aznavour"
+   ],
+   "album": "Best Of 40 Chansons",
+   "year": 1961,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 188.5,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/dd39496bcc.m4a",
+   "cover": "library/covers/dd39496bcc.jpg",
+   "color": "#7a7056",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:23:46Z",
+   "mime": "audio/mp4",
+   "size": 3049505,
+   "storage": "release",
+   "lufs": -13.2,
+   "gain": -0.8,
+   "via": "audio",
+   "fileKey": "yt:7M7q7tiXN1U",
+   "story": "library/stories/dd39496bcc.jpg"
+  },
+  {
+   "id": "0c6d1af8ab",
+   "title": "Mes emmerdes",
+   "artist": "Charles Aznavour",
+   "artists": [
+    "Charles Aznavour"
+   ],
+   "album": "Best Of",
+   "year": 1976,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 186.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0c6d1af8ab.m4a",
+   "cover": "library/covers/0c6d1af8ab.jpg",
+   "color": "#bb7744",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:23:31Z",
+   "mime": "audio/mp4",
+   "size": 3022806,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:Sb6ucHIFMtk",
+   "story": "library/stories/0c6d1af8ab.jpg"
+  },
+  {
+   "id": "729af1ea90",
+   "title": "Mon legionnaire",
+   "artist": "Édith Piaf",
+   "artists": [
+    "Édith Piaf"
+   ],
+   "album": "Ciné-Stars: T'as de beaux yeux tu sais...",
+   "year": 1937,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 202.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/729af1ea90.m4a",
+   "cover": "library/covers/729af1ea90.jpg",
+   "color": "#e3c61c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:23:05Z",
+   "mime": "audio/mp4",
+   "size": 3274073,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:iDnlt3At8WM",
+   "story": "library/stories/729af1ea90.jpg"
+  },
+  {
+   "id": "5163b01852",
+   "title": "I Belong to You",
+   "artist": "Eros Ramazzotti, Anastacia",
+   "artists": [
+    "Eros Ramazzotti",
+    "Anastacia"
+   ],
+   "album": "Ultimate Collection",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 265.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5163b01852.m4a",
+   "cover": "library/covers/5163b01852.jpg",
+   "color": "#5f3030",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:22:33Z",
+   "mime": "audio/mp4",
+   "size": 4297000,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:pSQYEL6QKVM",
+   "story": "library/stories/5163b01852.jpg"
+  },
+  {
+   "id": "bec775bf8a",
+   "title": "L'aurora",
+   "artist": "Eros Ramazzotti, Humberto Gatica",
+   "artists": [
+    "Eros Ramazzotti",
+    "Humberto Gatica"
+   ],
+   "album": "Eros",
+   "year": 1996,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 132,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 335.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bec775bf8a.m4a",
+   "cover": "library/covers/bec775bf8a.jpg",
+   "color": "#8b7774",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:22:08Z",
+   "mime": "audio/mp4",
+   "size": 5426834,
+   "storage": "release",
+   "lufs": -11.0,
+   "gain": -3.0,
+   "via": "audio",
+   "fileKey": "yt:dVkLbBXIDXI",
+   "story": "library/stories/bec775bf8a.jpg"
+  },
+  {
+   "id": "7d388a2745",
+   "title": "Fuoco nel fuoco",
+   "artist": "Eros Ramazzotti",
+   "artists": [
+    "Eros Ramazzotti"
+   ],
+   "album": "Eros 30 (Deluxe Version)",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 242.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7d388a2745.m4a",
+   "cover": "library/covers/7d388a2745.jpg",
+   "color": "#7f7f7f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:21:52Z",
+   "mime": "audio/mp4",
+   "size": 3926203,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:30z1Bqkrt00",
+   "story": "library/stories/7d388a2745.jpg"
+  },
+  {
+   "id": "c4b1d81c14",
+   "title": "Adesso tu",
+   "artist": "Eros Ramazzotti",
+   "artists": [
+    "Eros Ramazzotti"
+   ],
+   "album": "Eros",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c4b1d81c14.m4a",
+   "cover": "library/covers/c4b1d81c14.jpg",
+   "color": "#8b7774",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:21:44Z",
+   "mime": "audio/mp4",
+   "size": 3954099,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:14Hlp3bZjjA",
+   "story": "library/stories/c4b1d81c14.jpg"
+  },
+  {
+   "id": "f8cbd68866",
+   "title": "Terra promessa",
+   "artist": "Eros Ramazzotti",
+   "artists": [
+    "Eros Ramazzotti"
+   ],
+   "album": "Eros 30 (Deluxe Version)",
+   "year": 1984,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 224.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f8cbd68866.m4a",
+   "cover": "library/covers/f8cbd68866.jpg",
+   "color": "#7f7f7f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:21:32Z",
+   "mime": "audio/mp4",
+   "size": 3629569,
+   "storage": "release",
+   "lufs": -16.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:IKtEwPcImVc",
+   "story": "library/stories/f8cbd68866.jpg"
+  },
+  {
+   "id": "b6556c5004",
+   "title": "Un'emozione per sempre",
+   "artist": "Eros Ramazzotti",
+   "artists": [
+    "Eros Ramazzotti"
+   ],
+   "album": "Eros 30 (Deluxe Version)",
+   "year": 2003,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b6556c5004.m4a",
+   "cover": "library/covers/b6556c5004.jpg",
+   "color": "#7f7f7f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:17:21Z",
+   "mime": "audio/mp4",
+   "size": 3827957,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:CJgtG0l677o",
+   "story": "library/stories/b6556c5004.jpg"
+  },
+  {
+   "id": "b3b79abbd5",
+   "title": "Se bastasse una canzone",
+   "artist": "Eros Ramazzotti",
+   "artists": [
+    "Eros Ramazzotti"
+   ],
+   "album": "Eros 30 (Deluxe Version)",
+   "year": 1989,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 172,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 306.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b3b79abbd5.m4a",
+   "cover": "library/covers/b3b79abbd5.jpg",
+   "color": "#7f7f7f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:17:03Z",
+   "mime": "audio/mp4",
+   "size": 4956391,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:ZfuV61Fo6C4",
+   "story": "library/stories/b3b79abbd5.jpg"
+  },
+  {
+   "id": "d0635a2bac",
+   "title": "Più bella cosa",
+   "artist": "Eros Ramazzotti",
+   "artists": [
+    "Eros Ramazzotti"
+   ],
+   "album": "Eros",
+   "year": 1996,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 265.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d0635a2bac.m4a",
+   "cover": "library/covers/d0635a2bac.jpg",
+   "color": "#8b7774",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:16:53Z",
+   "mime": "audio/mp4",
+   "size": 4288319,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:rc0JQsHIxJU",
+   "story": "library/stories/d0635a2bac.jpg"
+  },
+  {
+   "id": "ba8f98b939",
+   "title": "Cose della vita (Can't Stop Thinking of You)",
+   "artist": "Eros Ramazzotti, Tina Turner",
+   "artists": [
+    "Eros Ramazzotti",
+    "Tina Turner"
+   ],
+   "album": "Eros",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 290.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ba8f98b939.m4a",
+   "cover": "library/covers/ba8f98b939.jpg",
+   "color": "#1f5c70",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:16:44Z",
+   "mime": "audio/mp4",
+   "size": 4696545,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:zwMJca8z9gU",
+   "story": "library/stories/ba8f98b939.jpg"
+  },
+  {
+   "id": "a67b4374d6",
+   "title": "Ave Maria",
+   "artist": "Andrea Bocelli",
+   "artists": [
+    "Andrea Bocelli"
+   ],
+   "album": "Believe (Deluxe)",
+   "year": 2020,
+   "genre": "Classical",
+   "subgenre": "Classical Crossover",
+   "moods": [
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.37,
+   "danceability": 0.42,
+   "bpm": 145,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 282.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a67b4374d6.m4a",
+   "cover": "library/covers/a67b4374d6.jpg",
+   "color": "#714931",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:16:33Z",
+   "mime": "audio/mp4",
+   "size": 4578105,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:6o-rzhC4o14",
+   "story": "library/stories/a67b4374d6.jpg"
+  },
+  {
+   "id": "aef2ffd811",
+   "title": "Bésame Mucho",
+   "artist": "Andrea Bocelli",
+   "artists": [
+    "Andrea Bocelli"
+   ],
+   "album": "Amore",
+   "year": 2006,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/aef2ffd811.m4a",
+   "cover": "library/covers/aef2ffd811.jpg",
+   "color": "#2b5a64",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:16:24Z",
+   "mime": "audio/mp4",
+   "size": 3903044,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:opXPS4T9xC8",
+   "story": "library/stories/aef2ffd811.jpg"
+  },
+  {
+   "id": "8077d6fb7a",
+   "title": "Romanza",
+   "artist": "Andrea Bocelli",
+   "artists": [
+    "Andrea Bocelli"
+   ],
+   "album": "Romanza",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 224.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8077d6fb7a.m4a",
+   "cover": "library/covers/8077d6fb7a.jpg",
+   "color": "#b8474d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:16:14Z",
+   "mime": "audio/mp4",
+   "size": 3631915,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:c5wYZ7uaNRc",
+   "story": "library/stories/8077d6fb7a.jpg"
+  },
+  {
+   "id": "46bb576847",
+   "title": "Canto Della Terra",
+   "artist": "Andrea Bocelli",
+   "artists": [
+    "Andrea Bocelli"
+   ],
+   "album": "The Best of Andrea Bocelli: Vivere",
+   "year": 1999,
+   "genre": "Classical",
+   "subgenre": "Classical Crossover",
+   "moods": [
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.25,
+   "danceability": 0.3,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/46bb576847.m4a",
+   "cover": "library/covers/46bb576847.jpg",
+   "color": "#937960",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:16:05Z",
+   "mime": "audio/mp4",
+   "size": 3872279,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:fvSZdBwIR6E",
+   "story": "library/stories/46bb576847.jpg"
+  },
+  {
+   "id": "7d5ee8eb53",
+   "title": "Because We Believe",
+   "artist": "Andrea Bocelli",
+   "artists": [
+    "Andrea Bocelli"
+   ],
+   "album": "The Best of Andrea Bocelli: Vivere",
+   "year": 2006,
+   "genre": "Classical",
+   "subgenre": "Classical Crossover",
+   "moods": [
+    "motivational",
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.47,
+   "danceability": 0.52,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 279.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7d5ee8eb53.m4a",
+   "cover": "library/covers/7d5ee8eb53.jpg",
+   "color": "#937960",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:15:55Z",
+   "mime": "audio/mp4",
+   "size": 4517426,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:qWRn_AQ7OWQ",
+   "story": "library/stories/7d5ee8eb53.jpg"
+  },
+  {
+   "id": "1ec09482fc",
+   "title": "Fall On Me",
+   "artist": "Andrea Bocelli, Matteo Bocelli",
+   "artists": [
+    "Andrea Bocelli",
+    "Matteo Bocelli"
+   ],
+   "album": "Fall on Me",
+   "year": 2018,
+   "genre": "Classical",
+   "subgenre": "Classical Crossover",
+   "moods": [
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.25,
+   "danceability": 0.3,
+   "bpm": 112,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1ec09482fc.m4a",
+   "cover": "library/covers/1ec09482fc.jpg",
+   "color": "#5d40bf",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:15:45Z",
+   "mime": "audio/mp4",
+   "size": 4187457,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:FEnzRk8nP3o",
+   "story": "library/stories/1ec09482fc.jpg"
+  },
+  {
+   "id": "a25834acab",
+   "title": "The Lord's Prayer",
+   "artist": "Andrea Bocelli, The Tabernacle Choir at Temple Square",
+   "artists": [
+    "Andrea Bocelli",
+    "The Tabernacle Choir at Temple Square"
+   ],
+   "album": "Mi Navidad",
+   "year": 2009,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 185,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 262.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a25834acab.m4a",
+   "cover": "library/covers/a25834acab.jpg",
+   "color": "#92786d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:15:36Z",
+   "mime": "audio/mp4",
+   "size": 4254946,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:dLWbvRMbxUI",
+   "story": "library/stories/a25834acab.jpg"
+  },
+  {
+   "id": "3a188abc95",
+   "title": "Vivo per lei",
+   "artist": "Andrea Bocelli, Giorgia",
+   "artists": [
+    "Andrea Bocelli",
+    "Giorgia"
+   ],
+   "album": "Duets (30th Anniversary)",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 265.58,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3a188abc95.m4a",
+   "cover": "library/covers/3a188abc95.jpg",
+   "color": "#54226c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:15:24Z",
+   "mime": "audio/mp4",
+   "size": 4296983,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:CNHL66K8S2I",
+   "story": "library/stories/3a188abc95.jpg"
+  },
+  {
+   "id": "5908dc7855",
+   "title": "Time To Say Goodbye",
+   "artist": "Andrea Bocelli, Matteo Bocelli, Hans Zimmer",
+   "artists": [
+    "Andrea Bocelli",
+    "Matteo Bocelli",
+    "Hans Zimmer"
+   ],
+   "album": "Time to Say Goodbye",
+   "year": 2024,
+   "genre": "Classical",
+   "subgenre": "Classical Crossover",
+   "moods": [
+    "sad",
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.15,
+   "danceability": 0.2,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 257.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5908dc7855.m4a",
+   "cover": "library/covers/5908dc7855.jpg",
+   "color": "#67117e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:15:14Z",
+   "mime": "audio/mp4",
+   "size": 4159195,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:xpsjDNab_Bg",
+   "story": "library/stories/5908dc7855.jpg"
+  },
+  {
+   "id": "134ed6ea6e",
+   "title": "Con Te Partirò",
+   "artist": "Andrea Bocelli",
+   "artists": [
+    "Andrea Bocelli"
+   ],
+   "album": "Bocelli",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 102,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 250.98,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/134ed6ea6e.mp3",
+   "cover": "library/covers/134ed6ea6e.jpg",
+   "color": "#7d7c7d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:14:52Z",
+   "mime": "audio/mpeg",
+   "size": 6025123,
+   "storage": "release",
+   "lufs": -11.8,
+   "gain": -2.2,
+   "via": "audio",
+   "fileKey": "yt:vF2crB_RcLc",
+   "story": "library/stories/134ed6ea6e.jpg"
+  },
+  {
+   "id": "e9bebb0e88",
+   "title": "Manuela (Spanish)",
+   "artist": "Julio Iglesias",
+   "artists": [
+    "Julio Iglesias"
+   ],
+   "album": "The Essential",
+   "year": 1974,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 119,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e9bebb0e88.m4a",
+   "cover": "library/covers/e9bebb0e88.jpg",
+   "color": "#716259",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:14:16Z",
+   "mime": "audio/mp4",
+   "size": 3516984,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:i2itayCtjp4",
+   "story": "library/stories/e9bebb0e88.jpg"
+  },
+  {
+   "id": "7b45f63a5e",
+   "title": "Amor",
+   "artist": "Julio Iglesias",
+   "artists": [
+    "Julio Iglesias"
+   ],
+   "album": "My Life: The Greatest Hits",
+   "year": 1984,
+   "genre": "Latin",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7b45f63a5e.m4a",
+   "cover": "library/covers/7b45f63a5e.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:14:06Z",
+   "mime": "audio/mp4",
+   "size": 3245888,
+   "storage": "release",
+   "lufs": -18.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Dr5U3K5O5VE",
+   "story": "library/stories/7b45f63a5e.jpg"
+  },
+  {
+   "id": "9ba253ec5c",
+   "title": "Abrazame",
+   "artist": "Julio Iglesias",
+   "artists": [
+    "Julio Iglesias"
+   ],
+   "album": "El Amor",
+   "year": 1975,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 88,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9ba253ec5c.m4a",
+   "cover": "library/covers/9ba253ec5c.jpg",
+   "color": "#735954",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:13:57Z",
+   "mime": "audio/mp4",
+   "size": 3420748,
+   "storage": "release",
+   "lufs": -20.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:8yPipBZL-8c",
+   "story": "library/stories/9ba253ec5c.jpg"
+  },
+  {
+   "id": "7affb938f0",
+   "title": "Nathalie",
+   "artist": "Julio Iglesias",
+   "artists": [
+    "Julio Iglesias"
+   ],
+   "album": "Momenti",
+   "year": 1982,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 106,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7affb938f0.m4a",
+   "cover": "library/covers/7affb938f0.jpg",
+   "color": "#a15d4a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:13:47Z",
+   "mime": "audio/mp4",
+   "size": 3800798,
+   "storage": "release",
+   "lufs": -20.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:xfdAW7Qa2r4",
+   "story": "library/stories/7affb938f0.jpg"
+  },
+  {
+   "id": "eeaa48eede",
+   "title": "Me Olvide De Vivir",
+   "artist": "Julio Iglesias",
+   "artists": [
+    "Julio Iglesias"
+   ],
+   "album": "Emociones",
+   "year": 1978,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 290.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/eeaa48eede.m4a",
+   "cover": "library/covers/eeaa48eede.jpg",
+   "color": "#785148",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:13:37Z",
+   "mime": "audio/mp4",
+   "size": 4697444,
+   "storage": "release",
+   "lufs": -17.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:3i88gbcGaKg",
+   "story": "library/stories/eeaa48eede.jpg"
+  },
+  {
+   "id": "5aaf978024",
+   "title": "Crazy",
+   "artist": "Julio Iglesias",
+   "artists": [
+    "Julio Iglesias"
+   ],
+   "album": "My Life: The Greatest Hits",
+   "year": 1994,
+   "genre": "Latin",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 196.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/5aaf978024.m4a",
+   "cover": "library/covers/5aaf978024.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:13:17Z",
+   "mime": "audio/mp4",
+   "size": 3171532,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:B5dPhvu6yHs",
+   "story": "library/stories/5aaf978024.jpg"
+  },
+  {
+   "id": "7b792b843a",
+   "title": "Begin the Beguine (Volver a Empezar)",
+   "artist": "Julio Iglesias",
+   "artists": [
+    "Julio Iglesias"
+   ],
+   "album": "Julio",
+   "year": 1983,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 119,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 281.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7b792b843a.m4a",
+   "cover": "library/covers/7b792b843a.jpg",
+   "color": "#905839",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:12:51Z",
+   "mime": "audio/mp4",
+   "size": 4550732,
+   "storage": "release",
+   "lufs": -17.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:918U_FluQcE",
+   "story": "library/stories/7b792b843a.jpg"
+  },
+  {
+   "id": "601de9a6e8",
+   "title": "Hey",
+   "artist": "Julio Iglesias",
+   "artists": [
+    "Julio Iglesias"
+   ],
+   "album": "Begin the Beguine",
+   "year": 1981,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 298.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/601de9a6e8.m4a",
+   "cover": "library/covers/601de9a6e8.jpg",
+   "color": "#467fb9",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:12:19Z",
+   "mime": "audio/mp4",
+   "size": 4822983,
+   "storage": "release",
+   "lufs": -19.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:-nBCU_Wya2E",
+   "story": "library/stories/601de9a6e8.jpg"
+  },
+  {
+   "id": "72f05771c4",
+   "title": "To All the Girls I've Loved Before",
+   "artist": "Julio Iglesias, Willie Nelson",
+   "artists": [
+    "Julio Iglesias",
+    "Willie Nelson"
+   ],
+   "album": "1100 Bel Air Place",
+   "year": 1984,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.68,
+   "danceability": 0.73,
+   "bpm": 82,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/72f05771c4.m4a",
+   "cover": "library/covers/72f05771c4.jpg",
+   "color": "#a37a5c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:12:12Z",
+   "mime": "audio/mp4",
+   "size": 3441195,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:eIFA2ssL2Lc",
+   "story": "library/stories/72f05771c4.jpg"
+  },
+  {
+   "id": "3c8a4f7fae",
+   "title": "La Paloma (Traditional) (The Dove)",
+   "artist": "Julio Iglesias",
+   "artists": [
+    "Julio Iglesias"
+   ],
+   "album": "Moments",
+   "year": 1982,
+   "genre": "Other",
+   "subgenre": "Baladas y Boleros",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 294.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3c8a4f7fae.m4a",
+   "cover": "library/covers/3c8a4f7fae.jpg",
+   "color": "#810e1d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:12:01Z",
+   "mime": "audio/mp4",
+   "size": 4768920,
+   "storage": "release",
+   "lufs": -17.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:I1hXrV7oRtk",
+   "story": "library/stories/3c8a4f7fae.jpg"
+  },
+  {
+   "id": "a761c85634",
+   "title": "Tal Vez",
+   "artist": "Ricky Martin",
+   "artists": [
+    "Ricky Martin"
+   ],
+   "album": "Almas del Silencio",
+   "year": 2003,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 279.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/a761c85634.m4a",
+   "cover": "library/covers/a761c85634.jpg",
+   "color": "#816450",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:11:51Z",
+   "mime": "audio/mp4",
+   "size": 4517417,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:guolUPpYaZs",
+   "story": "library/stories/a761c85634.jpg"
+  },
+  {
+   "id": "16002b2858",
+   "title": "Shake Your Bon-Bon",
+   "artist": "Ricky Martin",
+   "artists": [
+    "Ricky Martin"
+   ],
+   "album": "Ricky Martin",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 200,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/16002b2858.m4a",
+   "cover": "library/covers/16002b2858.jpg",
+   "color": "#9b6c53",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:11:40Z",
+   "mime": "audio/mp4",
+   "size": 3112195,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:I60-GisXtzI",
+   "story": "library/stories/16002b2858.jpg"
+  },
+  {
+   "id": "44aaab71a6",
+   "title": "Private Emotion",
+   "artist": "Ricky Martin, Meja",
+   "artists": [
+    "Ricky Martin",
+    "Meja"
+   ],
+   "album": "The Nu Essential",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 147,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/44aaab71a6.m4a",
+   "cover": "library/covers/44aaab71a6.jpg",
+   "color": "#936d3a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:11:29Z",
+   "mime": "audio/mp4",
+   "size": 3899294,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:AXTbvNtJCsE",
+   "story": "library/stories/44aaab71a6.jpg"
+  },
+  {
+   "id": "c1eb399734",
+   "title": "Vuelve",
+   "artist": "Ricky Martin",
+   "artists": [
+    "Ricky Martin"
+   ],
+   "album": "Vuelve",
+   "year": 1998,
+   "genre": "Latin",
+   "subgenre": "Pop Latino",
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 307.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c1eb399734.m4a",
+   "cover": "library/covers/c1eb399734.jpg",
+   "color": "#3c3c52",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:05:06Z",
+   "mime": "audio/mp4",
+   "size": 4981037,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:gpCZ9_oNzd4",
+   "story": "library/stories/c1eb399734.jpg"
+  },
+  {
+   "id": "b21f6bef9e",
+   "title": "Nobody Wants to Be Lonely",
+   "artist": "Ricky Martin",
+   "artists": [
+    "Ricky Martin"
+   ],
+   "album": "Sound Loaded",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 305.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/b21f6bef9e.m4a",
+   "cover": "library/covers/b21f6bef9e.jpg",
+   "color": "#684234",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:04:56Z",
+   "mime": "audio/mp4",
+   "size": 4939862,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:JCMv4o_9rTM",
+   "story": "library/stories/b21f6bef9e.jpg"
+  },
+  {
+   "id": "ac809afd3b",
+   "title": "La Copa de la Vida (La Canción Oficial de la Copa Mundial, Francia '98) (Spanish Version)",
+   "artist": "Ricky Martin",
+   "artists": [
+    "Ricky Martin"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 268.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/ac809afd3b.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:04:45Z",
+   "mime": "audio/mp4",
+   "size": 4340536,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:Qm9KCQd3mg4",
+   "story": "library/stories/ac809afd3b.jpg"
+  },
+  {
+   "id": "11ae317397",
+   "title": "She Bangs (English Version)",
+   "artist": "Ricky Martin",
+   "artists": [
+    "Ricky Martin"
+   ],
+   "album": "Sound Loaded",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 144,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 280.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/11ae317397.mp3",
+   "cover": "library/covers/11ae317397.jpg",
+   "color": "#684234",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T03:04:34Z",
+   "mime": "audio/mpeg",
+   "size": 6736482,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:FvH-VvsAo3g",
+   "story": "library/stories/11ae317397.jpg"
+  },
   {
    "id": "1a26285fe5",
    "title": "María",
