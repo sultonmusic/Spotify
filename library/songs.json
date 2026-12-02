@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T05:35:08Z",
- "count": 2350,
+ "updatedAt": "2026-12-02T06:11:56Z",
+ "count": 2431,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -14025,9 +14025,3850 @@
    "checked": "2026-12-02T05:35:03Z",
    "verifiedAt": "2026-12-02T05:35:03Z",
    "fans": 11
+  },
+  "Bob Marley": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 719,
+   "itunesId": 3174628,
+   "deezer": "https://www.deezer.com/artist/719",
+   "apple": "https://music.apple.com/us/artist/bob-marley-the-wailers/3174628",
+   "image": "library/artists/bob-marley.jpg",
+   "color": "#787068",
+   "checked": "2026-12-02T05:51:56Z",
+   "verifiedAt": "2026-12-02T05:51:56Z",
+   "fans": 12312596,
+   "albums": 81
+  },
+  "The Wailers": {
+   "aliases": [],
+   "verified": false
+  },
+  "Bob Marley & The Wailers": {
+   "aliases": [],
+   "verified": false
+  },
+  "Fela Kuti": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 9440,
+   "itunesId": 55088,
+   "deezer": "https://www.deezer.com/artist/9440",
+   "apple": "https://music.apple.com/us/artist/fela-kuti/55088",
+   "image": "library/artists/fela-kuti.jpg",
+   "color": "#8f008f",
+   "checked": "2026-12-02T05:54:22Z",
+   "verifiedAt": "2026-12-02T05:54:22Z",
+   "fans": 205612,
+   "albums": 88
+  },
+  "Afrika 70": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4622496,
+   "deezer": "https://www.deezer.com/artist/4622496",
+   "image": "library/artists/afrika-70.jpg",
+   "color": "#b9425c",
+   "checked": "2026-12-02T05:54:46Z",
+   "verifiedAt": "2026-12-02T05:54:46Z",
+   "fans": 1431,
+   "albums": 18
+  },
+  "aseaoffaces": {
+   "aliases": [],
+   "verified": false
+  },
+  "PlanetaCabezon": {
+   "aliases": [],
+   "verified": false
+  },
+  "Cesare Cremonini": {
+   "aliases": [],
+   "verified": true,
+   "itunesId": 63075998,
+   "apple": "https://music.apple.com/us/artist/cesare-cremonini/63075998",
+   "checked": "2026-12-02T05:58:09Z",
+   "verifiedAt": "2026-12-02T05:58:09Z",
+   "deezerId": 3304,
+   "deezer": "https://www.deezer.com/artist/3304",
+   "image": "library/artists/cesare-cremonini.jpg",
+   "color": "#ef4a10",
+   "fans": 128126,
+   "albums": 39
+  },
+  "Radio Italia - Solo musica Italiana": {
+   "aliases": [],
+   "verified": false
+  },
+  "Vitaa": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 11971,
+   "itunesId": 21778864,
+   "deezer": "https://www.deezer.com/artist/11971",
+   "apple": "https://music.apple.com/us/artist/vitaa/21778864",
+   "image": "library/artists/vitaa.jpg",
+   "color": "#b67a42",
+   "checked": "2026-12-02T06:00:06Z",
+   "verifiedAt": "2026-12-02T06:00:06Z",
+   "fans": 1903717,
+   "albums": 47
+  },
+  "Slimane": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 296520,
+   "deezer": "https://www.deezer.com/artist/296520",
+   "image": "library/artists/slimane.jpg",
+   "color": "#796053",
+   "checked": "2026-12-02T06:00:39Z",
+   "verifiedAt": "2026-12-02T06:00:39Z",
+   "fans": 1290499,
+   "albums": 47
+  },
+  "Maître Gims": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4429712,
+   "deezer": "https://www.deezer.com/artist/4429712",
+   "image": "library/artists/maitre-gims.jpg",
+   "color": "#337acc",
+   "checked": "2026-12-02T06:00:52Z",
+   "verifiedAt": "2026-12-02T06:00:52Z",
+   "fans": 7051104,
+   "albums": 124
+  },
+  "GIMS": {
+   "aliases": [],
+   "verified": false
+  },
+  "JUL": {
+   "aliases": [
+    "Jul"
+   ],
+   "verified": true,
+   "deezerId": 1191615,
+   "deezer": "https://www.deezer.com/artist/1191615",
+   "image": "library/artists/jul.jpg",
+   "color": "#0280d1",
+   "checked": "2026-12-02T06:01:12Z",
+   "verifiedAt": "2026-12-02T06:01:12Z",
+   "fans": 11445179,
+   "albums": 355
+  },
+  "Claudio Capeo": {
+   "aliases": [
+    "Claudio Capéo"
+   ],
+   "verified": true,
+   "deezerId": 378751,
+   "deezer": "https://www.deezer.com/artist/378751",
+   "image": "library/artists/claudio-capeo.jpg",
+   "color": "#8c7773",
+   "checked": "2026-12-02T06:01:24Z",
+   "verifiedAt": "2026-12-02T06:01:24Z",
+   "fans": 1331148,
+   "albums": 31
+  },
+  "Diam's": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 388,
+   "itunesId": 15034810,
+   "deezer": "https://www.deezer.com/artist/388",
+   "apple": "https://music.apple.com/us/artist/diams/15034810",
+   "image": "library/artists/diams.jpg",
+   "color": "#a60c19",
+   "checked": "2026-12-02T06:01:40Z",
+   "verifiedAt": "2026-12-02T06:01:40Z",
+   "fans": 699238,
+   "albums": 25
+  },
+  "Amel Bent": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1765,
+   "deezer": "https://www.deezer.com/artist/1765",
+   "image": "library/artists/amel-bent.jpg",
+   "color": "#916d5f",
+   "checked": "2026-12-02T06:01:57Z",
+   "verifiedAt": "2026-12-02T06:01:57Z",
+   "fans": 1309152,
+   "albums": 49
+  },
+  "Marie Petitjean": {
+   "aliases": [],
+   "verified": false
+  },
+  "Alizée": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 6714,
+   "itunesId": 13129725,
+   "deezer": "https://www.deezer.com/artist/6714",
+   "apple": "https://music.apple.com/us/artist/aliz%C3%A9e/13129725",
+   "image": "library/artists/alizee.jpg",
+   "color": "#b5654a",
+   "checked": "2026-12-02T06:02:45Z",
+   "verifiedAt": "2026-12-02T06:02:45Z",
+   "fans": 215546,
+   "albums": 25
+  },
+  "Patricia Kaas": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4664,
+   "itunesId": 915675,
+   "deezer": "https://www.deezer.com/artist/4664",
+   "apple": "https://music.apple.com/ru/artist/patricia-kaas/915675",
+   "image": "library/artists/patricia-kaas.jpg",
+   "color": "#717171",
+   "checked": "2026-12-02T06:04:39Z",
+   "verifiedAt": "2026-12-02T06:04:39Z",
+   "fans": 130400,
+   "albums": 24
+  },
+  "a-ha": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 3106,
+   "itunesId": 166566,
+   "deezer": "https://www.deezer.com/artist/3106",
+   "apple": "https://music.apple.com/us/artist/a-ha/166566",
+   "image": "library/artists/a-ha.jpg",
+   "color": "#5882a6",
+   "checked": "2026-12-02T06:06:39Z",
+   "verifiedAt": "2026-12-02T06:06:39Z",
+   "fans": 1189535,
+   "albums": 43
+  },
+  "Bad Boys Blue": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 15985,
+   "itunesId": 13433443,
+   "deezer": "https://www.deezer.com/artist/15985",
+   "apple": "https://music.apple.com/us/artist/bad-boys-blue/13433443",
+   "image": "library/artists/bad-boys-blue.jpg",
+   "color": "#83674e",
+   "checked": "2026-12-02T06:08:44Z",
+   "verifiedAt": "2026-12-02T06:08:44Z",
+   "fans": 75405,
+   "albums": 44
+  },
+  "Silent Circle": {
+   "aliases": [],
+   "verified": true,
+   "itunesId": 264820404,
+   "apple": "https://music.apple.com/us/artist/silent-circle/264820404",
+   "checked": "2026-12-02T06:11:30Z",
+   "verifiedAt": "2026-12-02T06:11:30Z"
   }
  },
  "songs": [
+  {
+   "id": "26098e0e8e",
+   "title": "Stop the rain in the night",
+   "artist": "Silent Circle",
+   "artists": [
+    "Silent Circle"
+   ],
+   "album": "No. 1 Jubiläums Edition",
+   "year": 2008,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "calm",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 218.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/26098e0e8e.m4a",
+   "cover": "library/covers/26098e0e8e.jpg",
+   "color": "#2e82b6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:11:56Z",
+   "mime": "audio/mp4",
+   "size": 3542565,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:HEY_kELP5NI",
+   "story": "library/stories/26098e0e8e.jpg"
+  },
+  {
+   "id": "39ed99b540",
+   "title": "Touch in the Night",
+   "artist": "Silent Circle",
+   "artists": [
+    "Silent Circle"
+   ],
+   "album": "No. 1 Jubiläums Edition",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 319.9,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/39ed99b540.m4a",
+   "cover": "library/covers/39ed99b540.jpg",
+   "color": "#2e82b6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:11:35Z",
+   "mime": "audio/mp4",
+   "size": 5175319,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:oDLU3e34G1o",
+   "story": "library/stories/39ed99b540.jpg"
+  },
+  {
+   "id": "c5bc97f607",
+   "title": "I Totally Miss You",
+   "artist": "Bad Boys Blue",
+   "artists": [
+    "Bad Boys Blue"
+   ],
+   "album": "I Totally Miss You",
+   "year": 1992,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c5bc97f607.m4a",
+   "cover": "library/covers/c5bc97f607.jpg",
+   "color": "#cda132",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:11:10Z",
+   "mime": "audio/mp4",
+   "size": 3863995,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:qHbUBTQz-T4",
+   "story": "library/stories/c5bc97f607.jpg"
+  },
+  {
+   "id": "eda04b397c",
+   "title": "Save Your Love",
+   "artist": "Bad Boys Blue",
+   "artists": [
+    "Bad Boys Blue"
+   ],
+   "album": "Save Your Love",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/eda04b397c.m4a",
+   "cover": "library/covers/eda04b397c.jpg",
+   "color": "#af733b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:10:49Z",
+   "mime": "audio/mp4",
+   "size": 3937214,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:3F90gJ-0ftA",
+   "story": "library/stories/eda04b397c.jpg"
+  },
+  {
+   "id": "25f4f4dab9",
+   "title": "Queen of Hearts",
+   "artist": "Bad Boys Blue",
+   "artists": [
+    "Bad Boys Blue"
+   ],
+   "album": "Game of Love",
+   "year": 1990,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 252.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/25f4f4dab9.m4a",
+   "cover": "library/covers/25f4f4dab9.jpg",
+   "color": "#617b9e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:10:28Z",
+   "mime": "audio/mp4",
+   "size": 4087788,
+   "storage": "release",
+   "lufs": -16.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:u_uhq7bhfjU",
+   "story": "library/stories/25f4f4dab9.jpg"
+  },
+  {
+   "id": "ab2d520735",
+   "title": "Kisses and Tears (My One and Only)",
+   "artist": "Bad Boys Blue",
+   "artists": [
+    "Bad Boys Blue"
+   ],
+   "album": "Bad Boys Best",
+   "year": 1986,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ab2d520735.m4a",
+   "cover": "library/covers/ab2d520735.jpg",
+   "color": "#0c4783",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:10:07Z",
+   "mime": "audio/mp4",
+   "size": 3864757,
+   "storage": "release",
+   "lufs": -17.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:3C8iDDCm11I",
+   "story": "library/stories/ab2d520735.jpg"
+  },
+  {
+   "id": "66bae1ee25",
+   "title": "Lovers in the Sand",
+   "artist": "Bad Boys Blue",
+   "artists": [
+    "Bad Boys Blue"
+   ],
+   "album": "Super 20",
+   "year": 1988,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 227.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/66bae1ee25.m4a",
+   "cover": "library/covers/66bae1ee25.jpg",
+   "color": "#3c438b",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:09:48Z",
+   "mime": "audio/mp4",
+   "size": 3673221,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:bsdSVxyUzhg",
+   "story": "library/stories/66bae1ee25.jpg"
+  },
+  {
+   "id": "f0482bd2c7",
+   "title": "A World Without You (Michelle) ('98)",
+   "artist": "Bad Boys Blue",
+   "artists": [
+    "Bad Boys Blue"
+   ],
+   "album": "Bad Boys Best 2001",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f0482bd2c7.m4a",
+   "cover": "library/covers/f0482bd2c7.jpg",
+   "color": "#fd2c02",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:09:27Z",
+   "mime": "audio/mp4",
+   "size": 3309747,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:vpn4EjwWqXc",
+   "story": "library/stories/f0482bd2c7.jpg"
+  },
+  {
+   "id": "f80d7e7e44",
+   "title": "Come Back and Stay",
+   "artist": "Bad Boys Blue",
+   "artists": [
+    "Bad Boys Blue"
+   ],
+   "album": "Bad Boys Best",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": "German Pop",
+   "moods": [
+    "sad",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 247.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f80d7e7e44.m4a",
+   "cover": "library/covers/f80d7e7e44.jpg",
+   "color": "#0c4783",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:09:18Z",
+   "mime": "audio/mp4",
+   "size": 3996924,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:HgffcygWkUg",
+   "story": "library/stories/f80d7e7e44.jpg"
+  },
+  {
+   "id": "9ca253a400",
+   "title": "I Wanna Hear Your Heartbeat (Sunday Girl)",
+   "artist": "Bad Boys Blue",
+   "artists": [
+    "Bad Boys Blue"
+   ],
+   "album": "Heartbeat",
+   "year": 1986,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9ca253a400.m4a",
+   "cover": "library/covers/9ca253a400.jpg",
+   "color": "#fde902",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:09:09Z",
+   "mime": "audio/mp4",
+   "size": 3936109,
+   "storage": "release",
+   "lufs": -14.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:MSaacmyYQhU",
+   "story": "library/stories/9ca253a400.jpg"
+  },
+  {
+   "id": "7faf34e428",
+   "title": "Pretty Young Girl",
+   "artist": "Bad Boys Blue",
+   "artists": [
+    "Bad Boys Blue"
+   ],
+   "album": "Bad Boys Best",
+   "year": 1985,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 346.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7faf34e428.m4a",
+   "cover": "library/covers/7faf34e428.jpg",
+   "color": "#0c4783",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:08:59Z",
+   "mime": "audio/mp4",
+   "size": 5605982,
+   "storage": "release",
+   "lufs": -15.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:js8sysvZ4nA",
+   "story": "library/stories/7faf34e428.jpg"
+  },
+  {
+   "id": "5141513209",
+   "title": "You're a Woman",
+   "artist": "Bad Boys Blue",
+   "artists": [
+    "Bad Boys Blue"
+   ],
+   "album": "Super 20",
+   "year": 1985,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 321.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5141513209.m4a",
+   "cover": "library/covers/5141513209.jpg",
+   "color": "#3c438b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:08:49Z",
+   "mime": "audio/mp4",
+   "size": 5206882,
+   "storage": "release",
+   "lufs": -15.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:m08O1uD-Ra4",
+   "story": "library/stories/5141513209.jpg"
+  },
+  {
+   "id": "b06440f0a5",
+   "title": "TV Makes the Superstar",
+   "artist": "Modern Talking",
+   "artists": [
+    "Modern Talking"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.55,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b06440f0a5.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:08:39Z",
+   "mime": "audio/mp4",
+   "size": 3616841,
+   "storage": "release",
+   "lufs": -6.5,
+   "gain": -7.5,
+   "via": "audio",
+   "fileKey": "yt:jFrgQw2ZJzQ",
+   "story": "library/stories/b06440f0a5.jpg"
+  },
+  {
+   "id": "5dfe7e6d51",
+   "title": "No Face No Name No Number",
+   "artist": "Modern Talking",
+   "artists": [
+    "Modern Talking"
+   ],
+   "album": "Year of the Dragon",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5dfe7e6d51.m4a",
+   "cover": "library/covers/5dfe7e6d51.jpg",
+   "color": "#5a5959",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:08:28Z",
+   "mime": "audio/mp4",
+   "size": 3856868,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:lhzCgxGJlQw",
+   "story": "library/stories/5dfe7e6d51.jpg"
+  },
+  {
+   "id": "cb94c24d62",
+   "title": "Analogue (All I Want)",
+   "artist": "a-ha",
+   "artists": [
+    "a-ha"
+   ],
+   "album": "Analogue",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 115,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.58,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cb94c24d62.m4a",
+   "cover": "library/covers/cb94c24d62.jpg",
+   "color": "#8b0404",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:08:18Z",
+   "mime": "audio/mp4",
+   "size": 3713776,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:nWe0WjF8Fgk",
+   "story": "library/stories/cb94c24d62.jpg"
+  },
+  {
+   "id": "54287380ac",
+   "title": "Summer Moved On",
+   "artist": "a-ha",
+   "artists": [
+    "a-ha"
+   ],
+   "album": "25 (Deluxe Version)",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 277.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/54287380ac.m4a",
+   "cover": "library/covers/54287380ac.jpg",
+   "color": "#397cc6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:08:07Z",
+   "mime": "audio/mp4",
+   "size": 4485473,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:bcNMSZW_ywY",
+   "story": "library/stories/54287380ac.jpg"
+  },
+  {
+   "id": "ccd2845407",
+   "title": "Lifelines",
+   "artist": "a-ha",
+   "artists": [
+    "a-ha"
+   ],
+   "album": "25 (Deluxe Version)",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ccd2845407.m4a",
+   "cover": "library/covers/ccd2845407.jpg",
+   "color": "#397cc6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:07:58Z",
+   "mime": "audio/mp4",
+   "size": 4151626,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:TYg4sxKpgtA",
+   "story": "library/stories/ccd2845407.jpg"
+  },
+  {
+   "id": "528b64f984",
+   "title": "Manhattan Skyline",
+   "artist": "a-ha",
+   "artists": [
+    "a-ha"
+   ],
+   "album": "Scoundrel Days (Deluxe Edition)",
+   "year": 1986,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 290.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/528b64f984.m4a",
+   "cover": "library/covers/528b64f984.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:07:47Z",
+   "mime": "audio/mp4",
+   "size": 4697280,
+   "storage": "release",
+   "lufs": -17.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:D7fAU7HHbM0",
+   "story": "library/stories/528b64f984.jpg"
+  },
+  {
+   "id": "9840f812cb",
+   "title": "The Living Daylights",
+   "artist": "a-ha",
+   "artists": [
+    "a-ha"
+   ],
+   "album": "The Singles 1984-2004 (Remastered)",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 254.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9840f812cb.m4a",
+   "cover": "library/covers/9840f812cb.jpg",
+   "color": "#2a9cd5",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:07:36Z",
+   "mime": "audio/mp4",
+   "size": 4117492,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:z61NEfYK0fc",
+   "story": "library/stories/9840f812cb.jpg"
+  },
+  {
+   "id": "4c67a9b168",
+   "title": "Crying in the Rain",
+   "artist": "a-ha",
+   "artists": [
+    "a-ha"
+   ],
+   "album": "East of the Sun, West of the Moon",
+   "year": 1990,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "calm",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 91,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 262.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4c67a9b168.m4a",
+   "cover": "library/covers/4c67a9b168.jpg",
+   "color": "#827d7d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:07:27Z",
+   "mime": "audio/mp4",
+   "size": 4245157,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:IBDUA9Ai46o",
+   "story": "library/stories/4c67a9b168.jpg"
+  },
+  {
+   "id": "f94b1156cd",
+   "title": "Stay on These Roads",
+   "artist": "a-ha",
+   "artists": [
+    "a-ha"
+   ],
+   "album": "Stay On These Roads",
+   "year": 1988,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 284.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f94b1156cd.m4a",
+   "cover": "library/covers/f94b1156cd.jpg",
+   "color": "#183577",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:07:17Z",
+   "mime": "audio/mp4",
+   "size": 4595835,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:ozc5-TcZbvI",
+   "story": "library/stories/f94b1156cd.jpg"
+  },
+  {
+   "id": "d8590fddfc",
+   "title": "Hunting High and Low",
+   "artist": "a-ha",
+   "artists": [
+    "a-ha"
+   ],
+   "album": "Hunting High and Low (Deluxe Edition)",
+   "year": 1985,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 117,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d8590fddfc.m4a",
+   "cover": "library/covers/d8590fddfc.jpg",
+   "color": "#58585b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:07:06Z",
+   "mime": "audio/mp4",
+   "size": 3700554,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:EaBg7YonPoM",
+   "story": "library/stories/d8590fddfc.jpg"
+  },
+  {
+   "id": "5adfc40635",
+   "title": "The Sun Always Shines on T.V.",
+   "artist": "a-ha",
+   "artists": [
+    "a-ha"
+   ],
+   "album": "Headlines and Deadline: The Best of a-ha",
+   "year": 1985,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 302.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5adfc40635.m4a",
+   "cover": "library/covers/5adfc40635.jpg",
+   "color": "#5f6b64",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:06:56Z",
+   "mime": "audio/mp4",
+   "size": 4892195,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:w95CkV_GCC4",
+   "story": "library/stories/5adfc40635.jpg"
+  },
+  {
+   "id": "282a44e153",
+   "title": "Take on Me",
+   "artist": "a-ha",
+   "artists": [
+    "a-ha"
+   ],
+   "album": "Headlines and Deadline: The Best of a-ha",
+   "year": 1984,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 169,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/282a44e153.m4a",
+   "cover": "library/covers/282a44e153.jpg",
+   "color": "#5f6b64",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:06:45Z",
+   "mime": "audio/mp4",
+   "size": 3645365,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:HzdD8kbDzZA",
+   "story": "library/stories/282a44e153.jpg"
+  },
+  {
+   "id": "97bd2ca00f",
+   "title": "Sleeping In My Car",
+   "artist": "Roxette",
+   "artists": [
+    "Roxette"
+   ],
+   "album": "Crash! Boom! Bang! 30th Anniversary Edition",
+   "year": 2024,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.22,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/97bd2ca00f.m4a",
+   "cover": "library/covers/97bd2ca00f.jpg",
+   "color": "#9c2c1f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:06:33Z",
+   "mime": "audio/mp4",
+   "size": 3578612,
+   "storage": "release",
+   "lufs": -24.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:wUg2Hv-nCw4",
+   "story": "library/stories/97bd2ca00f.jpg"
+  },
+  {
+   "id": "13c386adba",
+   "title": "Kennedy Rose",
+   "artist": "Patricia Kaas",
+   "artists": [
+    "Patricia Kaas"
+   ],
+   "album": "Scène de vie",
+   "year": 1990,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 197.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/13c386adba.m4a",
+   "cover": "library/covers/13c386adba.jpg",
+   "color": "#877e78",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:06:24Z",
+   "mime": "audio/mp4",
+   "size": 3199315,
+   "storage": "release",
+   "lufs": -17.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:2WeNahKvaHY",
+   "story": "library/stories/13c386adba.jpg"
+  },
+  {
+   "id": "b7f6a419bf",
+   "title": "If You Go Away",
+   "artist": "Patricia Kaas",
+   "artists": [
+    "Patricia Kaas"
+   ],
+   "album": "19 par Patricia Kaas (19 titrès essentiels pour un parfum de succès)",
+   "year": 2009,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 267.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b7f6a419bf.m4a",
+   "cover": "library/covers/b7f6a419bf.jpg",
+   "color": "#71726d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:06:12Z",
+   "mime": "audio/mp4",
+   "size": 4320250,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:2EIP5N34ddU",
+   "story": "library/stories/b7f6a419bf.jpg"
+  },
+  {
+   "id": "5e49b52325",
+   "title": "Je voudrais la connaître",
+   "artist": "Patricia Kaas",
+   "artists": [
+    "Patricia Kaas"
+   ],
+   "album": "19 par Patricia Kaas (19 titrès essentiels pour un parfum de succès)",
+   "year": 2009,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5e49b52325.m4a",
+   "cover": "library/covers/5e49b52325.jpg",
+   "color": "#71726d",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:06:02Z",
+   "mime": "audio/mp4",
+   "size": 4177249,
+   "storage": "release",
+   "lufs": -15.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:_yC1KTZDXMU",
+   "story": "library/stories/5e49b52325.jpg"
+  },
+  {
+   "id": "9f7e9f11c8",
+   "title": "D'Allemagne",
+   "artist": "Patricia Kaas",
+   "artists": [
+    "Patricia Kaas"
+   ],
+   "album": "Carnets de scène",
+   "year": 1991,
+   "genre": "Other",
+   "subgenre": "Французская поп-музыка",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 296.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9f7e9f11c8.m4a",
+   "cover": "library/covers/9f7e9f11c8.jpg",
+   "color": "#c09b3f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:05:52Z",
+   "mime": "audio/mp4",
+   "size": 4796338,
+   "storage": "release",
+   "lufs": -22.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:9OzQjIFa1vs",
+   "story": "library/stories/9f7e9f11c8.jpg"
+  },
+  {
+   "id": "61d7aa5c32",
+   "title": "Les hommes qui passent",
+   "artist": "Patricia Kaas",
+   "artists": [
+    "Patricia Kaas"
+   ],
+   "album": "Scène de vie",
+   "year": 1990,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/61d7aa5c32.m4a",
+   "cover": "library/covers/61d7aa5c32.jpg",
+   "color": "#877e78",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:05:41Z",
+   "mime": "audio/mp4",
+   "size": 3641632,
+   "storage": "release",
+   "lufs": -16.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:bXpX17OJ_Fg",
+   "story": "library/stories/61d7aa5c32.jpg"
+  },
+  {
+   "id": "136607aa1b",
+   "title": "Quand j'ai peur de tout",
+   "artist": "Patricia Kaas",
+   "artists": [
+    "Patricia Kaas"
+   ],
+   "album": "19 par Patricia Kaas (19 titrès essentiels pour un parfum de succès)",
+   "year": 1999,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 260.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/136607aa1b.m4a",
+   "cover": "library/covers/136607aa1b.jpg",
+   "color": "#71726d",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:05:31Z",
+   "mime": "audio/mp4",
+   "size": 4219848,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:psvphxTRmjs",
+   "story": "library/stories/136607aa1b.jpg"
+  },
+  {
+   "id": "2c0304d0be",
+   "title": "Entrer dans la lumière",
+   "artist": "Patricia Kaas",
+   "artists": [
+    "Patricia Kaas"
+   ],
+   "album": "19 par Patricia Kaas (19 titrès essentiels pour un parfum de succès)",
+   "year": 2009,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 245.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2c0304d0be.m4a",
+   "cover": "library/covers/2c0304d0be.jpg",
+   "color": "#71726d",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:05:20Z",
+   "mime": "audio/mp4",
+   "size": 3965067,
+   "storage": "release",
+   "lufs": -16.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:FBtIk5_6XpU",
+   "story": "library/stories/2c0304d0be.jpg"
+  },
+  {
+   "id": "c394d23c55",
+   "title": "Il me dit que je suis belle",
+   "artist": "Patricia Kaas",
+   "artists": [
+    "Patricia Kaas"
+   ],
+   "album": "1987-2025 Une Vie",
+   "year": 1994,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 320.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c394d23c55.m4a",
+   "cover": "library/covers/c394d23c55.jpg",
+   "color": "#b72619",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:05:08Z",
+   "mime": "audio/mp4",
+   "size": 5192594,
+   "storage": "release",
+   "lufs": -14.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ltv6HQewNQ0",
+   "story": "library/stories/c394d23c55.jpg"
+  },
+  {
+   "id": "16d207038c",
+   "title": "Mon mec à moi",
+   "artist": "Patricia Kaas",
+   "artists": [
+    "Patricia Kaas"
+   ],
+   "album": "Rien ne s'arrête (1987-2001)",
+   "year": 1988,
+   "genre": "Other",
+   "subgenre": "Французская поп-музыка",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 253.7,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/16d207038c.m4a",
+   "cover": "library/covers/16d207038c.jpg",
+   "color": "#947153",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:04:55Z",
+   "mime": "audio/mp4",
+   "size": 4103953,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:QgmS7eQIGzQ",
+   "story": "library/stories/16d207038c.jpg"
+  },
+  {
+   "id": "c393631c90",
+   "title": "Mademoiselle chante le blues",
+   "artist": "Patricia Kaas",
+   "artists": [
+    "Patricia Kaas"
+   ],
+   "album": "Rendez-vous",
+   "year": 1998,
+   "genre": "Other",
+   "subgenre": "Французская поп-музыка",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 122,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 315.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c393631c90.m4a",
+   "cover": "library/covers/c393631c90.jpg",
+   "color": "#877662",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:04:44Z",
+   "mime": "audio/mp4",
+   "size": 5106965,
+   "storage": "release",
+   "lufs": -13.9,
+   "gain": -0.1,
+   "via": "audio",
+   "fileKey": "yt:7tNjn643JK8",
+   "story": "library/stories/c393631c90.jpg"
+  },
+  {
+   "id": "cad26f447c",
+   "title": "Parler tout bas",
+   "artist": "Alizée",
+   "artists": [
+    "Alizée"
+   ],
+   "album": "Gourmandises",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 280.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cad26f447c.m4a",
+   "cover": "library/covers/cad26f447c.jpg",
+   "color": "#eb1434",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:04:33Z",
+   "mime": "audio/mp4",
+   "size": 4539919,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:WU3MEA0oKHs",
+   "story": "library/stories/cad26f447c.jpg"
+  },
+  {
+   "id": "89f9dc3b2b",
+   "title": "Les collines (Never Leave You) (Remastered 2023)",
+   "artist": "Alizée",
+   "artists": [
+    "Alizée"
+   ],
+   "album": "Une Enfant Du Siècle (Remastered 2023)",
+   "year": 2010,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/89f9dc3b2b.m4a",
+   "cover": "library/covers/89f9dc3b2b.jpg",
+   "color": "#606b71",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:04:21Z",
+   "mime": "audio/mp4",
+   "size": 3624029,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:EfLkwHzu7SE",
+   "story": "library/stories/89f9dc3b2b.jpg"
+  },
+  {
+   "id": "7ec12bef92",
+   "title": "Blonde",
+   "artist": "Alizée",
+   "artists": [
+    "Alizée"
+   ],
+   "album": "Blonde",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 209.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7ec12bef92.m4a",
+   "cover": "library/covers/7ec12bef92.jpg",
+   "color": "#b1744e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:04:10Z",
+   "mime": "audio/mp4",
+   "size": 3382430,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:6uLv4TSL-ho",
+   "story": "library/stories/7ec12bef92.jpg"
+  },
+  {
+   "id": "a32a8b6f19",
+   "title": "J'ai pas vingt ans !",
+   "artist": "Alizée",
+   "artists": [
+    "Alizée"
+   ],
+   "album": "Mes courants électriques",
+   "year": 2003,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 259.3,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a32a8b6f19.m4a",
+   "cover": "library/covers/a32a8b6f19.jpg",
+   "color": "#4f5663",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:04:00Z",
+   "mime": "audio/mp4",
+   "size": 4195218,
+   "storage": "release",
+   "lufs": -5.8,
+   "gain": -8.2,
+   "via": "audio",
+   "fileKey": "yt:dxKPZUu0rR8",
+   "story": "library/stories/a32a8b6f19.jpg"
+  },
+  {
+   "id": "6197983c9b",
+   "title": "Mademoiselle Juliette (Remastered 2023)",
+   "artist": "Alizée",
+   "artists": [
+    "Alizée"
+   ],
+   "album": "Psychédélices (Remastered 2023)",
+   "year": 2007,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 180.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6197983c9b.m4a",
+   "cover": "library/covers/6197983c9b.jpg",
+   "color": "#149eb0",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:03:50Z",
+   "mime": "audio/mp4",
+   "size": 2924424,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:RNABOc7IdpM",
+   "story": "library/stories/6197983c9b.jpg"
+  },
+  {
+   "id": "ff34c3a838",
+   "title": "À contre-courant",
+   "artist": "Alizée",
+   "artists": [
+    "Alizée"
+   ],
+   "album": "Mes courants électriques",
+   "year": 2003,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 267.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ff34c3a838.m4a",
+   "cover": "library/covers/ff34c3a838.jpg",
+   "color": "#4f5663",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:03:39Z",
+   "mime": "audio/mp4",
+   "size": 4331896,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:18UBdpGaBLM",
+   "story": "library/stories/ff34c3a838.jpg"
+  },
+  {
+   "id": "1ccdaf7bc5",
+   "title": "L'Alizé",
+   "artist": "Alizée",
+   "artists": [
+    "Alizée"
+   ],
+   "album": "Gourmandises",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1ccdaf7bc5.m4a",
+   "cover": "library/covers/1ccdaf7bc5.jpg",
+   "color": "#eb1434",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:03:27Z",
+   "mime": "audio/mp4",
+   "size": 4153499,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:-4V12f8dzsU",
+   "story": "library/stories/1ccdaf7bc5.jpg"
+  },
+  {
+   "id": "7eee33f078",
+   "title": "Gourmandises",
+   "artist": "Alizée",
+   "artists": [
+    "Alizée"
+   ],
+   "album": "Gourmandises",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 254.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7eee33f078.m4a",
+   "cover": "library/covers/7eee33f078.jpg",
+   "color": "#eb1434",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:03:16Z",
+   "mime": "audio/mp4",
+   "size": 4111444,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:IK7zLnI2ssM",
+   "story": "library/stories/7eee33f078.jpg"
+  },
+  {
+   "id": "c337465f45",
+   "title": "J'en ai marre !",
+   "artist": "Alizée",
+   "artists": [
+    "Alizée"
+   ],
+   "album": "Mes courants électriques",
+   "year": 2003,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 307.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c337465f45.m4a",
+   "cover": "library/covers/c337465f45.jpg",
+   "color": "#4f5663",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:03:05Z",
+   "mime": "audio/mp4",
+   "size": 4976285,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:sITGRWF1F5o",
+   "story": "library/stories/c337465f45.jpg"
+  },
+  {
+   "id": "dbeb2f6cb3",
+   "title": "Moi... Lolita",
+   "artist": "Alizée",
+   "artists": [
+    "Alizée"
+   ],
+   "album": "Gourmandises",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 264.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/dbeb2f6cb3.m4a",
+   "cover": "library/covers/dbeb2f6cb3.jpg",
+   "color": "#eb1434",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:02:52Z",
+   "mime": "audio/mp4",
+   "size": 4275927,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:TYcGedAkXio",
+   "story": "library/stories/dbeb2f6cb3.jpg"
+  },
+  {
+   "id": "53384cb8d9",
+   "title": "Les choses qu'on fait",
+   "artist": "Vitaa",
+   "artists": [
+    "Vitaa"
+   ],
+   "album": "Charlotte",
+   "year": 2023,
+   "genre": "Pop",
+   "subgenre": "French Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/53384cb8d9.mp3",
+   "cover": "library/covers/53384cb8d9.jpg",
+   "color": "#b57c47",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:02:39Z",
+   "mime": "audio/mpeg",
+   "size": 4820690,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:s1Vd6jCBOJU",
+   "story": "library/stories/53384cb8d9.jpg"
+  },
+  {
+   "id": "5be04016c4",
+   "title": "Vitaa Ma sœur",
+   "artist": "Marie Petitjean",
+   "artists": [
+    "Marie Petitjean"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5be04016c4.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:02:24Z",
+   "mime": "audio/mp4",
+   "size": 4352472,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:DDeflXigpgc",
+   "story": "library/stories/5be04016c4.jpg"
+  },
+  {
+   "id": "1eb0f18365",
+   "title": "De l'or",
+   "artist": "Vitaa, Slimane",
+   "artists": [
+    "Vitaa",
+    "Slimane"
+   ],
+   "album": "VersuS - CHAPITRE II",
+   "year": 2020,
+   "genre": "Other",
+   "subgenre": "Французская поп-музыка",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.98,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1eb0f18365.m4a",
+   "cover": "library/covers/1eb0f18365.jpg",
+   "color": "#164279",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:02:15Z",
+   "mime": "audio/mp4",
+   "size": 3705145,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:bye2rLqQarQ",
+   "story": "library/stories/1eb0f18365.jpg"
+  },
+  {
+   "id": "620de8f55b",
+   "title": "Avant Toi",
+   "artist": "Vitaa, Amel Bent",
+   "artists": [
+    "Vitaa",
+    "Amel Bent"
+   ],
+   "album": "Ici Et Maintenant",
+   "year": 2013,
+   "genre": "R&B",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 188,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/620de8f55b.m4a",
+   "cover": "library/covers/620de8f55b.jpg",
+   "color": "#00ff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:02:02Z",
+   "mime": "audio/mp4",
+   "size": 3554936,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:-BbH4EMBf3o",
+   "story": "library/stories/620de8f55b.jpg"
+  },
+  {
+   "id": "e7d91b49db",
+   "title": "Confessions nocturnes",
+   "artist": "Diam's, Vitaa",
+   "artists": [
+    "Diam's",
+    "Vitaa"
+   ],
+   "album": "Confessions Nocturnes / Big Up",
+   "year": 2006,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "tr",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 164,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 322.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e7d91b49db.m4a",
+   "cover": "library/covers/e7d91b49db.jpg",
+   "color": "#8f008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:01:52Z",
+   "mime": "audio/mp4",
+   "size": 5214378,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:Nt0Ti0z7uNM",
+   "story": "library/stories/e7d91b49db.jpg"
+  },
+  {
+   "id": "254eab08b0",
+   "title": "Un peu de rêve",
+   "artist": "Vitaa, Claudio Capeo",
+   "artists": [
+    "Vitaa",
+    "Claudio Capeo"
+   ],
+   "album": "Just Me Myself & moi-même",
+   "year": 2017,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 176,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/254eab08b0.m4a",
+   "cover": "library/covers/254eab08b0.jpg",
+   "color": "#e8f10e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:01:31Z",
+   "mime": "audio/mp4",
+   "size": 3600760,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:eLztNgSlE1c",
+   "story": "library/stories/254eab08b0.jpg"
+  },
+  {
+   "id": "69e5362a36",
+   "title": "Ça les dérange",
+   "artist": "Vitaa, JUL",
+   "artists": [
+    "Vitaa",
+    "JUL"
+   ],
+   "album": "Ça les dérange",
+   "year": 2016,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 192.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/69e5362a36.m4a",
+   "cover": "library/covers/69e5362a36.jpg",
+   "color": "#0055ff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:01:17Z",
+   "mime": "audio/mp4",
+   "size": 3121203,
+   "storage": "release",
+   "lufs": -13.2,
+   "gain": -0.8,
+   "via": "audio",
+   "fileKey": "yt:qv1QGuU4-44",
+   "story": "library/stories/69e5362a36.jpg"
+  },
+  {
+   "id": "1e81529a30",
+   "title": "Game Over",
+   "artist": "Vitaa, Maître Gims, GIMS",
+   "artists": [
+    "Vitaa",
+    "Maître Gims",
+    "GIMS"
+   ],
+   "album": "Ici et maintenant",
+   "year": 2013,
+   "genre": "R&B",
+   "subgenre": "R&B и соул",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 196.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1e81529a30.m4a",
+   "cover": "library/covers/1e81529a30.jpg",
+   "color": "#80ff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:01:06Z",
+   "mime": "audio/mp4",
+   "size": 3182442,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:SXffTGOLXRE",
+   "story": "library/stories/1e81529a30.jpg"
+  },
+  {
+   "id": "53d7111c1b",
+   "title": "Je te le donne",
+   "artist": "Vitaa, Slimane",
+   "artists": [
+    "Vitaa",
+    "Slimane"
+   ],
+   "album": "Just Me Myself & moi-même",
+   "year": 2018,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/53d7111c1b.mp3",
+   "cover": "library/covers/53d7111c1b.jpg",
+   "color": "#e8f10e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:00:46Z",
+   "mime": "audio/mpeg",
+   "size": 5616768,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:T1t9oHMjKto",
+   "story": "library/stories/53d7111c1b.jpg"
+  },
+  {
+   "id": "9d2006365b",
+   "title": "A fleur de toi",
+   "artist": "Vitaa",
+   "artists": [
+    "Vitaa"
+   ],
+   "album": "À fleur de toi",
+   "year": 2006,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "tr",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 266.66,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9d2006365b.m4a",
+   "cover": "library/covers/9d2006365b.jpg",
+   "color": "#eded12",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:00:12Z",
+   "mime": "audio/mp4",
+   "size": 4313489,
+   "storage": "release",
+   "lufs": -16.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:0lUKJ0Om9Jc",
+   "story": "library/stories/9d2006365b.jpg"
+  },
+  {
+   "id": "aa87e1507e",
+   "title": "Nos vies",
+   "artist": "Zaz",
+   "artists": [
+    "Zaz"
+   ],
+   "album": "Effet miroir",
+   "year": 2018,
+   "genre": "Other",
+   "subgenre": "Французская поп-музыка",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/aa87e1507e.m4a",
+   "cover": "library/covers/aa87e1507e.jpg",
+   "color": "#37787b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T06:00:00Z",
+   "mime": "audio/mp4",
+   "size": 3553345,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:UpQ0UJmxLCs",
+   "story": "library/stories/aa87e1507e.jpg"
+  },
+  {
+   "id": "bb78a70a10",
+   "title": "Il Comico (Sai Che Risate)",
+   "artist": "Cesare Cremonini",
+   "artists": [
+    "Cesare Cremonini"
+   ],
+   "album": "La teoria dei colori",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 259.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bb78a70a10.m4a",
+   "cover": "library/covers/bb78a70a10.jpg",
+   "color": "#e41641",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:59:50Z",
+   "mime": "audio/mp4",
+   "size": 4190989,
+   "storage": "release",
+   "lufs": -6.4,
+   "gain": -7.6,
+   "via": "audio",
+   "fileKey": "yt:fDcksoaD59s",
+   "story": "library/stories/bb78a70a10.jpg"
+  },
+  {
+   "id": "cc5a30c7c4",
+   "title": "GreyGoose",
+   "artist": "Cesare Cremonini",
+   "artists": [
+    "Cesare Cremonini"
+   ],
+   "album": "Logico",
+   "year": 2014,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 218.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cc5a30c7c4.m4a",
+   "cover": "library/covers/cc5a30c7c4.jpg",
+   "color": "#0ca29c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:59:39Z",
+   "mime": "audio/mp4",
+   "size": 3529008,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:CjrepFh_7xo",
+   "story": "library/stories/cc5a30c7c4.jpg"
+  },
+  {
+   "id": "803d6aebf1",
+   "title": "Buon Viaggio (Share The Love)",
+   "artist": "Cesare Cremonini",
+   "artists": [
+    "Cesare Cremonini"
+   ],
+   "album": "Più Che Logico (Live)",
+   "year": 2015,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 207.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/803d6aebf1.m4a",
+   "cover": "library/covers/803d6aebf1.jpg",
+   "color": "#6f6f6f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:59:28Z",
+   "mime": "audio/mp4",
+   "size": 3353926,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:6Jt-94fzWhM",
+   "story": "library/stories/803d6aebf1.jpg"
+  },
+  {
+   "id": "951c2d0759",
+   "title": "Latin Lover",
+   "artist": "Cesare Cremonini",
+   "artists": [
+    "Cesare Cremonini"
+   ],
+   "album": "Bagus",
+   "year": 2002,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 180,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/951c2d0759.m4a",
+   "cover": "library/covers/951c2d0759.jpg",
+   "color": "#a37154",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:59:17Z",
+   "mime": "audio/mp4",
+   "size": 3800089,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:tPQK3bLIWUw",
+   "story": "library/stories/951c2d0759.jpg"
+  },
+  {
+   "id": "7896d8f193",
+   "title": "CESARE CREMONINI - 50 Special RadioItaliaLive Il Concerto",
+   "artist": "Radio Italia - Solo musica Italiana",
+   "artists": [
+    "Radio Italia - Solo musica Italiana"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7896d8f193.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:59:07Z",
+   "mime": "audio/mp4",
+   "size": 3610129,
+   "storage": "release",
+   "lufs": -20.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:_NMXK4bI4vs",
+   "story": "library/stories/7896d8f193.jpg"
+  },
+  {
+   "id": "e6f0f85f1d",
+   "title": "Marmellata #25",
+   "artist": "Cesare Cremonini",
+   "artists": [
+    "Cesare Cremonini"
+   ],
+   "album": "Maggese",
+   "year": 2005,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 282.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e6f0f85f1d.m4a",
+   "cover": "library/covers/e6f0f85f1d.jpg",
+   "color": "#b2743e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:58:58Z",
+   "mime": "audio/mp4",
+   "size": 4572962,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:-u5V0PgaHbY",
+   "story": "library/stories/e6f0f85f1d.jpg"
+  },
+  {
+   "id": "0e787b59bf",
+   "title": "Nessuno Vuole Essere Robin",
+   "artist": "Cesare Cremonini",
+   "artists": [
+    "Cesare Cremonini"
+   ],
+   "album": "Possibili scenari",
+   "year": 2017,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 138,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 284.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0e787b59bf.m4a",
+   "cover": "library/covers/0e787b59bf.jpg",
+   "color": "#321a75",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:58:47Z",
+   "mime": "audio/mp4",
+   "size": 4602658,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:vDadsGESO8Q",
+   "story": "library/stories/0e787b59bf.jpg"
+  },
+  {
+   "id": "36d5091864",
+   "title": "Poetica",
+   "artist": "Cesare Cremonini",
+   "artists": [
+    "Cesare Cremonini"
+   ],
+   "album": "Possibili scenari",
+   "year": 2017,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 293.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/36d5091864.m4a",
+   "cover": "library/covers/36d5091864.jpg",
+   "color": "#321a75",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:58:36Z",
+   "mime": "audio/mp4",
+   "size": 4756138,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:PfaCpwG6Euc",
+   "story": "library/stories/36d5091864.jpg"
+  },
+  {
+   "id": "cff1eb6867",
+   "title": "Logico #1",
+   "artist": "Cesare Cremonini",
+   "artists": [
+    "Cesare Cremonini"
+   ],
+   "album": "Logico",
+   "year": 2014,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 283.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cff1eb6867.m4a",
+   "cover": "library/covers/cff1eb6867.jpg",
+   "color": "#0ca29c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:58:26Z",
+   "mime": "audio/mp4",
+   "size": 4594500,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:YlncQ5wSSfg",
+   "story": "library/stories/cff1eb6867.jpg"
+  },
+  {
+   "id": "e65bed4f39",
+   "title": "La Nuova Stella Di Broadway",
+   "artist": "Cesare Cremonini",
+   "artists": [
+    "Cesare Cremonini"
+   ],
+   "album": "La teoria dei colori",
+   "year": 2012,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 268.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e65bed4f39.m4a",
+   "cover": "library/covers/e65bed4f39.jpg",
+   "color": "#e41641",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:58:14Z",
+   "mime": "audio/mp4",
+   "size": 4340828,
+   "storage": "release",
+   "lufs": -6.9,
+   "gain": -7.1,
+   "via": "audio",
+   "fileKey": "yt:tyhL-dlkYTc",
+   "story": "library/stories/e65bed4f39.jpg"
+  },
+  {
+   "id": "b435f5ad1d",
+   "title": "Smoking Beats - \"Yellow Fever\"(Fela Kuti) y \"Na Cadência do Samba\"(Ataulfo Alves)",
+   "artist": "PlanetaCabezon",
+   "artists": [
+    "PlanetaCabezon"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 373.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b435f5ad1d.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:55:47Z",
+   "mime": "audio/mp4",
+   "size": 6040538,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:cPmc13GxFvU",
+   "story": "library/stories/b435f5ad1d.jpg"
+  },
+  {
+   "id": "0b346cd439",
+   "title": "Fela Kuti - Roforofo fight",
+   "artist": "aseaoffaces",
+   "artists": [
+    "aseaoffaces"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 942.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0b346cd439.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:55:38Z",
+   "mime": "audio/mp4",
+   "size": 15235867,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:7tM0RE5yq5A",
+   "story": "library/stories/0b346cd439.jpg"
+  },
+  {
+   "id": "f6760fc08f",
+   "title": "Expensive Shit",
+   "artist": "Fela Kuti, Afrika 70",
+   "artists": [
+    "Fela Kuti",
+    "Afrika 70"
+   ],
+   "album": "The Best of the Black President 2",
+   "year": 1975,
+   "genre": "Other",
+   "subgenre": "Afro-Beat",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 123,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 793.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f6760fc08f.m4a",
+   "cover": "library/covers/f6760fc08f.jpg",
+   "color": "#7a7875",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:55:21Z",
+   "mime": "audio/mp4",
+   "size": 12829574,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:qBC2Qm5FE-Q",
+   "story": "library/stories/f6760fc08f.jpg"
+  },
+  {
+   "id": "01344c2332",
+   "title": "Sorrow Tears and Blood",
+   "artist": "Fela Kuti, Afrika 70",
+   "artists": [
+    "Fela Kuti",
+    "Afrika 70"
+   ],
+   "album": "The Best of The Black President",
+   "year": 1977,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "sad",
+    "motivational",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.35,
+   "danceability": 0.4,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 615.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/01344c2332.m4a",
+   "cover": "library/covers/01344c2332.jpg",
+   "color": "#8f0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:55:04Z",
+   "mime": "audio/mp4",
+   "size": 9962501,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:bRZRu4zmc0k",
+   "story": "library/stories/01344c2332.jpg"
+  },
+  {
+   "id": "cc181a5e54",
+   "title": "Shakara (Oloje)",
+   "artist": "Fela Kuti, Afrika 70",
+   "artists": [
+    "Fela Kuti",
+    "Afrika 70"
+   ],
+   "album": "Shakara",
+   "year": 1972,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 805.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cc181a5e54.m4a",
+   "cover": "library/covers/cc181a5e54.jpg",
+   "color": "#8f0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:54:52Z",
+   "mime": "audio/mp4",
+   "size": 13032352,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:vJ4O5j0mTUk",
+   "story": "library/stories/cc181a5e54.jpg"
+  },
+  {
+   "id": "4d7a7cdb62",
+   "title": "Lady",
+   "artist": "Fela Kuti",
+   "artists": [
+    "Fela Kuti"
+   ],
+   "album": "The Best of The Black President",
+   "year": 1972,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "party",
+    "motivational",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 828.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4d7a7cdb62.m4a",
+   "cover": "library/covers/4d7a7cdb62.jpg",
+   "color": "#8f0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:54:29Z",
+   "mime": "audio/mp4",
+   "size": 13398462,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:3OmTc11etYQ",
+   "story": "library/stories/4d7a7cdb62.jpg"
+  },
+  {
+   "id": "9508a9b870",
+   "title": "Get Up, Stand Up",
+   "artist": "Bob Marley, The Wailers, Bob Marley & The Wailers",
+   "artists": [
+    "Bob Marley",
+    "The Wailers",
+    "Bob Marley & The Wailers"
+   ],
+   "album": "Gold: Bob Marley and the Wailers",
+   "year": 1973,
+   "genre": "Other",
+   "subgenre": "Reggae",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 156,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 197.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9508a9b870.m4a",
+   "cover": "library/covers/9508a9b870.jpg",
+   "color": "#c77c38",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:54:04Z",
+   "mime": "audio/mp4",
+   "size": 3198625,
+   "storage": "release",
+   "lufs": -11.0,
+   "gain": -3.0,
+   "via": "audio",
+   "fileKey": "yt:KP0V15PgFaQ",
+   "story": "library/stories/9508a9b870.jpg"
+  },
+  {
+   "id": "5a80a8384f",
+   "title": "Stir It Up",
+   "artist": "Bob Marley, The Wailers, Bob Marley & The Wailers",
+   "artists": [
+    "Bob Marley",
+    "The Wailers",
+    "Bob Marley & The Wailers"
+   ],
+   "album": "Stir It Up",
+   "year": 1973,
+   "genre": "Other",
+   "subgenre": "Reggae",
+   "moods": [
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 147,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 191.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5a80a8384f.m4a",
+   "cover": "library/covers/5a80a8384f.jpg",
+   "color": "#b3694c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:53:49Z",
+   "mime": "audio/mp4",
+   "size": 3102836,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:X_kYHhWDk1k",
+   "story": "library/stories/5a80a8384f.jpg"
+  },
+  {
+   "id": "78ddf81071",
+   "title": "Buffalo Soldier",
+   "artist": "Bob Marley, The Wailers, Bob Marley & The Wailers",
+   "artists": [
+    "Bob Marley",
+    "The Wailers",
+    "Bob Marley & The Wailers"
+   ],
+   "album": "Legend – The Best Of Bob Marley & The Wailers",
+   "year": 1984,
+   "genre": "Other",
+   "subgenre": "Reggae",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 255.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/78ddf81071.m4a",
+   "cover": "library/covers/78ddf81071.jpg",
+   "color": "#c77c38",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:53:34Z",
+   "mime": "audio/mp4",
+   "size": 4139701,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:dBWTZF38Hxc",
+   "story": "library/stories/78ddf81071.jpg"
+  },
+  {
+   "id": "984274406b",
+   "title": "Jamming",
+   "artist": "Bob Marley, The Wailers, Bob Marley & The Wailers",
+   "artists": [
+    "Bob Marley",
+    "The Wailers",
+    "Bob Marley & The Wailers"
+   ],
+   "album": "Legend – The Best Of Bob Marley & The Wailers",
+   "year": 1977,
+   "genre": "Other",
+   "subgenre": "Reggae",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 123,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/984274406b.m4a",
+   "cover": "library/covers/984274406b.jpg",
+   "color": "#c77c38",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:53:13Z",
+   "mime": "audio/mp4",
+   "size": 3452850,
+   "storage": "release",
+   "lufs": -17.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:7kyg6F-E4fg",
+   "story": "library/stories/984274406b.jpg"
+  },
+  {
+   "id": "0e3b197ee3",
+   "title": "Could You Be Loved",
+   "artist": "Bob Marley, Bob Marley & The Wailers",
+   "artists": [
+    "Bob Marley",
+    "Bob Marley & The Wailers"
+   ],
+   "album": "Uprising",
+   "year": 1980,
+   "genre": "Other",
+   "subgenre": "Reggae",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 207,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0e3b197ee3.m4a",
+   "cover": "library/covers/0e3b197ee3.jpg",
+   "color": "#ffca00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:52:47Z",
+   "mime": "audio/mp4",
+   "size": 3835044,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:zBqW6yKz8WA",
+   "story": "library/stories/0e3b197ee3.jpg"
+  },
+  {
+   "id": "cd64dcd433",
+   "title": "Is This Love",
+   "artist": "Bob Marley, The Wailers, Bob Marley & The Wailers",
+   "artists": [
+    "Bob Marley",
+    "The Wailers",
+    "Bob Marley & The Wailers"
+   ],
+   "album": "Legend – The Best Of Bob Marley & The Wailers",
+   "year": 1984,
+   "genre": "Other",
+   "subgenre": "Reggae",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 122,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cd64dcd433.m4a",
+   "cover": "library/covers/cd64dcd433.jpg",
+   "color": "#c77c38",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:52:37Z",
+   "mime": "audio/mp4",
+   "size": 3757310,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:co2FK0WbXX0",
+   "story": "library/stories/cd64dcd433.jpg"
+  },
+  {
+   "id": "8407c9b604",
+   "title": "Redemption Song",
+   "artist": "Bob Marley, Bob Marley & The Wailers",
+   "artists": [
+    "Bob Marley",
+    "Bob Marley & The Wailers"
+   ],
+   "album": "Uprising",
+   "year": 1980,
+   "genre": "Other",
+   "subgenre": "Reggae",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 115,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8407c9b604.m4a",
+   "cover": "library/covers/8407c9b604.jpg",
+   "color": "#ffca00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:52:26Z",
+   "mime": "audio/mp4",
+   "size": 3779140,
+   "storage": "release",
+   "lufs": -14.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:1A95dcLxAuA",
+   "story": "library/stories/8407c9b604.jpg"
+  },
+  {
+   "id": "1ac9451856",
+   "title": "No Woman No Cry",
+   "artist": "Bob Marley, The Wailers, Bob Marley & The Wailers",
+   "artists": [
+    "Bob Marley",
+    "The Wailers",
+    "Bob Marley & The Wailers"
+   ],
+   "album": "Natty Dread (2013 Remaster)",
+   "year": 1974,
+   "genre": "Other",
+   "subgenre": "Roots Reggae",
+   "moods": [
+    "sad",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 98,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 447.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1ac9451856.m4a",
+   "cover": "library/covers/1ac9451856.jpg",
+   "color": "#af683c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:52:16Z",
+   "mime": "audio/mp4",
+   "size": 7237291,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:S1fdlileZyk",
+   "story": "library/stories/1ac9451856.jpg"
+  },
+  {
+   "id": "30c5e3b916",
+   "title": "Three Little Birds",
+   "artist": "Bob Marley, The Wailers, Bob Marley & The Wailers",
+   "artists": [
+    "Bob Marley",
+    "The Wailers",
+    "Bob Marley & The Wailers"
+   ],
+   "album": "Legend – The Best Of Bob Marley & The Wailers",
+   "year": 1984,
+   "genre": "Other",
+   "subgenre": "Reggae",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 148,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/30c5e3b916.m4a",
+   "cover": "library/covers/30c5e3b916.jpg",
+   "color": "#c77c38",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:52:02Z",
+   "mime": "audio/mp4",
+   "size": 3109632,
+   "storage": "release",
+   "lufs": -17.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:MUNNRAdizz0",
+   "story": "library/stories/30c5e3b916.jpg"
+  },
   {
    "id": "86056ebe47",
    "title": "Silencio",
