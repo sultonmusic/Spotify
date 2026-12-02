@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T04:23:07Z",
- "count": 2181,
+ "updatedAt": "2026-12-02T05:09:46Z",
+ "count": 2248,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -1152,7 +1152,9 @@
    "youtubeMusic": "https://music.youtube.com/channel/UCLx8m3I4zQAQc0tdASjdAfw"
   },
   "Sean Paul": {
-   "aliases": [],
+   "aliases": [
+    "Sean Paul ("
+   ],
    "verified": true,
    "deezerId": 266523712,
    "deezer": "https://www.deezer.com/artist/266523712",
@@ -10818,7 +10820,9 @@
    "ytPhotoChecked": "2026-12-01T20:18:47Z"
   },
   "Amr Diab": {
-   "aliases": [],
+   "aliases": [
+    "AMR DIAB"
+   ],
    "verified": true,
    "deezerId": 99345,
    "itunesId": 15869915,
@@ -11617,7 +11621,8 @@
   },
   "Shreya Ghoshal": {
    "aliases": [
-    "SHREYA GHOSHAL"
+    "SHREYA GHOSHAL",
+    "Shreya Ghosal"
    ],
    "verified": true,
    "deezerId": 98371,
@@ -11722,7 +11727,10 @@
    "youtubeMusic": "https://music.youtube.com/channel/UCRQgqV5VW2GKp8u5-hlqJvw"
   },
   "Rahat Fateh Ali Khan": {
-   "aliases": [],
+   "aliases": [
+    "RAHAT FATEH ALI KHAN",
+    "Nusrat Fateh Ali Khan"
+   ],
    "verified": true,
    "itunesId": 136221927,
    "apple": "https://music.apple.com/us/artist/rahat-fateh-ali-khan/136221927",
@@ -11793,7 +11801,9 @@
    "youtubeMusic": "https://music.youtube.com/channel/UCPexK6Vq8vDGf_ldYFFbnIg"
   },
   "Gulzar": {
-   "aliases": [],
+   "aliases": [
+    "GULZAR"
+   ],
    "verified": true,
    "deezerId": 129471,
    "deezer": "https://www.deezer.com/artist/129471",
@@ -11972,7 +11982,9 @@
    "youtubeMusic": "https://music.youtube.com/channel/UCD1yqtH3tB9pstyoJFpHl_w"
   },
   "Shankar Mahadevan": {
-   "aliases": [],
+   "aliases": [
+    "Shanker Mahadevan"
+   ],
    "verified": true,
    "deezerId": 71794,
    "deezer": "https://www.deezer.com/artist/71794",
@@ -12814,7 +12826,17 @@
   },
   "Kavita Krishnamurthy": {
    "aliases": [],
-   "verified": false
+   "verified": true,
+   "deezerId": 106729,
+   "itunesId": 14291615,
+   "deezer": "https://www.deezer.com/artist/106729",
+   "apple": "https://music.apple.com/ru/artist/kavita-krishnamurthy/14291615",
+   "image": "library/artists/kavita-krishnamurthy.jpg",
+   "color": "#757067",
+   "checked": "2026-12-02T05:03:55Z",
+   "verifiedAt": "2026-12-02T05:03:55Z",
+   "fans": 15132,
+   "albums": 414
   },
   "Amar Arshi": {
    "aliases": [],
@@ -13414,9 +13436,3128 @@
    "verifiedAt": "2026-12-02T04:20:03Z",
    "fans": 86275,
    "albums": 82
+  },
+  "Yanni": {
+   "aliases": [],
+   "verified": true,
+   "itunesId": 17971,
+   "apple": "https://music.apple.com/us/artist/yanni/17971",
+   "checked": "2026-12-02T04:43:15Z",
+   "verifiedAt": "2026-12-02T04:43:15Z",
+   "deezerId": 494,
+   "deezer": "https://www.deezer.com/artist/494",
+   "image": "library/artists/yanni.jpg",
+   "color": "#9c7163",
+   "fans": 171150,
+   "albums": 38
+  },
+  "Arash Ghamkhar": {
+   "aliases": [],
+   "verified": false
+  },
+  "Arash": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 593,
+   "itunesId": 49315081,
+   "deezer": "https://www.deezer.com/artist/593",
+   "apple": "https://music.apple.com/us/artist/arash/49315081",
+   "image": "library/artists/arash.jpg",
+   "color": "#bd6642",
+   "checked": "2026-12-02T04:48:02Z",
+   "verifiedAt": "2026-12-02T04:48:02Z",
+   "fans": 111839,
+   "albums": 45
+  },
+  "Helena": {
+   "aliases": [
+    "Helena ("
+   ],
+   "verified": true,
+   "deezerId": 16966,
+   "deezer": "https://www.deezer.com/artist/16966",
+   "image": "library/artists/helena.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-12-02T04:48:13Z",
+   "verifiedAt": "2026-12-02T04:48:13Z",
+   "fans": 5467,
+   "albums": 64
+  },
+  "Shaggy": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 461,
+   "deezer": "https://www.deezer.com/artist/461",
+   "image": "library/artists/shaggy.jpg",
+   "color": "#886964",
+   "checked": "2026-12-02T04:49:15Z",
+   "verifiedAt": "2026-12-02T04:49:15Z",
+   "fans": 877804,
+   "albums": 141
+  },
+  "Rebecca": {
+   "aliases": [
+    "REBECCA"
+   ],
+   "verified": true,
+   "deezerId": 134317112,
+   "deezer": "https://www.deezer.com/artist/134317112",
+   "image": "library/artists/rebecca.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-12-02T04:49:26Z",
+   "verifiedAt": "2026-12-02T04:49:26Z",
+   "fans": 280,
+   "albums": 139
+  },
+  "Bshara Shammas": {
+   "aliases": [],
+   "verified": false
+  },
+  "Ihab's": {
+   "aliases": [],
+   "verified": false
+  },
+  "Mohamed El Abassy": {
+   "aliases": [],
+   "verified": false
+  },
+  "CHAABI - World Mix": {
+   "aliases": [],
+   "verified": false
+  },
+  "Saad Lamjarred Ghaltana": {
+   "aliases": [],
+   "verified": false
+  },
+  "VISHAL BHARDWAJ": {
+   "aliases": [
+    "Vishal Bhardwaj"
+   ],
+   "verified": true,
+   "deezerId": 114545,
+   "deezer": "https://www.deezer.com/artist/114545",
+   "image": "library/artists/vishal-bhardwaj.jpg",
+   "color": "#24127d",
+   "checked": "2026-12-02T05:02:58Z",
+   "verifiedAt": "2026-12-02T05:02:58Z",
+   "fans": 690,
+   "albums": 147
+  },
+  "Sajid-Wajid": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4694401,
+   "deezer": "https://www.deezer.com/artist/4694401",
+   "image": "library/artists/sajid-wajid.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-12-02T05:03:08Z",
+   "verifiedAt": "2026-12-02T05:03:08Z",
+   "fans": 146,
+   "albums": 116
+  },
+  "Amitabh Bhattacharya": {
+   "aliases": [],
+   "verified": false
+  },
+  "K.K": {
+   "aliases": [
+    "K.K."
+   ],
+   "verified": true,
+   "deezerId": 194882,
+   "deezer": "https://www.deezer.com/artist/194882",
+   "image": "library/artists/k-k.jpg",
+   "color": "#0d4d82",
+   "checked": "2026-12-02T05:03:55Z",
+   "verifiedAt": "2026-12-02T05:03:55Z",
+   "fans": 6849,
+   "albums": 137
+  },
+  "The Pussycat Dolls": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 83,
+   "deezer": "https://www.deezer.com/artist/83",
+   "image": "library/artists/the-pussycat-dolls.jpg",
+   "color": "#8f0084",
+   "checked": "2026-12-02T05:04:52Z",
+   "verifiedAt": "2026-12-02T05:04:52Z",
+   "fans": 1129778,
+   "albums": 28
+  },
+  "Javed Ali": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 291752,
+   "deezer": "https://www.deezer.com/artist/291752",
+   "image": "library/artists/javed-ali.jpg",
+   "color": "#90756d",
+   "checked": "2026-12-02T05:05:13Z",
+   "verifiedAt": "2026-12-02T05:05:13Z",
+   "fans": 12333,
+   "albums": 493
+  },
+  "Chinmayi": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 438298,
+   "deezer": "https://www.deezer.com/artist/438298",
+   "image": "library/artists/chinmayi.jpg",
+   "color": "#886d58",
+   "checked": "2026-12-02T05:05:24Z",
+   "verifiedAt": "2026-12-02T05:05:24Z",
+   "fans": 6828,
+   "albums": 130
+  },
+  "Murtuza Khan": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4682842,
+   "deezer": "https://www.deezer.com/artist/4682842",
+   "image": "library/artists/murtuza-xan.jpg",
+   "color": "#c600ff",
+   "checked": "2026-12-02T05:05:24Z",
+   "verifiedAt": "2026-12-02T05:05:24Z",
+   "fans": 41,
+   "albums": 5
+  },
+  "Qadir Khan": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4682843,
+   "deezer": "https://www.deezer.com/artist/4682843",
+   "image": "library/artists/qadir-xan.jpg",
+   "color": "#1de2c2",
+   "checked": "2026-12-02T05:05:25Z",
+   "verifiedAt": "2026-12-02T05:05:25Z",
+   "fans": 142,
+   "albums": 7
+  },
+  "Anuradha": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4281024,
+   "deezer": "https://www.deezer.com/artist/4281024",
+   "image": "library/artists/anuradha.jpg",
+   "color": "#fbe804",
+   "checked": "2026-12-02T05:05:36Z",
+   "verifiedAt": "2026-12-02T05:05:36Z",
+   "fans": 159,
+   "albums": 75
+  },
+  "Anupama": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 455733,
+   "deezer": "https://www.deezer.com/artist/455733",
+   "image": "library/artists/anupama.jpg",
+   "color": "#745848",
+   "checked": "2026-12-02T05:05:36Z",
+   "verifiedAt": "2026-12-02T05:05:36Z",
+   "fans": 48,
+   "albums": 112
+  },
+  "Music Remastered ♪": {
+   "aliases": [],
+   "verified": false
+  },
+  "S.P. Balasubrahmanyam": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 99385,
+   "deezer": "https://www.deezer.com/artist/99385",
+   "image": "library/artists/s-p-balasubrahmanyam.jpg",
+   "color": "#b34e30",
+   "checked": "2026-12-02T05:06:24Z",
+   "verifiedAt": "2026-12-02T05:06:24Z",
+   "fans": 2399,
+   "albums": 193
+  },
+  "Suresh Peters": {
+   "aliases": [],
+   "verified": false
+  },
+  "Shahul Hameed": {
+   "aliases": [],
+   "verified": false
+  },
+  "Noel James": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 542336,
+   "deezer": "https://www.deezer.com/artist/542336",
+   "image": "library/artists/noel-james.jpg",
+   "color": "#9418cf",
+   "checked": "2026-12-02T05:07:50Z",
+   "verifiedAt": "2026-12-02T05:07:50Z",
+   "fans": 15,
+   "albums": 4
   }
  },
  "songs": [
+  {
+   "id": "1e6bc4e32a",
+   "title": "Pyar Kiya To Darna Kya",
+   "artist": "Lata Mangeshkar",
+   "artists": [
+    "Lata Mangeshkar"
+   ],
+   "album": "Mughal - E - Azam (Colour) (Original Motion Picture Soundtrack)",
+   "year": 1960,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 99,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 381.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1e6bc4e32a.m4a",
+   "cover": "library/covers/1e6bc4e32a.jpg",
+   "color": "#fb8704",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:09:46Z",
+   "mime": "audio/mp4",
+   "size": 6164887,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:_XM8CH5Vb9I",
+   "story": "library/stories/1e6bc4e32a.jpg"
+  },
+  {
+   "id": "cdfad4eaba",
+   "title": "Ajeeb Dastaan Hai Yeh",
+   "artist": "Lata Mangeshkar",
+   "artists": [
+    "Lata Mangeshkar"
+   ],
+   "album": "Lata - Meri Aawaaz Hi Pehchaan Hai",
+   "year": 1997,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 99,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 297.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cdfad4eaba.m4a",
+   "cover": "library/covers/cdfad4eaba.jpg",
+   "color": "#9b7364",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:08:49Z",
+   "mime": "audio/mp4",
+   "size": 4808077,
+   "storage": "release",
+   "lufs": -16.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Sew3ggBOkLo",
+   "story": "library/stories/cdfad4eaba.jpg"
+  },
+  {
+   "id": "a14df001de",
+   "title": "Lag Ja Gale Se Phir",
+   "artist": "Lata Mangeshkar",
+   "artists": [
+    "Lata Mangeshkar"
+   ],
+   "album": "Woh Kaun Thi? (Original Motion Picture Soundtrack)",
+   "year": 1949,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 131,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 257.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a14df001de.m4a",
+   "cover": "library/covers/a14df001de.jpg",
+   "color": "#dd3122",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:08:19Z",
+   "mime": "audio/mp4",
+   "size": 4168203,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:gI7hyn18Xn8",
+   "story": "library/stories/a14df001de.jpg"
+  },
+  {
+   "id": "9de89b7475",
+   "title": "Urvashi Uravashi (Tamil)",
+   "artist": "A. R. Rahman, Suresh Peters, Shahul Hameed, Noel James, Shankar Mahadevan",
+   "artists": [
+    "A. R. Rahman",
+    "Suresh Peters",
+    "Shahul Hameed",
+    "Noel James",
+    "Shankar Mahadevan"
+   ],
+   "album": "Humse Hai Muqabala (Original Motion Picture Soundtrack)",
+   "year": 1994,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 339.42,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9de89b7475.mp3",
+   "cover": "library/covers/9de89b7475.jpg",
+   "color": "#b86a44",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:07:53Z",
+   "mime": "audio/mpeg",
+   "size": 8147785,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:P9E5IxNkIHk",
+   "story": "library/stories/9de89b7475.jpg"
+  },
+  {
+   "id": "5ad878722d",
+   "title": "Premika Ne Pyar Se (8K) | Hum Se Hai Muqabala | Prabhu Deva, Nagma | A.R. Rahman | Evergreen Hit",
+   "artist": "A. R. Rahman",
+   "artists": [
+    "A. R. Rahman"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 291.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5ad878722d.mp3",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:07:02Z",
+   "mime": "audio/mpeg",
+   "size": 6990529,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:6NxkEZzra4g",
+   "story": "library/stories/5ad878722d.jpg"
+  },
+  {
+   "id": "1618e53ee7",
+   "title": "Roja Jaaneman",
+   "artist": "A. R. Rahman, S.P. Balasubrahmanyam",
+   "artists": [
+    "A. R. Rahman",
+    "S.P. Balasubrahmanyam"
+   ],
+   "album": "The Essential Hits of A R Rahman",
+   "year": 2010,
+   "genre": "Soundtrack",
+   "subgenre": "Films/Games",
+   "moods": [
+    "romantic",
+    "dreamy",
+    "calm"
+   ],
+   "language": "uz",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 91,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 181.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1618e53ee7.m4a",
+   "cover": "library/covers/1618e53ee7.jpg",
+   "color": "#b42c37",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:06:28Z",
+   "mime": "audio/mp4",
+   "size": 2930488,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:PjiitGT4fUA",
+   "story": "library/stories/1618e53ee7.jpg"
+  },
+  {
+   "id": "736ebf7a92",
+   "title": "Maa Tujhe Salaam",
+   "artist": "A. R. Rahman",
+   "artists": [
+    "A. R. Rahman"
+   ],
+   "album": "Celebrating India (70 Glorious Years)",
+   "year": 1997,
+   "genre": "Pop",
+   "subgenre": "Indian Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 374.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/736ebf7a92.m4a",
+   "cover": "library/covers/736ebf7a92.jpg",
+   "color": "#c36733",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:06:20Z",
+   "mime": "audio/mp4",
+   "size": 6061183,
+   "storage": "release",
+   "lufs": -13.4,
+   "gain": -0.6,
+   "via": "audio",
+   "fileKey": "yt:8YNNGqJOFnM",
+   "story": "library/stories/736ebf7a92.jpg"
+  },
+  {
+   "id": "3663301aee",
+   "title": "Revival (Vande Mataram)",
+   "artist": "A. R. Rahman",
+   "artists": [
+    "A. R. Rahman"
+   ],
+   "album": "Vande Mataram",
+   "year": 1997,
+   "genre": "Other",
+   "subgenre": "Indian",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 458.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3663301aee.m4a",
+   "cover": "library/covers/3663301aee.jpg",
+   "color": "#ba322c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:06:06Z",
+   "mime": "audio/mp4",
+   "size": 7417164,
+   "storage": "release",
+   "lufs": -20.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:LE4dwGS_1q4",
+   "story": "library/stories/3663301aee.jpg"
+  },
+  {
+   "id": "ec88109505",
+   "title": "4K Remastered - Chaiyya Chaiyya | Shahrukh Khan, A R Rahman | Dil Se",
+   "artist": "Music Remastered ♪",
+   "artists": [
+    "Music Remastered ♪"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 406.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ec88109505.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:05:50Z",
+   "mime": "audio/mp4",
+   "size": 6575237,
+   "storage": "release",
+   "lufs": -16.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:K-pX4qwtAxA",
+   "story": "library/stories/ec88109505.jpg"
+  },
+  {
+   "id": "e0b67b52ad",
+   "title": "Dil Se Re (From \"Dil Se\")",
+   "artist": "A. R. Rahman, Anuradha, Anupama",
+   "artists": [
+    "A. R. Rahman",
+    "Anuradha",
+    "Anupama"
+   ],
+   "album": "Unforgettable Bollywood Love Songs, Vol. 6",
+   "year": 1998,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "uz",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 405.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e0b67b52ad.m4a",
+   "cover": "library/covers/e0b67b52ad.jpg",
+   "color": "#ee116e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:05:41Z",
+   "mime": "audio/mp4",
+   "size": 6562951,
+   "storage": "release",
+   "lufs": -17.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:GYRPYukYW8s",
+   "story": "library/stories/e0b67b52ad.jpg"
+  },
+  {
+   "id": "41c537f628",
+   "title": "Tere Bina",
+   "artist": "A. R. Rahman, Chinmayi, Murtuza Khan, Qadir Khan",
+   "artists": [
+    "A. R. Rahman",
+    "Chinmayi",
+    "Murtuza Khan",
+    "Qadir Khan"
+   ],
+   "album": "Guru (Original Motion Picture Soundtrack)",
+   "year": 2006,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 144,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 309.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/41c537f628.m4a",
+   "cover": "library/covers/41c537f628.jpg",
+   "color": "#a8744b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:05:31Z",
+   "mime": "audio/mp4",
+   "size": 5009396,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:Fi3GovijpWA",
+   "story": "library/stories/41c537f628.jpg"
+  },
+  {
+   "id": "11c1b75a22",
+   "title": "Kun Faya Kun",
+   "artist": "A. R. Rahman, Javed Ali, Mohit Chauhan",
+   "artists": [
+    "A. R. Rahman",
+    "Javed Ali",
+    "Mohit Chauhan"
+   ],
+   "album": "Rockstar (Original Motion Picture Soundtrack)",
+   "year": 2011,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "uz",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 470.5,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/11c1b75a22.m4a",
+   "cover": "library/covers/11c1b75a22.jpg",
+   "color": "#b4312d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:05:19Z",
+   "mime": "audio/mp4",
+   "size": 7610991,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:_fmA1RoHbzA",
+   "story": "library/stories/11c1b75a22.jpg"
+  },
+  {
+   "id": "9d04da5013",
+   "title": "Jai Ho! (You Are My Destiny)",
+   "artist": "A. R. Rahman, The Pussycat Dolls, Nicole Scherzinger",
+   "artists": [
+    "A. R. Rahman",
+    "The Pussycat Dolls",
+    "Nicole Scherzinger"
+   ],
+   "album": "Jai Ho! (You Are My Destiny) [feat. Nicole Scherzinger]",
+   "year": 2009,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9d04da5013.m4a",
+   "cover": "library/covers/9d04da5013.jpg",
+   "color": "#1d3972",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:04:57Z",
+   "mime": "audio/mp4",
+   "size": 3598589,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:pNtMTsdLZJ8",
+   "story": "library/stories/9d04da5013.jpg"
+  },
+  {
+   "id": "36070878ed",
+   "title": "Bijuria (Old Version)",
+   "artist": "Sonu Nigam",
+   "artists": [
+    "Sonu Nigam"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 253.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/36070878ed.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:04:29Z",
+   "mime": "audio/mp4",
+   "size": 4107619,
+   "storage": "release",
+   "lufs": -18.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:4snztLObSag",
+   "story": "library/stories/36070878ed.jpg"
+  },
+  {
+   "id": "499dceceb7",
+   "title": "Piyu Bole",
+   "artist": "Sonu Nigam, Shreya Ghoshal",
+   "artists": [
+    "Sonu Nigam",
+    "Shreya Ghoshal"
+   ],
+   "album": "Parineeta (Original Motion Picture Soundtrack)",
+   "year": 2005,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 265.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/499dceceb7.m4a",
+   "cover": "library/covers/499dceceb7.jpg",
+   "color": "#b46632",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:04:11Z",
+   "mime": "audio/mp4",
+   "size": 4288276,
+   "storage": "release",
+   "lufs": -17.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:rvnyVvSRAxs",
+   "story": "library/stories/499dceceb7.jpg"
+  },
+  {
+   "id": "74927f42d3",
+   "title": "Dola Re Dola (From \"Devdas\")",
+   "artist": "Kavita Krishnamurthy, Shreya Ghoshal, K.K",
+   "artists": [
+    "Kavita Krishnamurthy",
+    "Shreya Ghoshal",
+    "K.K"
+   ],
+   "album": "Devdas (Original Motion Picture Soundtrack)",
+   "year": 2002,
+   "genre": "Other",
+   "subgenre": "Болливуд",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 399.1,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/74927f42d3.m4a",
+   "cover": "library/covers/74927f42d3.jpg",
+   "color": "#b54228",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:04:01Z",
+   "mime": "audio/mp4",
+   "size": 6455523,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:6FpaObkgTEc",
+   "story": "library/stories/74927f42d3.jpg"
+  },
+  {
+   "id": "51048c584f",
+   "title": "Khairiyat (Bonus Track)",
+   "artist": "Pritam, Arijit Singh, Amitabh Bhattacharya",
+   "artists": [
+    "Pritam",
+    "Arijit Singh",
+    "Amitabh Bhattacharya"
+   ],
+   "album": "Chhichhore",
+   "year": 2019,
+   "genre": "Soundtrack",
+   "subgenre": "Films/Games",
+   "moods": [
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 270.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/51048c584f.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:03:42Z",
+   "mime": "audio/mp4",
+   "size": 4379620,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:q3HNo5a3ol4",
+   "story": "library/stories/51048c584f.jpg"
+  },
+  {
+   "id": "a228d577f4",
+   "title": "Mere Rashke Qamar (From \"Baadshaho\")",
+   "artist": "Rahat Fateh Ali Khan",
+   "artists": [
+    "Rahat Fateh Ali Khan"
+   ],
+   "album": "Ultimate Bollywood Love Songs",
+   "year": 2017,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.38,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a228d577f4.m4a",
+   "cover": "library/covers/a228d577f4.jpg",
+   "color": "#aa0b0d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:03:22Z",
+   "mime": "audio/mp4",
+   "size": 3565871,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:iyxByIhwrC0",
+   "story": "library/stories/a228d577f4.jpg"
+  },
+  {
+   "id": "906614bd62",
+   "title": "Tere Mast Mast Do Nain",
+   "artist": "Rahat Fateh Ali Khan, Sajid-Wajid",
+   "artists": [
+    "Rahat Fateh Ali Khan",
+    "Sajid-Wajid"
+   ],
+   "album": "Dabangg (Original Motion Picture Soundtrack)",
+   "year": 2010,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 357.98,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/906614bd62.m4a",
+   "cover": "library/covers/906614bd62.jpg",
+   "color": "#9c7346",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:03:12Z",
+   "mime": "audio/mp4",
+   "size": 5791220,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:QWaXpiQwtpI",
+   "story": "library/stories/906614bd62.jpg"
+  },
+  {
+   "id": "9939959e33",
+   "title": "DIL TO BACHCHA HAI",
+   "artist": "Rahat Fateh Ali Khan, Gulzar, VISHAL BHARDWAJ",
+   "artists": [
+    "Rahat Fateh Ali Khan",
+    "Gulzar",
+    "VISHAL BHARDWAJ"
+   ],
+   "album": "Ishqiya (Original Motion Picture Soundtrack)",
+   "year": 2009,
+   "genre": "Other",
+   "subgenre": "Bollywood",
+   "moods": [
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 336.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9939959e33.m4a",
+   "cover": "library/covers/9939959e33.jpg",
+   "color": "#6b6f4e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:03:03Z",
+   "mime": "audio/mp4",
+   "size": 5436362,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:_TJZaE0FkKs",
+   "story": "library/stories/9939959e33.jpg"
+  },
+  {
+   "id": "acf9e4a1a9",
+   "title": "Ach Khbarek",
+   "artist": "Saad Lamjarred",
+   "artists": [
+    "Saad Lamjarred"
+   ],
+   "album": "Ach Khbarek",
+   "year": 2023,
+   "genre": "Other",
+   "subgenre": "North African",
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 336.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/acf9e4a1a9.m4a",
+   "cover": "library/covers/acf9e4a1a9.jpg",
+   "color": "#8d5132",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:02:47Z",
+   "mime": "audio/mp4",
+   "size": 5441189,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:59LAMFrqACg",
+   "story": "library/stories/acf9e4a1a9.jpg"
+  },
+  {
+   "id": "f2a8f5995e",
+   "title": "غلطانة",
+   "artist": "Saad Lamjarred Ghaltana",
+   "artists": [
+    "Saad Lamjarred Ghaltana"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 240.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f2a8f5995e.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:02:26Z",
+   "mime": "audio/mp4",
+   "size": 3883316,
+   "storage": "release",
+   "lufs": -6.3,
+   "gain": -7.7,
+   "via": "audio",
+   "fileKey": "yt:QHxBqNrxEFY",
+   "story": "library/stories/f2a8f5995e.jpg"
+  },
+  {
+   "id": "3327287a65",
+   "title": "Saad Lamjarred Mal Hbibi Malou",
+   "artist": "Saad Lamjarred",
+   "artists": [
+    "Saad Lamjarred"
+   ],
+   "album": "Wala Alik",
+   "year": 2013,
+   "genre": "Other",
+   "subgenre": "North African",
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 257.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3327287a65.m4a",
+   "cover": "library/covers/3327287a65.jpg",
+   "color": "#656565",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:02:10Z",
+   "mime": "audio/mp4",
+   "size": 4162531,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:6tVcbbMcVuw",
+   "story": "library/stories/3327287a65.jpg"
+  },
+  {
+   "id": "bad2923204",
+   "title": "Saad Lamjarred   ENTY Official Audio   سعد لمجرد   إنتي HIGH",
+   "artist": "Saad Lamjarred",
+   "artists": [
+    "Saad Lamjarred"
+   ],
+   "album": "Enty (feat. VAN)",
+   "year": 2014,
+   "genre": "Other",
+   "subgenre": "North African",
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bad2923204.m4a",
+   "cover": "library/covers/bad2923204.jpg",
+   "color": "#ad5266",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T05:01:58Z",
+   "mime": "audio/mp4",
+   "size": 3852777,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:-h2FE6REzIE",
+   "story": "library/stories/bad2923204.jpg"
+  },
+  {
+   "id": "bf644928d8",
+   "title": "Hada Raykoum",
+   "artist": "Cheb Khaled",
+   "artists": [
+    "Cheb Khaled"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 471.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bf644928d8.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:56:03Z",
+   "mime": "audio/mp4",
+   "size": 7623259,
+   "storage": "release",
+   "lufs": -15.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:CxDsVQt3WtE",
+   "story": "library/stories/bf644928d8.jpg"
+  },
+  {
+   "id": "c0aafd1871",
+   "title": "Amal Hayati - Umm Kulthum | Intro Music (امل حياتي - أم كلثوم | المقدمة الموسيقية): Best Intro #3",
+   "artist": "nailissuf",
+   "artists": [
+    "nailissuf"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 247.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c0aafd1871.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:55:02Z",
+   "mime": "audio/mp4",
+   "size": 3997722,
+   "storage": "release",
+   "lufs": -14.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:JV1iC9uX9yI",
+   "story": "library/stories/c0aafd1871.jpg"
+  },
+  {
+   "id": "b6fcf89a83",
+   "title": "Excerpts from the Immortal Songs of Umm Kulthum: Fakarouni, Ansak, Al-Atlal, Enta Omri",
+   "artist": "CHAABI - World Mix",
+   "artists": [
+    "CHAABI - World Mix"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 310.06,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b6fcf89a83.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:54:44Z",
+   "mime": "audio/mp4",
+   "size": 5015391,
+   "storage": "release",
+   "lufs": -16.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Gjhu4WD2qvM",
+   "story": "library/stories/b6fcf89a83.jpg"
+  },
+  {
+   "id": "333370354b",
+   "title": "Aatini Nay",
+   "artist": "Fairouz",
+   "artists": [
+    "Fairouz"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 436.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/333370354b.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:54:32Z",
+   "mime": "audio/mp4",
+   "size": 7062223,
+   "storage": "release",
+   "lufs": -13.9,
+   "gain": -0.1,
+   "via": "audio",
+   "fileKey": "yt:oLCJCDudnJI",
+   "story": "library/stories/333370354b.jpg"
+  },
+  {
+   "id": "67b67237a1",
+   "title": "BEST of Fairouz songs Habaytak bisayf  (HQ Sound)",
+   "artist": "Mohamed El Abassy",
+   "artists": [
+    "Mohamed El Abassy"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/67b67237a1.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:54:10Z",
+   "mime": "audio/mp4",
+   "size": 3430692,
+   "storage": "release",
+   "lufs": -16.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:0sI-hx4NZIQ",
+   "story": "library/stories/67b67237a1.jpg"
+  },
+  {
+   "id": "0e72983229",
+   "title": "فيروز - سألوني الناس Fairouz - sa’alouni el nas",
+   "artist": "Ihab's",
+   "artists": [
+    "Ihab's"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0e72983229.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:54:03Z",
+   "mime": "audio/mp4",
+   "size": 3459149,
+   "storage": "release",
+   "lufs": -16.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:nBthA-HjzfQ",
+   "story": "library/stories/0e72983229.jpg"
+  },
+  {
+   "id": "c0ebe5e9d1",
+   "title": "Bhebbak Ya Lebnan - Fairouz -  بحبك يا لبنان",
+   "artist": "Bshara Shammas",
+   "artists": [
+    "Bshara Shammas"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 361.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c0ebe5e9d1.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:53:55Z",
+   "mime": "audio/mp4",
+   "size": 5849949,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:4yogyFBY5oE",
+   "story": "library/stories/c0ebe5e9d1.jpg"
+  },
+  {
+   "id": "3475b9b4f4",
+   "title": "Kan Enna Tahoun",
+   "artist": "Fairouz",
+   "artists": [
+    "Fairouz"
+   ],
+   "album": "Fairuz Sings Elias Rahbani",
+   "year": 2017,
+   "genre": "Folk",
+   "subgenre": "Arabic Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 165.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3475b9b4f4.m4a",
+   "cover": "library/covers/3475b9b4f4.jpg",
+   "color": "#0000ff",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:53:26Z",
+   "mime": "audio/mp4",
+   "size": 2682971,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:aSbckxaaE5M",
+   "story": "library/stories/3475b9b4f4.jpg"
+  },
+  {
+   "id": "f41beec401",
+   "title": "TAB EL HAYAH",
+   "artist": "Amr Diab",
+   "artists": [
+    "Amr Diab"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 251.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f41beec401.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:53:09Z",
+   "mime": "audio/mp4",
+   "size": 4065195,
+   "storage": "release",
+   "lufs": -18.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:zojDlAIE4Nw",
+   "story": "library/stories/f41beec401.jpg"
+  },
+  {
+   "id": "dfc3ebf852",
+   "title": "RAGEEN",
+   "artist": "Amr Diab",
+   "artists": [
+    "Amr Diab"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 303.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/dfc3ebf852.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:52:51Z",
+   "mime": "audio/mp4",
+   "size": 4903024,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:zU8G-ZT84yA",
+   "story": "library/stories/dfc3ebf852.jpg"
+  },
+  {
+   "id": "84f4b54005",
+   "title": "We Heya Amla Eh",
+   "artist": "Amr Diab",
+   "artists": [
+    "Amr Diab"
+   ],
+   "album": "Tamally Maak",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": "Egyptian Pop",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "ar",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 283.55,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/84f4b54005.m4a",
+   "cover": "library/covers/84f4b54005.jpg",
+   "color": "#6b6e82",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:52:43Z",
+   "mime": "audio/mp4",
+   "size": 4587235,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:xmq8mvQ4jQk",
+   "story": "library/stories/84f4b54005.jpg"
+  },
+  {
+   "id": "d10b6dc66a",
+   "title": "Guide Me All The Way",
+   "artist": "Maher Zain",
+   "artists": [
+    "Maher Zain"
+   ],
+   "album": "Forgive Me",
+   "year": 2012,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 109,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 302.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d10b6dc66a.m4a",
+   "cover": "library/covers/d10b6dc66a.jpg",
+   "color": "#19abe6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:52:31Z",
+   "mime": "audio/mp4",
+   "size": 4889797,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:zDPUP_mGGG4",
+   "story": "library/stories/d10b6dc66a.jpg"
+  },
+  {
+   "id": "5a302aa1cd",
+   "title": "One Big Family",
+   "artist": "Maher Zain",
+   "artists": [
+    "Maher Zain"
+   ],
+   "album": "Forgive Me",
+   "year": 2012,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5a302aa1cd.m4a",
+   "cover": "library/covers/5a302aa1cd.jpg",
+   "color": "#19abe6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:52:22Z",
+   "mime": "audio/mp4",
+   "size": 3980768,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:z_KebD8b06s",
+   "story": "library/stories/5a302aa1cd.jpg"
+  },
+  {
+   "id": "966c99c4d4",
+   "title": "Aynen Öyle",
+   "artist": "Ajda Pekkan",
+   "artists": [
+    "Ajda Pekkan"
+   ],
+   "album": "Aynen Öyle",
+   "year": 2008,
+   "genre": "Folk",
+   "subgenre": "Turkish Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 271.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/966c99c4d4.m4a",
+   "cover": "library/covers/966c99c4d4.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:52:12Z",
+   "mime": "audio/mp4",
+   "size": 4396471,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:sYxGnq2mQEE",
+   "story": "library/stories/966c99c4d4.jpg"
+  },
+  {
+   "id": "853de801eb",
+   "title": "Yakar Geçerim",
+   "artist": "Ajda Pekkan",
+   "artists": [
+    "Ajda Pekkan"
+   ],
+   "album": "Farkın Bu",
+   "year": 2011,
+   "genre": "Folk",
+   "subgenre": "Turkish Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 114,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 264.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/853de801eb.m4a",
+   "cover": "library/covers/853de801eb.jpg",
+   "color": "#8a0508",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:51:57Z",
+   "mime": "audio/mp4",
+   "size": 4279311,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:k4NrdSZXNvI",
+   "story": "library/stories/853de801eb.jpg"
+  },
+  {
+   "id": "d35827b250",
+   "title": "Neden",
+   "artist": "İbrahim Tatlıses",
+   "artists": [
+    "İbrahim Tatlıses"
+   ],
+   "album": "Neden?",
+   "year": 2008,
+   "genre": "Folk",
+   "subgenre": "Traditional Folk",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 158,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 251.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d35827b250.m4a",
+   "cover": "library/covers/d35827b250.jpg",
+   "color": "#666d7d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:51:35Z",
+   "mime": "audio/mp4",
+   "size": 4067132,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:Cxq23xtgFQQ",
+   "story": "library/stories/d35827b250.jpg"
+  },
+  {
+   "id": "868069cac5",
+   "title": "Değer mi?",
+   "artist": "Sezen Aksu",
+   "artists": [
+    "Sezen Aksu"
+   ],
+   "album": "Pop Turkish (Les plus grands artistes turcs de la pop orientale)",
+   "year": 1986,
+   "genre": "Other",
+   "subgenre": "Со всего мира",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 274.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/868069cac5.m4a",
+   "cover": "library/covers/868069cac5.jpg",
+   "color": "#894c17",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:51:12Z",
+   "mime": "audio/mp4",
+   "size": 4436922,
+   "storage": "release",
+   "lufs": -5.8,
+   "gain": -8.2,
+   "via": "audio",
+   "fileKey": "yt:i4SV9PmbVCs",
+   "story": "library/stories/868069cac5.jpg"
+  },
+  {
+   "id": "efeb099a2e",
+   "title": "Unuttun mu Beni?",
+   "artist": "Sezen Aksu",
+   "artists": [
+    "Sezen Aksu"
+   ],
+   "album": "Öptüm",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 251.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/efeb099a2e.m4a",
+   "cover": "library/covers/efeb099a2e.jpg",
+   "color": "#bb2d20",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:51:00Z",
+   "mime": "audio/mp4",
+   "size": 4075764,
+   "storage": "release",
+   "lufs": -18.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:u33EMpaJgU4",
+   "story": "library/stories/efeb099a2e.jpg"
+  },
+  {
+   "id": "781771a81a",
+   "title": "Vay",
+   "artist": "Sezen Aksu",
+   "artists": [
+    "Sezen Aksu"
+   ],
+   "album": "Öptüm",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 358.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/781771a81a.m4a",
+   "cover": "library/covers/781771a81a.jpg",
+   "color": "#bb2d20",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:50:28Z",
+   "mime": "audio/mp4",
+   "size": 5794159,
+   "storage": "release",
+   "lufs": -21.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:SO7FEcF0MCk",
+   "story": "library/stories/781771a81a.jpg"
+  },
+  {
+   "id": "e229474f98",
+   "title": "Şanıma İnanma",
+   "artist": "Sezen Aksu",
+   "artists": [
+    "Sezen Aksu"
+   ],
+   "album": "Bahane",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "tr",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 260.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e229474f98.m4a",
+   "cover": "library/covers/e229474f98.jpg",
+   "color": "#c97836",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:50:16Z",
+   "mime": "audio/mp4",
+   "size": 4207256,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:dEjfzcZm6uY",
+   "story": "library/stories/e229474f98.jpg"
+  },
+  {
+   "id": "d89e267cf3",
+   "title": "Hüp (Orjinal Versiyon)",
+   "artist": "Tarkan",
+   "artists": [
+    "Tarkan"
+   ],
+   "album": "Hüp (Remix)",
+   "year": 2001,
+   "genre": "Folk",
+   "subgenre": "Turkish Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 112,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d89e267cf3.m4a",
+   "cover": "library/covers/d89e267cf3.jpg",
+   "color": "#f82102",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:49:59Z",
+   "mime": "audio/mp4",
+   "size": 3574741,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:K4R1iH2vP5k",
+   "story": "library/stories/d89e267cf3.jpg"
+  },
+  {
+   "id": "989580668c",
+   "title": "İnci Tanem",
+   "artist": "Tarkan",
+   "artists": [
+    "Tarkan"
+   ],
+   "album": "Ölürüm Sana",
+   "year": 1997,
+   "genre": "Folk",
+   "subgenre": "Turkish Pop",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 338.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/989580668c.m4a",
+   "cover": "library/covers/989580668c.jpg",
+   "color": "#e59d1a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:49:48Z",
+   "mime": "audio/mp4",
+   "size": 5483905,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:Htrzfp-lrwQ",
+   "story": "library/stories/989580668c.jpg"
+  },
+  {
+   "id": "bcb5d1c6f5",
+   "title": "Öp",
+   "artist": "Tarkan",
+   "artists": [
+    "Tarkan"
+   ],
+   "album": "Adımı Kalbine Yaz",
+   "year": 2010,
+   "genre": "Other",
+   "subgenre": "Турецкая поп-музыка",
+   "moods": [],
+   "language": "tr",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 227.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bcb5d1c6f5.m4a",
+   "cover": "library/covers/bcb5d1c6f5.jpg",
+   "color": "#595045",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:49:38Z",
+   "mime": "audio/mp4",
+   "size": 3674339,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:VMn4mN7TeAk",
+   "story": "library/stories/bcb5d1c6f5.jpg"
+  },
+  {
+   "id": "ac4aaff576",
+   "title": "Suddenly [Havana Payami Club Mix]",
+   "artist": "Arash, Rebecca",
+   "artists": [
+    "Arash",
+    "Rebecca"
+   ],
+   "album": "Suddenly (Maxi) (feat Rebecca)",
+   "year": 2008,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 198.55,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ac4aaff576.m4a",
+   "cover": "library/covers/ac4aaff576.jpg",
+   "color": "#0d8282",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:49:28Z",
+   "mime": "audio/mp4",
+   "size": 3212114,
+   "storage": "release",
+   "lufs": -5.9,
+   "gain": -8.1,
+   "via": "audio",
+   "fileKey": "yt:aR_L-ImjmDk",
+   "story": "library/stories/ac4aaff576.jpg"
+  },
+  {
+   "id": "a105961fa3",
+   "title": "Donya [Single Version]",
+   "artist": "Arash, Shaggy",
+   "artists": [
+    "Arash",
+    "Shaggy"
+   ],
+   "album": "Donya (feat Shaggy)",
+   "year": 2008,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 99,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 173.66,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a105961fa3.m4a",
+   "cover": "library/covers/a105961fa3.jpg",
+   "color": "#106d7f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:49:20Z",
+   "mime": "audio/mp4",
+   "size": 2809871,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:ZFvcwtjTfhM",
+   "story": "library/stories/a105961fa3.jpg"
+  },
+  {
+   "id": "550ebfff5b",
+   "title": "Angels Lullaby",
+   "artist": "Arash, Helena",
+   "artists": [
+    "Arash",
+    "Helena"
+   ],
+   "album": "Angels Lullaby (feat. Helena)",
+   "year": 2021,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "party"
+   ],
+   "language": "ar",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 162.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/550ebfff5b.m4a",
+   "cover": "library/covers/550ebfff5b.jpg",
+   "color": "#820d2d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:49:10Z",
+   "mime": "audio/mp4",
+   "size": 2633417,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:gIvg6KyFkVQ",
+   "story": "library/stories/550ebfff5b.jpg"
+  },
+  {
+   "id": "6200125c79",
+   "title": "Melody",
+   "artist": "Arash",
+   "artists": [
+    "Arash"
+   ],
+   "album": "Melody",
+   "year": 2012,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [],
+   "language": "ar",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.18,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6200125c79.m4a",
+   "cover": "library/covers/6200125c79.jpg",
+   "color": "#b3794c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:48:59Z",
+   "mime": "audio/mp4",
+   "size": 3432486,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:CLSC67Hywzs",
+   "story": "library/stories/6200125c79.jpg"
+  },
+  {
+   "id": "90238b2cb7",
+   "title": "She Makes Me Go -",
+   "artist": "Arash, Sean Paul",
+   "artists": [
+    "Arash",
+    "Sean Paul"
+   ],
+   "album": "Superman",
+   "year": 2012,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 178.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/90238b2cb7.m4a",
+   "cover": "library/covers/90238b2cb7.jpg",
+   "color": "#4eb193",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:48:48Z",
+   "mime": "audio/mp4",
+   "size": 2881963,
+   "storage": "release",
+   "lufs": -6.3,
+   "gain": -7.7,
+   "via": "audio",
+   "fileKey": "yt:5rAuURtNvj8",
+   "story": "library/stories/90238b2cb7.jpg"
+  },
+  {
+   "id": "7fa7f8aae6",
+   "title": "One Day",
+   "artist": "Arash",
+   "artists": [
+    "Arash"
+   ],
+   "album": "Superman",
+   "year": 2014,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [],
+   "language": "ar",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7fa7f8aae6.m4a",
+   "cover": "library/covers/7fa7f8aae6.jpg",
+   "color": "#4eb193",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:48:38Z",
+   "mime": "audio/mp4",
+   "size": 3450529,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:BC1IbonfGmA",
+   "story": "library/stories/7fa7f8aae6.jpg"
+  },
+  {
+   "id": "09c3f2ac89",
+   "title": "Broken Angel -",
+   "artist": "Arash, Helena",
+   "artists": [
+    "Arash",
+    "Helena"
+   ],
+   "album": "Broken Angel (feat. Helena)",
+   "year": 2008,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 111,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/09c3f2ac89.mp3",
+   "cover": "library/covers/09c3f2ac89.jpg",
+   "color": "#45616d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:48:28Z",
+   "mime": "audio/mpeg",
+   "size": 4639269,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:xXYJpkwGgwU",
+   "story": "library/stories/09c3f2ac89.jpg"
+  },
+  {
+   "id": "3d5ad912e7",
+   "title": "Pure Love",
+   "artist": "Arash, Helena",
+   "artists": [
+    "Arash",
+    "Helena"
+   ],
+   "album": "Donya",
+   "year": 2008,
+   "genre": "Other",
+   "subgenre": "Поп",
+   "moods": [
+    "romantic"
+   ],
+   "language": "ar",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 180,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3d5ad912e7.m4a",
+   "cover": "library/covers/3d5ad912e7.jpg",
+   "color": "#845931",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:48:19Z",
+   "mime": "audio/mp4",
+   "size": 3414471,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:xrscjeIfSy8",
+   "story": "library/stories/3d5ad912e7.jpg"
+  },
+  {
+   "id": "b624ca243f",
+   "title": "Temptation",
+   "artist": "Arash",
+   "artists": [
+    "Arash"
+   ],
+   "album": "Arash",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 108,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.22,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b624ca243f.m4a",
+   "cover": "library/covers/b624ca243f.jpg",
+   "color": "#d48f2b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:48:06Z",
+   "mime": "audio/mp4",
+   "size": 3578564,
+   "storage": "release",
+   "lufs": -19.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:5dBwbYTPe5g",
+   "story": "library/stories/b624ca243f.jpg"
+  },
+  {
+   "id": "7e1498ab7c",
+   "title": "Boro",
+   "artist": "Arash Ghamkhar",
+   "artists": [
+    "Arash Ghamkhar"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 260.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7e1498ab7c.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:47:10Z",
+   "mime": "audio/mp4",
+   "size": 4218780,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:0e_zQ_IM7lw",
+   "story": "library/stories/7e1498ab7c.jpg"
+  },
+  {
+   "id": "e60e0393b7",
+   "title": "In The Morning Light",
+   "artist": "Yanni",
+   "artists": [
+    "Yanni"
+   ],
+   "album": "In My Time",
+   "year": 1993,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e60e0393b7.m4a",
+   "cover": "library/covers/e60e0393b7.jpg",
+   "color": "#ccff00",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:45:54Z",
+   "mime": "audio/mp4",
+   "size": 3691620,
+   "storage": "release",
+   "lufs": -16.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:DUyc4x8DcJk",
+   "story": "library/stories/e60e0393b7.jpg"
+  },
+  {
+   "id": "15b0a74553",
+   "title": "Standing in Motion",
+   "artist": "Yanni",
+   "artists": [
+    "Yanni"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 389.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/15b0a74553.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:45:36Z",
+   "mime": "audio/mp4",
+   "size": 6304008,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:7hp9rg6wa0I",
+   "story": "library/stories/15b0a74553.jpg"
+  },
+  {
+   "id": "3f6f169df6",
+   "title": "Until the Last Moment",
+   "artist": "Yanni",
+   "artists": [
+    "Yanni"
+   ],
+   "album": "In My Time",
+   "year": 1993,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 101,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 386.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3f6f169df6.m4a",
+   "cover": "library/covers/3f6f169df6.jpg",
+   "color": "#ccff00",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:45:20Z",
+   "mime": "audio/mp4",
+   "size": 6247413,
+   "storage": "release",
+   "lufs": -14.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:OhV4SF0AgAM",
+   "story": "library/stories/3f6f169df6.jpg"
+  },
+  {
+   "id": "c93dbcb776",
+   "title": "Felitsa (Bonus Track)",
+   "artist": "Yanni",
+   "artists": [
+    "Yanni"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 303.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c93dbcb776.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:45:13Z",
+   "mime": "audio/mp4",
+   "size": 4904050,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:yilw74YNb_I",
+   "story": "library/stories/c93dbcb776.jpg"
+  },
+  {
+   "id": "69861b2f7f",
+   "title": "Aria",
+   "artist": "Yanni",
+   "artists": [
+    "Yanni"
+   ],
+   "album": "Dare to Dream",
+   "year": 1992,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 114,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/69861b2f7f.m4a",
+   "cover": "library/covers/69861b2f7f.jpg",
+   "color": "#edb012",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:44:56Z",
+   "mime": "audio/mp4",
+   "size": 3854717,
+   "storage": "release",
+   "lufs": -16.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:bzmlnK272xc",
+   "story": "library/stories/69861b2f7f.jpg"
+  },
+  {
+   "id": "458454f290",
+   "title": "The Rain Must Fall",
+   "artist": "Yanni",
+   "artists": [
+    "Yanni"
+   ],
+   "album": "Yanni - Live at El Morro, Puerto Rico",
+   "year": 2012,
+   "genre": "Classical",
+   "subgenre": null,
+   "moods": [
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.37,
+   "danceability": 0.42,
+   "bpm": 131,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 491.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/458454f290.m4a",
+   "cover": "library/covers/458454f290.jpg",
+   "color": "#ca8f35",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:44:38Z",
+   "mime": "audio/mp4",
+   "size": 7952631,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:iGrHV86V5As",
+   "story": "library/stories/458454f290.jpg"
+  },
+  {
+   "id": "f96045cc58",
+   "title": "Within Attraction",
+   "artist": "Yanni",
+   "artists": [
+    "Yanni"
+   ],
+   "album": "Yanni Live At the Acropolis",
+   "year": 1994,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 462.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f96045cc58.m4a",
+   "cover": "library/covers/f96045cc58.jpg",
+   "color": "#7d5d46",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:44:10Z",
+   "mime": "audio/mp4",
+   "size": 7477224,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:EWZzG2CJziY",
+   "story": "library/stories/f96045cc58.jpg"
+  },
+  {
+   "id": "b54fb0dede",
+   "title": "One Man's Dream",
+   "artist": "Yanni",
+   "artists": [
+    "Yanni"
+   ],
+   "album": "In My Time",
+   "year": 1993,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 123,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 166.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b54fb0dede.m4a",
+   "cover": "library/covers/b54fb0dede.jpg",
+   "color": "#ccff00",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:43:31Z",
+   "mime": "audio/mp4",
+   "size": 2701367,
+   "storage": "release",
+   "lufs": -17.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:683P1uhZBww",
+   "story": "library/stories/b54fb0dede.jpg"
+  },
+  {
+   "id": "84c4a085f5",
+   "title": "Santorini",
+   "artist": "Yanni",
+   "artists": [
+    "Yanni"
+   ],
+   "album": "The Very Best of Yanni",
+   "year": 1980,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 165,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 274.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/84c4a085f5.m4a",
+   "cover": "library/covers/84c4a085f5.jpg",
+   "color": "#00ffff",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:43:24Z",
+   "mime": "audio/mp4",
+   "size": 4445558,
+   "storage": "release",
+   "lufs": -18.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:jRyZ7-nb0Lc",
+   "story": "library/stories/84c4a085f5.jpg"
+  },
+  {
+   "id": "c16a61687e",
+   "title": "Nostalgia",
+   "artist": "Yanni",
+   "artists": [
+    "Yanni"
+   ],
+   "album": "Yanni Live At the Acropolis",
+   "year": 1992,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 348.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c16a61687e.m4a",
+   "cover": "library/covers/c16a61687e.jpg",
+   "color": "#7d5d46",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T04:43:17Z",
+   "mime": "audio/mp4",
+   "size": 5634510,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:U-5gxG_yPek",
+   "story": "library/stories/c16a61687e.jpg"
+  },
   {
    "id": "ed003f1d27",
    "title": "La Luna",
