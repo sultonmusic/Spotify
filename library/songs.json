@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T02:11:49Z",
- "count": 2004,
+ "updatedAt": "2026-12-02T02:23:53Z",
+ "count": 2008,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -12950,6 +12950,189 @@
   }
  },
  "songs": [
+  {
+   "id": "03f03c17c4",
+   "title": "Run the World (Girls)",
+   "artist": "Beyoncé",
+   "artists": [
+    "Beyoncé"
+   ],
+   "album": "4 (Expanded Edition)",
+   "year": 2011,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/03f03c17c4.m4a",
+   "cover": "library/covers/03f03c17c4.jpg",
+   "color": "#442b64",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:23:53Z",
+   "mime": "audio/mp4",
+   "size": 3820060,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:XC7eRmnfZ_A",
+   "story": "library/stories/03f03c17c4.jpg"
+  },
+  {
+   "id": "51ebe60b9d",
+   "title": "If I Were a Boy",
+   "artist": "Beyoncé",
+   "artists": [
+    "Beyoncé"
+   ],
+   "album": "I AM...SASHA FIERCE",
+   "year": 2008,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 90,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 249.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/51ebe60b9d.m4a",
+   "cover": "library/covers/51ebe60b9d.jpg",
+   "color": "#776f6d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:23:40Z",
+   "mime": "audio/mp4",
+   "size": 4031094,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:ktvLbupbNW0",
+   "story": "library/stories/51ebe60b9d.jpg"
+  },
+  {
+   "id": "c74c0ce04b",
+   "title": "Irreplaceable",
+   "artist": "Beyoncé",
+   "artists": [
+    "Beyoncé"
+   ],
+   "album": "B'Day Deluxe Edition",
+   "year": 2006,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 88,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 227.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c74c0ce04b.m4a",
+   "cover": "library/covers/c74c0ce04b.jpg",
+   "color": "#85724f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:23:29Z",
+   "mime": "audio/mp4",
+   "size": 3684034,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:10SUJT7zXCs",
+   "story": "library/stories/c74c0ce04b.jpg"
+  },
+  {
+   "id": "c4765a4031",
+   "title": "Single Ladies (Put a Ring on It)",
+   "artist": "Beyoncé",
+   "artists": [
+    "Beyoncé"
+   ],
+   "album": "I AM...SASHA FIERCE",
+   "year": 2008,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 97,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/c4765a4031.m4a",
+   "cover": "library/covers/c4765a4031.jpg",
+   "color": "#776f6d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T02:23:14Z",
+   "mime": "audio/mp4",
+   "size": 3126722,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:4z-bOdAdias",
+   "story": "library/stories/c4765a4031.jpg"
+  },
   {
    "id": "ec7b7d8c68",
    "title": "Crazy In Love",
