@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T06:55:43Z",
- "count": 2535,
+ "updatedAt": "2026-12-02T12:20:10Z",
+ "count": 2543,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -14497,9 +14497,368 @@
    "checked": "2026-12-02T06:55:31Z",
    "verifiedAt": "2026-12-02T06:55:31Z",
    "fans": 89
+  },
+  "Erdal Tubay": {
+   "aliases": [],
+   "verified": false
+  },
+  "Mango Cango": {
+   "aliases": [],
+   "verified": false
   }
  },
  "songs": [
+  {
+   "id": "058b0338c6",
+   "title": "Amor de Loca Juventud",
+   "artist": "Buena Vista Social Club",
+   "artists": [
+    "Buena Vista Social Club"
+   ],
+   "album": "Buena Vista Social Club",
+   "year": 1997,
+   "genre": "Folk",
+   "subgenre": "Worldwide",
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "tr",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 203.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/058b0338c6.m4a",
+   "cover": "library/covers/058b0338c6.jpg",
+   "color": "#008f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T12:20:10Z",
+   "mime": "audio/mp4",
+   "size": 3285530,
+   "storage": "release",
+   "lufs": -16.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Q-cLsNkl9sM",
+   "story": "library/stories/058b0338c6.jpg"
+  },
+  {
+   "id": "e9b23e4746",
+   "title": "Cheb Khaled - Oran Marseille",
+   "artist": "Mango Cango",
+   "artists": [
+    "Mango Cango"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 270.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e9b23e4746.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T12:19:42Z",
+   "mime": "audio/mp4",
+   "size": 4369380,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:o8QSigd4jhw",
+   "story": "library/stories/e9b23e4746.jpg"
+  },
+  {
+   "id": "9ca38f3cfa",
+   "title": "İbrahim Tatlıses Yalnızım Dostlarım",
+   "artist": "Erdal Tubay",
+   "artists": [
+    "Erdal Tubay"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "tr",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 431.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9ca38f3cfa.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T12:19:27Z",
+   "mime": "audio/mp4",
+   "size": 6979671,
+   "storage": "release",
+   "lufs": -5.2,
+   "gain": -8.8,
+   "via": "audio",
+   "fileKey": "yt:pBpnHU7FpZ8",
+   "story": "library/stories/9ca38f3cfa.jpg"
+  },
+  {
+   "id": "77bccec533",
+   "title": "Public Service Announcement (Interlude)",
+   "artist": "JAŸ-Z",
+   "artists": [
+    "JAŸ-Z"
+   ],
+   "album": "The Black Album",
+   "year": 2003,
+   "genre": "Hip-Hop",
+   "subgenre": "Hip-Hop/Rap",
+   "moods": [
+    "energetic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 89,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 173.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/77bccec533.m4a",
+   "cover": "library/covers/77bccec533.jpg",
+   "color": "#303f5f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T12:19:09Z",
+   "mime": "audio/mp4",
+   "size": 2800062,
+   "storage": "release",
+   "lufs": -5.7,
+   "gain": -8.3,
+   "via": "audio",
+   "fileKey": "yt:gA2I9Nkn-7Y",
+   "story": "library/stories/77bccec533.jpg"
+  },
+  {
+   "id": "65372aeca1",
+   "title": "Una storia importante",
+   "artist": "Eros Ramazzotti",
+   "artists": [
+    "Eros Ramazzotti"
+   ],
+   "album": "Eros",
+   "year": 1987,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 129,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/65372aeca1.m4a",
+   "cover": "library/covers/65372aeca1.jpg",
+   "color": "#8b7774",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T12:18:56Z",
+   "mime": "audio/mp4",
+   "size": 3990161,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:Cpol7Htfqfo",
+   "story": "library/stories/65372aeca1.jpg"
+  },
+  {
+   "id": "c58c1c9305",
+   "title": "The Cup of Life (La Copa de la Vida) [The Official Song of The World Cup, France '98] (English)",
+   "artist": "Ricky Martin",
+   "artists": [
+    "Ricky Martin"
+   ],
+   "album": "Latin Explosion",
+   "year": 1998,
+   "genre": "Latin",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 271.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c58c1c9305.m4a",
+   "cover": "library/covers/c58c1c9305.jpg",
+   "color": "#662946",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T12:18:40Z",
+   "mime": "audio/mp4",
+   "size": 4396074,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:N9aO2GQ2ccM",
+   "story": "library/stories/c58c1c9305.jpg"
+  },
+  {
+   "id": "84a9ba1286",
+   "title": "Galway Girl",
+   "artist": "Ed Sheeran",
+   "artists": [
+    "Ed Sheeran"
+   ],
+   "album": "÷ (Deluxe)",
+   "year": 2017,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 170.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/84a9ba1286.m4a",
+   "cover": "library/covers/84a9ba1286.jpg",
+   "color": "#1692c9",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T12:18:19Z",
+   "mime": "audio/mp4",
+   "size": 2764714,
+   "storage": "release",
+   "lufs": -7.0,
+   "gain": -7.0,
+   "via": "audio",
+   "fileKey": "yt:K0WAS1pyocY",
+   "story": "library/stories/84a9ba1286.jpg"
+  },
+  {
+   "id": "3cf3029bb1",
+   "title": "Drunk in Love",
+   "artist": "Beyoncé, JAŸ-Z",
+   "artists": [
+    "Beyoncé",
+    "JAŸ-Z"
+   ],
+   "album": "Beyoncé (Deluxe)",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 323.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3cf3029bb1.m4a",
+   "cover": "library/covers/3cf3029bb1.jpg",
+   "color": "#40454e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-02T12:18:05Z",
+   "mime": "audio/mp4",
+   "size": 5233444,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:7dtFeYce2OI",
+   "story": "library/stories/3cf3029bb1.jpg"
+  },
   {
    "id": "4857b931a5",
    "title": "Леонид Агутин – Я буду всегда с тобой / ОК с караоке",
