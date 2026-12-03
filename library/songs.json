@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T16:22:24Z",
- "count": 2543,
+ "updatedAt": "2026-12-03T07:34:57Z",
+ "count": 2544,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -14965,9 +14965,68 @@
   "Mango Cango": {
    "aliases": [],
    "verified": false
+  },
+  "Elley Duhé": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 10742336,
+   "itunesId": 394295270,
+   "deezer": "https://www.deezer.com/artist/10742336",
+   "apple": "https://music.apple.com/us/artist/elley-duh%C3%A9/394295270",
+   "image": "library/artists/elley-duhe.jpg",
+   "color": "#60442e",
+   "checked": "2026-12-03T07:34:52Z",
+   "verifiedAt": "2026-12-03T07:34:52Z",
+   "fans": 47898,
+   "albums": 43
   }
  },
  "songs": [
+  {
+   "id": "8cf5075ecb",
+   "title": "MIDDLE OF THE NIGHT",
+   "artist": "Elley Duhé",
+   "artists": [
+    "Elley Duhé"
+   ],
+   "album": "MIDDLE OF THE NIGHT",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 184.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8cf5075ecb.m4a",
+   "cover": "library/covers/8cf5075ecb.jpg",
+   "color": "#5d8457",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-03T07:34:57Z",
+   "mime": "audio/mp4",
+   "size": 2984901,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:4zsVKROnQfY",
+   "story": "library/stories/8cf5075ecb.jpg"
+  },
   {
    "id": "058b0338c6",
    "title": "Amor de Loca Juventud",
