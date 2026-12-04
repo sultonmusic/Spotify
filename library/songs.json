@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T09:58:33Z",
- "count": 3063,
+ "updatedAt": "2026-12-04T10:30:36Z",
+ "count": 3214,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -7340,7 +7340,9 @@
    "albums": 91,
    "ytPhotoChecked": "2026-11-28T14:17:26Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCE5MST8NSGuWr88dQcNZ0fw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCE5MST8NSGuWr88dQcNZ0fw",
+   "itunesId": 57471,
+   "apple": "https://music.apple.com/us/artist/rod-stewart/57471"
   },
   "Sickick": {
    "aliases": [],
@@ -16626,9 +16628,7152 @@
    "verifiedAt": "2026-12-04T09:55:43Z",
    "fans": 332919,
    "albums": 26
+  },
+  "John Denver": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 6464,
+   "itunesId": 208469,
+   "deezer": "https://www.deezer.com/artist/6464",
+   "apple": "https://music.apple.com/us/artist/john-denver/208469",
+   "image": "library/artists/john-denver.jpg",
+   "color": "#8f6640",
+   "checked": "2026-12-04T10:04:34Z",
+   "verifiedAt": "2026-12-04T10:04:34Z",
+   "fans": 208732,
+   "albums": 35
+  },
+  "Plácido Domingo": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 65759,
+   "deezer": "https://www.deezer.com/artist/65759",
+   "image": "library/artists/placido-domingo.jpg",
+   "color": "#77685b",
+   "checked": "2026-12-04T10:05:31Z",
+   "verifiedAt": "2026-12-04T10:05:31Z",
+   "fans": 271792,
+   "albums": 213
+  },
+  "Jim Croce": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 686,
+   "itunesId": 19523393,
+   "deezer": "https://www.deezer.com/artist/686",
+   "apple": "https://music.apple.com/us/artist/jim-croce/19523393",
+   "image": "library/artists/jim-croce.jpg",
+   "color": "#808080",
+   "checked": "2026-12-04T10:06:06Z",
+   "verifiedAt": "2026-12-04T10:06:06Z",
+   "fans": 41887,
+   "albums": 18
+  },
+  "Cat Stevens": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 282417,
+   "itunesId": 107587,
+   "deezer": "https://www.deezer.com/artist/282417",
+   "apple": "https://music.apple.com/us/artist/cat-stevens/107587",
+   "image": "library/artists/cat-stevens.jpg",
+   "color": "#741b1f",
+   "checked": "2026-12-04T10:07:28Z",
+   "verifiedAt": "2026-12-04T10:07:28Z",
+   "fans": 380214,
+   "albums": 41
+  },
+  "Yusuf / Cat Stevens": {
+   "aliases": [],
+   "verified": false
+  },
+  "Paul Simon": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1445,
+   "itunesId": 152016,
+   "deezer": "https://www.deezer.com/artist/1445",
+   "apple": "https://music.apple.com/us/artist/paul-simon/152016",
+   "image": "library/artists/paul-simon.jpg",
+   "color": "#89718e",
+   "checked": "2026-12-04T10:09:02Z",
+   "verifiedAt": "2026-12-04T10:09:02Z",
+   "fans": 247870,
+   "albums": 28
+  },
+  "Simon": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2707,
+   "itunesId": 461503,
+   "deezer": "https://www.deezer.com/artist/2707",
+   "apple": "https://music.apple.com/us/artist/simon-garfunkel/461503",
+   "image": "library/artists/simon.jpg",
+   "color": "#555555",
+   "checked": "2026-12-04T10:10:50Z",
+   "verifiedAt": "2026-12-04T10:10:50Z",
+   "fans": 1174745,
+   "albums": 15
+  },
+  "Garfunkel": {
+   "aliases": [],
+   "verified": false
+  },
+  "Simon & Garfunkel": {
+   "aliases": [],
+   "verified": false
+  },
+  "James Taylor": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2961,
+   "itunesId": 207815,
+   "deezer": "https://www.deezer.com/artist/2961",
+   "apple": "https://music.apple.com/us/artist/james-taylor/207815",
+   "image": "library/artists/james-taylor.jpg",
+   "color": "#9e6169",
+   "checked": "2026-12-04T10:12:27Z",
+   "verifiedAt": "2026-12-04T10:12:27Z",
+   "fans": 137726,
+   "albums": 49
+  },
+  "Carole King": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 3330,
+   "itunesId": 34495,
+   "deezer": "https://www.deezer.com/artist/3330",
+   "apple": "https://music.apple.com/us/artist/carole-king/34495",
+   "image": "library/artists/carole-king.jpg",
+   "color": "#070788",
+   "checked": "2026-12-04T10:14:14Z",
+   "verifiedAt": "2026-12-04T10:14:14Z",
+   "fans": 82728,
+   "albums": 33
+  },
+  "Leonard Cohen": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1834,
+   "itunesId": 485677,
+   "deezer": "https://www.deezer.com/artist/1834",
+   "apple": "https://music.apple.com/us/artist/leonard-cohen/485677",
+   "image": "library/artists/leonard-cohen.jpg",
+   "color": "#7c7c7c",
+   "checked": "2026-12-04T10:15:32Z",
+   "verifiedAt": "2026-12-04T10:15:32Z",
+   "fans": 743997,
+   "albums": 29
+  },
+  "Tom Waits": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1128,
+   "itunesId": 83964,
+   "deezer": "https://www.deezer.com/artist/1128",
+   "apple": "https://music.apple.com/us/artist/tom-waits/83964",
+   "image": "library/artists/tom-waits.jpg",
+   "color": "#484747",
+   "checked": "2026-12-04T10:17:34Z",
+   "verifiedAt": "2026-12-04T10:17:34Z",
+   "fans": 439154,
+   "albums": 44
+  },
+  "Van Morrison": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2798,
+   "itunesId": 253638,
+   "deezer": "https://www.deezer.com/artist/2798",
+   "apple": "https://music.apple.com/us/artist/van-morrison/253638",
+   "image": "library/artists/van-morrison.jpg",
+   "color": "#00008f",
+   "checked": "2026-12-04T10:19:02Z",
+   "verifiedAt": "2026-12-04T10:19:02Z",
+   "fans": 207311,
+   "albums": 132
+  },
+  "Marvin Gaye": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1154,
+   "itunesId": 127329,
+   "deezer": "https://www.deezer.com/artist/1154",
+   "apple": "https://music.apple.com/us/artist/marvin-gaye/127329",
+   "image": "library/artists/marvin-gaye.jpg",
+   "color": "#696969",
+   "checked": "2026-12-04T10:21:41Z",
+   "verifiedAt": "2026-12-04T10:21:41Z",
+   "fans": 1958340,
+   "albums": 81
+  },
+  "Tammi Terrell": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 110513,
+   "deezer": "https://www.deezer.com/artist/110513",
+   "image": "library/artists/tammi-terrell.jpg",
+   "color": "#7e7e7e",
+   "checked": "2026-12-04T10:22:14Z",
+   "verifiedAt": "2026-12-04T10:22:14Z",
+   "fans": 65933,
+   "albums": 11
+  },
+  "Stevie Wonder": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 166,
+   "itunesId": 46726,
+   "deezer": "https://www.deezer.com/artist/166",
+   "apple": "https://music.apple.com/us/artist/stevie-wonder/46726",
+   "image": "library/artists/stevie-wonder.jpg",
+   "color": "#3b7451",
+   "checked": "2026-12-04T10:23:14Z",
+   "verifiedAt": "2026-12-04T10:23:14Z",
+   "fans": 2475063,
+   "albums": 53
+  },
+  "Ray Charles": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1342,
+   "itunesId": 160926,
+   "deezer": "https://www.deezer.com/artist/1342",
+   "apple": "https://music.apple.com/us/artist/ray-charles/160926",
+   "image": "library/artists/ray-charles.jpg",
+   "color": "#808080",
+   "checked": "2026-12-04T10:24:49Z",
+   "verifiedAt": "2026-12-04T10:24:49Z",
+   "fans": 2938336,
+   "albums": 29
+  },
+  "Otis Redding": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2945,
+   "itunesId": 189254,
+   "deezer": "https://www.deezer.com/artist/2945",
+   "apple": "https://music.apple.com/us/artist/otis-redding/189254",
+   "image": "library/artists/otis-redding.jpg",
+   "color": "#5e5e5e",
+   "checked": "2026-12-04T10:26:07Z",
+   "verifiedAt": "2026-12-04T10:26:07Z",
+   "fans": 1043644,
+   "albums": 39
+  },
+  "Sam Cooke": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 900,
+   "itunesId": 1195231,
+   "deezer": "https://www.deezer.com/artist/900",
+   "apple": "https://music.apple.com/us/artist/sam-cooke/1195231",
+   "image": "library/artists/sam-cooke.jpg",
+   "color": "#6d6d6d",
+   "checked": "2026-12-04T10:27:33Z",
+   "verifiedAt": "2026-12-04T10:27:33Z",
+   "fans": 228798,
+   "albums": 29
+  },
+  "Aretha Franklin": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2059,
+   "itunesId": 98742,
+   "deezer": "https://www.deezer.com/artist/2059",
+   "apple": "https://music.apple.com/us/artist/aretha-franklin/98742",
+   "image": "library/artists/aretha-franklin.jpg",
+   "color": "#716063",
+   "checked": "2026-12-04T10:30:30Z",
+   "verifiedAt": "2026-12-04T10:30:30Z",
+   "fans": 1879482,
+   "albums": 33
   }
  },
  "songs": [
+  {
+   "id": "5a044002a1",
+   "title": "Think",
+   "artist": "Aretha Franklin",
+   "artists": [
+    "Aretha Franklin"
+   ],
+   "album": "Aretha Now",
+   "year": 1968,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 139.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/5a044002a1.m4a",
+   "cover": "library/covers/5a044002a1.jpg",
+   "color": "#b4834b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:30:35Z",
+   "mime": "audio/mp4",
+   "size": 2256742,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:FNagYP9LIp4",
+   "story": "library/stories/5a044002a1.jpg"
+  },
+  {
+   "id": "1039f5068f",
+   "title": "Having a Party",
+   "artist": "Sam Cooke",
+   "artists": [
+    "Sam Cooke"
+   ],
+   "album": "The Best of Sam Cooke",
+   "year": 1962,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "party",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 157.3,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/1039f5068f.m4a",
+   "cover": "library/covers/1039f5068f.jpg",
+   "color": "#ffd100",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:30:11Z",
+   "mime": "audio/mp4",
+   "size": 2545538,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:OmMbN_MrlTQ",
+   "story": "library/stories/1039f5068f.jpg"
+  },
+  {
+   "id": "b1cf534d2f",
+   "title": "Nothing Can Change This Love",
+   "artist": "Sam Cooke",
+   "artists": [
+    "Sam Cooke"
+   ],
+   "album": "Mr. Soul",
+   "year": 1963,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 158.68,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b1cf534d2f.m4a",
+   "cover": "library/covers/b1cf534d2f.jpg",
+   "color": "#643f60",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:29:51Z",
+   "mime": "audio/mp4",
+   "size": 2568319,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:4JHPTHLWubk",
+   "story": "library/stories/b1cf534d2f.jpg"
+  },
+  {
+   "id": "14e64cafdf",
+   "title": "Another Saturday Night",
+   "artist": "Sam Cooke",
+   "artists": [
+    "Sam Cooke"
+   ],
+   "album": "Ain't That Good News",
+   "year": 1964,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 159.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/14e64cafdf.m4a",
+   "cover": "library/covers/14e64cafdf.jpg",
+   "color": "#902b31",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:29:33Z",
+   "mime": "audio/mp4",
+   "size": 2589105,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:bpq-6PqbInk",
+   "story": "library/stories/14e64cafdf.jpg"
+  },
+  {
+   "id": "d00dcdafd1",
+   "title": "Chain Gang",
+   "artist": "Sam Cooke",
+   "artists": [
+    "Sam Cooke"
+   ],
+   "album": "The Best of Sam Cooke",
+   "year": 1960,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 132,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 155.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/d00dcdafd1.m4a",
+   "cover": "library/covers/d00dcdafd1.jpg",
+   "color": "#ffd100",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:29:14Z",
+   "mime": "audio/mp4",
+   "size": 2511550,
+   "storage": "release",
+   "lufs": -13.2,
+   "gain": -0.8,
+   "via": "audio",
+   "fileKey": "yt:rlUpgGwR79o",
+   "story": "library/stories/d00dcdafd1.jpg"
+  },
+  {
+   "id": "e5e75d366c",
+   "title": "You Send Me",
+   "artist": "Sam Cooke",
+   "artists": [
+    "Sam Cooke"
+   ],
+   "album": "The Best of Sam Cooke",
+   "year": 1957,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 96,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 165.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e5e75d366c.m4a",
+   "cover": "library/covers/e5e75d366c.jpg",
+   "color": "#ffd100",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:28:56Z",
+   "mime": "audio/mp4",
+   "size": 2679220,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:dGQtL1l5i0Q",
+   "story": "library/stories/e5e75d366c.jpg"
+  },
+  {
+   "id": "55afb74205",
+   "title": "Twistin' the Night Away",
+   "artist": "Sam Cooke",
+   "artists": [
+    "Sam Cooke"
+   ],
+   "album": "The Best of Sam Cooke",
+   "year": 1962,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 161,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 163.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/55afb74205.m4a",
+   "cover": "library/covers/55afb74205.jpg",
+   "color": "#ffd100",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:28:37Z",
+   "mime": "audio/mp4",
+   "size": 2642431,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:zTArYTvpLZA",
+   "story": "library/stories/55afb74205.jpg"
+  },
+  {
+   "id": "0d5b1d0fff",
+   "title": "Bring It On Home to Me",
+   "artist": "Sam Cooke",
+   "artists": [
+    "Sam Cooke"
+   ],
+   "album": "The Best of Sam Cooke",
+   "year": 1962,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 106,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 164.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0d5b1d0fff.m4a",
+   "cover": "library/covers/0d5b1d0fff.jpg",
+   "color": "#ffd100",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:28:15Z",
+   "mime": "audio/mp4",
+   "size": 2658202,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:QZT-eU4pizI",
+   "story": "library/stories/0d5b1d0fff.jpg"
+  },
+  {
+   "id": "9906643375",
+   "title": "Cupid",
+   "artist": "Sam Cooke",
+   "artists": [
+    "Sam Cooke"
+   ],
+   "album": "The Best of Sam Cooke",
+   "year": 1961,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "sad",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 158.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/9906643375.m4a",
+   "cover": "library/covers/9906643375.jpg",
+   "color": "#ffd100",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:27:56Z",
+   "mime": "audio/mp4",
+   "size": 2566934,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:iCf6xoZ0Hf8",
+   "story": "library/stories/9906643375.jpg"
+  },
+  {
+   "id": "e4da42db7d",
+   "title": "(What A) Wonderful World",
+   "artist": "Sam Cooke",
+   "artists": [
+    "Sam Cooke"
+   ],
+   "album": "The Man Who Invented Soul",
+   "year": 1960,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 125.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e4da42db7d.m4a",
+   "cover": "library/covers/e4da42db7d.jpg",
+   "color": "#80ff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:27:50Z",
+   "mime": "audio/mp4",
+   "size": 2030324,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:CxHP9UjN170",
+   "story": "library/stories/e4da42db7d.jpg"
+  },
+  {
+   "id": "2e4513aa83",
+   "title": "A Change Is Gonna Come",
+   "artist": "Sam Cooke",
+   "artists": [
+    "Sam Cooke"
+   ],
+   "album": "A Change Is Gonna Come",
+   "year": 1964,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 191.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2e4513aa83.mp3",
+   "cover": "library/covers/2e4513aa83.jpg",
+   "color": "#d81b21",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:27:38Z",
+   "mime": "audio/mpeg",
+   "size": 4590308,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:cZ8IK8c0wGo",
+   "story": "library/stories/2e4513aa83.jpg"
+  },
+  {
+   "id": "e3820a17ff",
+   "title": "Love Man",
+   "artist": "Otis Redding",
+   "artists": [
+    "Otis Redding"
+   ],
+   "album": "Love Man",
+   "year": 1969,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 139.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e3820a17ff.m4a",
+   "cover": "library/covers/e3820a17ff.jpg",
+   "color": "#637168",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:27:25Z",
+   "mime": "audio/mp4",
+   "size": 2257862,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:8y7sUJ34HaM",
+   "story": "library/stories/e3820a17ff.jpg"
+  },
+  {
+   "id": "44f7388101",
+   "title": "I Can't Turn You Loose",
+   "artist": "Otis Redding",
+   "artists": [
+    "Otis Redding"
+   ],
+   "album": "Pure Southern Soul",
+   "year": 1965,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 159.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/44f7388101.m4a",
+   "cover": "library/covers/44f7388101.jpg",
+   "color": "#f40103",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:27:17Z",
+   "mime": "audio/mp4",
+   "size": 2583531,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:BSal6T5CM8o",
+   "story": "library/stories/44f7388101.jpg"
+  },
+  {
+   "id": "d0c693cfde",
+   "title": "Mr. Pitiful",
+   "artist": "Otis Redding",
+   "artists": [
+    "Otis Redding"
+   ],
+   "album": "The Great Otis Redding Sings Soul Ballads",
+   "year": 1965,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 162.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/d0c693cfde.m4a",
+   "cover": "library/covers/d0c693cfde.jpg",
+   "color": "#8a7f75",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:27:09Z",
+   "mime": "audio/mp4",
+   "size": 2624417,
+   "storage": "release",
+   "lufs": -16.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ba5cNmXA-W8",
+   "story": "library/stories/d0c693cfde.jpg"
+  },
+  {
+   "id": "364a521bcd",
+   "title": "Fa-Fa-Fa-Fa-Fa (Sad Song)",
+   "artist": "Otis Redding",
+   "artists": [
+    "Otis Redding"
+   ],
+   "album": "Complete & Unbelievable: The Otis Redding Dictionary of Soul",
+   "year": 1966,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "party",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 98,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 166.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/364a521bcd.m4a",
+   "cover": "library/covers/364a521bcd.jpg",
+   "color": "#b4374a",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:27:01Z",
+   "mime": "audio/mp4",
+   "size": 2687913,
+   "storage": "release",
+   "lufs": -15.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:HUI_SBS6-Uk",
+   "story": "library/stories/364a521bcd.jpg"
+  },
+  {
+   "id": "f39fadf3af",
+   "title": "Hard to Handle",
+   "artist": "Otis Redding",
+   "artists": [
+    "Otis Redding"
+   ],
+   "album": "The Immortal Otis Redding",
+   "year": 1968,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 141.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/f39fadf3af.m4a",
+   "cover": "library/covers/f39fadf3af.jpg",
+   "color": "#d8ff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:26:53Z",
+   "mime": "audio/mp4",
+   "size": 2282188,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:85n-d3ZlvTk",
+   "story": "library/stories/f39fadf3af.jpg"
+  },
+  {
+   "id": "b542821a9f",
+   "title": "Respect",
+   "artist": "Otis Redding",
+   "artists": [
+    "Otis Redding"
+   ],
+   "album": "Otis Blue/Otis Redding Sings Soul (Collector's Edition)",
+   "year": 1965,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 117,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 131.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b542821a9f.m4a",
+   "cover": "library/covers/b542821a9f.jpg",
+   "color": "#37a0c8",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:26:45Z",
+   "mime": "audio/mp4",
+   "size": 2127228,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:rEgKSj1VHZ0",
+   "story": "library/stories/b542821a9f.jpg"
+  },
+  {
+   "id": "c494ff31ea",
+   "title": "I've Been Loving You Too Long",
+   "artist": "Otis Redding",
+   "artists": [
+    "Otis Redding"
+   ],
+   "album": "Beg, Scream & Shout!: The Best of '60s Soul, Vol. 2",
+   "year": 1965,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 149,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 176.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/c494ff31ea.m4a",
+   "cover": "library/covers/c494ff31ea.jpg",
+   "color": "#61af4c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:26:37Z",
+   "mime": "audio/mp4",
+   "size": 2862512,
+   "storage": "release",
+   "lufs": -16.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:T0zROagSE7U",
+   "story": "library/stories/c494ff31ea.jpg"
+  },
+  {
+   "id": "9a90ef19e2",
+   "title": "These Arms of Mine",
+   "artist": "Otis Redding",
+   "artists": [
+    "Otis Redding"
+   ],
+   "album": "The Very Best of Otis Redding",
+   "year": 1962,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 177,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 154.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/9a90ef19e2.m4a",
+   "cover": "library/covers/9a90ef19e2.jpg",
+   "color": "#348bcb",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:26:29Z",
+   "mime": "audio/mp4",
+   "size": 2497111,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:VA3SbP6IlA8",
+   "story": "library/stories/9a90ef19e2.jpg"
+  },
+  {
+   "id": "828207a9cf",
+   "title": "Try a Little Tenderness",
+   "artist": "Otis Redding",
+   "artists": [
+    "Otis Redding"
+   ],
+   "album": "Stax Classics",
+   "year": 1966,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 201.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/828207a9cf.m4a",
+   "cover": "library/covers/828207a9cf.jpg",
+   "color": "#ee111a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:26:21Z",
+   "mime": "audio/mp4",
+   "size": 3264302,
+   "storage": "release",
+   "lufs": -18.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:HKKbMBJgDJ4",
+   "story": "library/stories/828207a9cf.jpg"
+  },
+  {
+   "id": "e85916681b",
+   "title": "(Sittin' On) the Dock of the Bay",
+   "artist": "Otis Redding",
+   "artists": [
+    "Otis Redding"
+   ],
+   "album": "The Dock of the Bay",
+   "year": 1968,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 166.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e85916681b.m4a",
+   "cover": "library/covers/e85916681b.jpg",
+   "color": "#726e49",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:26:12Z",
+   "mime": "audio/mp4",
+   "size": 2699884,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Zu5chXCp1Ag",
+   "story": "library/stories/e85916681b.jpg"
+  },
+  {
+   "id": "068a96d535",
+   "title": "I've Got a Woman",
+   "artist": "Ray Charles",
+   "artists": [
+    "Ray Charles"
+   ],
+   "album": "Pure Genius: The Complete Atlantic Recordings (1952-1959) [Remastered]",
+   "year": 1954,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 99,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 171.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/068a96d535.m4a",
+   "cover": "library/covers/068a96d535.jpg",
+   "color": "#ea8615",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:26:03Z",
+   "mime": "audio/mp4",
+   "size": 2774980,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:hc24itDDCvM",
+   "story": "library/stories/068a96d535.jpg"
+  },
+  {
+   "id": "75c4914a97",
+   "title": "Come Rain or Come Shine",
+   "artist": "Ray Charles",
+   "artists": [
+    "Ray Charles"
+   ],
+   "album": "The Genius of Ray Charles",
+   "year": 1959,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 122,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/75c4914a97.m4a",
+   "cover": "library/covers/75c4914a97.jpg",
+   "color": "#923b4e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:25:54Z",
+   "mime": "audio/mp4",
+   "size": 3603770,
+   "storage": "release",
+   "lufs": -16.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:oY1xAc1ucaI",
+   "story": "library/stories/75c4914a97.jpg"
+  },
+  {
+   "id": "f0143232e5",
+   "title": "Mess Around",
+   "artist": "Ray Charles",
+   "artists": [
+    "Ray Charles"
+   ],
+   "album": "Ray Charles",
+   "year": 1957,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 160.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/f0143232e5.m4a",
+   "cover": "library/covers/f0143232e5.jpg",
+   "color": "#115d7e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:25:45Z",
+   "mime": "audio/mp4",
+   "size": 2592831,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:NwDyywRreP8",
+   "story": "library/stories/f0143232e5.jpg"
+  },
+  {
+   "id": "e1d454285b",
+   "title": "A Song for You",
+   "artist": "Ray Charles",
+   "artists": [
+    "Ray Charles"
+   ],
+   "album": "True Genius",
+   "year": 2021,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "sad",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.55,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e1d454285b.m4a",
+   "cover": "library/covers/e1d454285b.jpg",
+   "color": "#7d4736",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:25:37Z",
+   "mime": "audio/mp4",
+   "size": 4150879,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:EqfbtL1mqyg",
+   "story": "library/stories/e1d454285b.jpg"
+  },
+  {
+   "id": "ff52018deb",
+   "title": "You Don’t Know Me (2024 Remaster)",
+   "artist": "Ray Charles",
+   "artists": [
+    "Ray Charles"
+   ],
+   "album": "Modern Sounds In Country And Western Music, Vols 1 & 2 (2024 Remaster)",
+   "year": 1962,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 198.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ff52018deb.m4a",
+   "cover": "library/covers/ff52018deb.jpg",
+   "color": "#c9311c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:25:28Z",
+   "mime": "audio/mp4",
+   "size": 3206540,
+   "storage": "release",
+   "lufs": -14.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:FkkXn2hdsFA",
+   "story": "library/stories/ff52018deb.jpg"
+  },
+  {
+   "id": "9382a9fea0",
+   "title": "What'd I Say, Pt. 1 & 2 (2005 Stereo Remaster)",
+   "artist": "Ray Charles",
+   "artists": [
+    "Ray Charles"
+   ],
+   "album": "Pure Genius: The Complete Atlantic Recordings 1952-1959",
+   "year": 2005,
+   "genre": "R&B",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 176,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 387.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/9382a9fea0.m4a",
+   "cover": "library/covers/9382a9fea0.jpg",
+   "color": "#e68819",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:25:20Z",
+   "mime": "audio/mp4",
+   "size": 6270418,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:8U3DT2nypv8",
+   "story": "library/stories/9382a9fea0.jpg"
+  },
+  {
+   "id": "2e09d9ee72",
+   "title": "Unchain My Heart",
+   "artist": "Ray Charles",
+   "artists": [
+    "Ray Charles"
+   ],
+   "album": "True Genius",
+   "year": 2021,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 166.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2e09d9ee72.m4a",
+   "cover": "library/covers/2e09d9ee72.jpg",
+   "color": "#7d4736",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:25:10Z",
+   "mime": "audio/mp4",
+   "size": 2693324,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:kDaZWKqmPJI",
+   "story": "library/stories/2e09d9ee72.jpg"
+  },
+  {
+   "id": "e9ddae112f",
+   "title": "I Can't Stop Loving You (2024 Remaster)",
+   "artist": "Ray Charles",
+   "artists": [
+    "Ray Charles"
+   ],
+   "album": "Modern Sounds In Country And Western Music, Vols 1 & 2 (2024 Remaster)",
+   "year": 2024,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "nostalgic",
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e9ddae112f.m4a",
+   "cover": "library/covers/e9ddae112f.jpg",
+   "color": "#c9311c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:25:02Z",
+   "mime": "audio/mp4",
+   "size": 4144204,
+   "storage": "release",
+   "lufs": -13.6,
+   "gain": -0.4,
+   "via": "audio",
+   "fileKey": "yt:5Y9LWgAZQZw",
+   "story": "library/stories/e9ddae112f.jpg"
+  },
+  {
+   "id": "48d2aa86dc",
+   "title": "Hit the Road Jack",
+   "artist": "Ray Charles",
+   "artists": [
+    "Ray Charles"
+   ],
+   "album": "True Genius",
+   "year": 1961,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 120.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/48d2aa86dc.m4a",
+   "cover": "library/covers/48d2aa86dc.jpg",
+   "color": "#7d4736",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:24:53Z",
+   "mime": "audio/mp4",
+   "size": 1945232,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:7we2esorg1g",
+   "story": "library/stories/48d2aa86dc.jpg"
+  },
+  {
+   "id": "bf7d977e29",
+   "title": "Part-Time Lover",
+   "artist": "Stevie Wonder",
+   "artists": [
+    "Stevie Wonder"
+   ],
+   "album": "In Square Circle",
+   "year": 1985,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 254.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/bf7d977e29.m4a",
+   "cover": "library/covers/bf7d977e29.jpg",
+   "color": "#4c5199",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:24:45Z",
+   "mime": "audio/mp4",
+   "size": 4118592,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:bgmMpT_m-t4",
+   "story": "library/stories/bf7d977e29.jpg"
+  },
+  {
+   "id": "6c27ed4545",
+   "title": "Master Blaster (Jammin')",
+   "artist": "Stevie Wonder",
+   "artists": [
+    "Stevie Wonder"
+   ],
+   "album": "Hotter Than July",
+   "year": 1980,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "party",
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 131,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 307.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/6c27ed4545.m4a",
+   "cover": "library/covers/6c27ed4545.jpg",
+   "color": "#ee2e11",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:24:36Z",
+   "mime": "audio/mp4",
+   "size": 4982323,
+   "storage": "release",
+   "lufs": -18.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:44F34jc7wGI",
+   "story": "library/stories/6c27ed4545.jpg"
+  },
+  {
+   "id": "9bf86c9441",
+   "title": "For Once In My Life",
+   "artist": "Stevie Wonder",
+   "artists": [
+    "Stevie Wonder"
+   ],
+   "album": "The Definitive Collection",
+   "year": 1968,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "sad",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 109,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 169.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/9bf86c9441.m4a",
+   "cover": "library/covers/9bf86c9441.jpg",
+   "color": "#a17942",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:24:25Z",
+   "mime": "audio/mp4",
+   "size": 2748013,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:l3qi3E40aWE",
+   "story": "library/stories/9bf86c9441.jpg"
+  },
+  {
+   "id": "fc11def6ba",
+   "title": "Higher Ground",
+   "artist": "Stevie Wonder",
+   "artists": [
+    "Stevie Wonder"
+   ],
+   "album": "Innervisions",
+   "year": 1973,
+   "genre": "Other",
+   "subgenre": "Motown",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/fc11def6ba.m4a",
+   "cover": "library/covers/fc11def6ba.jpg",
+   "color": "#cd9432",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:24:17Z",
+   "mime": "audio/mp4",
+   "size": 3602293,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:1esf0efHbjM",
+   "story": "library/stories/fc11def6ba.jpg"
+  },
+  {
+   "id": "b1cb498799",
+   "title": "You Are The Sunshine Of My Life",
+   "artist": "Stevie Wonder",
+   "artists": [
+    "Stevie Wonder"
+   ],
+   "album": "Talking Book",
+   "year": 1972,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 178.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b1cb498799.m4a",
+   "cover": "library/covers/b1cb498799.jpg",
+   "color": "#8f2800",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:24:08Z",
+   "mime": "audio/mp4",
+   "size": 2888024,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:sp6hzycBsTI",
+   "story": "library/stories/b1cb498799.jpg"
+  },
+  {
+   "id": "6914a14547",
+   "title": "Signed, Sealed, Delivered (I'm Yours)",
+   "artist": "Stevie Wonder",
+   "artists": [
+    "Stevie Wonder"
+   ],
+   "album": "Signed Sealed and Delivered",
+   "year": 1970,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "sad",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 161.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/6914a14547.m4a",
+   "cover": "library/covers/6914a14547.jpg",
+   "color": "#a65940",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:23:59Z",
+   "mime": "audio/mp4",
+   "size": 2608283,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:6To0fvX_wFA",
+   "story": "library/stories/6914a14547.jpg"
+  },
+  {
+   "id": "a37213099f",
+   "title": "I Just Called To Say I Love You",
+   "artist": "Stevie Wonder",
+   "artists": [
+    "Stevie Wonder"
+   ],
+   "album": "The Woman in Red (Original Motion Picture Soundtrack)",
+   "year": 1984,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 114,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 376.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/a37213099f.m4a",
+   "cover": "library/covers/a37213099f.jpg",
+   "color": "#b6db24",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:23:51Z",
+   "mime": "audio/mp4",
+   "size": 6087639,
+   "storage": "release",
+   "lufs": -17.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:hhEFQ7qVZlk",
+   "story": "library/stories/a37213099f.jpg"
+  },
+  {
+   "id": "31a1fe088c",
+   "title": "Sir Duke",
+   "artist": "Stevie Wonder",
+   "artists": [
+    "Stevie Wonder"
+   ],
+   "album": "The Definitive Collection",
+   "year": 1976,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/31a1fe088c.m4a",
+   "cover": "library/covers/31a1fe088c.jpg",
+   "color": "#a17942",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:23:36Z",
+   "mime": "audio/mp4",
+   "size": 3759598,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:ETFvmkIA6S4",
+   "story": "library/stories/31a1fe088c.jpg"
+  },
+  {
+   "id": "926253138b",
+   "title": "Isn't She Lovely",
+   "artist": "Stevie Wonder",
+   "artists": [
+    "Stevie Wonder"
+   ],
+   "album": "At The Close Of A Century",
+   "year": 1976,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 119,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/926253138b.m4a",
+   "cover": "library/covers/926253138b.jpg",
+   "color": "#1d3972",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:23:27Z",
+   "mime": "audio/mp4",
+   "size": 3226369,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:oE56g61mW44",
+   "story": "library/stories/926253138b.jpg"
+  },
+  {
+   "id": "b6f72ae11a",
+   "title": "Superstition",
+   "artist": "Stevie Wonder",
+   "artists": [
+    "Stevie Wonder"
+   ],
+   "album": "Talking Book",
+   "year": 1972,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 201,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 266.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b6f72ae11a.m4a",
+   "cover": "library/covers/b6f72ae11a.jpg",
+   "color": "#8f2800",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:23:19Z",
+   "mime": "audio/mp4",
+   "size": 4306037,
+   "storage": "release",
+   "lufs": -16.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ftdZ363R9kQ",
+   "story": "library/stories/b6f72ae11a.jpg"
+  },
+  {
+   "id": "0754dd6fbc",
+   "title": "Got To Give It Up",
+   "artist": "Marvin Gaye",
+   "artists": [
+    "Marvin Gaye"
+   ],
+   "album": "Live at the London Palladium",
+   "year": 1977,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 123,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 712.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0754dd6fbc.m4a",
+   "cover": "library/covers/0754dd6fbc.jpg",
+   "color": "#12597d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:23:05Z",
+   "mime": "audio/mp4",
+   "size": 11527324,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:qhFNY9zW2F4",
+   "story": "library/stories/0754dd6fbc.jpg"
+  },
+  {
+   "id": "7d639a6b47",
+   "title": "Trouble Man",
+   "artist": "Marvin Gaye",
+   "artists": [
+    "Marvin Gaye"
+   ],
+   "album": "Trouble Man (Motion Picture Soundtrack)",
+   "year": 1972,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/7d639a6b47.m4a",
+   "cover": "library/covers/7d639a6b47.jpg",
+   "color": "#867b6b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:22:55Z",
+   "mime": "audio/mp4",
+   "size": 3702528,
+   "storage": "release",
+   "lufs": -15.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:vY81s1d3_L4",
+   "story": "library/stories/7d639a6b47.jpg"
+  },
+  {
+   "id": "be54729a6f",
+   "title": "Inner City Blues (Make Me Wanna Holler)",
+   "artist": "Marvin Gaye",
+   "artists": [
+    "Marvin Gaye"
+   ],
+   "album": "What's Going On",
+   "year": 1971,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 327.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/be54729a6f.m4a",
+   "cover": "library/covers/be54729a6f.jpg",
+   "color": "#687b6f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:22:46Z",
+   "mime": "audio/mp4",
+   "size": 5301519,
+   "storage": "release",
+   "lufs": -15.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:WRLwTO_T52U",
+   "story": "library/stories/be54729a6f.jpg"
+  },
+  {
+   "id": "5a32862498",
+   "title": "Mercy Mercy Me (The Ecology)",
+   "artist": "Marvin Gaye",
+   "artists": [
+    "Marvin Gaye"
+   ],
+   "album": "What's Going On",
+   "year": 1971,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/5a32862498.m4a",
+   "cover": "library/covers/5a32862498.jpg",
+   "color": "#687b6f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:22:37Z",
+   "mime": "audio/mp4",
+   "size": 3132485,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:_f5xq6vCQS8",
+   "story": "library/stories/5a32862498.jpg"
+  },
+  {
+   "id": "bb92493e2d",
+   "title": "I Heard It Through The Grapevine",
+   "artist": "Marvin Gaye",
+   "artists": [
+    "Marvin Gaye"
+   ],
+   "album": "Every Great Motown Hit of Marvin Gaye",
+   "year": 1968,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 117,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 194.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/bb92493e2d.m4a",
+   "cover": "library/covers/bb92493e2d.jpg",
+   "color": "#b33c42",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:22:28Z",
+   "mime": "audio/mp4",
+   "size": 3144152,
+   "storage": "release",
+   "lufs": -14.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:kAPj9oP4q_w",
+   "story": "library/stories/bb92493e2d.jpg"
+  },
+  {
+   "id": "908f5f6131",
+   "title": "Ain't No Mountain High Enough",
+   "artist": "Marvin Gaye, Tammi Terrell",
+   "artists": [
+    "Marvin Gaye",
+    "Tammi Terrell"
+   ],
+   "album": "20th Century Masters - The Millennium Collection: The Best of Marvin Gaye & Tammi Terrell",
+   "year": 1967,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 151.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/908f5f6131.m4a",
+   "cover": "library/covers/908f5f6131.jpg",
+   "color": "#2493bb",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:22:19Z",
+   "mime": "audio/mp4",
+   "size": 2452509,
+   "storage": "release",
+   "lufs": -14.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ABfQuZqq8wg",
+   "story": "library/stories/908f5f6131.jpg"
+  },
+  {
+   "id": "2886dfc774",
+   "title": "Let's Get It On",
+   "artist": "Marvin Gaye",
+   "artists": [
+    "Marvin Gaye"
+   ],
+   "album": "Let's Get It On (The MPG Groove Mix)",
+   "year": 1973,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 291.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2886dfc774.m4a",
+   "cover": "library/covers/2886dfc774.jpg",
+   "color": "#d40035",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:22:10Z",
+   "mime": "audio/mp4",
+   "size": 4714084,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:54LgyqSPfsQ",
+   "story": "library/stories/2886dfc774.jpg"
+  },
+  {
+   "id": "edda8d4476",
+   "title": "Sexual Healing",
+   "artist": "Marvin Gaye",
+   "artists": [
+    "Marvin Gaye"
+   ],
+   "album": "Midnight Love",
+   "year": 1982,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 94,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/edda8d4476.m4a",
+   "cover": "library/covers/edda8d4476.jpg",
+   "color": "#bb8e44",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:21:58Z",
+   "mime": "audio/mp4",
+   "size": 3860708,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:9LxPoJ4QoSk",
+   "story": "library/stories/edda8d4476.jpg"
+  },
+  {
+   "id": "f23459757b",
+   "title": "What's Going On",
+   "artist": "Marvin Gaye",
+   "artists": [
+    "Marvin Gaye"
+   ],
+   "album": "What's Going On",
+   "year": 1971,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/f23459757b.m4a",
+   "cover": "library/covers/f23459757b.jpg",
+   "color": "#687b6f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:21:46Z",
+   "mime": "audio/mp4",
+   "size": 3770148,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:ApthDWoPMFQ",
+   "story": "library/stories/f23459757b.jpg"
+  },
+  {
+   "id": "9e9de47db0",
+   "title": "I Don't Want to Talk About It (1989 Version)",
+   "artist": "Rod Stewart",
+   "artists": [
+    "Rod Stewart"
+   ],
+   "album": "The Definitive Rod Stewart (Premium Version)",
+   "year": 1989,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 290.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/9e9de47db0.m4a",
+   "cover": "library/covers/9e9de47db0.jpg",
+   "color": "#721c24",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:21:37Z",
+   "mime": "audio/mp4",
+   "size": 4692782,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:zcP8xLmTKmw",
+   "story": "library/stories/9e9de47db0.jpg"
+  },
+  {
+   "id": "fdbcfad69a",
+   "title": "You're in My Heart (The Final Acclaim)",
+   "artist": "Rod Stewart",
+   "artists": [
+    "Rod Stewart"
+   ],
+   "album": "Foot Loose & Fancy Free",
+   "year": 1977,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 270.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/fdbcfad69a.m4a",
+   "cover": "library/covers/fdbcfad69a.jpg",
+   "color": "#994332",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:21:23Z",
+   "mime": "audio/mp4",
+   "size": 4383742,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:47R8AQzrjE8",
+   "story": "library/stories/fdbcfad69a.jpg"
+  },
+  {
+   "id": "b10ba3d5ed",
+   "title": "Tonight's the Night (Gonna Be Alright) [2009 Remaster]",
+   "artist": "Rod Stewart",
+   "artists": [
+    "Rod Stewart"
+   ],
+   "album": "The Definitive Rod Stewart",
+   "year": 1976,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 90,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b10ba3d5ed.m4a",
+   "cover": "library/covers/b10ba3d5ed.jpg",
+   "color": "#721c24",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:21:15Z",
+   "mime": "audio/mp4",
+   "size": 3836913,
+   "storage": "release",
+   "lufs": -13.8,
+   "gain": -0.2,
+   "via": "audio",
+   "fileKey": "yt:YDkk2oxiZhw",
+   "story": "library/stories/b10ba3d5ed.jpg"
+  },
+  {
+   "id": "c07c0df2f7",
+   "title": "Young Turks",
+   "artist": "Rod Stewart",
+   "artists": [
+    "Rod Stewart"
+   ],
+   "album": "Tonight I'm Yours (Bonus Track Version)",
+   "year": 1981,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "sad",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 161,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 303.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/c07c0df2f7.m4a",
+   "cover": "library/covers/c07c0df2f7.jpg",
+   "color": "#eaba15",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:21:06Z",
+   "mime": "audio/mp4",
+   "size": 4907580,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:UbyASuPCHMI",
+   "story": "library/stories/c07c0df2f7.jpg"
+  },
+  {
+   "id": "f4090b754a",
+   "title": "Da Ya Think I'm Sexy?",
+   "artist": "Rod Stewart",
+   "artists": [
+    "Rod Stewart"
+   ],
+   "album": "Blondes Have More Fun",
+   "year": 1978,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 111,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 331.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/f4090b754a.m4a",
+   "cover": "library/covers/f4090b754a.jpg",
+   "color": "#1d3672",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:20:50Z",
+   "mime": "audio/mp4",
+   "size": 5360077,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:6F9N-6ITFnA",
+   "story": "library/stories/f4090b754a.jpg"
+  },
+  {
+   "id": "2641283c3f",
+   "title": "Sailing",
+   "artist": "Rod Stewart",
+   "artists": [
+    "Rod Stewart"
+   ],
+   "album": "Storyteller - The Complete Anthology: 1964-1990",
+   "year": 1975,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 277.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2641283c3f.m4a",
+   "cover": "library/covers/2641283c3f.jpg",
+   "color": "#00118f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:20:41Z",
+   "mime": "audio/mp4",
+   "size": 4497141,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:KKof4Ikj5vg",
+   "story": "library/stories/2641283c3f.jpg"
+  },
+  {
+   "id": "1161256535",
+   "title": "Maggie May",
+   "artist": "Rod Stewart",
+   "artists": [
+    "Rod Stewart"
+   ],
+   "album": "Reason To Believe: The Complete Mercury Recordings",
+   "year": 1971,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 129,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 350.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/1161256535.m4a",
+   "cover": "library/covers/1161256535.jpg",
+   "color": "#622f31",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:20:32Z",
+   "mime": "audio/mp4",
+   "size": 5666519,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:EOl7dh7a-6g",
+   "story": "library/stories/1161256535.jpg"
+  },
+  {
+   "id": "e21a2e2d9f",
+   "title": "Days Like This",
+   "artist": "Van Morrison",
+   "artists": [
+    "Van Morrison"
+   ],
+   "album": "Days Like This",
+   "year": 1995,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 197.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e21a2e2d9f.m4a",
+   "cover": "library/covers/e21a2e2d9f.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:20:23Z",
+   "mime": "audio/mp4",
+   "size": 3190594,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:_uogCipNWfw",
+   "story": "library/stories/e21a2e2d9f.jpg"
+  },
+  {
+   "id": "2e55d86c4e",
+   "title": "Tupelo Honey",
+   "artist": "Van Morrison",
+   "artists": [
+    "Van Morrison"
+   ],
+   "album": "The Essential Van Morrison",
+   "year": 1971,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 416.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2e55d86c4e.m4a",
+   "cover": "library/covers/2e55d86c4e.jpg",
+   "color": "#616561",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:20:15Z",
+   "mime": "audio/mp4",
+   "size": 6733277,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:YWg4NzVoBec",
+   "story": "library/stories/2e55d86c4e.jpg"
+  },
+  {
+   "id": "32f33232ce",
+   "title": "Domino",
+   "artist": "Van Morrison",
+   "artists": [
+    "Van Morrison"
+   ],
+   "album": "His Band and the Street Choir",
+   "year": 1970,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/32f33232ce.m4a",
+   "cover": "library/covers/32f33232ce.jpg",
+   "color": "#4d5c4f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:20:06Z",
+   "mime": "audio/mp4",
+   "size": 3029585,
+   "storage": "release",
+   "lufs": -16.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:yiDcPUOD-vY",
+   "story": "library/stories/32f33232ce.jpg"
+  },
+  {
+   "id": "fa134d952c",
+   "title": "Jackie Wilson Said (I'm in Heaven When You Smile)",
+   "artist": "Van Morrison",
+   "artists": [
+    "Van Morrison"
+   ],
+   "album": "Saint Dominic's Preview",
+   "year": 1972,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 180.26,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/fa134d952c.m4a",
+   "cover": "library/covers/fa134d952c.jpg",
+   "color": "#4189be",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:19:57Z",
+   "mime": "audio/mp4",
+   "size": 2916968,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:LKQKlyATkXw",
+   "story": "library/stories/fa134d952c.jpg"
+  },
+  {
+   "id": "171d590088",
+   "title": "And It Stoned Me",
+   "artist": "Van Morrison",
+   "artists": [
+    "Van Morrison"
+   ],
+   "album": "Moondance",
+   "year": 1970,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "calm",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 272.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/171d590088.m4a",
+   "cover": "library/covers/171d590088.jpg",
+   "color": "#cf9a30",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:19:49Z",
+   "mime": "audio/mp4",
+   "size": 4403234,
+   "storage": "release",
+   "lufs": -13.9,
+   "gain": -0.1,
+   "via": "audio",
+   "fileKey": "yt:AYqJtqyeilE",
+   "story": "library/stories/171d590088.jpg"
+  },
+  {
+   "id": "208c182a44",
+   "title": "Crazy Love",
+   "artist": "Van Morrison",
+   "artists": [
+    "Van Morrison"
+   ],
+   "album": "Original Album",
+   "year": 1970,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 155.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/208c182a44.m4a",
+   "cover": "library/covers/208c182a44.jpg",
+   "color": "#b98a46",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:19:41Z",
+   "mime": "audio/mp4",
+   "size": 2520240,
+   "storage": "release",
+   "lufs": -14.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:o6uOJnyN8NA",
+   "story": "library/stories/208c182a44.jpg"
+  },
+  {
+   "id": "0d2755cdcd",
+   "title": "Have I Told You Lately",
+   "artist": "Van Morrison",
+   "artists": [
+    "Van Morrison"
+   ],
+   "album": "Avalon Sunset",
+   "year": 1989,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 260.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0d2755cdcd.m4a",
+   "cover": "library/covers/0d2755cdcd.jpg",
+   "color": "#005f8f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:19:33Z",
+   "mime": "audio/mp4",
+   "size": 4213091,
+   "storage": "release",
+   "lufs": -13.9,
+   "gain": -0.1,
+   "via": "audio",
+   "fileKey": "yt:nCqSlO4jg7s",
+   "story": "library/stories/0d2755cdcd.jpg"
+  },
+  {
+   "id": "81109974cf",
+   "title": "Into the Mystic",
+   "artist": "Van Morrison",
+   "artists": [
+    "Van Morrison"
+   ],
+   "album": "Moondance",
+   "year": 1970,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 207.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/81109974cf.m4a",
+   "cover": "library/covers/81109974cf.jpg",
+   "color": "#cf9a30",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:19:24Z",
+   "mime": "audio/mp4",
+   "size": 3363792,
+   "storage": "release",
+   "lufs": -17.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:xVHiR3pt3Xk",
+   "story": "library/stories/81109974cf.jpg"
+  },
+  {
+   "id": "695eddc2d4",
+   "title": "Moondance",
+   "artist": "Van Morrison",
+   "artists": [
+    "Van Morrison"
+   ],
+   "album": "Original Album",
+   "year": 1970,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 274.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/695eddc2d4.m4a",
+   "cover": "library/covers/695eddc2d4.jpg",
+   "color": "#b98a46",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:19:16Z",
+   "mime": "audio/mp4",
+   "size": 4433649,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Xkql2NOJpm4",
+   "story": "library/stories/695eddc2d4.jpg"
+  },
+  {
+   "id": "19a17451e9",
+   "title": "Brown Eyed Girl",
+   "artist": "Van Morrison",
+   "artists": [
+    "Van Morrison"
+   ],
+   "album": "The Essential Van Morrison",
+   "year": 1967,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 186.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/19a17451e9.m4a",
+   "cover": "library/covers/19a17451e9.jpg",
+   "color": "#616561",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:19:07Z",
+   "mime": "audio/mp4",
+   "size": 3018702,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:nEQmbFWnQeE",
+   "story": "library/stories/19a17451e9.jpg"
+  },
+  {
+   "id": "49393c45a9",
+   "title": "Innocent When You Dream (Barroom)",
+   "artist": "Tom Waits",
+   "artists": [
+    "Tom Waits"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "nostalgic",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 256.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/49393c45a9.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:18:58Z",
+   "mime": "audio/mp4",
+   "size": 4144414,
+   "storage": "release",
+   "lufs": -17.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:mhH3_QwK4-g",
+   "story": "library/stories/49393c45a9.jpg"
+  },
+  {
+   "id": "256b6e6851",
+   "title": "(Looking For) The Heart Of Saturday Night",
+   "artist": "Tom Waits",
+   "artists": [
+    "Tom Waits"
+   ],
+   "album": "The Heart of Saturday Night (Remastered)",
+   "year": 1974,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 94,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/256b6e6851.m4a",
+   "cover": "library/covers/256b6e6851.jpg",
+   "color": "#827d71",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:18:50Z",
+   "mime": "audio/mp4",
+   "size": 3772747,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:YJ-wPXi7yCQ",
+   "story": "library/stories/256b6e6851.jpg"
+  },
+  {
+   "id": "55bd74f3d2",
+   "title": "Goin' Out West",
+   "artist": "Tom Waits",
+   "artists": [
+    "Tom Waits"
+   ],
+   "album": "Glitter And Doom Live (Remastered)",
+   "year": 2009,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/55bd74f3d2.m4a",
+   "cover": "library/covers/55bd74f3d2.jpg",
+   "color": "#816a46",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:18:42Z",
+   "mime": "audio/mp4",
+   "size": 3240635,
+   "storage": "release",
+   "lufs": -14.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:3uhUslw3iHQ",
+   "story": "library/stories/55bd74f3d2.jpg"
+  },
+  {
+   "id": "08c3ea250a",
+   "title": "Jockey Full Of Bourbon",
+   "artist": "Tom Waits",
+   "artists": [
+    "Tom Waits"
+   ],
+   "album": "Beautiful Maladies: The Island Years",
+   "year": 1985,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "sad",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 166.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/08c3ea250a.m4a",
+   "cover": "library/covers/08c3ea250a.jpg",
+   "color": "#9f3d26",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:18:32Z",
+   "mime": "audio/mp4",
+   "size": 2687406,
+   "storage": "release",
+   "lufs": -16.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:WKzftJwtk7k",
+   "story": "library/stories/08c3ea250a.jpg"
+  },
+  {
+   "id": "ada695068e",
+   "title": "Ol' 55",
+   "artist": "Tom Waits",
+   "artists": [
+    "Tom Waits"
+   ],
+   "album": "Closing Time (Remastered)",
+   "year": 1973,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.48,
+   "danceability": 0.53,
+   "bpm": 74,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ada695068e.m4a",
+   "cover": "library/covers/ada695068e.jpg",
+   "color": "#773018",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:18:24Z",
+   "mime": "audio/mp4",
+   "size": 3826430,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:NdmRp6i79dc",
+   "story": "library/stories/ada695068e.jpg"
+  },
+  {
+   "id": "cd07e70963",
+   "title": "Tom Traubert's Blues (Four Sheets To The Wind In Copenhagen)",
+   "artist": "Tom Waits",
+   "artists": [
+    "Tom Waits"
+   ],
+   "album": "Small Change (Remastered)",
+   "year": 1976,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "nostalgic",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 398.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/cd07e70963.m4a",
+   "cover": "library/covers/cd07e70963.jpg",
+   "color": "#6a5750",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:18:16Z",
+   "mime": "audio/mp4",
+   "size": 6449807,
+   "storage": "release",
+   "lufs": -14.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:EmugpRyYess",
+   "story": "library/stories/cd07e70963.jpg"
+  },
+  {
+   "id": "4282d56217",
+   "title": "Martha",
+   "artist": "Tom Waits",
+   "artists": [
+    "Tom Waits"
+   ],
+   "album": "Closing Time (Remastered)",
+   "year": 1973,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "nostalgic",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 121,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 268.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/4282d56217.m4a",
+   "cover": "library/covers/4282d56217.jpg",
+   "color": "#773018",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:17:59Z",
+   "mime": "audio/mp4",
+   "size": 4350239,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:utn4J1Hr4sI",
+   "story": "library/stories/4282d56217.jpg"
+  },
+  {
+   "id": "36c33ac849",
+   "title": "Downtown Train",
+   "artist": "Tom Waits",
+   "artists": [
+    "Tom Waits"
+   ],
+   "album": "Beautiful Maladies: The Island Years",
+   "year": 1985,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "party",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/36c33ac849.m4a",
+   "cover": "library/covers/36c33ac849.jpg",
+   "color": "#9f3d26",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:17:51Z",
+   "mime": "audio/mp4",
+   "size": 3721605,
+   "storage": "release",
+   "lufs": -16.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:vxCYWjPK36w",
+   "story": "library/stories/36c33ac849.jpg"
+  },
+  {
+   "id": "1aed2629a0",
+   "title": "Hold On",
+   "artist": "Tom Waits",
+   "artists": [
+    "Tom Waits"
+   ],
+   "album": "Mule Variations (Remastered)",
+   "year": 1999,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 149,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 333.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/1aed2629a0.m4a",
+   "cover": "library/covers/1aed2629a0.jpg",
+   "color": "#8d886f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:17:42Z",
+   "mime": "audio/mp4",
+   "size": 5397540,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:FFv_8gsOJaQ",
+   "story": "library/stories/1aed2629a0.jpg"
+  },
+  {
+   "id": "d14242948c",
+   "title": "You Want It Darker",
+   "artist": "Leonard Cohen",
+   "artists": [
+    "Leonard Cohen"
+   ],
+   "album": "Hallelujah & Songs from His Albums",
+   "year": 2016,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 109,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 284.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/d14242948c.m4a",
+   "cover": "library/covers/d14242948c.jpg",
+   "color": "#605e59",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:17:25Z",
+   "mime": "audio/mp4",
+   "size": 4600917,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:f7j4s2FURH8",
+   "story": "library/stories/d14242948c.jpg"
+  },
+  {
+   "id": "2869734fad",
+   "title": "Anthem",
+   "artist": "Leonard Cohen",
+   "artists": [
+    "Leonard Cohen"
+   ],
+   "album": "More Best of Leonard Cohen",
+   "year": 1992,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 96,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 365.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2869734fad.m4a",
+   "cover": "library/covers/2869734fad.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:17:16Z",
+   "mime": "audio/mp4",
+   "size": 5913209,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:mkWmh6KJAXY",
+   "story": "library/stories/2869734fad.jpg"
+  },
+  {
+   "id": "2d4c13fc2e",
+   "title": "In My Secret Life",
+   "artist": "Leonard Cohen",
+   "artists": [
+    "Leonard Cohen"
+   ],
+   "album": "Ten New Songs",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 164,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 293.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2d4c13fc2e.m4a",
+   "cover": "library/covers/2d4c13fc2e.jpg",
+   "color": "#3993c6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:17:02Z",
+   "mime": "audio/mp4",
+   "size": 4746476,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:dMyAEP0zCJw",
+   "story": "library/stories/2d4c13fc2e.jpg"
+  },
+  {
+   "id": "3779dd3767",
+   "title": "Bird on the Wire",
+   "artist": "Leonard Cohen",
+   "artists": [
+    "Leonard Cohen"
+   ],
+   "album": "Hallelujah & Songs from His Albums",
+   "year": 1969,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 206.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/3779dd3767.m4a",
+   "cover": "library/covers/3779dd3767.jpg",
+   "color": "#605e59",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:16:48Z",
+   "mime": "audio/mp4",
+   "size": 3339666,
+   "storage": "release",
+   "lufs": -14.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:FVPtLEVp98E",
+   "story": "library/stories/3779dd3767.jpg"
+  },
+  {
+   "id": "7f00c90661",
+   "title": "Everybody Knows",
+   "artist": "Leonard Cohen",
+   "artists": [
+    "Leonard Cohen"
+   ],
+   "album": "I'm Your Man",
+   "year": 1997,
+   "genre": "Indie",
+   "subgenre": "Alternative Folk",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 334.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/7f00c90661.m4a",
+   "cover": "library/covers/7f00c90661.jpg",
+   "color": "#778288",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:16:39Z",
+   "mime": "audio/mp4",
+   "size": 5417520,
+   "storage": "release",
+   "lufs": -15.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:59sFfjA2Nmg",
+   "story": "library/stories/7f00c90661.jpg"
+  },
+  {
+   "id": "b5a6279820",
+   "title": "I'm Your Man",
+   "artist": "Leonard Cohen",
+   "artists": [
+    "Leonard Cohen"
+   ],
+   "album": "I'm Your Man",
+   "year": 1988,
+   "genre": "Folk",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 94,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 265.19,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b5a6279820.m4a",
+   "cover": "library/covers/b5a6279820.jpg",
+   "color": "#778288",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:16:28Z",
+   "mime": "audio/mp4",
+   "size": 4290578,
+   "storage": "release",
+   "lufs": -17.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:8hMlLQkHQ9w",
+   "story": "library/stories/b5a6279820.jpg"
+  },
+  {
+   "id": "28bcbbf0d1",
+   "title": "Dance Me to the End of Love",
+   "artist": "Leonard Cohen",
+   "artists": [
+    "Leonard Cohen"
+   ],
+   "album": "Various Positions",
+   "year": 1984,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 133,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 280.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/28bcbbf0d1.m4a",
+   "cover": "library/covers/28bcbbf0d1.jpg",
+   "color": "#794f42",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:16:19Z",
+   "mime": "audio/mp4",
+   "size": 4540317,
+   "storage": "release",
+   "lufs": -13.8,
+   "gain": -0.2,
+   "via": "audio",
+   "fileKey": "yt:8StKOyYY3Gs",
+   "story": "library/stories/28bcbbf0d1.jpg"
+  },
+  {
+   "id": "f0e869241b",
+   "title": "Famous Blue Raincoat",
+   "artist": "Leonard Cohen",
+   "artists": [
+    "Leonard Cohen"
+   ],
+   "album": "Songs of Love and Hate",
+   "year": 1970,
+   "genre": "Folk",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 311.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/f0e869241b.m4a",
+   "cover": "library/covers/f0e869241b.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:16:05Z",
+   "mime": "audio/mp4",
+   "size": 5045382,
+   "storage": "release",
+   "lufs": -19.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:pSkksatFIiA",
+   "story": "library/stories/f0e869241b.jpg"
+  },
+  {
+   "id": "62b658984f",
+   "title": "Suzanne",
+   "artist": "Leonard Cohen",
+   "artists": [
+    "Leonard Cohen"
+   ],
+   "album": "Songs Of Leonard Cohen",
+   "year": 1967,
+   "genre": "Indie",
+   "subgenre": "Alternative Folk",
+   "moods": [
+    "romantic",
+    "party",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 133,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/62b658984f.m4a",
+   "cover": "library/covers/62b658984f.jpg",
+   "color": "#8f008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:15:51Z",
+   "mime": "audio/mp4",
+   "size": 3740812,
+   "storage": "release",
+   "lufs": -15.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:gBz3DsF1N7s",
+   "story": "library/stories/62b658984f.jpg"
+  },
+  {
+   "id": "3db5b8bcbf",
+   "title": "Hallelujah",
+   "artist": "Leonard Cohen",
+   "artists": [
+    "Leonard Cohen"
+   ],
+   "album": "The Essential Leonard Cohen",
+   "year": 1984,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "sad",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 171,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 277.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/3db5b8bcbf.m4a",
+   "cover": "library/covers/3db5b8bcbf.jpg",
+   "color": "#008f00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:15:40Z",
+   "mime": "audio/mp4",
+   "size": 4484251,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:Etc29mMOaLU",
+   "story": "library/stories/3db5b8bcbf.jpg"
+  },
+  {
+   "id": "bf176675c4",
+   "title": "Smackwater Jack",
+   "artist": "Carole King",
+   "artists": [
+    "Carole King"
+   ],
+   "album": "Tapestry",
+   "year": 1971,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/bf176675c4.m4a",
+   "cover": "library/covers/bf176675c4.jpg",
+   "color": "#786e73",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:15:23Z",
+   "mime": "audio/mp4",
+   "size": 3590227,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:ANsKjjyfeOo",
+   "story": "library/stories/bf176675c4.jpg"
+  },
+  {
+   "id": "b8cdf2ea13",
+   "title": "Been to Canaan",
+   "artist": "Carole King",
+   "artists": [
+    "Carole King"
+   ],
+   "album": "Rhymes & Reasons",
+   "year": 1972,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 218.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b8cdf2ea13.m4a",
+   "cover": "library/covers/b8cdf2ea13.jpg",
+   "color": "#8f6959",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:15:14Z",
+   "mime": "audio/mp4",
+   "size": 3533402,
+   "storage": "release",
+   "lufs": -15.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:uY9EtC36X2k",
+   "story": "library/stories/b8cdf2ea13.jpg"
+  },
+  {
+   "id": "64e4c3909d",
+   "title": "Where You Lead",
+   "artist": "Carole King",
+   "artists": [
+    "Carole King"
+   ],
+   "album": "Tapestry",
+   "year": 1971,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/64e4c3909d.m4a",
+   "cover": "library/covers/64e4c3909d.jpg",
+   "color": "#786e73",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:15:05Z",
+   "mime": "audio/mp4",
+   "size": 3238740,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:jtxeDpNoR8I",
+   "story": "library/stories/64e4c3909d.jpg"
+  },
+  {
+   "id": "4db4e9f184",
+   "title": "Home Again",
+   "artist": "Carole King",
+   "artists": [
+    "Carole King"
+   ],
+   "album": "Tapestry",
+   "year": 1971,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 138,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 149.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/4db4e9f184.m4a",
+   "cover": "library/covers/4db4e9f184.jpg",
+   "color": "#786e73",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:14:57Z",
+   "mime": "audio/mp4",
+   "size": 2412471,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:5bbU6gY2N9c",
+   "story": "library/stories/4db4e9f184.jpg"
+  },
+  {
+   "id": "c7c55e5c41",
+   "title": "Jazzman",
+   "artist": "Carole King",
+   "artists": [
+    "Carole King"
+   ],
+   "album": "Wrap Around Joy",
+   "year": 1974,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/c7c55e5c41.m4a",
+   "cover": "library/covers/c7c55e5c41.jpg",
+   "color": "#db8d24",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:14:49Z",
+   "mime": "audio/mp4",
+   "size": 3615671,
+   "storage": "release",
+   "lufs": -14.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:5GK7c5ggNT8",
+   "story": "library/stories/c7c55e5c41.jpg"
+  },
+  {
+   "id": "be52b145b0",
+   "title": "Will You Love Me Tomorrow?",
+   "artist": "Carole King",
+   "artists": [
+    "Carole King"
+   ],
+   "album": "Tapestry",
+   "year": 1971,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 161,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 252.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/be52b145b0.m4a",
+   "cover": "library/covers/be52b145b0.jpg",
+   "color": "#786e73",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:14:35Z",
+   "mime": "audio/mp4",
+   "size": 4084421,
+   "storage": "release",
+   "lufs": -14.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:WMGBcS0h-Ng",
+   "story": "library/stories/be52b145b0.jpg"
+  },
+  {
+   "id": "80d5c56033",
+   "title": "I Feel the Earth Move",
+   "artist": "Carole King",
+   "artists": [
+    "Carole King"
+   ],
+   "album": "Tapestry",
+   "year": 1971,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 178.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/80d5c56033.m4a",
+   "cover": "library/covers/80d5c56033.jpg",
+   "color": "#786e73",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:14:27Z",
+   "mime": "audio/mp4",
+   "size": 2889510,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:w5yK1EpMV0U",
+   "story": "library/stories/80d5c56033.jpg"
+  },
+  {
+   "id": "14a3acaa38",
+   "title": "It's Too Late",
+   "artist": "Carole King",
+   "artists": [
+    "Carole King"
+   ],
+   "album": "Tapestry",
+   "year": 1971,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/14a3acaa38.m4a",
+   "cover": "library/covers/14a3acaa38.jpg",
+   "color": "#786e73",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:14:19Z",
+   "mime": "audio/mp4",
+   "size": 3772727,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:JOpNjHsXwzk",
+   "story": "library/stories/14a3acaa38.jpg"
+  },
+  {
+   "id": "73ebed5956",
+   "title": "Don't Let Me Be Lonely Tonight",
+   "artist": "James Taylor",
+   "artists": [
+    "James Taylor"
+   ],
+   "album": "Greatest Hits, Vol. 1",
+   "year": 1972,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "sad",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 151,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 155.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/73ebed5956.m4a",
+   "cover": "library/covers/73ebed5956.jpg",
+   "color": "#00ff12",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:14:05Z",
+   "mime": "audio/mp4",
+   "size": 2512044,
+   "storage": "release",
+   "lufs": -19.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:FVF94qAW2sQ",
+   "story": "library/stories/73ebed5956.jpg"
+  },
+  {
+   "id": "52153fc03a",
+   "title": "Sweet Baby James",
+   "artist": "James Taylor",
+   "artists": [
+    "James Taylor"
+   ],
+   "album": "Sweet Baby James (Remastered)",
+   "year": 1970,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 142,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 171.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/52153fc03a.m4a",
+   "cover": "library/covers/52153fc03a.jpg",
+   "color": "#2a8cae",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:13:56Z",
+   "mime": "audio/mp4",
+   "size": 2768854,
+   "storage": "release",
+   "lufs": -15.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:k2x0fPgAj_Y",
+   "story": "library/stories/52153fc03a.jpg"
+  },
+  {
+   "id": "46c850961f",
+   "title": "Mexico",
+   "artist": "James Taylor",
+   "artists": [
+    "James Taylor"
+   ],
+   "album": "Greatest Hits, Vol. 1",
+   "year": 1975,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 177.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/46c850961f.m4a",
+   "cover": "library/covers/46c850961f.jpg",
+   "color": "#00ff12",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:13:48Z",
+   "mime": "audio/mp4",
+   "size": 2870733,
+   "storage": "release",
+   "lufs": -16.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:C8H9h9uNiCI",
+   "story": "library/stories/46c850961f.jpg"
+  },
+  {
+   "id": "518c5fc35c",
+   "title": "Shower the People",
+   "artist": "James Taylor",
+   "artists": [
+    "James Taylor"
+   ],
+   "album": "Greatest Hits, Vol. 1",
+   "year": 1976,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 98,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 271.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/518c5fc35c.m4a",
+   "cover": "library/covers/518c5fc35c.jpg",
+   "color": "#00ff12",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:13:40Z",
+   "mime": "audio/mp4",
+   "size": 4396007,
+   "storage": "release",
+   "lufs": -14.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:0tyXcg-QLUw",
+   "story": "library/stories/518c5fc35c.jpg"
+  },
+  {
+   "id": "59e0311919",
+   "title": "Your Smiling Face",
+   "artist": "James Taylor",
+   "artists": [
+    "James Taylor"
+   ],
+   "album": "JT",
+   "year": 1977,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 178,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 165.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/59e0311919.m4a",
+   "cover": "library/covers/59e0311919.jpg",
+   "color": "#8a7f75",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:13:26Z",
+   "mime": "audio/mp4",
+   "size": 2676841,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:H3LmUMMe4yU",
+   "story": "library/stories/59e0311919.jpg"
+  },
+  {
+   "id": "e51ae46504",
+   "title": "Handy Man",
+   "artist": "James Taylor",
+   "artists": [
+    "James Taylor"
+   ],
+   "album": "JT",
+   "year": 1977,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "sad",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": 90,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 196.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e51ae46504.m4a",
+   "cover": "library/covers/e51ae46504.jpg",
+   "color": "#8a7f75",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:13:18Z",
+   "mime": "audio/mp4",
+   "size": 3184655,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ApZlNcbVA10",
+   "story": "library/stories/e51ae46504.jpg"
+  },
+  {
+   "id": "c9300d4a02",
+   "title": "How Sweet It Is (To Be Loved by You)",
+   "artist": "James Taylor",
+   "artists": [
+    "James Taylor"
+   ],
+   "album": "Gorilla (Remastered)",
+   "year": 1975,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 109,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 214.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/c9300d4a02.m4a",
+   "cover": "library/covers/c9300d4a02.jpg",
+   "color": "#b59b4a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:13:08Z",
+   "mime": "audio/mp4",
+   "size": 3464837,
+   "storage": "release",
+   "lufs": -17.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Wh__udyczFM",
+   "story": "library/stories/c9300d4a02.jpg"
+  },
+  {
+   "id": "deae7df784",
+   "title": "Carolina in My Mind",
+   "artist": "James Taylor",
+   "artists": [
+    "James Taylor"
+   ],
+   "album": "James Taylor (Remastered)",
+   "year": 1968,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 149,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/deae7df784.m4a",
+   "cover": "library/covers/deae7df784.jpg",
+   "color": "#85705f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:12:54Z",
+   "mime": "audio/mp4",
+   "size": 3909829,
+   "storage": "release",
+   "lufs": -18.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:_vYUoognWC8",
+   "story": "library/stories/deae7df784.jpg"
+  },
+  {
+   "id": "578416732c",
+   "title": "You've Got a Friend",
+   "artist": "James Taylor",
+   "artists": [
+    "James Taylor"
+   ],
+   "album": "Mud Slide Slim and the Blue Horizon (Remastered)",
+   "year": 1971,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 92,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 268.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/578416732c.m4a",
+   "cover": "library/covers/578416732c.jpg",
+   "color": "#5794a1",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:12:41Z",
+   "mime": "audio/mp4",
+   "size": 4349951,
+   "storage": "release",
+   "lufs": -18.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:qOV43TlrkCk",
+   "story": "library/stories/578416732c.jpg"
+  },
+  {
+   "id": "01b59412ae",
+   "title": "Fire and Rain",
+   "artist": "James Taylor",
+   "artists": [
+    "James Taylor"
+   ],
+   "album": "The Essential James Taylor (Deluxe Edition)",
+   "year": 1970,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "calm",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 151,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.58,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/01b59412ae.m4a",
+   "cover": "library/covers/01b59412ae.jpg",
+   "color": "#a3685c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:12:32Z",
+   "mime": "audio/mp4",
+   "size": 3245797,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:N8u8tASPtwg",
+   "story": "library/stories/01b59412ae.jpg"
+  },
+  {
+   "id": "bc06247b39",
+   "title": "April Come She Will",
+   "artist": "Simon, Garfunkel, Simon & Garfunkel",
+   "artists": [
+    "Simon",
+    "Garfunkel",
+    "Simon & Garfunkel"
+   ],
+   "album": "Old Friends",
+   "year": 1965,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 109.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/bc06247b39.m4a",
+   "cover": "library/covers/bc06247b39.jpg",
+   "color": "#68524e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:12:18Z",
+   "mime": "audio/mp4",
+   "size": 1770847,
+   "storage": "release",
+   "lufs": -15.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:6NWjRmfnmIk",
+   "story": "library/stories/bc06247b39.jpg"
+  },
+  {
+   "id": "07b7927254",
+   "title": "I Am a Rock",
+   "artist": "Simon, Garfunkel, Simon & Garfunkel",
+   "artists": [
+    "Simon",
+    "Garfunkel",
+    "Simon & Garfunkel"
+   ],
+   "album": "Sounds of Silence",
+   "year": 1966,
+   "genre": "Rock",
+   "subgenre": "Folk-Rock",
+   "moods": [
+    "sad",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": 114,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 169.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/07b7927254.m4a",
+   "cover": "library/covers/07b7927254.jpg",
+   "color": "#6c9382",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:12:10Z",
+   "mime": "audio/mp4",
+   "size": 2743457,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:O4psVQHsUq8",
+   "story": "library/stories/07b7927254.jpg"
+  },
+  {
+   "id": "44e5550c5d",
+   "title": "America",
+   "artist": "Simon, Garfunkel, Simon & Garfunkel",
+   "artists": [
+    "Simon",
+    "Garfunkel",
+    "Simon & Garfunkel"
+   ],
+   "album": "Bookends",
+   "year": 1968,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 180,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/44e5550c5d.m4a",
+   "cover": "library/covers/44e5550c5d.jpg",
+   "color": "#696b6a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:12:02Z",
+   "mime": "audio/mp4",
+   "size": 3483951,
+   "storage": "release",
+   "lufs": -16.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:jKbIuG81NYo",
+   "story": "library/stories/44e5550c5d.jpg"
+  },
+  {
+   "id": "0b1ef6a8bb",
+   "title": "Homeward Bound",
+   "artist": "Simon, Garfunkel, Simon & Garfunkel",
+   "artists": [
+    "Simon",
+    "Garfunkel",
+    "Simon & Garfunkel"
+   ],
+   "album": "The Best of Simon & Garfunkel",
+   "year": 1966,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 186,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 149.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0b1ef6a8bb.m4a",
+   "cover": "library/covers/0b1ef6a8bb.jpg",
+   "color": "#00478f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:11:54Z",
+   "mime": "audio/mp4",
+   "size": 2421263,
+   "storage": "release",
+   "lufs": -13.8,
+   "gain": -0.2,
+   "via": "audio",
+   "fileKey": "yt:JKCVAXhVMkY",
+   "story": "library/stories/0b1ef6a8bb.jpg"
+  },
+  {
+   "id": "bb02d3088e",
+   "title": "Cecilia",
+   "artist": "Simon, Garfunkel, Simon & Garfunkel",
+   "artists": [
+    "Simon",
+    "Garfunkel",
+    "Simon & Garfunkel"
+   ],
+   "album": "Bridge Over Troubled Water",
+   "year": 1970,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 207,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 174.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/bb02d3088e.m4a",
+   "cover": "library/covers/bb02d3088e.jpg",
+   "color": "#696852",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:11:45Z",
+   "mime": "audio/mp4",
+   "size": 2829535,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:voGvFWXPYx8",
+   "story": "library/stories/bb02d3088e.jpg"
+  },
+  {
+   "id": "a33bf48789",
+   "title": "The Boxer",
+   "artist": "Simon, Garfunkel, Simon & Garfunkel",
+   "artists": [
+    "Simon",
+    "Garfunkel",
+    "Simon & Garfunkel"
+   ],
+   "album": "The Best of Simon & Garfunkel",
+   "year": 1969,
+   "genre": "Folk",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.57,
+   "danceability": 0.62,
+   "bpm": 187,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 308.52,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/a33bf48789.m4a",
+   "cover": "library/covers/a33bf48789.jpg",
+   "color": "#00478f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:11:32Z",
+   "mime": "audio/mp4",
+   "size": 4991333,
+   "storage": "release",
+   "lufs": -16.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:C1VUWDcp5Sg",
+   "story": "library/stories/a33bf48789.jpg"
+  },
+  {
+   "id": "70c32f5e86",
+   "title": "Bridge Over Troubled Water",
+   "artist": "Simon, Garfunkel, Simon & Garfunkel",
+   "artists": [
+    "Simon",
+    "Garfunkel",
+    "Simon & Garfunkel"
+   ],
+   "album": "The Best of Simon & Garfunkel",
+   "year": 1970,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.53,
+   "danceability": 0.58,
+   "bpm": 82,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 293.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/70c32f5e86.m4a",
+   "cover": "library/covers/70c32f5e86.jpg",
+   "color": "#00478f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:11:18Z",
+   "mime": "audio/mp4",
+   "size": 4742392,
+   "storage": "release",
+   "lufs": -14.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:nvF5imxSaLI",
+   "story": "library/stories/70c32f5e86.jpg"
+  },
+  {
+   "id": "f1a3561983",
+   "title": "Mrs. Robinson (From \"The Graduate\" Soundtrack)",
+   "artist": "Simon, Garfunkel, Simon & Garfunkel",
+   "artists": [
+    "Simon",
+    "Garfunkel",
+    "Simon & Garfunkel"
+   ],
+   "album": "The Best of Simon & Garfunkel",
+   "year": 1968,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 184,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/f1a3561983.m4a",
+   "cover": "library/covers/f1a3561983.jpg",
+   "color": "#00478f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:11:09Z",
+   "mime": "audio/mp4",
+   "size": 3948173,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:_C2vqI9FVwg",
+   "story": "library/stories/f1a3561983.jpg"
+  },
+  {
+   "id": "ad3c9e0014",
+   "title": "The Sound of Silence (Electric Version)",
+   "artist": "Simon, Garfunkel, Simon & Garfunkel",
+   "artists": [
+    "Simon",
+    "Garfunkel",
+    "Simon & Garfunkel"
+   ],
+   "album": "The Best of Simon & Garfunkel",
+   "year": 1965,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 185.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ad3c9e0014.m4a",
+   "cover": "library/covers/ad3c9e0014.jpg",
+   "color": "#00478f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:10:55Z",
+   "mime": "audio/mp4",
+   "size": 2997722,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:bjkPQYWNTlg",
+   "story": "library/stories/ad3c9e0014.jpg"
+  },
+  {
+   "id": "2046337098",
+   "title": "Late in the Evening",
+   "artist": "Paul Simon",
+   "artists": [
+    "Paul Simon"
+   ],
+   "album": "One-Trick Pony (Original Motion Picture Companion Album)",
+   "year": 1980,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 242.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2046337098.m4a",
+   "cover": "library/covers/2046337098.jpg",
+   "color": "#77605c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:10:41Z",
+   "mime": "audio/mp4",
+   "size": 3927178,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:fKWW4ll0YzI",
+   "story": "library/stories/2046337098.jpg"
+  },
+  {
+   "id": "e0f2c676f3",
+   "title": "Diamonds on the Soles of Her Shoes",
+   "artist": "Paul Simon",
+   "artists": [
+    "Paul Simon"
+   ],
+   "album": "Graceland (25th Anniversary Deluxe Edition)",
+   "year": 1986,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 111,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 349.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e0f2c676f3.m4a",
+   "cover": "library/covers/e0f2c676f3.jpg",
+   "color": "#b29e4d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:10:33Z",
+   "mime": "audio/mp4",
+   "size": 5650629,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:FAb2Mu0CRk4",
+   "story": "library/stories/e0f2c676f3.jpg"
+  },
+  {
+   "id": "2850ed931c",
+   "title": "Slip Slidin' Away",
+   "artist": "Paul Simon",
+   "artists": [
+    "Paul Simon"
+   ],
+   "album": "The Essential Paul Simon",
+   "year": 1977,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 121,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 285.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2850ed931c.m4a",
+   "cover": "library/covers/2850ed931c.jpg",
+   "color": "#676562",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:10:24Z",
+   "mime": "audio/mp4",
+   "size": 4611905,
+   "storage": "release",
+   "lufs": -13.2,
+   "gain": -0.8,
+   "via": "audio",
+   "fileKey": "yt:-rGDzbV75EI",
+   "story": "library/stories/2850ed931c.jpg"
+  },
+  {
+   "id": "2712bd1cdc",
+   "title": "Mother and Child Reunion",
+   "artist": "Paul Simon",
+   "artists": [
+    "Paul Simon"
+   ],
+   "album": "Paul Simon (Bonus Tracks Edition)",
+   "year": 1972,
+   "genre": "Folk",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2712bd1cdc.m4a",
+   "cover": "library/covers/2712bd1cdc.jpg",
+   "color": "#885d3e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:10:11Z",
+   "mime": "audio/mp4",
+   "size": 3032599,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:IS59-z3aE2c",
+   "story": "library/stories/2712bd1cdc.jpg"
+  },
+  {
+   "id": "ffa84cb0aa",
+   "title": "Duncan",
+   "artist": "Paul Simon",
+   "artists": [
+    "Paul Simon"
+   ],
+   "album": "Paul Simon (Bonus Tracks Edition)",
+   "year": 1972,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 283.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ffa84cb0aa.m4a",
+   "cover": "library/covers/ffa84cb0aa.jpg",
+   "color": "#885d3e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:09:58Z",
+   "mime": "audio/mp4",
+   "size": 4580866,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ZrmQQbZWvNE",
+   "story": "library/stories/ffa84cb0aa.jpg"
+  },
+  {
+   "id": "e8f781c1a1",
+   "title": "Me and Julio Down by the Schoolyard",
+   "artist": "Paul Simon",
+   "artists": [
+    "Paul Simon"
+   ],
+   "album": "Paul Simon (Bonus Tracks Edition)",
+   "year": 1972,
+   "genre": "Folk",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.45,
+   "danceability": 0.5,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 164.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e8f781c1a1.m4a",
+   "cover": "library/covers/e8f781c1a1.jpg",
+   "color": "#885d3e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:09:43Z",
+   "mime": "audio/mp4",
+   "size": 2667241,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:1cs6U097kNQ",
+   "story": "library/stories/e8f781c1a1.jpg"
+  },
+  {
+   "id": "3b8f985a8e",
+   "title": "Kodachrome",
+   "artist": "Paul Simon",
+   "artists": [
+    "Paul Simon"
+   ],
+   "album": "The Essential Paul Simon",
+   "year": 1973,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/3b8f985a8e.m4a",
+   "cover": "library/covers/3b8f985a8e.jpg",
+   "color": "#676562",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:09:35Z",
+   "mime": "audio/mp4",
+   "size": 3485467,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:JD6Zq505pnM",
+   "story": "library/stories/3b8f985a8e.jpg"
+  },
+  {
+   "id": "0764849e71",
+   "title": "Graceland",
+   "artist": "Paul Simon",
+   "artists": [
+    "Paul Simon"
+   ],
+   "album": "Graceland (25th Anniversary Deluxe Edition)",
+   "year": 1986,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 291.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0764849e71.m4a",
+   "cover": "library/covers/0764849e71.jpg",
+   "color": "#b29e4d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:09:27Z",
+   "mime": "audio/mp4",
+   "size": 4711184,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:V2S8jGBQ59k",
+   "story": "library/stories/0764849e71.jpg"
+  },
+  {
+   "id": "74cfbd2b7b",
+   "title": "50 Ways to Leave Your Lover",
+   "artist": "Paul Simon",
+   "artists": [
+    "Paul Simon"
+   ],
+   "album": "Still Crazy After All These Years (Bonus Tracks Edition)",
+   "year": 1975,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 102,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.35,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/74cfbd2b7b.m4a",
+   "cover": "library/covers/74cfbd2b7b.jpg",
+   "color": "#d0a32f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:09:15Z",
+   "mime": "audio/mp4",
+   "size": 3517006,
+   "storage": "release",
+   "lufs": -13.6,
+   "gain": -0.4,
+   "via": "audio",
+   "fileKey": "yt:B1V1varByWI",
+   "story": "library/stories/74cfbd2b7b.jpg"
+  },
+  {
+   "id": "9a46371516",
+   "title": "You Can Call Me Al",
+   "artist": "Paul Simon",
+   "artists": [
+    "Paul Simon"
+   ],
+   "album": "The Essential Paul Simon",
+   "year": 1986,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 280.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/9a46371516.m4a",
+   "cover": "library/covers/9a46371516.jpg",
+   "color": "#676562",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:09:07Z",
+   "mime": "audio/mp4",
+   "size": 4530321,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:eoNy9UM0leU",
+   "story": "library/stories/9a46371516.jpg"
+  },
+  {
+   "id": "4f68daa291",
+   "title": "If You Want To Sing Out, Sing Out",
+   "artist": "Cat Stevens, Yusuf / Cat Stevens",
+   "artists": [
+    "Cat Stevens",
+    "Yusuf / Cat Stevens"
+   ],
+   "album": "Tea For The Tillerman (Super Deluxe Edition) [2020 Remix & Remaster]",
+   "year": 1971,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 165.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/4f68daa291.m4a",
+   "cover": "library/covers/4f68daa291.jpg",
+   "color": "#b4a04b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:08:58Z",
+   "mime": "audio/mp4",
+   "size": 2672812,
+   "storage": "release",
+   "lufs": -16.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:yYMQpDCVYBo",
+   "story": "library/stories/4f68daa291.jpg"
+  },
+  {
+   "id": "3ac87b47ca",
+   "title": "Hard Headed Woman",
+   "artist": "Cat Stevens, Yusuf / Cat Stevens",
+   "artists": [
+    "Cat Stevens",
+    "Yusuf / Cat Stevens"
+   ],
+   "album": "Tea for the Tillerman (2020 Remaster)",
+   "year": 1970,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/3ac87b47ca.m4a",
+   "cover": "library/covers/3ac87b47ca.jpg",
+   "color": "#ff9700",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:08:45Z",
+   "mime": "audio/mp4",
+   "size": 3672797,
+   "storage": "release",
+   "lufs": -15.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:IsEeHFVyq08",
+   "story": "library/stories/3ac87b47ca.jpg"
+  },
+  {
+   "id": "7e10ef7be7",
+   "title": "Oh Very Young",
+   "artist": "Cat Stevens",
+   "artists": [
+    "Cat Stevens"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 155.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/7e10ef7be7.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:08:32Z",
+   "mime": "audio/mp4",
+   "size": 2521059,
+   "storage": "release",
+   "lufs": -14.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:95_zeIj2AZk",
+   "story": "library/stories/7e10ef7be7.jpg"
+  },
+  {
+   "id": "82f48ef5f5",
+   "title": "Where Do The Children Play?",
+   "artist": "Cat Stevens, Yusuf / Cat Stevens",
+   "artists": [
+    "Cat Stevens",
+    "Yusuf / Cat Stevens"
+   ],
+   "album": "Tea for the Tillerman (2020 Remaster)",
+   "year": 1970,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/82f48ef5f5.m4a",
+   "cover": "library/covers/82f48ef5f5.jpg",
+   "color": "#ff9700",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:08:24Z",
+   "mime": "audio/mp4",
+   "size": 3750152,
+   "storage": "release",
+   "lufs": -15.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:gXDjnPvnDyE",
+   "story": "library/stories/82f48ef5f5.jpg"
+  },
+  {
+   "id": "6c5ede7e75",
+   "title": "Moonshadow",
+   "artist": "Cat Stevens",
+   "artists": [
+    "Cat Stevens"
+   ],
+   "album": "Teaser And The Firecat (2021 Remaster)",
+   "year": 1971,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 170.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/6c5ede7e75.m4a",
+   "cover": "library/covers/6c5ede7e75.jpg",
+   "color": "#7ea55a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:08:10Z",
+   "mime": "audio/mp4",
+   "size": 2767001,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:C9v8fStNnhk",
+   "story": "library/stories/6c5ede7e75.jpg"
+  },
+  {
+   "id": "6f10f01cc6",
+   "title": "Peace Train",
+   "artist": "Cat Stevens",
+   "artists": [
+    "Cat Stevens"
+   ],
+   "album": "Teaser And The Firecat (2021 Remaster)",
+   "year": 1971,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "calm",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 251.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/6f10f01cc6.m4a",
+   "cover": "library/covers/6f10f01cc6.jpg",
+   "color": "#7ea55a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:08:02Z",
+   "mime": "audio/mp4",
+   "size": 4061278,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:Sdq4T3iRV80",
+   "story": "library/stories/6f10f01cc6.jpg"
+  },
+  {
+   "id": "c27c9a88d4",
+   "title": "Morning Has Broken",
+   "artist": "Cat Stevens, Yusuf / Cat Stevens",
+   "artists": [
+    "Cat Stevens",
+    "Yusuf / Cat Stevens"
+   ],
+   "album": "Teaser And The Firecat (2021 Remaster)",
+   "year": 1971,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/c27c9a88d4.m4a",
+   "cover": "library/covers/c27c9a88d4.jpg",
+   "color": "#7ea55a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:07:54Z",
+   "mime": "audio/mp4",
+   "size": 3227529,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:qARB7XPfYjo",
+   "story": "library/stories/c27c9a88d4.jpg"
+  },
+  {
+   "id": "ad5279f831",
+   "title": "Wild World",
+   "artist": "Cat Stevens, Yusuf / Cat Stevens",
+   "artists": [
+    "Cat Stevens",
+    "Yusuf / Cat Stevens"
+   ],
+   "album": "Tea for the Tillerman (2020 Remaster)",
+   "year": 1970,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ad5279f831.m4a",
+   "cover": "library/covers/ad5279f831.jpg",
+   "color": "#ff9700",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:07:41Z",
+   "mime": "audio/mp4",
+   "size": 3245545,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:RtX5xDzaMro",
+   "story": "library/stories/ad5279f831.jpg"
+  },
+  {
+   "id": "0b606e374f",
+   "title": "Father And Son",
+   "artist": "Cat Stevens, Yusuf / Cat Stevens",
+   "artists": [
+    "Cat Stevens",
+    "Yusuf / Cat Stevens"
+   ],
+   "album": "Tea for the Tillerman (2020 Remaster)",
+   "year": 1970,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0b606e374f.m4a",
+   "cover": "library/covers/0b606e374f.jpg",
+   "color": "#ff9700",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:07:33Z",
+   "mime": "audio/mp4",
+   "size": 3578128,
+   "storage": "release",
+   "lufs": -16.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ZxjTC0bmKls",
+   "story": "library/stories/0b606e374f.jpg"
+  },
+  {
+   "id": "0a822ccb81",
+   "title": "Lover's Cross",
+   "artist": "Jim Croce",
+   "artists": [
+    "Jim Croce"
+   ],
+   "album": "I Got a Name",
+   "year": 1973,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 184.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0a822ccb81.m4a",
+   "cover": "library/covers/0a822ccb81.jpg",
+   "color": "#73452d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:07:24Z",
+   "mime": "audio/mp4",
+   "size": 2987890,
+   "storage": "release",
+   "lufs": -17.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:bN98yzgjql4",
+   "story": "library/stories/0a822ccb81.jpg"
+  },
+  {
+   "id": "f289b5f8b4",
+   "title": "New York's Not My Home",
+   "artist": "Jim Croce",
+   "artists": [
+    "Jim Croce"
+   ],
+   "album": "You Don't Mess Around With Jim",
+   "year": 1972,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/f289b5f8b4.m4a",
+   "cover": "library/covers/f289b5f8b4.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:07:15Z",
+   "mime": "audio/mp4",
+   "size": 3059265,
+   "storage": "release",
+   "lufs": -16.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:lhjq50RFQek",
+   "story": "library/stories/f289b5f8b4.jpg"
+  },
+  {
+   "id": "176f8e1e42",
+   "title": "Workin’ at the Car Wash Blues",
+   "artist": "Jim Croce",
+   "artists": [
+    "Jim Croce"
+   ],
+   "album": "I Got a Name",
+   "year": 1973,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 154.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/176f8e1e42.m4a",
+   "cover": "library/covers/176f8e1e42.jpg",
+   "color": "#73452d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:07:07Z",
+   "mime": "audio/mp4",
+   "size": 2492598,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:1SULVCWbFUI",
+   "story": "library/stories/176f8e1e42.jpg"
+  },
+  {
+   "id": "e2ac84aced",
+   "title": "Photographs and Memories",
+   "artist": "Jim Croce",
+   "artists": [
+    "Jim Croce"
+   ],
+   "album": "You Don't Mess Around With Jim",
+   "year": 1972,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 128.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e2ac84aced.m4a",
+   "cover": "library/covers/e2ac84aced.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:06:58Z",
+   "mime": "audio/mp4",
+   "size": 2072011,
+   "storage": "release",
+   "lufs": -16.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:phrEaM4_IhQ",
+   "story": "library/stories/e2ac84aced.jpg"
+  },
+  {
+   "id": "8f7ed02e35",
+   "title": "I Got a Name (Stereo Version)",
+   "artist": "Jim Croce",
+   "artists": [
+    "Jim Croce"
+   ],
+   "album": "Greatest",
+   "year": 1973,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 194.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/8f7ed02e35.m4a",
+   "cover": "library/covers/8f7ed02e35.jpg",
+   "color": "#f3b10c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:06:50Z",
+   "mime": "audio/mp4",
+   "size": 3147122,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:O_BEFyNNIvM",
+   "story": "library/stories/8f7ed02e35.jpg"
+  },
+  {
+   "id": "aa773ebb87",
+   "title": "You Don't Mess Around with Jim",
+   "artist": "Jim Croce",
+   "artists": [
+    "Jim Croce"
+   ],
+   "album": "Photographs & Memories: His Greatest Hits",
+   "year": 1972,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 184.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/aa773ebb87.m4a",
+   "cover": "library/covers/aa773ebb87.jpg",
+   "color": "#894b2e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:06:42Z",
+   "mime": "audio/mp4",
+   "size": 2987936,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:hickVDiW8k0",
+   "story": "library/stories/aa773ebb87.jpg"
+  },
+  {
+   "id": "dcc9de7a87",
+   "title": "I’ll Have to Say I Love You in a Song",
+   "artist": "Jim Croce",
+   "artists": [
+    "Jim Croce"
+   ],
+   "album": "I Got a Name",
+   "year": 1973,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 154.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/dcc9de7a87.m4a",
+   "cover": "library/covers/dcc9de7a87.jpg",
+   "color": "#73452d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:06:34Z",
+   "mime": "audio/mp4",
+   "size": 2502369,
+   "storage": "release",
+   "lufs": -15.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Tc8FyMkYXaQ",
+   "story": "library/stories/dcc9de7a87.jpg"
+  },
+  {
+   "id": "d483de6ba0",
+   "title": "Operator (That's Not the Way It Feels)",
+   "artist": "Jim Croce",
+   "artists": [
+    "Jim Croce"
+   ],
+   "album": "You Don't Mess Around With Jim",
+   "year": 1972,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/d483de6ba0.m4a",
+   "cover": "library/covers/d483de6ba0.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:06:26Z",
+   "mime": "audio/mp4",
+   "size": 3716820,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:cLn_MXNTgSE",
+   "story": "library/stories/d483de6ba0.jpg"
+  },
+  {
+   "id": "84ae945319",
+   "title": "Bad, Bad Leroy Brown",
+   "artist": "Jim Croce",
+   "artists": [
+    "Jim Croce"
+   ],
+   "album": "Life & Times",
+   "year": 1973,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 182.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/84ae945319.m4a",
+   "cover": "library/covers/84ae945319.jpg",
+   "color": "#6f8f90",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:06:18Z",
+   "mime": "audio/mp4",
+   "size": 2948843,
+   "storage": "release",
+   "lufs": -14.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:JzYf6qskdfA",
+   "story": "library/stories/84ae945319.jpg"
+  },
+  {
+   "id": "da1e9e29c8",
+   "title": "Time in a Bottle",
+   "artist": "Jim Croce",
+   "artists": [
+    "Jim Croce"
+   ],
+   "album": "You Don't Mess Around With Jim",
+   "year": 1972,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 148.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/da1e9e29c8.m4a",
+   "cover": "library/covers/da1e9e29c8.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:06:10Z",
+   "mime": "audio/mp4",
+   "size": 2404729,
+   "storage": "release",
+   "lufs": -17.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:gnrSpwb2Ax4",
+   "story": "library/stories/da1e9e29c8.jpg"
+  },
+  {
+   "id": "3983afb2c1",
+   "title": "I'm Sorry",
+   "artist": "John Denver",
+   "artists": [
+    "John Denver"
+   ],
+   "album": "The Essential John Denver",
+   "year": 1975,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 211.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/3983afb2c1.m4a",
+   "cover": "library/covers/3983afb2c1.jpg",
+   "color": "#8b7f74",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:06:02Z",
+   "mime": "audio/mp4",
+   "size": 3426757,
+   "storage": "release",
+   "lufs": -17.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:TQ73VwFcQjg",
+   "story": "library/stories/3983afb2c1.jpg"
+  },
+  {
+   "id": "b52eae506b",
+   "title": "Back Home Again",
+   "artist": "John Denver",
+   "artists": [
+    "John Denver"
+   ],
+   "album": "Back Home Again",
+   "year": 1974,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 285.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b52eae506b.m4a",
+   "cover": "library/covers/b52eae506b.jpg",
+   "color": "#9b7660",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:05:53Z",
+   "mime": "audio/mp4",
+   "size": 4617126,
+   "storage": "release",
+   "lufs": -13.9,
+   "gain": -0.1,
+   "via": "audio",
+   "fileKey": "yt:M_iJJ8xDZq8",
+   "story": "library/stories/b52eae506b.jpg"
+  },
+  {
+   "id": "780151ca6a",
+   "title": "Calypso",
+   "artist": "John Denver",
+   "artists": [
+    "John Denver"
+   ],
+   "album": "Windsong",
+   "year": 1975,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 181,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.06,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/780151ca6a.m4a",
+   "cover": "library/covers/780151ca6a.jpg",
+   "color": "#9e675c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:05:44Z",
+   "mime": "audio/mp4",
+   "size": 3543646,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:6gN2gMhg8mA",
+   "story": "library/stories/780151ca6a.jpg"
+  },
+  {
+   "id": "8dbb0014c2",
+   "title": "Perhaps Love",
+   "artist": "John Denver, Plácido Domingo",
+   "artists": [
+    "John Denver",
+    "Plácido Domingo"
+   ],
+   "album": "Perhaps Love",
+   "year": 1981,
+   "genre": "Pop",
+   "subgenre": "Vocal",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 177.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/8dbb0014c2.m4a",
+   "cover": "library/covers/8dbb0014c2.jpg",
+   "color": "#947055",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:05:35Z",
+   "mime": "audio/mp4",
+   "size": 2864678,
+   "storage": "release",
+   "lufs": -16.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:HrbZpIPlZJg",
+   "story": "library/stories/8dbb0014c2.jpg"
+  },
+  {
+   "id": "e7846dcda4",
+   "title": "Thank God I'm a Country Boy",
+   "artist": "John Denver",
+   "artists": [
+    "John Denver"
+   ],
+   "album": "Back Home Again",
+   "year": 1974,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "nostalgic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 193.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e7846dcda4.m4a",
+   "cover": "library/covers/e7846dcda4.jpg",
+   "color": "#9b7660",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:05:27Z",
+   "mime": "audio/mp4",
+   "size": 3124852,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:GSJaaZgIwtE",
+   "story": "library/stories/e7846dcda4.jpg"
+  },
+  {
+   "id": "cebe845fb9",
+   "title": "Leaving, On a Jet Plane (\"Greatest Hits\" Version)",
+   "artist": "John Denver",
+   "artists": [
+    "John Denver"
+   ],
+   "album": "John Denver's Greatest Hits",
+   "year": 1973,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 245.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/cebe845fb9.m4a",
+   "cover": "library/covers/cebe845fb9.jpg",
+   "color": "#be9d41",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:05:16Z",
+   "mime": "audio/mp4",
+   "size": 3972814,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:k9sf7C7D3nk",
+   "story": "library/stories/cebe845fb9.jpg"
+  },
+  {
+   "id": "025d62dc5e",
+   "title": "Sunshine On My Shoulders",
+   "artist": "John Denver",
+   "artists": [
+    "John Denver"
+   ],
+   "album": "Poems, Prayers & Promises",
+   "year": 1971,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.55,
+   "danceability": 0.6,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 311.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/025d62dc5e.m4a",
+   "cover": "library/covers/025d62dc5e.jpg",
+   "color": "#795a54",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:05:07Z",
+   "mime": "audio/mp4",
+   "size": 5045975,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:E_i6h8_07mA",
+   "story": "library/stories/025d62dc5e.jpg"
+  },
+  {
+   "id": "c95815a404",
+   "title": "Rocky Mountain High",
+   "artist": "John Denver",
+   "artists": [
+    "John Denver"
+   ],
+   "album": "Rocky Mountain High",
+   "year": 1972,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 164,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 283.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/c95815a404.m4a",
+   "cover": "library/covers/c95815a404.jpg",
+   "color": "#706671",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:05:00Z",
+   "mime": "audio/mp4",
+   "size": 4590533,
+   "storage": "release",
+   "lufs": -15.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:DcPbEV9SngM",
+   "story": "library/stories/c95815a404.jpg"
+  },
+  {
+   "id": "d4a0abcf68",
+   "title": "Annie's Song",
+   "artist": "John Denver",
+   "artists": [
+    "John Denver"
+   ],
+   "album": "John Denver's Greatest Hits, Vol. 2",
+   "year": 1974,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 180.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/d4a0abcf68.m4a",
+   "cover": "library/covers/d4a0abcf68.jpg",
+   "color": "#8f6347",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:04:46Z",
+   "mime": "audio/mp4",
+   "size": 2924314,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:TpQQlJOQszA",
+   "story": "library/stories/d4a0abcf68.jpg"
+  },
+  {
+   "id": "ce7b6f14de",
+   "title": "Take Me Home, Country Roads",
+   "artist": "John Denver",
+   "artists": [
+    "John Denver"
+   ],
+   "album": "The Windstar Greatest Hits",
+   "year": 1971,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ce7b6f14de.m4a",
+   "cover": "library/covers/ce7b6f14de.jpg",
+   "color": "#3d6f8c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T10:04:38Z",
+   "mime": "audio/mp4",
+   "size": 3077293,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:c0dvabcWVo0",
+   "story": "library/stories/ce7b6f14de.jpg"
+  },
   {
    "id": "ea2b20f4be",
    "title": "You Should Probably Leave",
