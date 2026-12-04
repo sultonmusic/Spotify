@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T07:16:16Z",
- "count": 2545,
+ "updatedAt": "2026-12-04T07:32:14Z",
+ "count": 2643,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -15294,9 +15294,3536 @@
    "ytPhotoChecked": "2026-12-03T18:20:05Z",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UChGKzv70GtmPC8AKRzODJkw"
+  },
+  "Bruce Springsteen": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4762,
+   "itunesId": 178834,
+   "deezer": "https://www.deezer.com/artist/4762",
+   "apple": "https://music.apple.com/us/artist/bruce-springsteen/178834",
+   "image": "library/artists/bruce-springsteen.jpg",
+   "color": "#9e7761",
+   "checked": "2026-12-04T07:06:23Z",
+   "verifiedAt": "2026-12-04T07:06:23Z",
+   "fans": 1831001,
+   "albums": 96
+  },
+  "The Doors": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 847,
+   "itunesId": 1248588,
+   "deezer": "https://www.deezer.com/artist/847",
+   "apple": "https://music.apple.com/us/artist/the-doors/1248588",
+   "image": "library/artists/the-doors.jpg",
+   "color": "#808080",
+   "checked": "2026-12-04T07:10:10Z",
+   "verifiedAt": "2026-12-04T07:10:10Z",
+   "fans": 3820796,
+   "albums": 56
+  },
+  "The Jimi Hendrix Experience": {
+   "aliases": [],
+   "verified": true,
+   "itunesId": 62819,
+   "apple": "https://music.apple.com/us/artist/the-jimi-hendrix-experience/62819",
+   "checked": "2026-12-04T07:12:48Z",
+   "verifiedAt": "2026-12-04T07:12:48Z"
+  },
+  "Jimi Hendrix": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 849,
+   "itunesId": 62852,
+   "deezer": "https://www.deezer.com/artist/849",
+   "apple": "https://music.apple.com/us/artist/jimi-hendrix/62852",
+   "image": "library/artists/jimi-hendrix.jpg",
+   "color": "#421d72",
+   "checked": "2026-12-04T07:14:43Z",
+   "verifiedAt": "2026-12-04T07:14:43Z",
+   "fans": 4276235,
+   "albums": 46
+  },
+  "Led Zeppelin": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 848,
+   "deezer": "https://www.deezer.com/artist/848",
+   "image": "library/artists/led-zeppelin.jpg",
+   "color": "#6a6a6a",
+   "checked": "2026-12-04T07:15:58Z",
+   "verifiedAt": "2026-12-04T07:15:58Z",
+   "fans": 5566979,
+   "albums": 30
+  },
+  "Black Sabbath": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 647,
+   "itunesId": 165907,
+   "deezer": "https://www.deezer.com/artist/647",
+   "apple": "https://music.apple.com/us/artist/black-sabbath/165907",
+   "image": "library/artists/black-sabbath.jpg",
+   "color": "#645e58",
+   "checked": "2026-12-04T07:18:07Z",
+   "verifiedAt": "2026-12-04T07:18:07Z",
+   "fans": 3050669,
+   "albums": 64
+  },
+  "Black Sabbitch": {
+   "aliases": [],
+   "verified": false
+  },
+  "Deep Purple": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 864,
+   "itunesId": 135532,
+   "deezer": "https://www.deezer.com/artist/864",
+   "apple": "https://music.apple.com/us/artist/deep-purple/135532",
+   "image": "library/artists/deep-purple.jpg",
+   "color": "#24366b",
+   "checked": "2026-12-04T07:21:54Z",
+   "verifiedAt": "2026-12-04T07:21:54Z",
+   "fans": 2030717,
+   "albums": 102
+  },
+  "Guns N' Roses": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 663,
+   "itunesId": 106621,
+   "deezer": "https://www.deezer.com/artist/663",
+   "apple": "https://music.apple.com/us/artist/guns-n-roses/106621",
+   "image": "library/artists/guns-n-roses.jpg",
+   "color": "#a32008",
+   "checked": "2026-12-04T07:25:17Z",
+   "verifiedAt": "2026-12-04T07:25:17Z",
+   "fans": 8647085,
+   "albums": 24
+  },
+  "AC": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 115,
+   "itunesId": 5040714,
+   "deezer": "https://www.deezer.com/artist/115",
+   "apple": "https://music.apple.com/us/artist/ac-dc/5040714",
+   "image": "library/artists/ac.jpg",
+   "color": "#474747",
+   "checked": "2026-12-04T07:27:09Z",
+   "verifiedAt": "2026-12-04T07:27:09Z",
+   "fans": 9991611,
+   "albums": 27
+  },
+  "DC": {
+   "aliases": [],
+   "verified": false
+  },
+  "AC/DC": {
+   "aliases": [],
+   "verified": false
+  },
+  "Nirvana": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 415,
+   "itunesId": 112018,
+   "deezer": "https://www.deezer.com/artist/415",
+   "apple": "https://music.apple.com/us/artist/nirvana/112018",
+   "image": "library/artists/nirvana.jpg",
+   "color": "#777777",
+   "checked": "2026-12-04T07:28:42Z",
+   "verifiedAt": "2026-12-04T07:28:42Z",
+   "fans": 10126203,
+   "albums": 26
+  },
+  "Pearl Jam": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1319,
+   "itunesId": 467464,
+   "deezer": "https://www.deezer.com/artist/1319",
+   "apple": "https://music.apple.com/us/artist/pearl-jam/467464",
+   "image": "library/artists/pearl-jam.jpg",
+   "color": "#374258",
+   "checked": "2026-12-04T07:31:17Z",
+   "verifiedAt": "2026-12-04T07:31:17Z",
+   "fans": 3560234,
+   "albums": 41
   }
  },
  "songs": [
+  {
+   "id": "c9f24d6e02",
+   "title": "Even Flow",
+   "artist": "Pearl Jam",
+   "artists": [
+    "Pearl Jam"
+   ],
+   "album": "Only the Brave (Music From and Inspired By the Film)",
+   "year": 1991,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 106,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 292.58,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c9f24d6e02.m4a",
+   "cover": "library/covers/c9f24d6e02.jpg",
+   "color": "#b17339",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:32:14Z",
+   "mime": "audio/mp4",
+   "size": 4733650,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:u7T2OR-O2Vk",
+   "story": "library/stories/c9f24d6e02.jpg"
+  },
+  {
+   "id": "9f533aa019",
+   "title": "Black",
+   "artist": "Pearl Jam",
+   "artists": [
+    "Pearl Jam"
+   ],
+   "album": "Ten",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 153,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 342.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9f533aa019.m4a",
+   "cover": "library/covers/9f533aa019.jpg",
+   "color": "#912946",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:31:51Z",
+   "mime": "audio/mp4",
+   "size": 5543544,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:IpwHB2U3J1s",
+   "story": "library/stories/9f533aa019.jpg"
+  },
+  {
+   "id": "e82db5b0d7",
+   "title": "Jeremy",
+   "artist": "Pearl Jam",
+   "artists": [
+    "Pearl Jam"
+   ],
+   "album": "Ten",
+   "year": 1992,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 318.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e82db5b0d7.m4a",
+   "cover": "library/covers/e82db5b0d7.jpg",
+   "color": "#922947",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:31:36Z",
+   "mime": "audio/mp4",
+   "size": 5148507,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:bQtPzo-7AHs",
+   "story": "library/stories/e82db5b0d7.jpg"
+  },
+  {
+   "id": "90aff1db3d",
+   "title": "Alive",
+   "artist": "Pearl Jam",
+   "artists": [
+    "Pearl Jam"
+   ],
+   "album": "Ten",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 149,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 340.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/90aff1db3d.m4a",
+   "cover": "library/covers/90aff1db3d.jpg",
+   "color": "#912946",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:31:21Z",
+   "mime": "audio/mp4",
+   "size": 5515450,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:3MutXUvS37k",
+   "story": "library/stories/90aff1db3d.jpg"
+  },
+  {
+   "id": "9299b1a9af",
+   "title": "Drain You",
+   "artist": "Nirvana",
+   "artists": [
+    "Nirvana"
+   ],
+   "album": "Nevermind",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 134,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9299b1a9af.m4a",
+   "cover": "library/covers/9299b1a9af.jpg",
+   "color": "#0066b1",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:31:01Z",
+   "mime": "audio/mp4",
+   "size": 3622795,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:zonurBhuZzE",
+   "story": "library/stories/9299b1a9af.jpg"
+  },
+  {
+   "id": "a765b305ab",
+   "title": "Dumb",
+   "artist": "Nirvana",
+   "artists": [
+    "Nirvana"
+   ],
+   "album": "In Utero (20th Anniversary Edition)",
+   "year": 1993,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 113,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 151.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a765b305ab.m4a",
+   "cover": "library/covers/a765b305ab.jpg",
+   "color": "#eacc15",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:30:20Z",
+   "mime": "audio/mp4",
+   "size": 2458422,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:11G9j9utRCs",
+   "story": "library/stories/a765b305ab.jpg"
+  },
+  {
+   "id": "8b5c848572",
+   "title": "Rape Me",
+   "artist": "Nirvana",
+   "artists": [
+    "Nirvana"
+   ],
+   "album": "In Utero (20th Anniversary Edition)",
+   "year": 1993,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 112,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 170.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8b5c848572.m4a",
+   "cover": "library/covers/8b5c848572.jpg",
+   "color": "#eacc15",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:30:06Z",
+   "mime": "audio/mp4",
+   "size": 2751214,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:JtWaCViY_tc",
+   "story": "library/stories/8b5c848572.jpg"
+  },
+  {
+   "id": "a05a541048",
+   "title": "All Apologies",
+   "artist": "Nirvana",
+   "artists": [
+    "Nirvana"
+   ],
+   "album": "In Utero (20th Anniversary Edition)",
+   "year": 1993,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a05a541048.m4a",
+   "cover": "library/covers/a05a541048.jpg",
+   "color": "#eacc15",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:29:51Z",
+   "mime": "audio/mp4",
+   "size": 3772752,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:Ba_08WWIWV8",
+   "story": "library/stories/a05a541048.jpg"
+  },
+  {
+   "id": "694b630f68",
+   "title": "In Bloom",
+   "artist": "Nirvana",
+   "artists": [
+    "Nirvana"
+   ],
+   "album": "Nevermind",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 255.08,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/694b630f68.m4a",
+   "cover": "library/covers/694b630f68.jpg",
+   "color": "#0066b1",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:29:26Z",
+   "mime": "audio/mp4",
+   "size": 4127082,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:E6SbPv1Fu80",
+   "story": "library/stories/694b630f68.jpg"
+  },
+  {
+   "id": "c3c246efe6",
+   "title": "About A Girl",
+   "artist": "Nirvana",
+   "artists": [
+    "Nirvana"
+   ],
+   "album": "Bleach (Deluxe Edition)",
+   "year": 1989,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 133,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 168.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c3c246efe6.m4a",
+   "cover": "library/covers/c3c246efe6.jpg",
+   "color": "#757575",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:29:19Z",
+   "mime": "audio/mp4",
+   "size": 2721281,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:JIx2H-plXdU",
+   "story": "library/stories/c3c246efe6.jpg"
+  },
+  {
+   "id": "5328dc4430",
+   "title": "Heart-Shaped Box",
+   "artist": "Nirvana",
+   "artists": [
+    "Nirvana"
+   ],
+   "album": "In Utero (20th Anniversary Edition)",
+   "year": 1993,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 281.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5328dc4430.m4a",
+   "cover": "library/covers/5328dc4430.jpg",
+   "color": "#eacc15",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:29:11Z",
+   "mime": "audio/mp4",
+   "size": 4548979,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:8eGY-4OALgM",
+   "story": "library/stories/5328dc4430.jpg"
+  },
+  {
+   "id": "42adda6641",
+   "title": "Lithium",
+   "artist": "Nirvana",
+   "artists": [
+    "Nirvana"
+   ],
+   "album": "Nevermind",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": 123,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 257.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/42adda6641.m4a",
+   "cover": "library/covers/42adda6641.jpg",
+   "color": "#0066b1",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:29:04Z",
+   "mime": "audio/mp4",
+   "size": 4159009,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:553VogDv5DI",
+   "story": "library/stories/42adda6641.jpg"
+  },
+  {
+   "id": "86bded4182",
+   "title": "Smells Like Teen Spirit",
+   "artist": "Nirvana",
+   "artists": [
+    "Nirvana"
+   ],
+   "album": "Nevermind",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 301.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/86bded4182.m4a",
+   "cover": "library/covers/86bded4182.jpg",
+   "color": "#0066b1",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:28:46Z",
+   "mime": "audio/mp4",
+   "size": 4884749,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:7TDeBi34OtE",
+   "story": "library/stories/86bded4182.jpg"
+  },
+  {
+   "id": "230a9639ae",
+   "title": "Rock or Bust",
+   "artist": "AC, DC, AC/DC",
+   "artists": [
+    "AC",
+    "DC",
+    "AC/DC"
+   ],
+   "album": "Rock or Bust",
+   "year": 2014,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 98,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 183.05,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/230a9639ae.m4a",
+   "cover": "library/covers/230a9639ae.jpg",
+   "color": "#90816f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:28:37Z",
+   "mime": "audio/mp4",
+   "size": 2962275,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:waF-lPzvFUc",
+   "story": "library/stories/230a9639ae.jpg"
+  },
+  {
+   "id": "62c1af490c",
+   "title": "For Those About to Rock (We Salute You)",
+   "artist": "AC, DC, AC/DC",
+   "artists": [
+    "AC",
+    "DC",
+    "AC/DC"
+   ],
+   "album": "For Those About to Rock (We Salute You)",
+   "year": 1981,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 133,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 344.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/62c1af490c.m4a",
+   "cover": "library/covers/62c1af490c.jpg",
+   "color": "#976750",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:28:28Z",
+   "mime": "audio/mp4",
+   "size": 5569186,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:qsaTFcXVCNU",
+   "story": "library/stories/62c1af490c.jpg"
+  },
+  {
+   "id": "851325161f",
+   "title": "Dirty Deeds Done Dirt Cheap",
+   "artist": "AC, DC, AC/DC",
+   "artists": [
+    "AC",
+    "DC",
+    "AC/DC"
+   ],
+   "album": "Dirty Deeds Done Dirt Cheap",
+   "year": 1976,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.82,
+   "danceability": 0.87,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/851325161f.m4a",
+   "cover": "library/covers/851325161f.jpg",
+   "color": "#7a6456",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:28:19Z",
+   "mime": "audio/mp4",
+   "size": 3752873,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:UIE4UjBtx-o",
+   "story": "library/stories/851325161f.jpg"
+  },
+  {
+   "id": "21040a1e65",
+   "title": "Shoot to Thrill",
+   "artist": "AC, DC, AC/DC",
+   "artists": [
+    "AC",
+    "DC",
+    "AC/DC"
+   ],
+   "album": "Iron Man 2",
+   "year": 1980,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 143,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 317.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/21040a1e65.m4a",
+   "cover": "library/covers/21040a1e65.jpg",
+   "color": "#c09e3f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:28:09Z",
+   "mime": "audio/mp4",
+   "size": 5135487,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:wLoWd2KyUro",
+   "story": "library/stories/21040a1e65.jpg"
+  },
+  {
+   "id": "d65cdfd281",
+   "title": "Hells Bells",
+   "artist": "AC, DC, AC/DC",
+   "artists": [
+    "AC",
+    "DC",
+    "AC/DC"
+   ],
+   "album": "Back In Black",
+   "year": 1980,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 107,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 312.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d65cdfd281.m4a",
+   "cover": "library/covers/d65cdfd281.jpg",
+   "color": "#3e4251",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:28:00Z",
+   "mime": "audio/mp4",
+   "size": 5052441,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:GL56LY6fE0E",
+   "story": "library/stories/d65cdfd281.jpg"
+  },
+  {
+   "id": "0bf9c04479",
+   "title": "T.N.T.",
+   "artist": "AC, DC, AC/DC",
+   "artists": [
+    "AC",
+    "DC",
+    "AC/DC"
+   ],
+   "album": "Iron Man 2",
+   "year": 1975,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 214.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0bf9c04479.m4a",
+   "cover": "library/covers/0bf9c04479.jpg",
+   "color": "#c09e3f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:27:50Z",
+   "mime": "audio/mp4",
+   "size": 3473710,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:NhsK5WExrnE",
+   "story": "library/stories/0bf9c04479.jpg"
+  },
+  {
+   "id": "dd5a302c7a",
+   "title": "You Shook Me All Night Long",
+   "artist": "AC, DC, AC/DC",
+   "artists": [
+    "AC",
+    "DC",
+    "AC/DC"
+   ],
+   "album": "Bonfire",
+   "year": 1980,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 129,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 210.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/dd5a302c7a.m4a",
+   "cover": "library/covers/dd5a302c7a.jpg",
+   "color": "#cf8630",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:27:42Z",
+   "mime": "audio/mp4",
+   "size": 3400885,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:SP9t2Iq_zQ8",
+   "story": "library/stories/dd5a302c7a.jpg"
+  },
+  {
+   "id": "fed1e3cdca",
+   "title": "Thunderstruck",
+   "artist": "AC, DC, AC/DC",
+   "artists": [
+    "AC",
+    "DC",
+    "AC/DC"
+   ],
+   "album": "Iron Man 2",
+   "year": 1990,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 133,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 292.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/fed1e3cdca.m4a",
+   "cover": "library/covers/fed1e3cdca.jpg",
+   "color": "#c09e3f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:27:32Z",
+   "mime": "audio/mp4",
+   "size": 4738579,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:lhg9bYNLvOg",
+   "story": "library/stories/fed1e3cdca.jpg"
+  },
+  {
+   "id": "fb6346ab0c",
+   "title": "Highway to Hell",
+   "artist": "AC, DC, AC/DC",
+   "artists": [
+    "AC",
+    "DC",
+    "AC/DC"
+   ],
+   "album": "Highway to Hell",
+   "year": 1979,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 208.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/fb6346ab0c.m4a",
+   "cover": "library/covers/fb6346ab0c.jpg",
+   "color": "#734a38",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:27:23Z",
+   "mime": "audio/mp4",
+   "size": 3372338,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:ikFFVfObwss",
+   "story": "library/stories/fb6346ab0c.jpg"
+  },
+  {
+   "id": "8c217d9515",
+   "title": "Back In Black",
+   "artist": "AC, DC, AC/DC",
+   "artists": [
+    "AC",
+    "DC",
+    "AC/DC"
+   ],
+   "album": "Back In Black",
+   "year": 1980,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 190,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 255.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8c217d9515.m4a",
+   "cover": "library/covers/8c217d9515.jpg",
+   "color": "#3e4251",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:27:14Z",
+   "mime": "audio/mp4",
+   "size": 4133899,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:9vWNauaZAgg",
+   "story": "library/stories/8c217d9515.jpg"
+  },
+  {
+   "id": "0d84f2ebd8",
+   "title": "Mr. Brownstone",
+   "artist": "Guns N' Roses",
+   "artists": [
+    "Guns N' Roses"
+   ],
+   "album": "Appetite For Destruction (Super Deluxe Edition)",
+   "year": 2018,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": 106,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 228.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0d84f2ebd8.m4a",
+   "cover": "library/covers/0d84f2ebd8.jpg",
+   "color": "#b47e3c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:27:04Z",
+   "mime": "audio/mp4",
+   "size": 3698417,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:27rKrR424cA",
+   "story": "library/stories/0d84f2ebd8.jpg"
+  },
+  {
+   "id": "771cf660ee",
+   "title": "You Could Be Mine",
+   "artist": "Guns N' Roses",
+   "artists": [
+    "Guns N' Roses"
+   ],
+   "album": "Use Your Illusion II",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 343.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/771cf660ee.m4a",
+   "cover": "library/covers/771cf660ee.jpg",
+   "color": "#0097dc",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:26:54Z",
+   "mime": "audio/mp4",
+   "size": 5559099,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:DVzcQ4_khsM",
+   "story": "library/stories/771cf660ee.jpg"
+  },
+  {
+   "id": "ac5d88cee9",
+   "title": "Estranged",
+   "artist": "Guns N' Roses",
+   "artists": [
+    "Guns N' Roses"
+   ],
+   "album": "Use Your Illusion II",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 563.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ac5d88cee9.m4a",
+   "cover": "library/covers/ac5d88cee9.jpg",
+   "color": "#0097dc",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:26:44Z",
+   "mime": "audio/mp4",
+   "size": 9121303,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:8VgRL8Htv7k",
+   "story": "library/stories/ac5d88cee9.jpg"
+  },
+  {
+   "id": "8c58148958",
+   "title": "Civil War",
+   "artist": "Guns N' Roses",
+   "artists": [
+    "Guns N' Roses"
+   ],
+   "album": "Greatest Hits",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 141,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 462.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8c58148958.m4a",
+   "cover": "library/covers/8c58148958.jpg",
+   "color": "#858060",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:26:31Z",
+   "mime": "audio/mp4",
+   "size": 7474992,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:isCh4kCeNYU",
+   "story": "library/stories/8c58148958.jpg"
+  },
+  {
+   "id": "eba00b6f41",
+   "title": "Don't Cry",
+   "artist": "Guns N' Roses",
+   "artists": [
+    "Guns N' Roses"
+   ],
+   "album": "Use Your Illusion I",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "sad",
+    "party",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.82,
+   "danceability": 0.87,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 283.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/eba00b6f41.m4a",
+   "cover": "library/covers/eba00b6f41.jpg",
+   "color": "#e6ba19",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:26:19Z",
+   "mime": "audio/mp4",
+   "size": 4590492,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:G-oRhCHID_4",
+   "story": "library/stories/eba00b6f41.jpg"
+  },
+  {
+   "id": "0a1161cc68",
+   "title": "Patience",
+   "artist": "Guns N' Roses",
+   "artists": [
+    "Guns N' Roses"
+   ],
+   "album": "B-Sides N' EPs",
+   "year": 1988,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "calm",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 119,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 354.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0a1161cc68.m4a",
+   "cover": "library/covers/0a1161cc68.jpg",
+   "color": "#303f5f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:26:00Z",
+   "mime": "audio/mp4",
+   "size": 5740848,
+   "storage": "release",
+   "lufs": -16.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:MkoeqtKUUe4",
+   "story": "library/stories/0a1161cc68.jpg"
+  },
+  {
+   "id": "ebdd698836",
+   "title": "Paradise City",
+   "artist": "Guns N' Roses",
+   "artists": [
+    "Guns N' Roses"
+   ],
+   "album": "Appetite For Destruction",
+   "year": 1987,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 405.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ebdd698836.m4a",
+   "cover": "library/covers/ebdd698836.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:25:50Z",
+   "mime": "audio/mp4",
+   "size": 6561364,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:T0ZmErXkbxE",
+   "story": "library/stories/ebdd698836.jpg"
+  },
+  {
+   "id": "121f8e14c4",
+   "title": "Welcome To The Jungle",
+   "artist": "Guns N' Roses",
+   "artists": [
+    "Guns N' Roses"
+   ],
+   "album": "Appetite For Destruction",
+   "year": 1987,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 123,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 273.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/121f8e14c4.m4a",
+   "cover": "library/covers/121f8e14c4.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:25:41Z",
+   "mime": "audio/mp4",
+   "size": 4424660,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:0CNPR2qNzxk",
+   "story": "library/stories/121f8e14c4.jpg"
+  },
+  {
+   "id": "0b3bbdd4c6",
+   "title": "November Rain",
+   "artist": "Guns N' Roses",
+   "artists": [
+    "Guns N' Roses"
+   ],
+   "album": "Use Your Illusion I",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "romantic",
+    "sad",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 156,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 536.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0b3bbdd4c6.m4a",
+   "cover": "library/covers/0b3bbdd4c6.jpg",
+   "color": "#e6ba19",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:25:32Z",
+   "mime": "audio/mp4",
+   "size": 8671345,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:y6lfK3bH4z8",
+   "story": "library/stories/0b3bbdd4c6.jpg"
+  },
+  {
+   "id": "b7af6a72a2",
+   "title": "Sweet Child O' Mine",
+   "artist": "Guns N' Roses",
+   "artists": [
+    "Guns N' Roses"
+   ],
+   "album": "Appetite For Destruction",
+   "year": 1987,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 356.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b7af6a72a2.m4a",
+   "cover": "library/covers/b7af6a72a2.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:25:22Z",
+   "mime": "audio/mp4",
+   "size": 5760384,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:oMfMUfgjiLg",
+   "story": "library/stories/b7af6a72a2.jpg"
+  },
+  {
+   "id": "8c931e6f4f",
+   "title": "Soldier of Fortune",
+   "artist": "Deep Purple",
+   "artists": [
+    "Deep Purple"
+   ],
+   "album": "Stormbringer",
+   "year": 1974,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "nostalgic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 134,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8c931e6f4f.m4a",
+   "cover": "library/covers/8c931e6f4f.jpg",
+   "color": "#804c4c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:25:07Z",
+   "mime": "audio/mp4",
+   "size": 3315355,
+   "storage": "release",
+   "lufs": -14.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:2Nd6trewC68",
+   "story": "library/stories/8c931e6f4f.jpg"
+  },
+  {
+   "id": "188a8cf8f3",
+   "title": "Woman from Tokyo",
+   "artist": "Deep Purple",
+   "artists": [
+    "Deep Purple"
+   ],
+   "album": "When We Rock, We Rock and When We Roll, We Roll",
+   "year": 1978,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 262.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/188a8cf8f3.m4a",
+   "cover": "library/covers/188a8cf8f3.jpg",
+   "color": "#395ea0",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:24:46Z",
+   "mime": "audio/mp4",
+   "size": 4251577,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:NvCknlADGlM",
+   "story": "library/stories/188a8cf8f3.jpg"
+  },
+  {
+   "id": "db86bcd127",
+   "title": "Space Truckin'",
+   "artist": "Deep Purple",
+   "artists": [
+    "Deep Purple"
+   ],
+   "album": "Machine Head",
+   "year": 1972,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "party",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 129,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 273.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/db86bcd127.m4a",
+   "cover": "library/covers/db86bcd127.jpg",
+   "color": "#70554c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:24:21Z",
+   "mime": "audio/mp4",
+   "size": 4417049,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:5hqG-29NTSU",
+   "story": "library/stories/db86bcd127.jpg"
+  },
+  {
+   "id": "6c525c8aef",
+   "title": "Black Night",
+   "artist": "Deep Purple",
+   "artists": [
+    "Deep Purple"
+   ],
+   "album": "The Very Best of Deep Purple",
+   "year": 1970,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 209.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6c525c8aef.m4a",
+   "cover": "library/covers/6c525c8aef.jpg",
+   "color": "#793134",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:24:11Z",
+   "mime": "audio/mp4",
+   "size": 3388527,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:1TPrgNtGQEQ",
+   "story": "library/stories/6c525c8aef.jpg"
+  },
+  {
+   "id": "92f2fa5f50",
+   "title": "Hush",
+   "artist": "Deep Purple",
+   "artists": [
+    "Deep Purple"
+   ],
+   "album": "Live In Stuttgart, 1993",
+   "year": 2006,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 109,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 202.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/92f2fa5f50.m4a",
+   "cover": "library/covers/92f2fa5f50.jpg",
+   "color": "#b5994a",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:23:33Z",
+   "mime": "audio/mp4",
+   "size": 3269530,
+   "storage": "release",
+   "lufs": -17.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:zk2ci5fi0W4",
+   "story": "library/stories/92f2fa5f50.jpg"
+  },
+  {
+   "id": "445a3bf5ec",
+   "title": "Perfect Strangers",
+   "artist": "Deep Purple",
+   "artists": [
+    "Deep Purple"
+   ],
+   "album": "Perfect Strangers",
+   "year": 1984,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 97,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 328.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/445a3bf5ec.m4a",
+   "cover": "library/covers/445a3bf5ec.jpg",
+   "color": "#72828d",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:23:23Z",
+   "mime": "audio/mp4",
+   "size": 5313372,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:z6Y4_jigI-4",
+   "story": "library/stories/445a3bf5ec.jpg"
+  },
+  {
+   "id": "0211a003f7",
+   "title": "Child in Time",
+   "artist": "Deep Purple",
+   "artists": [
+    "Deep Purple"
+   ],
+   "album": "Deep Purple In Rock",
+   "year": 1970,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 621.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0211a003f7.m4a",
+   "cover": "library/covers/0211a003f7.jpg",
+   "color": "#335cbc",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:22:58Z",
+   "mime": "audio/mp4",
+   "size": 10050311,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:FpA707p7w9A",
+   "story": "library/stories/0211a003f7.jpg"
+  },
+  {
+   "id": "6762ce9486",
+   "title": "Highway Star",
+   "artist": "Deep Purple",
+   "artists": [
+    "Deep Purple"
+   ],
+   "album": "Machine Head",
+   "year": 1972,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 173,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 335.3,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6762ce9486.m4a",
+   "cover": "library/covers/6762ce9486.jpg",
+   "color": "#70554c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:22:36Z",
+   "mime": "audio/mp4",
+   "size": 5423514,
+   "storage": "release",
+   "lufs": -16.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:xKwPOy_nEmI",
+   "story": "library/stories/6762ce9486.jpg"
+  },
+  {
+   "id": "6c6e0d125f",
+   "title": "Smoke on the Water",
+   "artist": "Deep Purple",
+   "artists": [
+    "Deep Purple"
+   ],
+   "album": "Machine Head",
+   "year": 1972,
+   "genre": "Rock",
+   "subgenre": "Hard Rock",
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 114,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 342.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6c6e0d125f.m4a",
+   "cover": "library/covers/6c6e0d125f.jpg",
+   "color": "#70554c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:21:59Z",
+   "mime": "audio/mp4",
+   "size": 5535433,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:_zO6lWfvM0g",
+   "story": "library/stories/6c6e0d125f.jpg"
+  },
+  {
+   "id": "e148d94dc9",
+   "title": "Planet Caravan",
+   "artist": "Black Sabbath",
+   "artists": [
+    "Black Sabbath"
+   ],
+   "album": "Paranoid",
+   "year": 1970,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e148d94dc9.m4a",
+   "cover": "library/covers/e148d94dc9.jpg",
+   "color": "#aa556b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:21:43Z",
+   "mime": "audio/mp4",
+   "size": 4355918,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:bm2N2nHqITY",
+   "story": "library/stories/e148d94dc9.jpg"
+  },
+  {
+   "id": "d02db34e49",
+   "title": "The Wizard",
+   "artist": "Black Sabbath, Black Sabbitch",
+   "artists": [
+    "Black Sabbath",
+    "Black Sabbitch"
+   ],
+   "album": "Black Sabbath",
+   "year": 1970,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 261.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d02db34e49.m4a",
+   "cover": "library/covers/d02db34e49.jpg",
+   "color": "#6a2528",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:21:08Z",
+   "mime": "audio/mp4",
+   "size": 4236014,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:xWeRNU4mqjw",
+   "story": "library/stories/d02db34e49.jpg"
+  },
+  {
+   "id": "95664f6993",
+   "title": "Heaven and Hell (2021 Remaster)",
+   "artist": "Black Sabbath",
+   "artists": [
+    "Black Sabbath"
+   ],
+   "album": "Heaven and Hell (Deluxe Edition)",
+   "year": 2021,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 417.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/95664f6993.m4a",
+   "cover": "library/covers/95664f6993.jpg",
+   "color": "#64797e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:20:52Z",
+   "mime": "audio/mp4",
+   "size": 6749867,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:5FRA7UXlGu8",
+   "story": "library/stories/95664f6993.jpg"
+  },
+  {
+   "id": "4ab887669c",
+   "title": "N.I.B.",
+   "artist": "Black Sabbath",
+   "artists": [
+    "Black Sabbath"
+   ],
+   "album": "The Ultimate Collection",
+   "year": 1970,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 366.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4ab887669c.m4a",
+   "cover": "library/covers/4ab887669c.jpg",
+   "color": "#bc9043",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:20:04Z",
+   "mime": "audio/mp4",
+   "size": 5923721,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:NsXEb-NOs88",
+   "story": "library/stories/4ab887669c.jpg"
+  },
+  {
+   "id": "3c979c8ceb",
+   "title": "Sabbath Bloody Sabbath",
+   "artist": "Black Sabbath",
+   "artists": [
+    "Black Sabbath"
+   ],
+   "album": "Sabbath Bloody Sabbath",
+   "year": 1973,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 204.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3c979c8ceb.m4a",
+   "cover": "library/covers/3c979c8ceb.jpg",
+   "color": "#921626",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:19:54Z",
+   "mime": "audio/mp4",
+   "size": 3306727,
+   "storage": "release",
+   "lufs": -20.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Q65-AoZCeMM",
+   "story": "library/stories/3c979c8ceb.jpg"
+  },
+  {
+   "id": "d71e7bdeab",
+   "title": "Children of the Grave",
+   "artist": "Black Sabbath",
+   "artists": [
+    "Black Sabbath"
+   ],
+   "album": "Master of Reality",
+   "year": 1971,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 315.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d71e7bdeab.m4a",
+   "cover": "library/covers/d71e7bdeab.jpg",
+   "color": "#e416e9",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:19:17Z",
+   "mime": "audio/mp4",
+   "size": 5110352,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:rR1nZLeQl1A",
+   "story": "library/stories/d71e7bdeab.jpg"
+  },
+  {
+   "id": "434c0d5fd8",
+   "title": "War Pigs",
+   "artist": "Black Sabbath",
+   "artists": [
+    "Black Sabbath"
+   ],
+   "album": "The Ultimate Collection",
+   "year": 1970,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 178,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 474.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/434c0d5fd8.m4a",
+   "cover": "library/covers/434c0d5fd8.jpg",
+   "color": "#bc9043",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:19:06Z",
+   "mime": "audio/mp4",
+   "size": 7678795,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:bc5Nk1DXyEY",
+   "story": "library/stories/434c0d5fd8.jpg"
+  },
+  {
+   "id": "69675a1353",
+   "title": "Iron Man",
+   "artist": "Black Sabbath",
+   "artists": [
+    "Black Sabbath"
+   ],
+   "album": "Paranoid",
+   "year": 1970,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 154,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 353.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/69675a1353.m4a",
+   "cover": "library/covers/69675a1353.jpg",
+   "color": "#aa556b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:18:23Z",
+   "mime": "audio/mp4",
+   "size": 5720553,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:F01UTYg79KY",
+   "story": "library/stories/69675a1353.jpg"
+  },
+  {
+   "id": "c390322798",
+   "title": "Paranoid",
+   "artist": "Black Sabbath",
+   "artists": [
+    "Black Sabbath"
+   ],
+   "album": "Paranoid",
+   "year": 1970,
+   "genre": "Metal",
+   "subgenre": null,
+   "moods": [
+    "angry",
+    "dark"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 171.06,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c390322798.m4a",
+   "cover": "library/covers/c390322798.jpg",
+   "color": "#aa556b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:18:12Z",
+   "mime": "audio/mp4",
+   "size": 2768016,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:xpM59e6lyws",
+   "story": "library/stories/c390322798.jpg"
+  },
+  {
+   "id": "12fa6ae36e",
+   "title": "D'yer Mak'er (Remaster)",
+   "artist": "Led Zeppelin",
+   "artists": [
+    "Led Zeppelin"
+   ],
+   "album": "Houses of the Holy (Remaster)",
+   "year": 2014,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 163,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 262.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/12fa6ae36e.m4a",
+   "cover": "library/covers/12fa6ae36e.jpg",
+   "color": "#d3622c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:17:46Z",
+   "mime": "audio/mp4",
+   "size": 4251188,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:8q4lZ8wpGMM",
+   "story": "library/stories/12fa6ae36e.jpg"
+  },
+  {
+   "id": "9e554a1348",
+   "title": "Going to California (Remaster)",
+   "artist": "Led Zeppelin",
+   "artists": [
+    "Led Zeppelin"
+   ],
+   "album": "Led Zeppelin IV (Deluxe Edition)",
+   "year": 1971,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 154,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9e554a1348.m4a",
+   "cover": "library/covers/9e554a1348.jpg",
+   "color": "#6c7481",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:17:37Z",
+   "mime": "audio/mp4",
+   "size": 3432937,
+   "storage": "release",
+   "lufs": -15.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:PDIz4talyQk",
+   "story": "library/stories/9e554a1348.jpg"
+  },
+  {
+   "id": "2c2fa722e7",
+   "title": "Ramble On (Remaster)",
+   "artist": "Led Zeppelin",
+   "artists": [
+    "Led Zeppelin"
+   ],
+   "album": "Led Zeppelin II (Deluxe Edition)",
+   "year": 1969,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 101,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 274.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2c2fa722e7.m4a",
+   "cover": "library/covers/2c2fa722e7.jpg",
+   "color": "#37568a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:17:17Z",
+   "mime": "audio/mp4",
+   "size": 4433302,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:_h9MxNn8P7w",
+   "story": "library/stories/2c2fa722e7.jpg"
+  },
+  {
+   "id": "cda0b13060",
+   "title": "Dazed and Confused (Remaster)",
+   "artist": "Led Zeppelin",
+   "artists": [
+    "Led Zeppelin"
+   ],
+   "album": "Led Zeppelin (Deluxe Edition)",
+   "year": 1969,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 162,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 388.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cda0b13060.m4a",
+   "cover": "library/covers/cda0b13060.jpg",
+   "color": "#655a5b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:17:05Z",
+   "mime": "audio/mp4",
+   "size": 6287627,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:yO2n7QoyieM",
+   "story": "library/stories/cda0b13060.jpg"
+  },
+  {
+   "id": "b7a975de7f",
+   "title": "Immigrant Song (Remaster)",
+   "artist": "Led Zeppelin",
+   "artists": [
+    "Led Zeppelin"
+   ],
+   "album": "Led Zeppelin III (Deluxe Edition)",
+   "year": 1970,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 112,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 146.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b7a975de7f.m4a",
+   "cover": "library/covers/b7a975de7f.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:16:55Z",
+   "mime": "audio/mp4",
+   "size": 2375325,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:y8OtzJtp-EM",
+   "story": "library/stories/b7a975de7f.jpg"
+  },
+  {
+   "id": "ac6656b3d7",
+   "title": "Rock and Roll (Remaster)",
+   "artist": "Led Zeppelin",
+   "artists": [
+    "Led Zeppelin"
+   ],
+   "album": "Led Zeppelin IV (Deluxe Edition)",
+   "year": 1971,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.82,
+   "danceability": 0.87,
+   "bpm": 171,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ac6656b3d7.m4a",
+   "cover": "library/covers/ac6656b3d7.jpg",
+   "color": "#6c7481",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:16:46Z",
+   "mime": "audio/mp4",
+   "size": 3568857,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:SRQ7-eSGBWc",
+   "story": "library/stories/ac6656b3d7.jpg"
+  },
+  {
+   "id": "a664ec48df",
+   "title": "Kashmir (1990 Remaster)",
+   "artist": "Led Zeppelin",
+   "artists": [
+    "Led Zeppelin"
+   ],
+   "album": "Physical Graffiti (1994 Remaster)",
+   "year": 1975,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 161,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 508.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a664ec48df.m4a",
+   "cover": "library/covers/a664ec48df.jpg",
+   "color": "#7a716c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:16:37Z",
+   "mime": "audio/mp4",
+   "size": 8220430,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:SsaFBNvhceA",
+   "story": "library/stories/a664ec48df.jpg"
+  },
+  {
+   "id": "ed85a5ebb7",
+   "title": "Black Dog (Remaster)",
+   "artist": "Led Zeppelin",
+   "artists": [
+    "Led Zeppelin"
+   ],
+   "album": "Led Zeppelin IV (Deluxe Edition)",
+   "year": 1971,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 163,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 295.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ed85a5ebb7.m4a",
+   "cover": "library/covers/ed85a5ebb7.jpg",
+   "color": "#6c7481",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:16:24Z",
+   "mime": "audio/mp4",
+   "size": 4780953,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:yBuub4Xe1mw",
+   "story": "library/stories/ed85a5ebb7.jpg"
+  },
+  {
+   "id": "8ce525a39e",
+   "title": "Whole Lotta Love (Remaster)",
+   "artist": "Led Zeppelin",
+   "artists": [
+    "Led Zeppelin"
+   ],
+   "album": "Led Zeppelin II (Deluxe Edition)",
+   "year": 1969,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 334.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8ce525a39e.m4a",
+   "cover": "library/covers/8ce525a39e.jpg",
+   "color": "#37568a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:16:15Z",
+   "mime": "audio/mp4",
+   "size": 5412292,
+   "storage": "release",
+   "lufs": -13.0,
+   "gain": -1.0,
+   "via": "audio",
+   "fileKey": "yt:0bcIjILqORM",
+   "story": "library/stories/8ce525a39e.jpg"
+  },
+  {
+   "id": "fe79752aec",
+   "title": "Stairway to Heaven (Remaster)",
+   "artist": "Led Zeppelin",
+   "artists": [
+    "Led Zeppelin"
+   ],
+   "album": "Led Zeppelin IV (Deluxe Edition)",
+   "year": 1971,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 143,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 482.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/fe79752aec.m4a",
+   "cover": "library/covers/fe79752aec.jpg",
+   "color": "#6c7481",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:16:05Z",
+   "mime": "audio/mp4",
+   "size": 7810368,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:iXQUu5Dti4g",
+   "story": "library/stories/fe79752aec.jpg"
+  },
+  {
+   "id": "a28452c1dd",
+   "title": "Angel",
+   "artist": "Jimi Hendrix",
+   "artists": [
+    "Jimi Hendrix"
+   ],
+   "album": "Both Sides of the Sky",
+   "year": 2018,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 161,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 202.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a28452c1dd.m4a",
+   "cover": "library/covers/a28452c1dd.jpg",
+   "color": "#a11d1d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:15:53Z",
+   "mime": "audio/mp4",
+   "size": 3278179,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:GYZ8ofg9qKc",
+   "story": "library/stories/a28452c1dd.jpg"
+  },
+  {
+   "id": "fb143c0e43",
+   "title": "Castles Made of Sand (Anthology Version)",
+   "artist": "Jimi Hendrix",
+   "artists": [
+    "Jimi Hendrix"
+   ],
+   "album": "West Coast Seattle Boy - The Jimi Hendrix Anthology",
+   "year": 2010,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 102,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 197.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/fb143c0e43.m4a",
+   "cover": "library/covers/fb143c0e43.jpg",
+   "color": "#82704a",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:15:27Z",
+   "mime": "audio/mp4",
+   "size": 3190361,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:-iR-1YURgx4",
+   "story": "library/stories/fb143c0e43.jpg"
+  },
+  {
+   "id": "f11d765498",
+   "title": "Foxey Lady",
+   "artist": "The Jimi Hendrix Experience",
+   "artists": [
+    "The Jimi Hendrix Experience"
+   ],
+   "album": "Are You Experienced (Deluxe Version)",
+   "year": 1967,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 268.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f11d765498.m4a",
+   "cover": "library/covers/f11d765498.jpg",
+   "color": "#d9ce1d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:14:58Z",
+   "mime": "audio/mp4",
+   "size": 4345808,
+   "storage": "release",
+   "lufs": -15.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ThkRVTd-tPc",
+   "story": "library/stories/f11d765498.jpg"
+  },
+  {
+   "id": "70c1db0b88",
+   "title": "Fire",
+   "artist": "Jimi Hendrix",
+   "artists": [
+    "Jimi Hendrix"
+   ],
+   "album": "Valleys of Neptune",
+   "year": 2010,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 154,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 361.98,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/70c1db0b88.m4a",
+   "cover": "library/covers/70c1db0b88.jpg",
+   "color": "#06819c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:14:48Z",
+   "mime": "audio/mp4",
+   "size": 5854984,
+   "storage": "release",
+   "lufs": -12.3,
+   "gain": -1.7,
+   "via": "audio",
+   "fileKey": "yt:bqU33fAfxx0",
+   "story": "library/stories/70c1db0b88.jpg"
+  },
+  {
+   "id": "29bd6f61ba",
+   "title": "All Along the Watchtower",
+   "artist": "The Jimi Hendrix Experience",
+   "artists": [
+    "The Jimi Hendrix Experience"
+   ],
+   "album": "Electric Ladyland - 50th Anniversary Deluxe Edition",
+   "year": 1968,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.26,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/29bd6f61ba.m4a",
+   "cover": "library/covers/29bd6f61ba.jpg",
+   "color": "#1b7474",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:14:20Z",
+   "mime": "audio/mp4",
+   "size": 3902719,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:wVLqFQ5QT7Y",
+   "story": "library/stories/29bd6f61ba.jpg"
+  },
+  {
+   "id": "44dac73526",
+   "title": "Voodoo Child (Slight Return)",
+   "artist": "The Jimi Hendrix Experience",
+   "artists": [
+    "The Jimi Hendrix Experience"
+   ],
+   "album": "Electric Ladyland",
+   "year": 1968,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 363.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/44dac73526.m4a",
+   "cover": "library/covers/44dac73526.jpg",
+   "color": "#efa810",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:13:54Z",
+   "mime": "audio/mp4",
+   "size": 5873047,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:L7UMubmfbH0",
+   "story": "library/stories/44dac73526.jpg"
+  },
+  {
+   "id": "869f9ee759",
+   "title": "Hey Joe",
+   "artist": "The Jimi Hendrix Experience",
+   "artists": [
+    "The Jimi Hendrix Experience"
+   ],
+   "album": "Are You Experienced (Deluxe Version)",
+   "year": 1967,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 227.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/869f9ee759.m4a",
+   "cover": "library/covers/869f9ee759.jpg",
+   "color": "#d9ce1d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:13:03Z",
+   "mime": "audio/mp4",
+   "size": 3676262,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:Smp6AepJIhM",
+   "story": "library/stories/869f9ee759.jpg"
+  },
+  {
+   "id": "e454b4a200",
+   "title": "Purple Haze",
+   "artist": "The Jimi Hendrix Experience",
+   "artists": [
+    "The Jimi Hendrix Experience"
+   ],
+   "album": "Experience Hendrix: The Best of Jimi Hendrix",
+   "year": 1967,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 172.38,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e454b4a200.m4a",
+   "cover": "library/covers/e454b4a200.jpg",
+   "color": "#711e33",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:12:53Z",
+   "mime": "audio/mp4",
+   "size": 2788906,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:cbG7HEEPE1o",
+   "story": "library/stories/e454b4a200.jpg"
+  },
+  {
+   "id": "c0643afbbf",
+   "title": "Hello, I Love You (New Stereo Mix)",
+   "artist": "The Doors",
+   "artists": [
+    "The Doors"
+   ],
+   "album": "The Very Best of the Doors",
+   "year": 2007,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 117,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 159.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c0643afbbf.m4a",
+   "cover": "library/covers/c0643afbbf.jpg",
+   "color": "#70484c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:12:43Z",
+   "mime": "audio/mp4",
+   "size": 2579361,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:IsbIXm30c8k",
+   "story": "library/stories/c0643afbbf.jpg"
+  },
+  {
+   "id": "833d1237cb",
+   "title": "Touch Me",
+   "artist": "The Doors",
+   "artists": [
+    "The Doors"
+   ],
+   "album": "The Very Best of the Doors",
+   "year": 1969,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "calm",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 112,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 190.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/833d1237cb.m4a",
+   "cover": "library/covers/833d1237cb.jpg",
+   "color": "#6f484c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:12:33Z",
+   "mime": "audio/mp4",
+   "size": 3078775,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:EZaQyYgAGfQ",
+   "story": "library/stories/833d1237cb.jpg"
+  },
+  {
+   "id": "928a0acee5",
+   "title": "The End",
+   "artist": "The Doors",
+   "artists": [
+    "The Doors"
+   ],
+   "album": "The Doors (50th Anniversary Deluxe Edition)",
+   "year": 1967,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 710.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/928a0acee5.m4a",
+   "cover": "library/covers/928a0acee5.jpg",
+   "color": "#088686",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:11:32Z",
+   "mime": "audio/mp4",
+   "size": 11497590,
+   "storage": "release",
+   "lufs": -17.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:9pRGoSbYHQE",
+   "story": "library/stories/928a0acee5.jpg"
+  },
+  {
+   "id": "f48f09a97a",
+   "title": "Love Her Madly",
+   "artist": "The Doors",
+   "artists": [
+    "The Doors"
+   ],
+   "album": "The Very Best of the Doors",
+   "year": 1971,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 147,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 198.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f48f09a97a.m4a",
+   "cover": "library/covers/f48f09a97a.jpg",
+   "color": "#6f484c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:11:17Z",
+   "mime": "audio/mp4",
+   "size": 3211620,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:5iqfXaGliq8",
+   "story": "library/stories/f48f09a97a.jpg"
+  },
+  {
+   "id": "acae96695e",
+   "title": "L.A. Woman",
+   "artist": "The Doors",
+   "artists": [
+    "The Doors"
+   ],
+   "album": "L.A. Woman (50th Anniversary Deluxe Edition)",
+   "year": 1971,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.82,
+   "danceability": 0.87,
+   "bpm": 169,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 471.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/acae96695e.m4a",
+   "cover": "library/covers/acae96695e.jpg",
+   "color": "#892331",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:11:06Z",
+   "mime": "audio/mp4",
+   "size": 7621790,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:vHXjcdNIN-Q",
+   "story": "library/stories/acae96695e.jpg"
+  },
   {
    "id": "89797000eb",
    "title": "MUHABBAT",
@@ -15345,6 +18872,1105 @@
    "via": "audio",
    "fileKey": "89797000ebf88d24",
    "story": "library/stories/89797000eb.jpg"
+  },
+  {
+   "id": "593ebec355",
+   "title": "Roadhouse Blues",
+   "artist": "The Doors",
+   "artists": [
+    "The Doors"
+   ],
+   "album": "The Very Best of the Doors",
+   "year": 1970,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 121,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/593ebec355.m4a",
+   "cover": "library/covers/593ebec355.jpg",
+   "color": "#6f484c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:10:55Z",
+   "mime": "audio/mp4",
+   "size": 3945396,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:yV9DJwJKWMw",
+   "story": "library/stories/593ebec355.jpg"
+  },
+  {
+   "id": "ff7078bac0",
+   "title": "Break on Through (To the Other Side)",
+   "artist": "The Doors",
+   "artists": [
+    "The Doors"
+   ],
+   "album": "The Doors",
+   "year": 1967,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 177,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 145.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ff7078bac0.m4a",
+   "cover": "library/covers/ff7078bac0.jpg",
+   "color": "#705b31",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:10:45Z",
+   "mime": "audio/mp4",
+   "size": 2360824,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:NFeUko-lQHg",
+   "story": "library/stories/ff7078bac0.jpg"
+  },
+  {
+   "id": "242ac4b86b",
+   "title": "People Are Strange",
+   "artist": "The Doors",
+   "artists": [
+    "The Doors"
+   ],
+   "album": "The Very Best of the Doors",
+   "year": 1967,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "calm",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 130.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/242ac4b86b.m4a",
+   "cover": "library/covers/242ac4b86b.jpg",
+   "color": "#6f484c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:10:35Z",
+   "mime": "audio/mp4",
+   "size": 2107192,
+   "storage": "release",
+   "lufs": -11.5,
+   "gain": -2.5,
+   "via": "audio",
+   "fileKey": "yt:-NyC6mrutj0",
+   "story": "library/stories/242ac4b86b.jpg"
+  },
+  {
+   "id": "916f1a90d2",
+   "title": "Riders on the Storm",
+   "artist": "The Doors",
+   "artists": [
+    "The Doors"
+   ],
+   "album": "The Very Best of the Doors",
+   "year": 1971,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 434.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/916f1a90d2.m4a",
+   "cover": "library/covers/916f1a90d2.jpg",
+   "color": "#6f484c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:10:26Z",
+   "mime": "audio/mp4",
+   "size": 7032588,
+   "storage": "release",
+   "lufs": -14.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:lJZTgynPGT8",
+   "story": "library/stories/916f1a90d2.jpg"
+  },
+  {
+   "id": "5faed12b18",
+   "title": "Light My Fire",
+   "artist": "The Doors",
+   "artists": [
+    "The Doors"
+   ],
+   "album": "The Doors (50th Anniversary Deluxe Edition)",
+   "year": 1967,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 429.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5faed12b18.m4a",
+   "cover": "library/covers/5faed12b18.jpg",
+   "color": "#088686",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:10:16Z",
+   "mime": "audio/mp4",
+   "size": 6951919,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:jKU74Uns9_0",
+   "story": "library/stories/5faed12b18.jpg"
+  },
+  {
+   "id": "370c2f6322",
+   "title": "Shelter from the Storm",
+   "artist": "Bob Dylan",
+   "artists": [
+    "Bob Dylan"
+   ],
+   "album": "Blood On the Tracks",
+   "year": 1975,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 106,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 301.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/370c2f6322.m4a",
+   "cover": "library/covers/370c2f6322.jpg",
+   "color": "#83383d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:10:04Z",
+   "mime": "audio/mp4",
+   "size": 4871894,
+   "storage": "release",
+   "lufs": -20.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:IzaXlq1Pdmk",
+   "story": "library/stories/370c2f6322.jpg"
+  },
+  {
+   "id": "4460df3fc1",
+   "title": "Don't Think Twice, It's All Right",
+   "artist": "Bob Dylan",
+   "artists": [
+    "Bob Dylan"
+   ],
+   "album": "Bob Dylan's Greatest Hits, Vol. 2",
+   "year": 1963,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 217.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4460df3fc1.m4a",
+   "cover": "library/covers/4460df3fc1.jpg",
+   "color": "#4084bf",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:09:52Z",
+   "mime": "audio/mp4",
+   "size": 3518085,
+   "storage": "release",
+   "lufs": -18.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Kv7K9ghgcgA",
+   "story": "library/stories/4460df3fc1.jpg"
+  },
+  {
+   "id": "3ea5f79ec6",
+   "title": "Subterranean Homesick Blues",
+   "artist": "Bob Dylan",
+   "artists": [
+    "Bob Dylan"
+   ],
+   "album": "Bringing It All Back Home",
+   "year": 1965,
+   "genre": "Rock",
+   "subgenre": "Folk-Rock",
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 141.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3ea5f79ec6.m4a",
+   "cover": "library/covers/3ea5f79ec6.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:09:42Z",
+   "mime": "audio/mp4",
+   "size": 2287133,
+   "storage": "release",
+   "lufs": -13.8,
+   "gain": -0.2,
+   "via": "audio",
+   "fileKey": "yt:Mgk3oOOd1io",
+   "story": "library/stories/3ea5f79ec6.jpg"
+  },
+  {
+   "id": "67de23dc9b",
+   "title": "Forever Young (Slow Version)",
+   "artist": "Bob Dylan",
+   "artists": [
+    "Bob Dylan"
+   ],
+   "album": "Mixing Up The Medicine / A Retrospective",
+   "year": 1974,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 296.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/67de23dc9b.m4a",
+   "cover": "library/covers/67de23dc9b.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:09:29Z",
+   "mime": "audio/mp4",
+   "size": 4790989,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:dLU4jlR18UQ",
+   "story": "library/stories/67de23dc9b.jpg"
+  },
+  {
+   "id": "b02aa63f1d",
+   "title": "Hurricane",
+   "artist": "Bob Dylan",
+   "artists": [
+    "Bob Dylan"
+   ],
+   "album": "Bob Dylan's Greatest Hits, Vol. 3",
+   "year": 1975,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 512.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b02aa63f1d.m4a",
+   "cover": "library/covers/b02aa63f1d.jpg",
+   "color": "#8f0047",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:09:18Z",
+   "mime": "audio/mp4",
+   "size": 8294180,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:WvBnI34wZ7c",
+   "story": "library/stories/b02aa63f1d.jpg"
+  },
+  {
+   "id": "38b445b9d7",
+   "title": "Tangled up in Blue",
+   "artist": "Bob Dylan",
+   "artists": [
+    "Bob Dylan"
+   ],
+   "album": "Blood On the Tracks",
+   "year": 1975,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 197,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 341.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/38b445b9d7.m4a",
+   "cover": "library/covers/38b445b9d7.jpg",
+   "color": "#83383d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:09:01Z",
+   "mime": "audio/mp4",
+   "size": 5526824,
+   "storage": "release",
+   "lufs": -17.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:WJ8GUwNaboo",
+   "story": "library/stories/38b445b9d7.jpg"
+  },
+  {
+   "id": "078e4685da",
+   "title": "Mr. Tambourine Man",
+   "artist": "Bob Dylan",
+   "artists": [
+    "Bob Dylan"
+   ],
+   "album": "Biograph",
+   "year": 1967,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 177,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 330.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/078e4685da.m4a",
+   "cover": "library/covers/078e4685da.jpg",
+   "color": "#c84c37",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:08:47Z",
+   "mime": "audio/mp4",
+   "size": 5347637,
+   "storage": "release",
+   "lufs": -16.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:m8tN2HgPH6I",
+   "story": "library/stories/078e4685da.jpg"
+  },
+  {
+   "id": "b5971cb467",
+   "title": "Blowin' in the Wind",
+   "artist": "Bob Dylan",
+   "artists": [
+    "Bob Dylan"
+   ],
+   "album": "Biograph",
+   "year": 1963,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 165.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b5971cb467.m4a",
+   "cover": "library/covers/b5971cb467.jpg",
+   "color": "#c84c37",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:08:36Z",
+   "mime": "audio/mp4",
+   "size": 2677266,
+   "storage": "release",
+   "lufs": -19.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:KJBbX0jzM2c",
+   "story": "library/stories/b5971cb467.jpg"
+  },
+  {
+   "id": "36f9023735",
+   "title": "Like a Rolling Stone",
+   "artist": "Bob Dylan",
+   "artists": [
+    "Bob Dylan"
+   ],
+   "album": "Bob Dylan's Greatest Hits",
+   "year": 1965,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 190,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 359.93,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/36f9023735.m4a",
+   "cover": "library/covers/36f9023735.jpg",
+   "color": "#687c97",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:08:25Z",
+   "mime": "audio/mp4",
+   "size": 5821947,
+   "storage": "release",
+   "lufs": -13.9,
+   "gain": -0.1,
+   "via": "audio",
+   "fileKey": "yt:syNLBJ_Lq9E",
+   "story": "library/stories/36f9023735.jpg"
+  },
+  {
+   "id": "00a2ceaf29",
+   "title": "Atlantic City",
+   "artist": "Bruce Springsteen",
+   "artists": [
+    "Bruce Springsteen"
+   ],
+   "album": "Greatest Hits",
+   "year": 1982,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 108,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/00a2ceaf29.m4a",
+   "cover": "library/covers/00a2ceaf29.jpg",
+   "color": "#ffff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:08:12Z",
+   "mime": "audio/mp4",
+   "size": 3829067,
+   "storage": "release",
+   "lufs": -14.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:_vy8edcyvHU",
+   "story": "library/stories/00a2ceaf29.jpg"
+  },
+  {
+   "id": "7e7ccfe88b",
+   "title": "Badlands",
+   "artist": "Bruce Springsteen",
+   "artists": [
+    "Bruce Springsteen"
+   ],
+   "album": "Darkness on the Edge of Town",
+   "year": 1978,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 122,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 242.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7e7ccfe88b.m4a",
+   "cover": "library/covers/7e7ccfe88b.jpg",
+   "color": "#79584b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:08:00Z",
+   "mime": "audio/mp4",
+   "size": 3922957,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:SDlSCeQXbPo",
+   "story": "library/stories/7e7ccfe88b.jpg"
+  },
+  {
+   "id": "eda2d145f5",
+   "title": "Brilliant Disguise",
+   "artist": "Bruce Springsteen",
+   "artists": [
+    "Bruce Springsteen"
+   ],
+   "album": "Tunnel of Love",
+   "year": 1987,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 254.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/eda2d145f5.m4a",
+   "cover": "library/covers/eda2d145f5.jpg",
+   "color": "#788087",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:07:47Z",
+   "mime": "audio/mp4",
+   "size": 4123285,
+   "storage": "release",
+   "lufs": -16.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:vQVs36wfyaY",
+   "story": "library/stories/eda2d145f5.jpg"
+  },
+  {
+   "id": "fe100a2765",
+   "title": "Hungry Heart",
+   "artist": "Bruce Springsteen",
+   "artists": [
+    "Bruce Springsteen"
+   ],
+   "album": "The River",
+   "year": 1980,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 109,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/fe100a2765.m4a",
+   "cover": "library/covers/fe100a2765.jpg",
+   "color": "#707771",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:07:37Z",
+   "mime": "audio/mp4",
+   "size": 3227480,
+   "storage": "release",
+   "lufs": -11.0,
+   "gain": -3.0,
+   "via": "audio",
+   "fileKey": "yt:SZ32qT7e1_M",
+   "story": "library/stories/fe100a2765.jpg"
+  },
+  {
+   "id": "4c635447f9",
+   "title": "Glory Days",
+   "artist": "Bruce Springsteen",
+   "artists": [
+    "Bruce Springsteen"
+   ],
+   "album": "Born In the U.S.A.",
+   "year": 1984,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 259.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4c635447f9.m4a",
+   "cover": "library/covers/4c635447f9.jpg",
+   "color": "#991a2e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:07:27Z",
+   "mime": "audio/mp4",
+   "size": 4195179,
+   "storage": "release",
+   "lufs": -16.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:GLBnj159q3s",
+   "story": "library/stories/4c635447f9.jpg"
+  },
+  {
+   "id": "39b95fb725",
+   "title": "I'm On Fire",
+   "artist": "Bruce Springsteen",
+   "artists": [
+    "Bruce Springsteen"
+   ],
+   "album": "Anos 80 - Nostalgia Internacionais",
+   "year": 1984,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 177,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 155.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/39b95fb725.m4a",
+   "cover": "library/covers/39b95fb725.jpg",
+   "color": "#741b6f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:07:14Z",
+   "mime": "audio/mp4",
+   "size": 2522821,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:1VxFS5-klfk",
+   "story": "library/stories/39b95fb725.jpg"
+  },
+  {
+   "id": "e1334b3622",
+   "title": "The River",
+   "artist": "Bruce Springsteen",
+   "artists": [
+    "Bruce Springsteen"
+   ],
+   "album": "The River",
+   "year": 1980,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 117,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 301.55,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e1334b3622.m4a",
+   "cover": "library/covers/e1334b3622.jpg",
+   "color": "#707771",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:07:04Z",
+   "mime": "audio/mp4",
+   "size": 4878651,
+   "storage": "release",
+   "lufs": -14.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:y7BUXRsTbvI",
+   "story": "library/stories/e1334b3622.jpg"
+  },
+  {
+   "id": "2ec964ac35",
+   "title": "Born to Run",
+   "artist": "Bruce Springsteen",
+   "artists": [
+    "Bruce Springsteen"
+   ],
+   "album": "The Essential Bruce Springsteen",
+   "year": 1975,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2ec964ac35.m4a",
+   "cover": "library/covers/2ec964ac35.jpg",
+   "color": "#6a5b54",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:06:53Z",
+   "mime": "audio/mp4",
+   "size": 4367206,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:Wu4_zVxmufY",
+   "story": "library/stories/2ec964ac35.jpg"
+  },
+  {
+   "id": "e814093b67",
+   "title": "Dancing In the Dark",
+   "artist": "Bruce Springsteen",
+   "artists": [
+    "Bruce Springsteen"
+   ],
+   "album": "The Essential Bruce Springsteen",
+   "year": 1984,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 149,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e814093b67.m4a",
+   "cover": "library/covers/e814093b67.jpg",
+   "color": "#6a5b54",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:06:40Z",
+   "mime": "audio/mp4",
+   "size": 3879035,
+   "storage": "release",
+   "lufs": -15.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:nCFTL4IO6t4",
+   "story": "library/stories/e814093b67.jpg"
+  },
+  {
+   "id": "c3ac56458a",
+   "title": "Thunder Road",
+   "artist": "Bruce Springsteen",
+   "artists": [
+    "Bruce Springsteen"
+   ],
+   "album": "Born to Run",
+   "year": 1975,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 288.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c3ac56458a.m4a",
+   "cover": "library/covers/c3ac56458a.jpg",
+   "color": "#5b605f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T07:06:29Z",
+   "mime": "audio/mp4",
+   "size": 4671073,
+   "storage": "release",
+   "lufs": -9.4,
+   "gain": -4.6,
+   "via": "audio",
+   "fileKey": "yt:W2X0Gf9jfz8",
+   "story": "library/stories/c3ac56458a.jpg"
   },
   {
    "id": "8cf5075ecb",
