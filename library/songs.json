@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-03T18:23:20Z",
+ "updatedAt": "2026-12-04T00:08:46Z",
  "count": 2544,
  "site": {
   "admins": [
@@ -1249,7 +1249,7 @@
    "verified": false,
    "checked": "2026-11-10T18:55:36Z",
    "bioChecked": "2026-10-11T16:50:41Z",
-   "ytPhotoChecked": "2026-11-26T21:03:09Z"
+   "ytPhotoChecked": "2026-12-04T00:05:28Z"
   },
   "Lord Huron": {
    "aliases": [],
@@ -1455,7 +1455,7 @@
    "verifiedAt": "2026-10-23T06:52:27Z",
    "fans": 264,
    "bioChecked": "2026-10-23T06:55:58Z",
-   "ytPhotoChecked": "2026-11-26T21:03:17Z"
+   "ytPhotoChecked": "2026-12-04T00:05:29Z"
   },
   "Mark Eliyahu": {
    "aliases": [],
@@ -1724,7 +1724,7 @@
    "fans": 3103,
    "albums": 3,
    "bioChecked": "2026-11-12T09:36:32Z",
-   "ytPhotoChecked": "2026-11-26T21:03:29Z"
+   "ytPhotoChecked": "2026-12-04T00:05:29Z"
   },
   "John Metcalfe": {
    "aliases": [],
@@ -1770,7 +1770,7 @@
    "fans": 6128,
    "albums": 5,
    "bioChecked": "2026-11-12T10:28:22Z",
-   "ytPhotoChecked": "2026-11-26T21:03:32Z"
+   "ytPhotoChecked": "2026-12-04T00:05:30Z"
   },
   "Nigina Amonqulova": {
    "aliases": [],
@@ -2012,7 +2012,7 @@
    "verified": false,
    "checked": "2026-11-16T18:26:46Z",
    "bioChecked": "2026-11-16T18:26:59Z",
-   "ytPhotoChecked": "2026-11-26T21:03:46Z"
+   "ytPhotoChecked": "2026-12-04T00:05:31Z"
   },
   "GØZEN": {
    "aliases": [],
@@ -2394,7 +2394,7 @@
    "bioTr": [
     "uz"
    ],
-   "ytPhotoChecked": "2026-11-26T21:04:03Z"
+   "ytPhotoChecked": "2026-12-04T00:05:32Z"
   },
   "Emelie Hollow": {
    "aliases": [],
@@ -2525,7 +2525,7 @@
    "checked": "2026-11-25T17:10:23Z",
    "verifiedAt": "2026-11-25T17:10:23Z",
    "bioChecked": "2026-11-25T17:12:32Z",
-   "ytPhotoChecked": "2026-11-26T21:04:10Z"
+   "ytPhotoChecked": "2026-12-04T00:05:33Z"
   },
   "Imagine Dragons": {
    "aliases": [],
@@ -6026,7 +6026,8 @@
    "albums": 101,
    "ytPhotoChecked": "2026-11-27T08:19:47Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC0L4FNvqduCM49XPjb8dZHQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UC0L4FNvqduCM49XPjb8dZHQ",
+   "bioChecked": "2026-12-04T00:05:38Z"
   },
   "Settle Down With Sax": {
    "aliases": [],
@@ -6041,7 +6042,8 @@
    "albums": 2,
    "ytPhotoChecked": "2026-11-27T08:19:48Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCWmOsxK8ppQAJ4_as0huiwg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCWmOsxK8ppQAJ4_as0huiwg",
+   "bioChecked": "2026-12-04T00:05:41Z"
   },
   "Mark Ronson": {
    "aliases": [],
@@ -6058,7 +6060,24 @@
    "albums": 78,
    "ytPhotoChecked": "2026-11-27T08:19:49Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCm9XijVCOsRrxdx0giD_1fQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCm9XijVCOsRrxdx0giD_1fQ",
+   "bioChecked": "2026-12-04T00:05:45Z",
+   "bio": {
+    "en": "Mark Daniel Ronson is a British and American musician, record producer, songwriter and DJ. He has won ten Grammy Awards, including Producer of the Year for Amy Winehouse's album Back to Black (2006), as well as two for Record of the Year with her 2006 single \"Rehab\" and his own 2014 single \"Uptown Funk\". Ronson has also won an Academy Award for Best Original Song, a Golden Globe and a Grammy Award for co-writing \"Shallow\" for the film A Star Is Born (2018).",
+    "ru": "Марк Дэниел Ронсон — британо-американский диджей, гитарист, музыкальный продюсер, исполнитель, обладатель премий «Грэмми», «Оскар» и один из основателей Allido Records. Он выступает вместе со своей группой под названием Mark Ronson & The Business Intl.",
+    "uz": "Mark Daniel Ronson - britaniyalik va amerikalik musiqachi, prodyuser, qo'shiq muallifi va DJ. U o'nta Grammy mukofotini qo'lga kiritdi, shu jumladan Emi Uaynxausning Back to Black (2006) albomi uchun \"Yil prodyuseri\", shuningdek, 2006 yilda \"Rehab\" singli va 2014 yilda o'zining \"Uptown Funk\" singli bilan \"Yilning eng yaxshi rekordi\" uchun ikkita. Ronson, shuningdek, \"Yulduz tug'iladi\" (2018) filmi uchun \"Sayoz\" filmi uchun hammualliflik uchun \"Eng yaxshi original qo'shiq\" uchun Akademiya mukofoti, \"Oltin globus\" va \"Gremmi\" mukofotini qo'lga kiritdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Mark_Ronson",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%BD%D1%81%D0%BE%D0%BD%2C_%D0%9C%D0%B0%D1%80%D0%BA"
+   },
+   "desc": {
+    "en": "English musician (born 1975)",
+    "ru": "Британский музыкант"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Dido": {
    "aliases": [],
@@ -9396,7 +9415,8 @@
    "image": "library/artists/jasur-yt.jpg",
    "color": "#bca543",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCOCxK-dPc1r_27S4_qOyL4g"
+   "youtubeMusic": "https://music.youtube.com/channel/UCOCxK-dPc1r_27S4_qOyL4g",
+   "checked": "2026-12-04T00:05:24Z"
   },
   "Sema": {
    "aliases": [],
@@ -9469,7 +9489,8 @@
   "ILYOR ORIPOV": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:19Z"
+   "ytPhotoChecked": "2026-12-01T02:53:19Z",
+   "checked": "2026-12-04T00:05:25Z"
   },
   "Ummon": {
    "aliases": [],
@@ -9491,7 +9512,8 @@
   "Mohira Tillayeva": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:21Z"
+   "ytPhotoChecked": "2026-12-01T02:53:21Z",
+   "checked": "2026-12-04T00:05:26Z"
   },
   "Ummon Yoshlari": {
    "aliases": [],
@@ -9513,7 +9535,8 @@
   "RizaNovaUZ": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:22Z"
+   "ytPhotoChecked": "2026-12-01T02:53:22Z",
+   "checked": "2026-12-04T00:05:26Z"
   },
   "Benom guruhi": {
    "aliases": [],
@@ -9535,7 +9558,8 @@
   "UZ Report tv": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:24Z"
+   "ytPhotoChecked": "2026-12-01T02:53:24Z",
+   "checked": "2026-12-04T00:05:27Z"
   },
   "Rashid Holiqov": {
    "aliases": [],
@@ -9610,7 +9634,8 @@
   "flucher": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:30Z"
+   "ytPhotoChecked": "2026-12-01T02:53:30Z",
+   "checked": "2026-12-04T00:05:27Z"
   },
   "Dj Piligrim": {
    "aliases": [
