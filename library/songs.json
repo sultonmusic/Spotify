@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T07:04:59Z",
- "count": 2544,
+ "updatedAt": "2026-12-04T07:16:16Z",
+ "count": 2545,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -6187,7 +6187,22 @@
    "albums": 43,
    "ytPhotoChecked": "2026-11-27T08:19:53Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCrcXT9Gn6zCA4dOqW6XsKUw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCrcXT9Gn6zCA4dOqW6XsKUw",
+   "bioChecked": "2026-12-04T07:13:08Z",
+   "bio": {
+    "en": "Christopher Brian Bridges, known professionally as Ludacris, is an American rapper and actor. Born in Champaign, Illinois, Ludacris moved to Atlanta, Georgia, where he first began rapping. Starting out with a brief stint as a DJ, he formed the record label Disturbing tha Peace in the late 1990s to release his debut studio album Incognegro (1999). After its single, \"What's Your Fantasy\", became a top 40 hit on the Billboard Hot 100, the album was re-released by Def Jam Recordings as his major label debut, Back for the First Time (2000).",
+    "ru": "Лу́дакрис, наст. имя Кри́стофер Бра́йан Бри́джес — американский рэпер и актёр. Наряду с участниками дуэта OutKast, Ludacris стал одним из первых и наиболее влиятельных исполнителей в жанре южный рэп. За свою карьеру выпустил 8 альбомов, из которых наиболее известными стали Release Therapy (2006) и Theater of the Mind (2008), последний альбом вышел в марте 2015 года. Также Крис снялся в ряде фильмов, в том числе «Столкновение» (2004) и «Геймер» (2009), но наиболее известен в качестве актёра стал благодаря роли Теджа Паркера в серии фильмов «Форсаж».",
+    "uz": "Christopher Brian Bridges, Ludacris nomi bilan ham tanilgan, Amerikalik rapper va aktyor."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Ludacris",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9B%D1%83%D0%B4%D0%B0%D0%BA%D1%80%D0%B8%D1%81",
+    "uz": "https://uz.wikipedia.org/wiki/Ludacris"
+   },
+   "desc": {
+    "en": "American rapper (born 1977)",
+    "ru": "американский рэпер и актёр"
+   }
   },
   "Daniel Caesar": {
    "aliases": [],
@@ -6202,7 +6217,24 @@
    "albums": 27,
    "ytPhotoChecked": "2026-11-27T08:19:54Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCcbtSIy5DlnpVIxW8hIvxBw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCcbtSIy5DlnpVIxW8hIvxBw",
+   "bioChecked": "2026-12-04T07:13:12Z",
+   "bio": {
+    "en": "Ashton Dumar Norwill Simmonds, known professionally as Daniel Caesar, is a Canadian singer and songwriter. After independently building a following through the release of two EPs, Praise Break (2014) and Pilgrim's Paradise (2015), Caesar released his debut studio album, Freudian, in 2017, which received three Grammy Award nominations, winning for the collaboration with American singer H.E.R. \"Best Part\". In 2019 he released his second studio album, Case Study 01, longlisted for the 2020 Polaris Music Prize.",
+    "ru": "Эштон Дюмар Норвилл Симмондс, известный как Дэниел Сизар — канадский певец и автор-исполнитель. После самостоятельного завоевания популярности благодаря выпуску двух отмеченных критиками мини-альбомов, Praise Break (2014) и Pilgrim’s Paradise (2015), Сизар выпустил свой дебютный студийный альбом Freudian в августе 2017 года, который получил широкое признание критиков. Он выпустил свой второй студийный альбом Case Study 01 в июне 2019 года. В марте 2021 года Сизар вместе с Giveon исполнил сингл Джастина Бибера «Peaches», ставший его первой песней номер один в Billboard Hot 100.",
+    "uz": "Eshton Dumar Norvill Simmonds, professional darajada Daniel Tsezar nomi bilan tanilgan, kanadalik qo'shiqchi va qo'shiq muallifi. Ikkita RaI, “Praise Break” (2014) va “Pigrim's Paradise” (2015) ni chiqarish orqali mustaqil ravishda o'z izdoshlarini yaratgandan so'ng, Sezar o'zining Freudian debyut studiyaviy albomini 2017 yilda chiqardi va u amerikalik qo'shiqchi H.E.R. bilan hamkorlikda g'olib bo'lgan uchta Grammy mukofotiga sazovor bo'ldi. \"Eng yaxshi qism\". 2019 yilda u 2020 yil Polaris musiqa mukofoti uchun uzoq ro'yxatga kiritilgan Case Study 01 nomli ikkinchi studiyaviy albomini chiqardi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Daniel_Caesar",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%B7%D0%B0%D1%80%2C_%D0%94%D1%8D%D0%BD%D0%B8%D0%B5%D0%BB"
+   },
+   "desc": {
+    "en": "Canadian singer-songwriter (born 1995)",
+    "ru": "канадский певец и автор-исполнитель"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Giveon": {
    "aliases": [],
@@ -6217,7 +6249,23 @@
    "albums": 23,
    "ytPhotoChecked": "2026-11-27T08:19:55Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCdcOKli0OmBrQUVfCqHy7PQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCdcOKli0OmBrQUVfCqHy7PQ",
+   "bioChecked": "2026-12-04T07:13:16Z",
+   "bio": {
+    "en": "Giveon Dezmann Evans, mononymously known as Giveon, is an American R&B singer and songwriter. He rose to prominence with his 2019 song \"Like I Want You\", which peaked at number 87 on the Billboard Hot 100. In 2020, Giveon signed with Epic Records to release two extended plays: the Grammy Award-nominated Take Time and When It's All Said and Done; the former was preceded by the single \"Heartbreak Anniversary\", which peaked at number 16 on the chart and received quintuple platinum certification by the Recording Industry Association of America (RIAA).",
+    "uz": "Giveon Dezmann Evans, Giveon nomi bilan tanilgan, amerikalik R&B qo'shiqchisi va qo'shiq muallifi. U 2019-yilda Billboard Hot 100 roʻyxatida 87-oʻrinni egallagan “Like I Want You” qoʻshigʻi bilan mashhurlikka erishdi. 2020-yilda Giveon Epic Records bilan ikkita kengaytirilgan pyesani chiqarish uchun shartnoma tuzdi: Grammy mukofotiga nomzod boʻlgan Take Time va Qachon It’s Said and Done; Birinchisidan oldin \"Heartbreak Anniversary\" singli bo'lib, u chartda 16-o'rinni egalladi va Amerika Yozuv Industriyasi Assotsiatsiyasi (RIAA) tomonidan besh karra platina sertifikatini oldi.",
+    "ru": "Гивеон Дезманн Эванс, также известный как Гивеон, — американский певец и автор песен в стиле R&B. Он приобрел известность благодаря своей песне 2019 года «Like I Want You», которая достигла 87-го места в Billboard Hot 100. В 2020 году Giveon подписал контракт с Epic Records на выпуск двух расширенных пьес: Take Time, номинированных на премию Грэмми, и When It's All Said and Done; первому предшествовал сингл \"Heartbreak Anniversary\", который достиг 16-го места в чарте и получил пятикратный платиновый сертификат Американской ассоциации звукозаписывающих компаний (RIAA)."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Giveon"
+   },
+   "desc": {
+    "en": "American R&B singer (born 1995)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Big Sean": {
    "aliases": [],
@@ -9762,7 +9810,8 @@
   "NourHan OkasHa": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:40Z"
+   "ytPhotoChecked": "2026-12-01T02:53:40Z",
+   "checked": "2026-12-04T07:13:03Z"
   },
   "Hard Musik": {
    "aliases": [],
@@ -9771,22 +9820,26 @@
    "image": "library/artists/hard-musik-yt.jpg",
    "color": "#867b6d",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UClVR1K1EiGMYWS4JgNVCtCA"
+   "youtubeMusic": "https://music.youtube.com/channel/UClVR1K1EiGMYWS4JgNVCtCA",
+   "checked": "2026-12-04T07:13:03Z"
   },
   "ВИД ВИДНЫЙ": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:42Z"
+   "ytPhotoChecked": "2026-12-01T02:53:42Z",
+   "checked": "2026-12-04T07:13:04Z"
   },
   "Müzik ve Estetik": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:43Z"
+   "ytPhotoChecked": "2026-12-01T02:53:43Z",
+   "checked": "2026-12-04T07:13:05Z"
   },
   "TUDOR R": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:44Z"
+   "ytPhotoChecked": "2026-12-01T02:53:44Z",
+   "checked": "2026-12-04T07:13:05Z"
   },
   "Jah Khalib": {
    "aliases": [
@@ -9843,12 +9896,17 @@
   },
   "Miyagi & Andy Panda": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-01T02:53:48Z",
    "image": "library/artists/miyagi-and-andy-panda-yt.jpg",
    "color": "#b89547",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCtIvhFHy2F8WW4AFqaGQW5A"
+   "youtubeMusic": "https://music.youtube.com/channel/UCtIvhFHy2F8WW4AFqaGQW5A",
+   "checked": "2026-12-04T07:13:06Z",
+   "verifiedAt": "2026-12-04T07:13:06Z",
+   "deezerId": 57256202,
+   "deezer": "https://www.deezer.com/artist/57256202",
+   "fans": 187197
   },
   "Эндшпиль": {
    "aliases": [],
@@ -15239,6 +15297,55 @@
   }
  },
  "songs": [
+  {
+   "id": "89797000eb",
+   "title": "MUHABBAT",
+   "artist": "Yulduz Usmonova",
+   "artists": [
+    "Yulduz Usmonova"
+   ],
+   "album": "MUHABBAT (2022)",
+   "year": 2022,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 218.94,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/89797000eb.mp3",
+   "cover": "library/covers/89797000eb.jpg",
+   "color": "#7e7472",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes",
+    "shazam"
+   ],
+   "tg": {
+    "msgs": [
+     3046,
+     3049
+    ]
+   },
+   "addedAt": "2026-12-04T07:11:02Z",
+   "mime": "audio/mpeg",
+   "size": 5256149,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "89797000ebf88d24",
+   "story": "library/stories/89797000eb.jpg"
+  },
   {
    "id": "8cf5075ecb",
    "title": "MIDDLE OF THE NIGHT",
