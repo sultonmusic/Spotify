@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T09:52:46Z",
- "count": 2929,
+ "updatedAt": "2026-12-04T09:58:33Z",
+ "count": 3063,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -13502,7 +13502,9 @@
    "albums": 141,
    "ytPhotoChecked": "2026-12-02T16:17:37Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCPmpbAuktEPbIVpwGrY_c4g"
+   "youtubeMusic": "https://music.youtube.com/channel/UCPmpbAuktEPbIVpwGrY_c4g",
+   "itunesId": 71676,
+   "apple": "https://music.apple.com/us/artist/willie-nelson/71676"
   },
   "Andrea Bocelli": {
    "aliases": [],
@@ -16360,9 +16362,6229 @@
    "ytPhotoChecked": "2026-12-04T09:49:30Z",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCndrh03uIKb9SUR7-znGZ9w"
+  },
+  "Bonnie Raitt": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 199,
+   "itunesId": 22677,
+   "deezer": "https://www.deezer.com/artist/199",
+   "apple": "https://music.apple.com/us/artist/bonnie-raitt/22677",
+   "image": "library/artists/bonnie-raitt.jpg",
+   "color": "#897a5f",
+   "checked": "2026-12-04T09:34:01Z",
+   "verifiedAt": "2026-12-04T09:34:01Z",
+   "fans": 45550,
+   "albums": 33
+  },
+  "Shania Twain": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 3134,
+   "itunesId": 129974,
+   "deezer": "https://www.deezer.com/artist/3134",
+   "apple": "https://music.apple.com/us/artist/shania-twain/129974",
+   "image": "library/artists/shania-twain.jpg",
+   "color": "#8a7e6d",
+   "checked": "2026-12-04T09:35:44Z",
+   "verifiedAt": "2026-12-04T09:35:44Z",
+   "fans": 954953,
+   "albums": 61
+  },
+  "Bryan White": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 249253,
+   "deezer": "https://www.deezer.com/artist/249253",
+   "image": "library/artists/bryan-white.jpg",
+   "color": "#00008f",
+   "checked": "2026-12-04T09:36:21Z",
+   "verifiedAt": "2026-12-04T09:36:21Z",
+   "fans": 2782,
+   "albums": 33
+  },
+  "Faith Hill": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1459,
+   "itunesId": 168620,
+   "deezer": "https://www.deezer.com/artist/1459",
+   "apple": "https://music.apple.com/us/artist/faith-hill/168620",
+   "image": "library/artists/faith-hill.jpg",
+   "color": "#b5854a",
+   "checked": "2026-12-04T09:37:37Z",
+   "verifiedAt": "2026-12-04T09:37:37Z",
+   "fans": 187180,
+   "albums": 15
+  },
+  "Tim McGraw": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 333,
+   "itunesId": 3496236,
+   "deezer": "https://www.deezer.com/artist/333",
+   "apple": "https://music.apple.com/us/artist/tim-mcgraw/3496236",
+   "image": "library/artists/tim-mcgraw.jpg",
+   "color": "#174f77",
+   "checked": "2026-12-04T09:39:13Z",
+   "verifiedAt": "2026-12-04T09:39:13Z",
+   "fans": 380769,
+   "albums": 46
+  },
+  "Keith Urban": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 3249,
+   "deezer": "https://www.deezer.com/artist/3249",
+   "image": "library/artists/keith-urban.jpg",
+   "color": "#5a4735",
+   "checked": "2026-12-04T09:40:39Z",
+   "verifiedAt": "2026-12-04T09:40:39Z",
+   "fans": 399855,
+   "albums": 61,
+   "itunesId": 549836,
+   "apple": "https://music.apple.com/us/artist/keith-urban/549836"
+  },
+  "The Karaoke Crew": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 798648,
+   "deezer": "https://www.deezer.com/artist/798648",
+   "image": "library/artists/the-karaoke-crew.jpg",
+   "color": "#1470c6",
+   "checked": "2026-12-04T09:41:03Z",
+   "verifiedAt": "2026-12-04T09:41:03Z",
+   "fans": 204,
+   "albums": 498
+  },
+  "Garth Brooks Tribute": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4351425,
+   "itunesId": 79980191,
+   "deezer": "https://www.deezer.com/artist/4351425",
+   "apple": "https://music.apple.com/us/artist/garth-brooks-tribute/79980191",
+   "image": "library/artists/garth-brooks-tribute.jpg",
+   "color": "#8f0047",
+   "checked": "2026-12-04T09:41:11Z",
+   "verifiedAt": "2026-12-04T09:41:11Z",
+   "fans": 70,
+   "albums": 2
+  },
+  "videofundgrube": {
+   "aliases": [],
+   "verified": false
+  },
+  "George Strait": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5235,
+   "itunesId": 96353,
+   "deezer": "https://www.deezer.com/artist/5235",
+   "apple": "https://music.apple.com/us/artist/george-strait/96353",
+   "image": "library/artists/george-strait.jpg",
+   "color": "#2d66d2",
+   "checked": "2026-12-04T09:42:28Z",
+   "verifiedAt": "2026-12-04T09:42:28Z",
+   "fans": 306949,
+   "albums": 61
+  },
+  "Kenny Rogers": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2735,
+   "itunesId": 200498,
+   "deezer": "https://www.deezer.com/artist/2735",
+   "apple": "https://music.apple.com/us/artist/kenny-rogers/200498",
+   "image": "library/artists/kenny-rogers.jpg",
+   "color": "#a66e59",
+   "checked": "2026-12-04T09:45:33Z",
+   "verifiedAt": "2026-12-04T09:45:33Z",
+   "fans": 413060,
+   "albums": 55
+  },
+  "Dolly Parton": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 8741,
+   "itunesId": 535066,
+   "deezer": "https://www.deezer.com/artist/8741",
+   "apple": "https://music.apple.com/us/artist/dolly-parton/535066",
+   "image": "library/artists/dolly-parton.jpg",
+   "color": "#00ffff",
+   "checked": "2026-12-04T09:46:23Z",
+   "verifiedAt": "2026-12-04T09:46:23Z",
+   "fans": 466751,
+   "albums": 147
+  },
+  "The First Edition": {
+   "aliases": [],
+   "verified": false
+  },
+  "Reba McEntire": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 7503,
+   "itunesId": 48529,
+   "deezer": "https://www.deezer.com/artist/7503",
+   "apple": "https://music.apple.com/us/artist/reba-mcentire/48529",
+   "image": "library/artists/reba-mcentire.jpg",
+   "color": "#02228d",
+   "checked": "2026-12-04T09:47:22Z",
+   "verifiedAt": "2026-12-04T09:47:22Z",
+   "fans": 150232,
+   "albums": 103
+  },
+  "Linda Davis": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 186491,
+   "deezer": "https://www.deezer.com/artist/186491",
+   "image": "library/artists/linda-davis.jpg",
+   "color": "#aa0235",
+   "checked": "2026-12-04T09:47:33Z",
+   "verifiedAt": "2026-12-04T09:47:33Z",
+   "fans": 418,
+   "albums": 16
+  },
+  "Vince Gill": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 12904,
+   "deezer": "https://www.deezer.com/artist/12904",
+   "image": "library/artists/vince-gill.jpg",
+   "color": "#7f572f",
+   "checked": "2026-12-04T09:48:39Z",
+   "verifiedAt": "2026-12-04T09:48:39Z",
+   "fans": 69822,
+   "albums": 53
+  },
+  "Alan Jackson": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 517,
+   "itunesId": 16365,
+   "deezer": "https://www.deezer.com/artist/517",
+   "apple": "https://music.apple.com/us/artist/alan-jackson/16365",
+   "image": "library/artists/alan-jackson.jpg",
+   "color": "#3d5bc2",
+   "checked": "2026-12-04T09:48:59Z",
+   "verifiedAt": "2026-12-04T09:48:59Z",
+   "fans": 473458,
+   "albums": 44
+  },
+  "Jimmy Buffett": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 6076,
+   "deezer": "https://www.deezer.com/artist/6076",
+   "image": "library/artists/jimmy-buffett.jpg",
+   "color": "#70584f",
+   "checked": "2026-12-04T09:49:32Z",
+   "verifiedAt": "2026-12-04T09:49:32Z",
+   "fans": 24644,
+   "albums": 61
+  },
+  "Carrie Underwood": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 4388,
+   "itunesId": 63399334,
+   "deezer": "https://www.deezer.com/artist/4388",
+   "apple": "https://music.apple.com/us/artist/carrie-underwood/63399334",
+   "image": "library/artists/carrie-underwood.jpg",
+   "color": "#f6db09",
+   "checked": "2026-12-04T09:50:36Z",
+   "verifiedAt": "2026-12-04T09:50:36Z",
+   "fans": 518343,
+   "albums": 40
+  },
+  "Rascal Flatts": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 315,
+   "itunesId": 3300203,
+   "deezer": "https://www.deezer.com/artist/315",
+   "apple": "https://music.apple.com/us/artist/rascal-flatts/3300203",
+   "image": "library/artists/rascal-flatts.jpg",
+   "color": "#f7b708",
+   "checked": "2026-12-04T09:52:29Z",
+   "verifiedAt": "2026-12-04T09:52:29Z",
+   "fans": 235902,
+   "albums": 45
+  },
+  "Chris Stapleton": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 343290,
+   "itunesId": 1752134,
+   "deezer": "https://www.deezer.com/artist/343290",
+   "apple": "https://music.apple.com/us/artist/chris-stapleton/1752134",
+   "image": "library/artists/chris-stapleton.jpg",
+   "color": "#767676",
+   "checked": "2026-12-04T09:55:43Z",
+   "verifiedAt": "2026-12-04T09:55:43Z",
+   "fans": 332919,
+   "albums": 26
   }
  },
  "songs": [
+  {
+   "id": "ea2b20f4be",
+   "title": "You Should Probably Leave",
+   "artist": "Chris Stapleton",
+   "artists": [
+    "Chris Stapleton"
+   ],
+   "album": "Starting Over",
+   "year": 2020,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 213.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ea2b20f4be.m4a",
+   "cover": "library/covers/ea2b20f4be.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:58:33Z",
+   "mime": "audio/mp4",
+   "size": 3454662,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:wilhfxYfqfc",
+   "story": "library/stories/ea2b20f4be.jpg"
+  },
+  {
+   "id": "f7b2b8f549",
+   "title": "Cold",
+   "artist": "Chris Stapleton",
+   "artists": [
+    "Chris Stapleton"
+   ],
+   "album": "Starting Over",
+   "year": 2020,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 309.85,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/f7b2b8f549.m4a",
+   "cover": "library/covers/f7b2b8f549.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:58:12Z",
+   "mime": "audio/mp4",
+   "size": 5013045,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:UIAo_Awfs-E",
+   "story": "library/stories/f7b2b8f549.jpg"
+  },
+  {
+   "id": "108b24e3db",
+   "title": "Nobody To Blame",
+   "artist": "Chris Stapleton",
+   "artists": [
+    "Chris Stapleton"
+   ],
+   "album": "Traveller",
+   "year": 2015,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/108b24e3db.m4a",
+   "cover": "library/covers/108b24e3db.jpg",
+   "color": "#797979",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:57:51Z",
+   "mime": "audio/mp4",
+   "size": 3950357,
+   "storage": "release",
+   "lufs": -11.8,
+   "gain": -2.2,
+   "via": "audio",
+   "fileKey": "yt:w6XV5c0-eYw",
+   "story": "library/stories/108b24e3db.jpg"
+  },
+  {
+   "id": "fbcfbeef59",
+   "title": "Traveller",
+   "artist": "Chris Stapleton",
+   "artists": [
+    "Chris Stapleton"
+   ],
+   "album": "Traveller",
+   "year": 2015,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 176,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/fbcfbeef59.m4a",
+   "cover": "library/covers/fbcfbeef59.jpg",
+   "color": "#797979",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:57:25Z",
+   "mime": "audio/mp4",
+   "size": 3598877,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:ct2JWXh5NCA",
+   "story": "library/stories/fbcfbeef59.jpg"
+  },
+  {
+   "id": "cf4045862c",
+   "title": "Millionaire",
+   "artist": "Chris Stapleton",
+   "artists": [
+    "Chris Stapleton"
+   ],
+   "album": "From A Room: Volume 2",
+   "year": 2017,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 143,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 210.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/cf4045862c.m4a",
+   "cover": "library/covers/cf4045862c.jpg",
+   "color": "#711e2f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:57:04Z",
+   "mime": "audio/mp4",
+   "size": 3400229,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:DOPijC_6pjw",
+   "story": "library/stories/cf4045862c.jpg"
+  },
+  {
+   "id": "c558dc24ea",
+   "title": "Parachute",
+   "artist": "Chris Stapleton",
+   "artists": [
+    "Chris Stapleton"
+   ],
+   "album": "Traveller",
+   "year": 2015,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 113,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 253.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/c558dc24ea.m4a",
+   "cover": "library/covers/c558dc24ea.jpg",
+   "color": "#797979",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:56:43Z",
+   "mime": "audio/mp4",
+   "size": 4096773,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:F0Ga_nPZuiI",
+   "story": "library/stories/c558dc24ea.jpg"
+  },
+  {
+   "id": "3cc596d077",
+   "title": "Starting Over",
+   "artist": "Chris Stapleton",
+   "artists": [
+    "Chris Stapleton"
+   ],
+   "album": "Starting Over",
+   "year": 2020,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 240.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/3cc596d077.m4a",
+   "cover": "library/covers/3cc596d077.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:56:23Z",
+   "mime": "audio/mp4",
+   "size": 3890264,
+   "storage": "release",
+   "lufs": -12.3,
+   "gain": -1.7,
+   "via": "audio",
+   "fileKey": "yt:WbNy0GQTomk",
+   "story": "library/stories/3cc596d077.jpg"
+  },
+  {
+   "id": "bbbf1a1e28",
+   "title": "Fire Away",
+   "artist": "Chris Stapleton",
+   "artists": [
+    "Chris Stapleton"
+   ],
+   "album": "Traveller",
+   "year": 2015,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/bbbf1a1e28.m4a",
+   "cover": "library/covers/bbbf1a1e28.jpg",
+   "color": "#797979",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:56:02Z",
+   "mime": "audio/mp4",
+   "size": 3953355,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:z5ylHkgs6Go",
+   "story": "library/stories/bbbf1a1e28.jpg"
+  },
+  {
+   "id": "128d407644",
+   "title": "Broken Halos (Made Popular By Chris Stapleton) [Vocal Version]",
+   "artist": "Party Tyme Karaoke",
+   "artists": [
+    "Party Tyme Karaoke"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 178.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/128d407644.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:55:54Z",
+   "mime": "audio/mp4",
+   "size": 2889875,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:eJg1JR4CVyI",
+   "story": "library/stories/128d407644.jpg"
+  },
+  {
+   "id": "5a7a69f041",
+   "title": "Tennessee Whiskey",
+   "artist": "Chris Stapleton",
+   "artists": [
+    "Chris Stapleton"
+   ],
+   "album": "Traveller",
+   "year": 2015,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 152,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 293.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/5a7a69f041.m4a",
+   "cover": "library/covers/5a7a69f041.jpg",
+   "color": "#797979",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:55:47Z",
+   "mime": "audio/mp4",
+   "size": 4745322,
+   "storage": "release",
+   "lufs": -13.4,
+   "gain": -0.6,
+   "via": "audio",
+   "fileKey": "yt:l6_w3887Rwo",
+   "story": "library/stories/5a7a69f041.jpg"
+  },
+  {
+   "id": "66d085b9e9",
+   "title": "The Fighter",
+   "artist": "Keith Urban, Carrie Underwood",
+   "artists": [
+    "Keith Urban",
+    "Carrie Underwood"
+   ],
+   "album": "Ripcord",
+   "year": 2016,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 132,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.15,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/66d085b9e9.m4a",
+   "cover": "library/covers/66d085b9e9.jpg",
+   "color": "#635554",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:55:39Z",
+   "mime": "audio/mp4",
+   "size": 3027702,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Y99ofWly2SI",
+   "story": "library/stories/66d085b9e9.jpg"
+  },
+  {
+   "id": "217878060e",
+   "title": "Cop Car",
+   "artist": "Keith Urban",
+   "artists": [
+    "Keith Urban"
+   ],
+   "album": "Fuse (Deluxe Version)",
+   "year": 2013,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 277.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/217878060e.m4a",
+   "cover": "library/covers/217878060e.jpg",
+   "color": "#7c1c13",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:55:29Z",
+   "mime": "audio/mp4",
+   "size": 4491852,
+   "storage": "release",
+   "lufs": -16.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:n6R63mZ9d64",
+   "story": "library/stories/217878060e.jpg"
+  },
+  {
+   "id": "db1fa1ed7f",
+   "title": "Kiss A Girl",
+   "artist": "Keith Urban",
+   "artists": [
+    "Keith Urban"
+   ],
+   "album": "Defying Gravity",
+   "year": 2009,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "sad",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 121,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 231.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/db1fa1ed7f.m4a",
+   "cover": "library/covers/db1fa1ed7f.jpg",
+   "color": "#91736e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:55:19Z",
+   "mime": "audio/mp4",
+   "size": 3747989,
+   "storage": "release",
+   "lufs": -18.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:za8BhMyeWac",
+   "story": "library/stories/db1fa1ed7f.jpg"
+  },
+  {
+   "id": "0296eaae70",
+   "title": "Stupid Boy",
+   "artist": "Keith Urban",
+   "artists": [
+    "Keith Urban"
+   ],
+   "album": "Love, Pain & The Whole Crazy Thing",
+   "year": 2006,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational",
+    "romantic",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 146,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 376.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0296eaae70.m4a",
+   "cover": "library/covers/0296eaae70.jpg",
+   "color": "#8c6b5f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:55:09Z",
+   "mime": "audio/mp4",
+   "size": 6089378,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:Kt7UuzyeQ5A",
+   "story": "library/stories/0296eaae70.jpg"
+  },
+  {
+   "id": "2d4c65dcbb",
+   "title": "Tonight I Wanna Cry",
+   "artist": "Keith Urban",
+   "artists": [
+    "Keith Urban"
+   ],
+   "album": "Greatest Hits",
+   "year": 2004,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational",
+    "sad",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 259.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2d4c65dcbb.m4a",
+   "cover": "library/covers/2d4c65dcbb.jpg",
+   "color": "#6b5952",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:54:58Z",
+   "mime": "audio/mp4",
+   "size": 4198579,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:buqcc69EBRw",
+   "story": "library/stories/2d4c65dcbb.jpg"
+  },
+  {
+   "id": "d53ca0718a",
+   "title": "Days Go By",
+   "artist": "Keith Urban",
+   "artists": [
+    "Keith Urban"
+   ],
+   "album": "Be Here",
+   "year": 2004,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 132,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 224.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/d53ca0718a.m4a",
+   "cover": "library/covers/d53ca0718a.jpg",
+   "color": "#9e5b3d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:54:48Z",
+   "mime": "audio/mp4",
+   "size": 3634985,
+   "storage": "release",
+   "lufs": -6.1,
+   "gain": -7.9,
+   "via": "audio",
+   "fileKey": "yt:qr1fs4dkxtM",
+   "story": "library/stories/d53ca0718a.jpg"
+  },
+  {
+   "id": "7e9c53d87f",
+   "title": "Making Memories Of Us",
+   "artist": "Keith Urban",
+   "artists": [
+    "Keith Urban"
+   ],
+   "album": "Be Here",
+   "year": 2004,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 251.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/7e9c53d87f.m4a",
+   "cover": "library/covers/7e9c53d87f.jpg",
+   "color": "#9e5b3d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:54:37Z",
+   "mime": "audio/mp4",
+   "size": 4062637,
+   "storage": "release",
+   "lufs": -10.3,
+   "gain": -3.7,
+   "via": "audio",
+   "fileKey": "yt:QkzTTvTg2Vk",
+   "story": "library/stories/7e9c53d87f.jpg"
+  },
+  {
+   "id": "66c06d2f8e",
+   "title": "You’ll Think Of Me",
+   "artist": "Keith Urban",
+   "artists": [
+    "Keith Urban"
+   ],
+   "album": "Golden Road",
+   "year": 2002,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 166,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 293.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/66c06d2f8e.m4a",
+   "cover": "library/covers/66c06d2f8e.jpg",
+   "color": "#c39c3c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:54:28Z",
+   "mime": "audio/mp4",
+   "size": 4749856,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:eSJK5KpUntI",
+   "story": "library/stories/66c06d2f8e.jpg"
+  },
+  {
+   "id": "ee234fe311",
+   "title": "Blue Ain't Your Color",
+   "artist": "Keith Urban",
+   "artists": [
+    "Keith Urban"
+   ],
+   "album": "Ripcord",
+   "year": 2016,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 165,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 247.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ee234fe311.m4a",
+   "cover": "library/covers/ee234fe311.jpg",
+   "color": "#635554",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:54:14Z",
+   "mime": "audio/mp4",
+   "size": 3997664,
+   "storage": "release",
+   "lufs": -14.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:KV1af3gjocQ",
+   "story": "library/stories/ee234fe311.jpg"
+  },
+  {
+   "id": "ad1eb4ca49",
+   "title": "Somebody Like You",
+   "artist": "Keith Urban",
+   "artists": [
+    "Keith Urban"
+   ],
+   "album": "Golden Road",
+   "year": 2002,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 111,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 323.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ad1eb4ca49.m4a",
+   "cover": "library/covers/ad1eb4ca49.jpg",
+   "color": "#c39c3c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:54:04Z",
+   "mime": "audio/mp4",
+   "size": 5226000,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:WvYqZAi2R_s",
+   "story": "library/stories/ad1eb4ca49.jpg"
+  },
+  {
+   "id": "0ab9d266f0",
+   "title": "Why Wait",
+   "artist": "Rascal Flatts",
+   "artists": [
+    "Rascal Flatts"
+   ],
+   "album": "Nothing Like This",
+   "year": 2010,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0ab9d266f0.m4a",
+   "cover": "library/covers/0ab9d266f0.jpg",
+   "color": "#ffcc00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:53:53Z",
+   "mime": "audio/mp4",
+   "size": 3948470,
+   "storage": "release",
+   "lufs": -17.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:dkMkEQC6WNs",
+   "story": "library/stories/0ab9d266f0.jpg"
+  },
+  {
+   "id": "ae91df144a",
+   "title": "I Won't Let Go",
+   "artist": "Rascal Flatts",
+   "artists": [
+    "Rascal Flatts"
+   ],
+   "album": "Nothing Like This",
+   "year": 2010,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 132,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 223.54,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ae91df144a.m4a",
+   "cover": "library/covers/ae91df144a.jpg",
+   "color": "#ffcc00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:53:43Z",
+   "mime": "audio/mp4",
+   "size": 3616142,
+   "storage": "release",
+   "lufs": -22.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:5Z_qAaxxOcY",
+   "story": "library/stories/ae91df144a.jpg"
+  },
+  {
+   "id": "b3df4d5ba6",
+   "title": "Here Comes Goodbye",
+   "artist": "Rascal Flatts",
+   "artists": [
+    "Rascal Flatts"
+   ],
+   "album": "Unstoppable",
+   "year": 2009,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "sad",
+    "motivational",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 146,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 297.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b3df4d5ba6.m4a",
+   "cover": "library/covers/b3df4d5ba6.jpg",
+   "color": "#706749",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:53:28Z",
+   "mime": "audio/mp4",
+   "size": 4818932,
+   "storage": "release",
+   "lufs": -19.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:GUpgP7XFeAY",
+   "story": "library/stories/b3df4d5ba6.jpg"
+  },
+  {
+   "id": "bc3d527f18",
+   "title": "Fast Cars And Freedom",
+   "artist": "Rascal Flatts",
+   "artists": [
+    "Rascal Flatts"
+   ],
+   "album": "Feels Like Today",
+   "year": 2004,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 262.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/bc3d527f18.m4a",
+   "cover": "library/covers/bc3d527f18.jpg",
+   "color": "#284f67",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:53:18Z",
+   "mime": "audio/mp4",
+   "size": 4242162,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:Ipygbwsv-rc",
+   "story": "library/stories/bc3d527f18.jpg"
+  },
+  {
+   "id": "351c2eb3e2",
+   "title": "My Wish",
+   "artist": "Rascal Flatts",
+   "artists": [
+    "Rascal Flatts"
+   ],
+   "album": "Twenty Years of Rascal Flatts - The Greatest Hits",
+   "year": 2007,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/351c2eb3e2.m4a",
+   "cover": "library/covers/351c2eb3e2.jpg",
+   "color": "#00ff00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:53:07Z",
+   "mime": "audio/mp4",
+   "size": 3828008,
+   "storage": "release",
+   "lufs": -8.1,
+   "gain": -5.9,
+   "via": "audio",
+   "fileKey": "yt:NSWTZllisl0",
+   "story": "library/stories/351c2eb3e2.jpg"
+  },
+  {
+   "id": "84b606b054",
+   "title": "Life is a Highway",
+   "artist": "Rascal Flatts",
+   "artists": [
+    "Rascal Flatts"
+   ],
+   "album": "Cars (Original Motion Picture Soundtrack)",
+   "year": 2006,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 306.9,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/84b606b054.m4a",
+   "cover": "library/covers/84b606b054.jpg",
+   "color": "#cd2829",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:52:58Z",
+   "mime": "audio/mp4",
+   "size": 4964292,
+   "storage": "release",
+   "lufs": -19.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Zh-ZUrc-aLI",
+   "story": "library/stories/84b606b054.jpg"
+  },
+  {
+   "id": "b2c500e8fe",
+   "title": "What Hurts The Most",
+   "artist": "Rascal Flatts",
+   "artists": [
+    "Rascal Flatts"
+   ],
+   "album": "Me and My Gang (Bonus Track Version)",
+   "year": 2006,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 326.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b2c500e8fe.m4a",
+   "cover": "library/covers/b2c500e8fe.jpg",
+   "color": "#1493a6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:52:44Z",
+   "mime": "audio/mp4",
+   "size": 5280868,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:OYPAM_XblG4",
+   "story": "library/stories/b2c500e8fe.jpg"
+  },
+  {
+   "id": "9c30860e9f",
+   "title": "Bless The Broken Road",
+   "artist": "Rascal Flatts",
+   "artists": [
+    "Rascal Flatts"
+   ],
+   "album": "Feels Like Today",
+   "year": 2004,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "sad",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/9c30860e9f.m4a",
+   "cover": "library/covers/9c30860e9f.jpg",
+   "color": "#284f67",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:52:34Z",
+   "mime": "audio/mp4",
+   "size": 3667977,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:FaQHyHwFgeg",
+   "story": "library/stories/9c30860e9f.jpg"
+  },
+  {
+   "id": "194a022975",
+   "title": "See You Again",
+   "artist": "Carrie Underwood",
+   "artists": [
+    "Carrie Underwood"
+   ],
+   "album": "Blown Away",
+   "year": 2012,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 101,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/194a022975.m4a",
+   "cover": "library/covers/194a022975.jpg",
+   "color": "#91846e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:52:24Z",
+   "mime": "audio/mp4",
+   "size": 3987533,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:T2Nd9U2xfvo",
+   "story": "library/stories/194a022975.jpg"
+  },
+  {
+   "id": "3463427a40",
+   "title": "Two Black Cadillacs",
+   "artist": "Carrie Underwood",
+   "artists": [
+    "Carrie Underwood"
+   ],
+   "album": "Blown Away",
+   "year": 2012,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 297.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/3463427a40.m4a",
+   "cover": "library/covers/3463427a40.jpg",
+   "color": "#91846e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:52:13Z",
+   "mime": "audio/mp4",
+   "size": 4820445,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:CTozmQ1jSu8",
+   "story": "library/stories/3463427a40.jpg"
+  },
+  {
+   "id": "031956d8cc",
+   "title": "Something in the Water",
+   "artist": "Carrie Underwood",
+   "artists": [
+    "Carrie Underwood"
+   ],
+   "album": "Greatest Hits: Decade #1",
+   "year": 2014,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/031956d8cc.m4a",
+   "cover": "library/covers/031956d8cc.jpg",
+   "color": "#7f7e7e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:52:04Z",
+   "mime": "audio/mp4",
+   "size": 3853604,
+   "storage": "release",
+   "lufs": -6.3,
+   "gain": -7.7,
+   "via": "audio",
+   "fileKey": "yt:g46dhekLIec",
+   "story": "library/stories/031956d8cc.jpg"
+  },
+  {
+   "id": "52098eb53f",
+   "title": "Good Girl",
+   "artist": "Carrie Underwood",
+   "artists": [
+    "Carrie Underwood"
+   ],
+   "album": "Blown Away",
+   "year": 2012,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational",
+    "romantic",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 129,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 205.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/52098eb53f.m4a",
+   "cover": "library/covers/52098eb53f.jpg",
+   "color": "#91846e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:51:51Z",
+   "mime": "audio/mp4",
+   "size": 3326240,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:Rnc7ZthFcF8",
+   "story": "library/stories/52098eb53f.jpg"
+  },
+  {
+   "id": "171be5e785",
+   "title": "Undo It",
+   "artist": "Carrie Underwood",
+   "artists": [
+    "Carrie Underwood"
+   ],
+   "album": "Play On",
+   "year": 2009,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "sad",
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 156,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 177.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/171be5e785.m4a",
+   "cover": "library/covers/171be5e785.jpg",
+   "color": "#3e6e6c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:51:41Z",
+   "mime": "audio/mp4",
+   "size": 2868473,
+   "storage": "release",
+   "lufs": -6.4,
+   "gain": -7.6,
+   "via": "audio",
+   "fileKey": "yt:qZu069mvDsU",
+   "story": "library/stories/171be5e785.jpg"
+  },
+  {
+   "id": "bf9e999a88",
+   "title": "Temporary Home",
+   "artist": "Carrie Underwood",
+   "artists": [
+    "Carrie Underwood"
+   ],
+   "album": "Play On",
+   "year": 2009,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 164,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 268.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/bf9e999a88.m4a",
+   "cover": "library/covers/bf9e999a88.jpg",
+   "color": "#3e6e6c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:51:21Z",
+   "mime": "audio/mp4",
+   "size": 4345136,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:k1elHG_2jIg",
+   "story": "library/stories/bf9e999a88.jpg"
+  },
+  {
+   "id": "98f8835a94",
+   "title": "Cowboy Casanova",
+   "artist": "Carrie Underwood",
+   "artists": [
+    "Carrie Underwood"
+   ],
+   "album": "Play On",
+   "year": 2009,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.79,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/98f8835a94.m4a",
+   "cover": "library/covers/98f8835a94.jpg",
+   "color": "#3e6e6c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:51:11Z",
+   "mime": "audio/mp4",
+   "size": 3831316,
+   "storage": "release",
+   "lufs": -6.2,
+   "gain": -7.8,
+   "via": "audio",
+   "fileKey": "yt:h1M14GTXlZU",
+   "story": "library/stories/98f8835a94.jpg"
+  },
+  {
+   "id": "71139af527",
+   "title": "Blown Away",
+   "artist": "Carrie Underwood",
+   "artists": [
+    "Carrie Underwood"
+   ],
+   "album": "Blown Away",
+   "year": 2012,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 137,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 240.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/71139af527.m4a",
+   "cover": "library/covers/71139af527.jpg",
+   "color": "#91846e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:51:00Z",
+   "mime": "audio/mp4",
+   "size": 3885389,
+   "storage": "release",
+   "lufs": -6.4,
+   "gain": -7.6,
+   "via": "audio",
+   "fileKey": "yt:qKmaMyR8nyE",
+   "story": "library/stories/71139af527.jpg"
+  },
+  {
+   "id": "904c455f69",
+   "title": "Jesus, Take the Wheel",
+   "artist": "Carrie Underwood",
+   "artists": [
+    "Carrie Underwood"
+   ],
+   "album": "Some Hearts",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 152,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/904c455f69.m4a",
+   "cover": "library/covers/904c455f69.jpg",
+   "color": "#bf8640",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:50:50Z",
+   "mime": "audio/mp4",
+   "size": 3664831,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:nKBcp_GX2bI",
+   "story": "library/stories/904c455f69.jpg"
+  },
+  {
+   "id": "f9f24af03b",
+   "title": "Before He Cheats",
+   "artist": "Carrie Underwood",
+   "artists": [
+    "Carrie Underwood"
+   ],
+   "album": "Some Hearts",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 148,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/f9f24af03b.m4a",
+   "cover": "library/covers/f9f24af03b.jpg",
+   "color": "#bf8640",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:50:41Z",
+   "mime": "audio/mp4",
+   "size": 3235607,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:GPMcwzESL7I",
+   "story": "library/stories/f9f24af03b.jpg"
+  },
+  {
+   "id": "39eb4572be",
+   "title": "Where I Come From",
+   "artist": "Alan Jackson",
+   "artists": [
+    "Alan Jackson"
+   ],
+   "album": "When Somebody Loves You",
+   "year": 2000,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 242.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/39eb4572be.m4a",
+   "cover": "library/covers/39eb4572be.jpg",
+   "color": "#6c2323",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:50:30Z",
+   "mime": "audio/mp4",
+   "size": 3918002,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:1m2xLykwntE",
+   "story": "library/stories/39eb4572be.jpg"
+  },
+  {
+   "id": "70574da118",
+   "title": "Little Bitty",
+   "artist": "Alan Jackson",
+   "artists": [
+    "Alan Jackson"
+   ],
+   "album": "Everything I Love",
+   "year": 1996,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 163,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 158.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/70574da118.m4a",
+   "cover": "library/covers/70574da118.jpg",
+   "color": "#5e3130",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:50:20Z",
+   "mime": "audio/mp4",
+   "size": 2567317,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:FSkeWs7kEio",
+   "story": "library/stories/70574da118.jpg"
+  },
+  {
+   "id": "918bb0d6b3",
+   "title": "Don't Rock the Jukebox",
+   "artist": "Alan Jackson",
+   "artists": [
+    "Alan Jackson"
+   ],
+   "album": "Don't Rock the Jukebox",
+   "year": 1991,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 148,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 171.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/918bb0d6b3.m4a",
+   "cover": "library/covers/918bb0d6b3.jpg",
+   "color": "#4b6f7f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:50:10Z",
+   "mime": "audio/mp4",
+   "size": 2768235,
+   "storage": "release",
+   "lufs": -14.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:B_1RhyEr1UI",
+   "story": "library/stories/918bb0d6b3.jpg"
+  },
+  {
+   "id": "29009f134f",
+   "title": "Livin' On Love",
+   "artist": "Alan Jackson",
+   "artists": [
+    "Alan Jackson"
+   ],
+   "album": "34 Number Ones",
+   "year": 1994,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/29009f134f.m4a",
+   "cover": "library/covers/29009f134f.jpg",
+   "color": "#b87947",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:50:00Z",
+   "mime": "audio/mp4",
+   "size": 3654784,
+   "storage": "release",
+   "lufs": -15.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:gAejlOYJyXE",
+   "story": "library/stories/29009f134f.jpg"
+  },
+  {
+   "id": "0ba94a738a",
+   "title": "Gone Country",
+   "artist": "Alan Jackson",
+   "artists": [
+    "Alan Jackson"
+   ],
+   "album": "Who I Am",
+   "year": 1994,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 259.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0ba94a738a.m4a",
+   "cover": "library/covers/0ba94a738a.jpg",
+   "color": "#eeb311",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:49:49Z",
+   "mime": "audio/mp4",
+   "size": 4195480,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:AgZNb6dgTkk",
+   "story": "library/stories/0ba94a738a.jpg"
+  },
+  {
+   "id": "392890275f",
+   "title": "It's Five O'Clock Somewhere",
+   "artist": "Alan Jackson, Jimmy Buffett",
+   "artists": [
+    "Alan Jackson",
+    "Jimmy Buffett"
+   ],
+   "album": "Les 100 plus grands titres Country",
+   "year": 2003,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/392890275f.m4a",
+   "cover": "library/covers/392890275f.jpg",
+   "color": "#ef5a10",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:49:36Z",
+   "mime": "audio/mp4",
+   "size": 3718350,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:umkixNb1Q1k",
+   "story": "library/stories/392890275f.jpg"
+  },
+  {
+   "id": "5a7caf720e",
+   "title": "Where Were You  (When the World Stopped Turning)",
+   "artist": "Alan Jackson",
+   "artists": [
+    "Alan Jackson"
+   ],
+   "album": "Drive",
+   "year": 2001,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "motivational",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 305.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/5a7caf720e.m4a",
+   "cover": "library/covers/5a7caf720e.jpg",
+   "color": "#845f4b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:49:26Z",
+   "mime": "audio/mp4",
+   "size": 4936026,
+   "storage": "release",
+   "lufs": -12.3,
+   "gain": -1.7,
+   "via": "audio",
+   "fileKey": "yt:D9GzXROCQs0",
+   "story": "library/stories/5a7caf720e.jpg"
+  },
+  {
+   "id": "839f933572",
+   "title": "Remember When",
+   "artist": "Alan Jackson",
+   "artists": [
+    "Alan Jackson"
+   ],
+   "album": "Greatest Hits, Vol. 2",
+   "year": 2003,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "nostalgic",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 270.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/839f933572.m4a",
+   "cover": "library/covers/839f933572.jpg",
+   "color": "#815c4e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:49:14Z",
+   "mime": "audio/mp4",
+   "size": 4378084,
+   "storage": "release",
+   "lufs": -13.2,
+   "gain": -0.8,
+   "via": "audio",
+   "fileKey": "yt:st1pd-RMYL0",
+   "story": "library/stories/839f933572.jpg"
+  },
+  {
+   "id": "b642949a85",
+   "title": "Chattahoochee",
+   "artist": "Alan Jackson",
+   "artists": [
+    "Alan Jackson"
+   ],
+   "album": "A Lot About Livin' (And a Little 'Bout Love)",
+   "year": 1992,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 148.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b642949a85.m4a",
+   "cover": "library/covers/b642949a85.jpg",
+   "color": "#678d98",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:49:04Z",
+   "mime": "audio/mp4",
+   "size": 2397986,
+   "storage": "release",
+   "lufs": -13.6,
+   "gain": -0.4,
+   "via": "audio",
+   "fileKey": "yt:V9dkylrNq1g",
+   "story": "library/stories/b642949a85.jpg"
+  },
+  {
+   "id": "a0ea17a098",
+   "title": "I'm A Survivor",
+   "artist": "Reba McEntire",
+   "artists": [
+    "Reba McEntire"
+   ],
+   "album": "Greatest Hits, Volume III: I'm a Survivor",
+   "year": 2001,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 178,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 187.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/a0ea17a098.m4a",
+   "cover": "library/covers/a0ea17a098.jpg",
+   "color": "#714a44",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:48:54Z",
+   "mime": "audio/mp4",
+   "size": 3027948,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:iDY0EEAhqNs",
+   "story": "library/stories/a0ea17a098.jpg"
+  },
+  {
+   "id": "e2dc79a4b0",
+   "title": "The Heart Won't Lie",
+   "artist": "Reba McEntire, Vince Gill",
+   "artists": [
+    "Reba McEntire",
+    "Vince Gill"
+   ],
+   "album": "It's Your Call",
+   "year": 1992,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e2dc79a4b0.m4a",
+   "cover": "library/covers/e2dc79a4b0.jpg",
+   "color": "#89432b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:48:43Z",
+   "mime": "audio/mp4",
+   "size": 3248155,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:MS5XwA_E15M",
+   "story": "library/stories/e2dc79a4b0.jpg"
+  },
+  {
+   "id": "be4674b8f3",
+   "title": "Why Haven't I Heard From You",
+   "artist": "Reba McEntire",
+   "artists": [
+    "Reba McEntire"
+   ],
+   "album": "Read My Mind (25th Anniversary Edition)",
+   "year": 1994,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 112,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 208.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/be4674b8f3.m4a",
+   "cover": "library/covers/be4674b8f3.jpg",
+   "color": "#853121",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:48:33Z",
+   "mime": "audio/mp4",
+   "size": 3374363,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:tkIw7lFTdJ0",
+   "story": "library/stories/be4674b8f3.jpg"
+  },
+  {
+   "id": "4b22ecff32",
+   "title": "Is There Life Out There (Single Version)",
+   "artist": "Reba McEntire",
+   "artists": [
+    "Reba McEntire"
+   ],
+   "album": "Reba McEntire's Greatest Hits, Volume Two",
+   "year": 2007,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 191.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/4b22ecff32.m4a",
+   "cover": "library/covers/4b22ecff32.jpg",
+   "color": "#dd9f22",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:48:22Z",
+   "mime": "audio/mp4",
+   "size": 3098352,
+   "storage": "release",
+   "lufs": -15.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:htNtHKxhLaY",
+   "story": "library/stories/4b22ecff32.jpg"
+  },
+  {
+   "id": "5ea29235ef",
+   "title": "Whoever's In New England",
+   "artist": "Reba McEntire",
+   "artists": [
+    "Reba McEntire"
+   ],
+   "album": "Whoever's In New England",
+   "year": 1986,
+   "genre": "Other",
+   "subgenre": "Urban Cowboy",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 203.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/5ea29235ef.m4a",
+   "cover": "library/covers/5ea29235ef.jpg",
+   "color": "#996541",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:48:12Z",
+   "mime": "audio/mp4",
+   "size": 3289465,
+   "storage": "release",
+   "lufs": -21.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:maMsFJmo1Pw",
+   "story": "library/stories/5ea29235ef.jpg"
+  },
+  {
+   "id": "cf29fd5046",
+   "title": "The Night The Lights Went Out In Georgia",
+   "artist": "Reba McEntire",
+   "artists": [
+    "Reba McEntire"
+   ],
+   "album": "For My Broken Heart",
+   "year": 1991,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "party",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 170,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 257.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/cf29fd5046.m4a",
+   "cover": "library/covers/cf29fd5046.jpg",
+   "color": "#787a84",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:48:01Z",
+   "mime": "audio/mp4",
+   "size": 4162558,
+   "storage": "release",
+   "lufs": -16.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:GFX7__h33Hs",
+   "story": "library/stories/cf29fd5046.jpg"
+  },
+  {
+   "id": "9dce2026fc",
+   "title": "Does He Love You",
+   "artist": "Reba McEntire, Linda Davis",
+   "artists": [
+    "Reba McEntire",
+    "Linda Davis"
+   ],
+   "album": "Reba McEntire: Greatest Hits, Vol. 2",
+   "year": 1993,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 145,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 260.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/9dce2026fc.m4a",
+   "cover": "library/covers/9dce2026fc.jpg",
+   "color": "#d69c29",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:47:38Z",
+   "mime": "audio/mp4",
+   "size": 4213257,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Qve_LGfYPKs",
+   "story": "library/stories/9dce2026fc.jpg"
+  },
+  {
+   "id": "b2d3e5e6cc",
+   "title": "Consider Me Gone",
+   "artist": "Reba McEntire",
+   "artists": [
+    "Reba McEntire"
+   ],
+   "album": "Keep On Loving You",
+   "year": 2009,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b2d3e5e6cc.m4a",
+   "cover": "library/covers/b2d3e5e6cc.jpg",
+   "color": "#84603b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:47:27Z",
+   "mime": "audio/mp4",
+   "size": 3561327,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:xdd0Tq-iI1I",
+   "story": "library/stories/b2d3e5e6cc.jpg"
+  },
+  {
+   "id": "77622e4757",
+   "title": "Ruby, Don't Take Your Love To Town",
+   "artist": "Kenny Rogers, The First Edition",
+   "artists": [
+    "Kenny Rogers",
+    "The First Edition"
+   ],
+   "album": "Ruby, Don't Take Your Love To Town",
+   "year": 1969,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 180.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/77622e4757.m4a",
+   "cover": "library/covers/77622e4757.jpg",
+   "color": "#6a3f35",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:47:16Z",
+   "mime": "audio/mp4",
+   "size": 2925909,
+   "storage": "release",
+   "lufs": -16.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:o8o1D1BP55s",
+   "story": "library/stories/77622e4757.jpg"
+  },
+  {
+   "id": "67d1e6317c",
+   "title": "You Decorated My Life",
+   "artist": "Kenny Rogers",
+   "artists": [
+    "Kenny Rogers"
+   ],
+   "album": "Love Songs",
+   "year": 1991,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 89,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 218.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/67d1e6317c.m4a",
+   "cover": "library/covers/67d1e6317c.jpg",
+   "color": "#ff0000",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:47:00Z",
+   "mime": "audio/mp4",
+   "size": 3529416,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:w9FSyd4654M",
+   "story": "library/stories/67d1e6317c.jpg"
+  },
+  {
+   "id": "68775039a7",
+   "title": "Daytime Friends",
+   "artist": "Kenny Rogers",
+   "artists": [
+    "Kenny Rogers"
+   ],
+   "album": "The Best of Kenny Rogers: Through the Years",
+   "year": 2006,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/68775039a7.m4a",
+   "cover": "library/covers/68775039a7.jpg",
+   "color": "#595749",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:46:51Z",
+   "mime": "audio/mp4",
+   "size": 3069666,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:_uyAktG6ES8",
+   "story": "library/stories/68775039a7.jpg"
+  },
+  {
+   "id": "980c2035dd",
+   "title": "Through The Years",
+   "artist": "Kenny Rogers",
+   "artists": [
+    "Kenny Rogers"
+   ],
+   "album": "Very Best of Kenny Rogers",
+   "year": 1998,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "nostalgic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 286.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/980c2035dd.m4a",
+   "cover": "library/covers/980c2035dd.jpg",
+   "color": "#6f7a62",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:46:40Z",
+   "mime": "audio/mp4",
+   "size": 4628187,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:hDMmORGwRWI",
+   "story": "library/stories/980c2035dd.jpg"
+  },
+  {
+   "id": "230fc54b13",
+   "title": "Islands In the Stream",
+   "artist": "Dolly Parton, Kenny Rogers",
+   "artists": [
+    "Dolly Parton",
+    "Kenny Rogers"
+   ],
+   "album": "Ultimate Dolly Parton",
+   "year": 1983,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 251.96,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/230fc54b13.m4a",
+   "cover": "library/covers/230fc54b13.jpg",
+   "color": "#7d6f62",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:46:28Z",
+   "mime": "audio/mp4",
+   "size": 4076747,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Cvq6lHDatNs",
+   "story": "library/stories/230fc54b13.jpg"
+  },
+  {
+   "id": "916d3d5a9a",
+   "title": "She Believes In Me",
+   "artist": "Kenny Rogers",
+   "artists": [
+    "Kenny Rogers"
+   ],
+   "album": "Love Songs",
+   "year": 2000,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 148,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.72,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/916d3d5a9a.m4a",
+   "cover": "library/covers/916d3d5a9a.jpg",
+   "color": "#74555f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:46:17Z",
+   "mime": "audio/mp4",
+   "size": 4186048,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:PjWcMLFdNLU",
+   "story": "library/stories/916d3d5a9a.jpg"
+  },
+  {
+   "id": "b6cb28191f",
+   "title": "Coward Of The County",
+   "artist": "Kenny Rogers",
+   "artists": [
+    "Kenny Rogers"
+   ],
+   "album": "Kenny",
+   "year": 1979,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "nostalgic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 183,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b6cb28191f.m4a",
+   "cover": "library/covers/b6cb28191f.jpg",
+   "color": "#a56f56",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:46:02Z",
+   "mime": "audio/mp4",
+   "size": 4186179,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:mNlswqBZ7u4",
+   "story": "library/stories/b6cb28191f.jpg"
+  },
+  {
+   "id": "7faba6e15d",
+   "title": "Lucille",
+   "artist": "Kenny Rogers",
+   "artists": [
+    "Kenny Rogers"
+   ],
+   "album": "Kenny Rogers",
+   "year": 1977,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 142,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/7faba6e15d.m4a",
+   "cover": "library/covers/7faba6e15d.jpg",
+   "color": "#3366cc",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:45:49Z",
+   "mime": "audio/mp4",
+   "size": 3588724,
+   "storage": "release",
+   "lufs": -20.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:WohJhfrXHl0",
+   "story": "library/stories/7faba6e15d.jpg"
+  },
+  {
+   "id": "0033c07b98",
+   "title": "The Gambler",
+   "artist": "Kenny Rogers",
+   "artists": [
+    "Kenny Rogers"
+   ],
+   "album": "The Gambler",
+   "year": 1978,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 214.88,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0033c07b98.m4a",
+   "cover": "library/covers/0033c07b98.jpg",
+   "color": "#845c3f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:45:38Z",
+   "mime": "audio/mp4",
+   "size": 3477083,
+   "storage": "release",
+   "lufs": -16.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:w4RvskuFnPY",
+   "story": "library/stories/0033c07b98.jpg"
+  },
+  {
+   "id": "8f4806cf1b",
+   "title": "City of New Orleans",
+   "artist": "Willie Nelson",
+   "artists": [
+    "Willie Nelson"
+   ],
+   "album": "The Essential Willie Nelson",
+   "year": 1984,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 287.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8f4806cf1b.m4a",
+   "cover": "library/covers/8f4806cf1b.jpg",
+   "color": "#645454",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:45:27Z",
+   "mime": "audio/mp4",
+   "size": 4643491,
+   "storage": "release",
+   "lufs": -14.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:GJaXW8Uvn-Q",
+   "story": "library/stories/8f4806cf1b.jpg"
+  },
+  {
+   "id": "54e37e3f91",
+   "title": "Mamas Don't Let Your Babies Grow Up to Be Cowboys",
+   "artist": "Willie Nelson",
+   "artists": [
+    "Willie Nelson"
+   ],
+   "album": "Ultimate Waylon Jennings",
+   "year": 1978,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational",
+    "nostalgic",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 172,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 153.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/54e37e3f91.m4a",
+   "cover": "library/covers/54e37e3f91.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:45:15Z",
+   "mime": "audio/mp4",
+   "size": 2488495,
+   "storage": "release",
+   "lufs": -13.9,
+   "gain": -0.1,
+   "via": "audio",
+   "fileKey": "yt:NitCn1ZiGr0",
+   "story": "library/stories/54e37e3f91.jpg"
+  },
+  {
+   "id": "4a1484d575",
+   "title": "Funny How Time Slips Away",
+   "artist": "Willie Nelson",
+   "artists": [
+    "Willie Nelson"
+   ],
+   "album": "Greatest Hits",
+   "year": 1965,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 162,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 158.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4a1484d575.m4a",
+   "cover": "library/covers/4a1484d575.jpg",
+   "color": "#d3af2c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:45:04Z",
+   "mime": "audio/mp4",
+   "size": 2565825,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:D1HKIc99KO8",
+   "story": "library/stories/4a1484d575.jpg"
+  },
+  {
+   "id": "c21adc737f",
+   "title": "Georgia On My Mind",
+   "artist": "Willie Nelson",
+   "artists": [
+    "Willie Nelson"
+   ],
+   "album": "Stardust",
+   "year": 1978,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 259.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c21adc737f.m4a",
+   "cover": "library/covers/c21adc737f.jpg",
+   "color": "#155e8d",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:44:54Z",
+   "mime": "audio/mp4",
+   "size": 4206275,
+   "storage": "release",
+   "lufs": -17.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:aWC0kNtteI8",
+   "story": "library/stories/c21adc737f.jpg"
+  },
+  {
+   "id": "243ddd76e8",
+   "title": "Whiskey River",
+   "artist": "Willie Nelson",
+   "artists": [
+    "Willie Nelson"
+   ],
+   "album": "Shotgun Willie",
+   "year": 1973,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 153,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 247.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/243ddd76e8.m4a",
+   "cover": "library/covers/243ddd76e8.jpg",
+   "color": "#8f0000",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:44:44Z",
+   "mime": "audio/mp4",
+   "size": 4000302,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:Yhbe3ueCLPw",
+   "story": "library/stories/243ddd76e8.jpg"
+  },
+  {
+   "id": "5ee9dbb4f3",
+   "title": "Angel Flying Too Close to the Ground",
+   "artist": "Willie Nelson",
+   "artists": [
+    "Willie Nelson"
+   ],
+   "album": "Greatest Hits (& Some That Will Be)",
+   "year": 1980,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 126,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 282.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5ee9dbb4f3.m4a",
+   "cover": "library/covers/5ee9dbb4f3.jpg",
+   "color": "#309bcf",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:44:34Z",
+   "mime": "audio/mp4",
+   "size": 4564372,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:3_cEMvRwyRE",
+   "story": "library/stories/5ee9dbb4f3.jpg"
+  },
+  {
+   "id": "e564aeed40",
+   "title": "Blue Eyes Crying In the Rain",
+   "artist": "Willie Nelson",
+   "artists": [
+    "Willie Nelson"
+   ],
+   "album": "Greatest Hits (& Some That Will Be)",
+   "year": 1975,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 138.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e564aeed40.m4a",
+   "cover": "library/covers/e564aeed40.jpg",
+   "color": "#309bcf",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:44:23Z",
+   "mime": "audio/mp4",
+   "size": 2243602,
+   "storage": "release",
+   "lufs": -21.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:2_I6gG2e4_A",
+   "story": "library/stories/e564aeed40.jpg"
+  },
+  {
+   "id": "4018a4850e",
+   "title": "Always On My Mind",
+   "artist": "Willie Nelson",
+   "artists": [
+    "Willie Nelson"
+   ],
+   "album": "16 Biggest Hits",
+   "year": 1982,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 147,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4018a4850e.m4a",
+   "cover": "library/covers/4018a4850e.jpg",
+   "color": "#30008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:44:12Z",
+   "mime": "audio/mp4",
+   "size": 3441171,
+   "storage": "release",
+   "lufs": -15.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:fA-kdZ5dbYk",
+   "story": "library/stories/4018a4850e.jpg"
+  },
+  {
+   "id": "2bfb20fa84",
+   "title": "On The Road Again",
+   "artist": "Willie Nelson",
+   "artists": [
+    "Willie Nelson"
+   ],
+   "album": "Country Super Hits",
+   "year": 1980,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 111,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 152.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2bfb20fa84.m4a",
+   "cover": "library/covers/2bfb20fa84.jpg",
+   "color": "#e78118",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:44:03Z",
+   "mime": "audio/mp4",
+   "size": 2462818,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:1cGeNhPVr3s",
+   "story": "library/stories/2bfb20fa84.jpg"
+  },
+  {
+   "id": "2ff35f0f65",
+   "title": "Troubadour",
+   "artist": "George Strait",
+   "artists": [
+    "George Strait"
+   ],
+   "album": "Troubadour",
+   "year": 2008,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 176.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2ff35f0f65.m4a",
+   "cover": "library/covers/2ff35f0f65.jpg",
+   "color": "#bc6d43",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:43:53Z",
+   "mime": "audio/mp4",
+   "size": 2851569,
+   "storage": "release",
+   "lufs": -10.1,
+   "gain": -3.9,
+   "via": "audio",
+   "fileKey": "yt:r_WB60ZBBvU",
+   "story": "library/stories/2ff35f0f65.jpg"
+  },
+  {
+   "id": "49fde37f30",
+   "title": "Write This Down",
+   "artist": "George Strait",
+   "artists": [
+    "George Strait"
+   ],
+   "album": "Always Never the Same",
+   "year": 1999,
+   "genre": "Other",
+   "subgenre": "Urban Cowboy",
+   "moods": [
+    "romantic",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 219.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/49fde37f30.m4a",
+   "cover": "library/covers/49fde37f30.jpg",
+   "color": "#8e7653",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:43:42Z",
+   "mime": "audio/mp4",
+   "size": 3553320,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:8ZY68GXwIos",
+   "story": "library/stories/49fde37f30.jpg"
+  },
+  {
+   "id": "4e42dd92f6",
+   "title": "Ocean Front Property",
+   "artist": "George Strait",
+   "artists": [
+    "George Strait"
+   ],
+   "album": "Ocean Front Property",
+   "year": 1986,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 157,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 188.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4e42dd92f6.m4a",
+   "cover": "library/covers/4e42dd92f6.jpg",
+   "color": "#1ba0e4",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:43:32Z",
+   "mime": "audio/mp4",
+   "size": 3054753,
+   "storage": "release",
+   "lufs": -18.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:g_1XvV3usfc",
+   "story": "library/stories/4e42dd92f6.jpg"
+  },
+  {
+   "id": "867c700b42",
+   "title": "The Chair",
+   "artist": "George Strait",
+   "artists": [
+    "George Strait"
+   ],
+   "album": "Something Special",
+   "year": 1985,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 90,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 170.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/867c700b42.m4a",
+   "cover": "library/covers/867c700b42.jpg",
+   "color": "#5881a6",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:43:21Z",
+   "mime": "audio/mp4",
+   "size": 2765589,
+   "storage": "release",
+   "lufs": -21.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Ggg_8j8MiNg",
+   "story": "library/stories/867c700b42.jpg"
+  },
+  {
+   "id": "ada6ac6b76",
+   "title": "All My Ex's Live In Texas",
+   "artist": "George Strait",
+   "artists": [
+    "George Strait"
+   ],
+   "album": "50 Number Ones",
+   "year": 1987,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 197.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ada6ac6b76.m4a",
+   "cover": "library/covers/ada6ac6b76.jpg",
+   "color": "#5384ac",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:43:11Z",
+   "mime": "audio/mp4",
+   "size": 3202638,
+   "storage": "release",
+   "lufs": -16.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:9qumxVP8PrE",
+   "story": "library/stories/ada6ac6b76.jpg"
+  },
+  {
+   "id": "f31bd26124",
+   "title": "Carrying Your Love With Me",
+   "artist": "George Strait",
+   "artists": [
+    "George Strait"
+   ],
+   "album": "Carrying Your Love With Me",
+   "year": 1997,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 138,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f31bd26124.m4a",
+   "cover": "library/covers/f31bd26124.jpg",
+   "color": "#d98026",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:43:03Z",
+   "mime": "audio/mp4",
+   "size": 3760956,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:3YW3W5RPV-0",
+   "story": "library/stories/f31bd26124.jpg"
+  },
+  {
+   "id": "5433650fe6",
+   "title": "I Cross My Heart (From \"Pure Country/\" Soundtrack)",
+   "artist": "George Strait",
+   "artists": [
+    "George Strait"
+   ],
+   "album": "Pure Country (Soundtrack from the Motion Picture)",
+   "year": 1992,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 131,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5433650fe6.m4a",
+   "cover": "library/covers/5433650fe6.jpg",
+   "color": "#12477d",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:42:53Z",
+   "mime": "audio/mp4",
+   "size": 3430341,
+   "storage": "release",
+   "lufs": -13.6,
+   "gain": -0.4,
+   "via": "audio",
+   "fileKey": "yt:_Tml0Qvyh9Q",
+   "story": "library/stories/5433650fe6.jpg"
+  },
+  {
+   "id": "6f233fb0da",
+   "title": "Check Yes Or No",
+   "artist": "George Strait",
+   "artists": [
+    "George Strait"
+   ],
+   "album": "Strait Out of the Box",
+   "year": 1995,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 111,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6f233fb0da.m4a",
+   "cover": "library/covers/6f233fb0da.jpg",
+   "color": "#987355",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:42:42Z",
+   "mime": "audio/mp4",
+   "size": 3247019,
+   "storage": "release",
+   "lufs": -16.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:-n9DAaRKtsM",
+   "story": "library/stories/6f233fb0da.jpg"
+  },
+  {
+   "id": "9056f60ef2",
+   "title": "Amarillo By Morning",
+   "artist": "George Strait",
+   "artists": [
+    "George Strait"
+   ],
+   "album": "Strait From the Heart",
+   "year": 1982,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 121,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 173.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9056f60ef2.m4a",
+   "cover": "library/covers/9056f60ef2.jpg",
+   "color": "#95826a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:42:32Z",
+   "mime": "audio/mp4",
+   "size": 2807286,
+   "storage": "release",
+   "lufs": -19.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:FbVISS-lEAc",
+   "story": "library/stories/9056f60ef2.jpg"
+  },
+  {
+   "id": "a979eb90b5",
+   "title": "Garth Brooks - To Make You Feel My Love",
+   "artist": "videofundgrube",
+   "artists": [
+    "videofundgrube"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a979eb90b5.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:42:23Z",
+   "mime": "audio/mp4",
+   "size": 3719366,
+   "storage": "release",
+   "lufs": -14.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:EkO192UNy9w",
+   "story": "library/stories/a979eb90b5.jpg"
+  },
+  {
+   "id": "425c466cbd",
+   "title": "Two of a Kind, Working on a Full House",
+   "artist": "Garth Brooks Tribute",
+   "artists": [
+    "Garth Brooks Tribute"
+   ],
+   "album": "Garth Brooks Hits 2 - A Tribute Album",
+   "year": 2023,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 150.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/425c466cbd.m4a",
+   "cover": "library/covers/425c466cbd.jpg",
+   "color": "#8f0047",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:42:13Z",
+   "mime": "audio/mp4",
+   "size": 2436914,
+   "storage": "release",
+   "lufs": -15.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:vecyjyLO10Y",
+   "story": "library/stories/425c466cbd.jpg"
+  },
+  {
+   "id": "4b9fa1f1d8",
+   "title": "Ain't Goin' Down ('Til the Sun Comes Up)",
+   "artist": "Garth Brooks Tribute",
+   "artists": [
+    "Garth Brooks Tribute"
+   ],
+   "album": "Garth Brooks Hits - A Tribute Album",
+   "year": 2023,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4b9fa1f1d8.m4a",
+   "cover": "library/covers/4b9fa1f1d8.jpg",
+   "color": "#8f0047",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:42:02Z",
+   "mime": "audio/mp4",
+   "size": 3723453,
+   "storage": "release",
+   "lufs": -15.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:lszsocLd6I8",
+   "story": "library/stories/4b9fa1f1d8.jpg"
+  },
+  {
+   "id": "b74e4e1f6a",
+   "title": "Unanswered Prayers",
+   "artist": "Garth Brooks Tribute",
+   "artists": [
+    "Garth Brooks Tribute"
+   ],
+   "album": "Garth Brooks Hits 2 - A Tribute Album",
+   "year": 2023,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 201.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b74e4e1f6a.m4a",
+   "cover": "library/covers/b74e4e1f6a.jpg",
+   "color": "#8f0047",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:41:49Z",
+   "mime": "audio/mp4",
+   "size": 3260711,
+   "storage": "release",
+   "lufs": -15.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:WMCb7Ug-5hs",
+   "story": "library/stories/b74e4e1f6a.jpg"
+  },
+  {
+   "id": "3e484cf008",
+   "title": "The Thunder Rolls",
+   "artist": "Garth Brooks Tribute",
+   "artists": [
+    "Garth Brooks Tribute"
+   ],
+   "album": "Garth Brooks Hits - A Tribute Album",
+   "year": 2023,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3e484cf008.m4a",
+   "cover": "library/covers/3e484cf008.jpg",
+   "color": "#8f0047",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:41:38Z",
+   "mime": "audio/mp4",
+   "size": 3563839,
+   "storage": "release",
+   "lufs": -15.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:V9pZF5cz3wM",
+   "story": "library/stories/3e484cf008.jpg"
+  },
+  {
+   "id": "d10193dcb1",
+   "title": "If Tomorrow Never Comes",
+   "artist": "Garth Brooks Tribute",
+   "artists": [
+    "Garth Brooks Tribute"
+   ],
+   "album": "Garth Brooks Hits 2 - A Tribute Album",
+   "year": 2023,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 220.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d10193dcb1.m4a",
+   "cover": "library/covers/d10193dcb1.jpg",
+   "color": "#8f0047",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:41:27Z",
+   "mime": "audio/mp4",
+   "size": 3572496,
+   "storage": "release",
+   "lufs": -15.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:OzEa0Y7rZfg",
+   "story": "library/stories/d10193dcb1.jpg"
+  },
+  {
+   "id": "419c243672",
+   "title": "The Dance",
+   "artist": "Garth Brooks Tribute",
+   "artists": [
+    "Garth Brooks Tribute"
+   ],
+   "album": "Garth Brooks Hits - A Tribute Album",
+   "year": 2023,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "sad",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 216.5,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/419c243672.m4a",
+   "cover": "library/covers/419c243672.jpg",
+   "color": "#8f0047",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:41:16Z",
+   "mime": "audio/mp4",
+   "size": 3503395,
+   "storage": "release",
+   "lufs": -16.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:dlmX1hGQDfk",
+   "story": "library/stories/419c243672.jpg"
+  },
+  {
+   "id": "6c9d53e6da",
+   "title": "Friends in Low Places (As Made Famous By Garth Brooks)",
+   "artist": "The Karaoke Crew",
+   "artists": [
+    "The Karaoke Crew"
+   ],
+   "album": "Drew's Famous # 1 Karaoke Hits: Country Hits Vol. 1",
+   "year": 2010,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 108,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 279.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6c9d53e6da.m4a",
+   "cover": "library/covers/6c9d53e6da.jpg",
+   "color": "#008f8f",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:41:05Z",
+   "mime": "audio/mp4",
+   "size": 4517475,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:sNAbHSzcw3I",
+   "story": "library/stories/6c9d53e6da.jpg"
+  },
+  {
+   "id": "cf533e37b1",
+   "title": "I Like It, I Love It",
+   "artist": "Tim McGraw",
+   "artists": [
+    "Tim McGraw"
+   ],
+   "album": "Greatest Hits",
+   "year": 1995,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 205.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cf533e37b1.m4a",
+   "cover": "library/covers/cf533e37b1.jpg",
+   "color": "#8e1d29",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:40:54Z",
+   "mime": "audio/mp4",
+   "size": 3328501,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:DKuE36e9ICo",
+   "story": "library/stories/cf533e37b1.jpg"
+  },
+  {
+   "id": "f39d83abfa",
+   "title": "Highway Don't Care",
+   "artist": "Tim McGraw, Taylor Swift, Keith Urban",
+   "artists": [
+    "Tim McGraw",
+    "Taylor Swift",
+    "Keith Urban"
+   ],
+   "album": "Two Lanes of Freedom (Accelerated Deluxe)",
+   "year": 2013,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 158,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 336.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f39d83abfa.m4a",
+   "cover": "library/covers/f39d83abfa.jpg",
+   "color": "#c3803c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:40:44Z",
+   "mime": "audio/mp4",
+   "size": 5446494,
+   "storage": "release",
+   "lufs": -17.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:F-dUtnBKahQ",
+   "story": "library/stories/f39d83abfa.jpg"
+  },
+  {
+   "id": "d813d11aa0",
+   "title": "Something Like That",
+   "artist": "Tim McGraw",
+   "artists": [
+    "Tim McGraw"
+   ],
+   "album": "Greatest Hits",
+   "year": 1999,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 86,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 183.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d813d11aa0.m4a",
+   "cover": "library/covers/d813d11aa0.jpg",
+   "color": "#8e1d29",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:40:33Z",
+   "mime": "audio/mp4",
+   "size": 2961522,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:lq10a6F2_Vc",
+   "story": "library/stories/d813d11aa0.jpg"
+  },
+  {
+   "id": "9302d35485",
+   "title": "Don't Take The Girl",
+   "artist": "Tim McGraw",
+   "artists": [
+    "Tim McGraw"
+   ],
+   "album": "Greatest Hits",
+   "year": 1994,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 102,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 249.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9302d35485.m4a",
+   "cover": "library/covers/9302d35485.jpg",
+   "color": "#8e1d29",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:40:22Z",
+   "mime": "audio/mp4",
+   "size": 4034476,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:ALltjppRjWE",
+   "story": "library/stories/9302d35485.jpg"
+  },
+  {
+   "id": "e83f12fd1e",
+   "title": "Where The Green Grass Grows",
+   "artist": "Tim McGraw",
+   "artists": [
+    "Tim McGraw"
+   ],
+   "album": "Everywhere",
+   "year": 1997,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 201.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e83f12fd1e.m4a",
+   "cover": "library/covers/e83f12fd1e.jpg",
+   "color": "#8a7d75",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:40:11Z",
+   "mime": "audio/mp4",
+   "size": 3262038,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:hU0nP9dcI_w",
+   "story": "library/stories/e83f12fd1e.jpg"
+  },
+  {
+   "id": "964b0a28ef",
+   "title": "Just To See You Smile",
+   "artist": "Tim McGraw",
+   "artists": [
+    "Tim McGraw"
+   ],
+   "album": "Everywhere",
+   "year": 1997,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 94,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/964b0a28ef.m4a",
+   "cover": "library/covers/964b0a28ef.jpg",
+   "color": "#8a7d75",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:40:00Z",
+   "mime": "audio/mp4",
+   "size": 3481711,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:V7TolEcnKbs",
+   "story": "library/stories/964b0a28ef.jpg"
+  },
+  {
+   "id": "70cdc158a7",
+   "title": "My Best Friend",
+   "artist": "Tim McGraw",
+   "artists": [
+    "Tim McGraw"
+   ],
+   "album": "A Place in the Sun",
+   "year": 1999,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 148,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 279.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/70cdc158a7.m4a",
+   "cover": "library/covers/70cdc158a7.jpg",
+   "color": "#377d6f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:39:50Z",
+   "mime": "audio/mp4",
+   "size": 4527912,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:s0kbNcMdSbI",
+   "story": "library/stories/70cdc158a7.jpg"
+  },
+  {
+   "id": "541b106caa",
+   "title": "It's Your Love",
+   "artist": "Tim McGraw, Faith Hill",
+   "artists": [
+    "Tim McGraw",
+    "Faith Hill"
+   ],
+   "album": "35 Biggest Hits",
+   "year": 1997,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 145,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 227.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/541b106caa.m4a",
+   "cover": "library/covers/541b106caa.jpg",
+   "color": "#00ffff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:39:40Z",
+   "mime": "audio/mp4",
+   "size": 3678117,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:k_2hnD8OQKI",
+   "story": "library/stories/541b106caa.jpg"
+  },
+  {
+   "id": "06ad6d5a35",
+   "title": "Humble And Kind",
+   "artist": "Tim McGraw",
+   "artists": [
+    "Tim McGraw"
+   ],
+   "album": "McGraw Machine Hits: 2013-2019",
+   "year": 2015,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/06ad6d5a35.m4a",
+   "cover": "library/covers/06ad6d5a35.jpg",
+   "color": "#365959",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:39:28Z",
+   "mime": "audio/mp4",
+   "size": 4358946,
+   "storage": "release",
+   "lufs": -15.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:HVUXkrS_xuQ",
+   "story": "library/stories/06ad6d5a35.jpg"
+  },
+  {
+   "id": "ccd4f39f21",
+   "title": "Live Like You Were Dying",
+   "artist": "Tim McGraw",
+   "artists": [
+    "Tim McGraw"
+   ],
+   "album": "Reflected: Greatest Hits, Vol. 2",
+   "year": 2004,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 300.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ccd4f39f21.m4a",
+   "cover": "library/covers/ccd4f39f21.jpg",
+   "color": "#60492f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:39:18Z",
+   "mime": "audio/mp4",
+   "size": 4858769,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:YSc35IJaWl4",
+   "story": "library/stories/ccd4f39f21.jpg"
+  },
+  {
+   "id": "f665f4b075",
+   "title": "Like We Never Loved at All",
+   "artist": "Faith Hill",
+   "artists": [
+    "Faith Hill"
+   ],
+   "album": "Reflected: Greatest Hits, Vol. 2",
+   "year": 2005,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational",
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 134,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 257.69,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f665f4b075.m4a",
+   "cover": "library/covers/f665f4b075.jpg",
+   "color": "#60492f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:39:07Z",
+   "mime": "audio/mp4",
+   "size": 4169313,
+   "storage": "release",
+   "lufs": -11.5,
+   "gain": -2.5,
+   "via": "audio",
+   "fileKey": "yt:v2wjDMK_OWQ",
+   "story": "library/stories/f665f4b075.jpg"
+  },
+  {
+   "id": "24fddd93af",
+   "title": "If My Heart Had Wings",
+   "artist": "Faith Hill",
+   "artists": [
+    "Faith Hill"
+   ],
+   "album": "Breathe",
+   "year": 1999,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/24fddd93af.m4a",
+   "cover": "library/covers/24fddd93af.jpg",
+   "color": "#9e7a46",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:38:57Z",
+   "mime": "audio/mp4",
+   "size": 3490951,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:sFeD1sHuA-Q",
+   "story": "library/stories/24fddd93af.jpg"
+  },
+  {
+   "id": "e9e88e58b9",
+   "title": "Mississippi Girl",
+   "artist": "Faith Hill",
+   "artists": [
+    "Faith Hill"
+   ],
+   "album": "Fireflies",
+   "year": 2005,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e9e88e58b9.m4a",
+   "cover": "library/covers/e9e88e58b9.jpg",
+   "color": "#ffaa00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:38:46Z",
+   "mime": "audio/mp4",
+   "size": 3765222,
+   "storage": "release",
+   "lufs": -7.1,
+   "gain": -6.9,
+   "via": "audio",
+   "fileKey": "yt:5YEBARbKGzg",
+   "story": "library/stories/e9e88e58b9.jpg"
+  },
+  {
+   "id": "028ec7fc85",
+   "title": "Piece of My Heart",
+   "artist": "Faith Hill",
+   "artists": [
+    "Faith Hill"
+   ],
+   "album": "The Hits",
+   "year": 1993,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 165,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/028ec7fc85.m4a",
+   "cover": "library/covers/028ec7fc85.jpg",
+   "color": "#67544e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:38:35Z",
+   "mime": "audio/mp4",
+   "size": 3903788,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:zMsI64w5AFY",
+   "story": "library/stories/028ec7fc85.jpg"
+  },
+  {
+   "id": "3588c6b26f",
+   "title": "Wild One",
+   "artist": "Faith Hill",
+   "artists": [
+    "Faith Hill"
+   ],
+   "album": "The Hits",
+   "year": 1993,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 165.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3588c6b26f.m4a",
+   "cover": "library/covers/3588c6b26f.jpg",
+   "color": "#67544e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:38:24Z",
+   "mime": "audio/mp4",
+   "size": 2670570,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:YecukzeNx3g",
+   "story": "library/stories/3588c6b26f.jpg"
+  },
+  {
+   "id": "1300ebbbbc",
+   "title": "Cry",
+   "artist": "Faith Hill",
+   "artists": [
+    "Faith Hill"
+   ],
+   "album": "Cry",
+   "year": 2002,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "sad",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.4,
+   "danceability": 0.45,
+   "bpm": 111,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1300ebbbbc.m4a",
+   "cover": "library/covers/1300ebbbbc.jpg",
+   "color": "#9e7249",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:38:13Z",
+   "mime": "audio/mp4",
+   "size": 3661559,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:Uf7VJdCh_iI",
+   "story": "library/stories/1300ebbbbc.jpg"
+  },
+  {
+   "id": "73a23b229e",
+   "title": "The Way You Love Me",
+   "artist": "Faith Hill",
+   "artists": [
+    "Faith Hill"
+   ],
+   "album": "Breathe",
+   "year": 1999,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 102,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 186.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/73a23b229e.mp3",
+   "cover": "library/covers/73a23b229e.jpg",
+   "color": "#9e7a46",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:38:03Z",
+   "mime": "audio/mpeg",
+   "size": 4467029,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:cvrQuXzoYio",
+   "story": "library/stories/73a23b229e.jpg"
+  },
+  {
+   "id": "494835bd83",
+   "title": "There You'll Be",
+   "artist": "Faith Hill",
+   "artists": [
+    "Faith Hill"
+   ],
+   "album": "The Hits",
+   "year": 2001,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 129,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/494835bd83.m4a",
+   "cover": "library/covers/494835bd83.jpg",
+   "color": "#67544e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:37:52Z",
+   "mime": "audio/mp4",
+   "size": 3593983,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:pJSjXZdKj8s",
+   "story": "library/stories/494835bd83.jpg"
+  },
+  {
+   "id": "c964ff45b0",
+   "title": "This Kiss",
+   "artist": "Faith Hill",
+   "artists": [
+    "Faith Hill"
+   ],
+   "album": "The Hits",
+   "year": 1998,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 93,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 194.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c964ff45b0.m4a",
+   "cover": "library/covers/c964ff45b0.jpg",
+   "color": "#67544e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:37:41Z",
+   "mime": "audio/mp4",
+   "size": 3153460,
+   "storage": "release",
+   "lufs": -9.9,
+   "gain": -4.1,
+   "via": "audio",
+   "fileKey": "yt:F1JMH70M32Q",
+   "story": "library/stories/c964ff45b0.jpg"
+  },
+  {
+   "id": "cc009fa4f6",
+   "title": "Up!",
+   "artist": "Shania Twain",
+   "artists": [
+    "Shania Twain"
+   ],
+   "album": "Giddy Up!",
+   "year": 2023,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 172.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cc009fa4f6.m4a",
+   "cover": "library/covers/cc009fa4f6.jpg",
+   "color": "#867c79",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:37:31Z",
+   "mime": "audio/mp4",
+   "size": 2798464,
+   "storage": "release",
+   "lufs": -7.5,
+   "gain": -6.5,
+   "via": "audio",
+   "fileKey": "yt:NDme1ODoltA",
+   "story": "library/stories/cc009fa4f6.jpg"
+  },
+  {
+   "id": "4008f564ea",
+   "title": "Ka-Ching! (Red Version)",
+   "artist": "Shania Twain",
+   "artists": [
+    "Shania Twain"
+   ],
+   "album": "Up! (Red \"Pop\" Version)",
+   "year": 2002,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 152,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4008f564ea.m4a",
+   "cover": "library/covers/4008f564ea.jpg",
+   "color": "#724b39",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:37:21Z",
+   "mime": "audio/mp4",
+   "size": 3244764,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:D-D8n2aXAQw",
+   "story": "library/stories/4008f564ea.jpg"
+  },
+  {
+   "id": "3557badab9",
+   "title": "Whose Bed Have Your Boots Been Under?",
+   "artist": "Shania Twain",
+   "artists": [
+    "Shania Twain"
+   ],
+   "album": "The Woman In Me (Super Deluxe Diamond Edition)",
+   "year": 1995,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 132,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 264.51,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3557badab9.m4a",
+   "cover": "library/covers/3557badab9.jpg",
+   "color": "#845343",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:37:09Z",
+   "mime": "audio/mp4",
+   "size": 4279726,
+   "storage": "release",
+   "lufs": -13.5,
+   "gain": -0.5,
+   "via": "audio",
+   "fileKey": "yt:yuxjvn7p2K0",
+   "story": "library/stories/3557badab9.jpg"
+  },
+  {
+   "id": "3c7e2d045f",
+   "title": "Forever And For Always",
+   "artist": "Shania Twain",
+   "artists": [
+    "Shania Twain"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "nostalgic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 283.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3c7e2d045f.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:36:59Z",
+   "mime": "audio/mp4",
+   "size": 4579040,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:OpOnA7nRdBk",
+   "story": "library/stories/3c7e2d045f.jpg"
+  },
+  {
+   "id": "9b4b91d6c6",
+   "title": "I'm Gonna Getcha Good! (Red Version)",
+   "artist": "Shania Twain",
+   "artists": [
+    "Shania Twain"
+   ],
+   "album": "Not Just A Girl (The Highlights)",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9b4b91d6c6.m4a",
+   "cover": "library/covers/9b4b91d6c6.jpg",
+   "color": "#006aff",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:36:47Z",
+   "mime": "audio/mp4",
+   "size": 4360068,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:7-RczBYf2-Y",
+   "story": "library/stories/9b4b91d6c6.jpg"
+  },
+  {
+   "id": "95b75cec8b",
+   "title": "Any Man Of Mine",
+   "artist": "Shania Twain",
+   "artists": [
+    "Shania Twain"
+   ],
+   "album": "The Woman In Me",
+   "year": 1995,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 157,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/95b75cec8b.m4a",
+   "cover": "library/covers/95b75cec8b.jpg",
+   "color": "#0d5882",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:36:36Z",
+   "mime": "audio/mp4",
+   "size": 3992802,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:qnfaPqA2FXs",
+   "story": "library/stories/95b75cec8b.jpg"
+  },
+  {
+   "id": "a3045069d4",
+   "title": "From This Moment On",
+   "artist": "Shania Twain, Bryan White",
+   "artists": [
+    "Shania Twain",
+    "Bryan White"
+   ],
+   "album": "Come On Over (Diamond Edition / Super Deluxe)",
+   "year": 1997,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 281.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a3045069d4.m4a",
+   "cover": "library/covers/a3045069d4.jpg",
+   "color": "#8e2331",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:36:25Z",
+   "mime": "audio/mp4",
+   "size": 4555388,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:i0ic-npZBnM",
+   "story": "library/stories/a3045069d4.jpg"
+  },
+  {
+   "id": "c8879a5459",
+   "title": "That Don't Impress Me Much",
+   "artist": "Shania Twain",
+   "artists": [
+    "Shania Twain"
+   ],
+   "album": "Come On Over",
+   "year": 1997,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 218.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c8879a5459.m4a",
+   "cover": "library/covers/c8879a5459.jpg",
+   "color": "#8e2331",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:36:15Z",
+   "mime": "audio/mp4",
+   "size": 3541765,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:lfAVsNSl9-g",
+   "story": "library/stories/c8879a5459.jpg"
+  },
+  {
+   "id": "f5fa048739",
+   "title": "You're Still The One",
+   "artist": "Shania Twain",
+   "artists": [
+    "Shania Twain"
+   ],
+   "album": "Come On Over",
+   "year": 1997,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 134,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f5fa048739.m4a",
+   "cover": "library/covers/f5fa048739.jpg",
+   "color": "#8e2331",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:36:00Z",
+   "mime": "audio/mp4",
+   "size": 3434093,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:YQLG9O988y0",
+   "story": "library/stories/f5fa048739.jpg"
+  },
+  {
+   "id": "f7e1bb7656",
+   "title": "Man! I Feel Like A Woman!",
+   "artist": "Shania Twain",
+   "artists": [
+    "Shania Twain"
+   ],
+   "album": "Come On Over",
+   "year": 1997,
+   "genre": "Other",
+   "subgenre": "Country",
+   "moods": [
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 234.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f7e1bb7656.m4a",
+   "cover": "library/covers/f7e1bb7656.jpg",
+   "color": "#8e2331",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:35:49Z",
+   "mime": "audio/mp4",
+   "size": 3794493,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:YGJBMFS02oY",
+   "story": "library/stories/f7e1bb7656.jpg"
+  },
+  {
+   "id": "27a4e526ad",
+   "title": "Love Me Like a Man (2008 Remaster)",
+   "artist": "Bonnie Raitt",
+   "artists": [
+    "Bonnie Raitt"
+   ],
+   "album": "Give It Up (2008 Remaster)",
+   "year": 2002,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.68,
+   "danceability": 0.73,
+   "bpm": 82,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 192.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/27a4e526ad.m4a",
+   "cover": "library/covers/27a4e526ad.jpg",
+   "color": "#886996",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:35:38Z",
+   "mime": "audio/mp4",
+   "size": 3113352,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:K7u0bBrLZsE",
+   "story": "library/stories/27a4e526ad.jpg"
+  },
+  {
+   "id": "93962ee9ec",
+   "title": "Thing Called Love",
+   "artist": "Bonnie Raitt",
+   "artists": [
+    "Bonnie Raitt"
+   ],
+   "album": "Nick of Time",
+   "year": 1989,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/93962ee9ec.m4a",
+   "cover": "library/covers/93962ee9ec.jpg",
+   "color": "#866a5e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:35:27Z",
+   "mime": "audio/mp4",
+   "size": 3756106,
+   "storage": "release",
+   "lufs": -15.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:lDvv4xelCw0",
+   "story": "library/stories/93962ee9ec.jpg"
+  },
+  {
+   "id": "c107b11381",
+   "title": "Not The Only One",
+   "artist": "Bonnie Raitt",
+   "artists": [
+    "Bonnie Raitt"
+   ],
+   "album": "Luck of the Draw",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 303.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c107b11381.m4a",
+   "cover": "library/covers/c107b11381.jpg",
+   "color": "#c76438",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:35:16Z",
+   "mime": "audio/mp4",
+   "size": 4915119,
+   "storage": "release",
+   "lufs": -15.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:A2USNAxj1l4",
+   "story": "library/stories/c107b11381.jpg"
+  },
+  {
+   "id": "10cb7bf62f",
+   "title": "Have A Heart",
+   "artist": "Bonnie Raitt",
+   "artists": [
+    "Bonnie Raitt"
+   ],
+   "album": "Nick of Time",
+   "year": 1989,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 290.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/10cb7bf62f.m4a",
+   "cover": "library/covers/10cb7bf62f.jpg",
+   "color": "#866a5e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:35:05Z",
+   "mime": "audio/mp4",
+   "size": 4691881,
+   "storage": "release",
+   "lufs": -17.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:rUT94urklFI",
+   "story": "library/stories/10cb7bf62f.jpg"
+  },
+  {
+   "id": "47ac2dcacc",
+   "title": "Angel from Montgomery (2008 Remaster)",
+   "artist": "Bonnie Raitt",
+   "artists": [
+    "Bonnie Raitt"
+   ],
+   "album": "Streetlights",
+   "year": 2001,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "nostalgic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 125,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/47ac2dcacc.m4a",
+   "cover": "library/covers/47ac2dcacc.jpg",
+   "color": "#c1953e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:34:51Z",
+   "mime": "audio/mp4",
+   "size": 3870767,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:s4S1Q1vfngA",
+   "story": "library/stories/47ac2dcacc.jpg"
+  },
+  {
+   "id": "8c05ce5b4d",
+   "title": "Love Sneakin' Up On You",
+   "artist": "Bonnie Raitt",
+   "artists": [
+    "Bonnie Raitt"
+   ],
+   "album": "Longing In Their Hearts",
+   "year": 1994,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 221.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8c05ce5b4d.m4a",
+   "cover": "library/covers/8c05ce5b4d.jpg",
+   "color": "#9b9063",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:34:40Z",
+   "mime": "audio/mp4",
+   "size": 3586386,
+   "storage": "release",
+   "lufs": -13.8,
+   "gain": -0.2,
+   "via": "audio",
+   "fileKey": "yt:jG_Ii8_J9xg",
+   "story": "library/stories/8c05ce5b4d.jpg"
+  },
+  {
+   "id": "b517fd81e3",
+   "title": "Nick Of Time",
+   "artist": "Bonnie Raitt",
+   "artists": [
+    "Bonnie Raitt"
+   ],
+   "album": "Nick of Time",
+   "year": 1989,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 118,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b517fd81e3.m4a",
+   "cover": "library/covers/b517fd81e3.jpg",
+   "color": "#866a5e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:34:28Z",
+   "mime": "audio/mp4",
+   "size": 3768128,
+   "storage": "release",
+   "lufs": -17.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:odJEsYjcHbg",
+   "story": "library/stories/b517fd81e3.jpg"
+  },
+  {
+   "id": "5d7ef0cb0b",
+   "title": "Something To Talk About",
+   "artist": "Bonnie Raitt",
+   "artists": [
+    "Bonnie Raitt"
+   ],
+   "album": "The Best of Bonnie Raitt On Capitol 1989-2003",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 103,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 227.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5d7ef0cb0b.m4a",
+   "cover": "library/covers/5d7ef0cb0b.jpg",
+   "color": "#803d2d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:34:17Z",
+   "mime": "audio/mp4",
+   "size": 3682712,
+   "storage": "release",
+   "lufs": -17.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:RNochZbb0tg",
+   "story": "library/stories/5d7ef0cb0b.jpg"
+  },
+  {
+   "id": "945566a123",
+   "title": "I Can't Make You Love Me",
+   "artist": "Bonnie Raitt",
+   "artists": [
+    "Bonnie Raitt"
+   ],
+   "album": "The Best of Bonnie Raitt On Capitol 1989-2003",
+   "year": 1991,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 331.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/945566a123.m4a",
+   "cover": "library/covers/945566a123.jpg",
+   "color": "#803d2d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:34:07Z",
+   "mime": "audio/mp4",
+   "size": 5369493,
+   "storage": "release",
+   "lufs": -11.9,
+   "gain": -2.1,
+   "via": "audio",
+   "fileKey": "yt:UJ90r6m8mVE",
+   "story": "library/stories/945566a123.jpg"
+  },
+  {
+   "id": "c34db64288",
+   "title": "New Beginning",
+   "artist": "Tracy Chapman",
+   "artists": [
+    "Tracy Chapman"
+   ],
+   "album": "New Beginning",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "sad",
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 333.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c34db64288.m4a",
+   "cover": "library/covers/c34db64288.jpg",
+   "color": "#904f57",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:33:55Z",
+   "mime": "audio/mp4",
+   "size": 5390116,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:BmRnajwILbo",
+   "story": "library/stories/c34db64288.jpg"
+  },
+  {
+   "id": "a94c087bf6",
+   "title": "Change",
+   "artist": "Tracy Chapman",
+   "artists": [
+    "Tracy Chapman"
+   ],
+   "album": "Where You Live",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 305.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a94c087bf6.m4a",
+   "cover": "library/covers/a94c087bf6.jpg",
+   "color": "#7a7975",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:33:44Z",
+   "mime": "audio/mp4",
+   "size": 4947732,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:DDKp8OuxRaI",
+   "story": "library/stories/a94c087bf6.jpg"
+  },
+  {
+   "id": "90f689e953",
+   "title": "Telling Stories",
+   "artist": "Tracy Chapman",
+   "artists": [
+    "Tracy Chapman"
+   ],
+   "album": "Telling Stories",
+   "year": 2000,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 123,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.57,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/90f689e953.m4a",
+   "cover": "library/covers/90f689e953.jpg",
+   "color": "#00478f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:33:32Z",
+   "mime": "audio/mp4",
+   "size": 3843711,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:ruZjjXGCKC0",
+   "story": "library/stories/90f689e953.jpg"
+  },
+  {
+   "id": "4dd6a37c2f",
+   "title": "Crossroads",
+   "artist": "Tracy Chapman",
+   "artists": [
+    "Tracy Chapman"
+   ],
+   "album": "Crossroads",
+   "year": 1989,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 106,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 251.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4dd6a37c2f.m4a",
+   "cover": "library/covers/4dd6a37c2f.jpg",
+   "color": "#987167",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:33:21Z",
+   "mime": "audio/mp4",
+   "size": 4069013,
+   "storage": "release",
+   "lufs": -16.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:4SCysf13l2Y",
+   "story": "library/stories/4dd6a37c2f.jpg"
+  },
+  {
+   "id": "dd83b37326",
+   "title": "Mountains O' Things",
+   "artist": "Tracy Chapman",
+   "artists": [
+    "Tracy Chapman"
+   ],
+   "album": "Tracy Chapman",
+   "year": 1988,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 188,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 279.43,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/dd83b37326.m4a",
+   "cover": "library/covers/dd83b37326.jpg",
+   "color": "#d4882b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:33:10Z",
+   "mime": "audio/mp4",
+   "size": 4520778,
+   "storage": "release",
+   "lufs": -17.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:QUntOdgpby8",
+   "story": "library/stories/dd83b37326.jpg"
+  },
+  {
+   "id": "3423766226",
+   "title": "The Promise",
+   "artist": "Tracy Chapman",
+   "artists": [
+    "Tracy Chapman"
+   ],
+   "album": "New Beginning",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 142,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 325.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3423766226.m4a",
+   "cover": "library/covers/3423766226.jpg",
+   "color": "#904f57",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:33:00Z",
+   "mime": "audio/mp4",
+   "size": 5262724,
+   "storage": "release",
+   "lufs": -13.2,
+   "gain": -0.8,
+   "via": "audio",
+   "fileKey": "yt:p-nqzwIvnZ0",
+   "story": "library/stories/3423766226.jpg"
+  },
   {
    "id": "4a2ba77ce2",
    "title": "Give Me One Reason",
