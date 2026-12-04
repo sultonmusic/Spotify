@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T08:55:44Z",
- "count": 2797,
+ "updatedAt": "2026-12-04T09:27:56Z",
+ "count": 2929,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -4457,7 +4457,9 @@
    "desc": {
     "en": "French electronic music duo (1993–2021)",
     "ru": "французский дуэт в жанре электронной музыки"
-   }
+   },
+   "itunesId": 5468295,
+   "apple": "https://music.apple.com/us/artist/daft-punk/5468295"
   },
   "Post Malone": {
    "aliases": [],
@@ -7853,7 +7855,9 @@
    "youtubeMusic": "https://music.youtube.com/channel/UC8tDGrmJu00PBNuR8JPVV8w"
   },
   "Jewell": {
-   "aliases": [],
+   "aliases": [
+    "Jewel"
+   ],
    "verified": true,
    "deezerId": 13386,
    "deezer": "https://www.deezer.com/artist/13386",
@@ -7865,7 +7869,9 @@
    "albums": 23,
    "ytPhotoChecked": "2026-11-30T12:23:31Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC0FZ4hg1Dyy63dIvYxlo6aQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UC0FZ4hg1Dyy63dIvYxlo6aQ",
+   "itunesId": 163711259,
+   "apple": "https://music.apple.com/us/artist/jewel/163711259"
   },
   "Hittman": {
    "aliases": [],
@@ -15806,9 +15812,6339 @@
    "color": "#7c6357",
    "fans": 1164164,
    "albums": 49
+  },
+  "Nile Rodgers": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 7207,
+   "deezer": "https://www.deezer.com/artist/7207",
+   "image": "library/artists/nile-rodgers.jpg",
+   "color": "#4f4f4f",
+   "checked": "2026-12-04T09:03:57Z",
+   "verifiedAt": "2026-12-04T09:03:57Z",
+   "fans": 198630,
+   "albums": 79
+  },
+  "Pharrell Williams and Nile Rodgers": {
+   "aliases": [],
+   "verified": false
+  },
+  "Julian Casablancas": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 295821,
+   "deezer": "https://www.deezer.com/artist/295821",
+   "image": "library/artists/julian-casablancas.jpg",
+   "color": "#78412e",
+   "checked": "2026-12-04T09:04:06Z",
+   "verifiedAt": "2026-12-04T09:04:06Z",
+   "fans": 196899,
+   "albums": 12
+  },
+  "Massive Attack": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 612,
+   "itunesId": 526404,
+   "deezer": "https://www.deezer.com/artist/612",
+   "apple": "https://music.apple.com/us/artist/massive-attack/526404",
+   "image": "library/artists/massive-attack.jpg",
+   "color": "#5f5f5f",
+   "checked": "2026-12-04T09:04:42Z",
+   "verifiedAt": "2026-12-04T09:04:42Z",
+   "fans": 1202302,
+   "albums": 39
+  },
+  "Elizabeth Fraser": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 309159,
+   "deezer": "https://www.deezer.com/artist/309159",
+   "image": "library/artists/elizabeth-fraser.jpg",
+   "color": "#820d15",
+   "checked": "2026-12-04T09:04:42Z",
+   "verifiedAt": "2026-12-04T09:04:42Z",
+   "fans": 4496,
+   "albums": 6
+  },
+  "Shara Nelson": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5567,
+   "deezer": "https://www.deezer.com/artist/5567",
+   "image": "library/artists/shara-nelson.jpg",
+   "color": "#f2cd0d",
+   "checked": "2026-12-04T09:04:52Z",
+   "verifiedAt": "2026-12-04T09:04:52Z",
+   "fans": 667,
+   "albums": 6
+  },
+  "Tracey Thorn": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 17250,
+   "deezer": "https://www.deezer.com/artist/17250",
+   "image": "library/artists/tracey-thorn.jpg",
+   "color": "#8a8075",
+   "checked": "2026-12-04T09:05:07Z",
+   "verifiedAt": "2026-12-04T09:05:07Z",
+   "fans": 10375,
+   "albums": 21
+  },
+  "Hope Sandoval": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 15608,
+   "deezer": "https://www.deezer.com/artist/15608",
+   "image": "library/artists/hope-sandoval.jpg",
+   "color": "#7b726c",
+   "checked": "2026-12-04T09:06:02Z",
+   "verifiedAt": "2026-12-04T09:06:02Z",
+   "fans": 8412,
+   "albums": 1
+  },
+  "Portishead": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1069,
+   "itunesId": 853090,
+   "deezer": "https://www.deezer.com/artist/1069",
+   "apple": "https://music.apple.com/us/artist/portishead/853090",
+   "image": "library/artists/portishead.jpg",
+   "color": "#cd7b32",
+   "checked": "2026-12-04T09:06:13Z",
+   "verifiedAt": "2026-12-04T09:06:13Z",
+   "fans": 587712,
+   "albums": 13
+  },
+  "The Prodigy": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 85,
+   "deezer": "https://www.deezer.com/artist/85",
+   "image": "library/artists/the-prodigy.jpg",
+   "color": "#743f43",
+   "checked": "2026-12-04T09:07:45Z",
+   "verifiedAt": "2026-12-04T09:07:45Z",
+   "fans": 1747314,
+   "albums": 77,
+   "itunesId": 1093102,
+   "apple": "https://music.apple.com/us/artist/the-prodigy/1093102"
+  },
+  "Pendulum": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 284398791,
+   "deezer": "https://www.deezer.com/artist/284398791",
+   "image": "library/artists/pendulum.jpg",
+   "color": "#7c6a95",
+   "checked": "2026-12-04T09:08:20Z",
+   "verifiedAt": "2026-12-04T09:08:20Z",
+   "fans": 26,
+   "albums": 2
+  },
+  "Fatboy Slim": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 76,
+   "itunesId": 1093405,
+   "deezer": "https://www.deezer.com/artist/76",
+   "apple": "https://music.apple.com/us/artist/fatboy-slim/1093405",
+   "image": "library/artists/fatboy-slim.jpg",
+   "color": "#7f504f",
+   "checked": "2026-12-04T09:09:11Z",
+   "verifiedAt": "2026-12-04T09:09:11Z",
+   "fans": 1252237,
+   "albums": 78
+  },
+  "Riva Starr": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 150446,
+   "deezer": "https://www.deezer.com/artist/150446",
+   "image": "library/artists/riva-starr.jpg",
+   "color": "#c78038",
+   "checked": "2026-12-04T09:10:35Z",
+   "verifiedAt": "2026-12-04T09:10:35Z",
+   "fans": 269825,
+   "albums": 139
+  },
+  "Beardyman": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 390946,
+   "deezer": "https://www.deezer.com/artist/390946",
+   "image": "library/artists/beardyman.jpg",
+   "color": "#a8061d",
+   "checked": "2026-12-04T09:10:35Z",
+   "verifiedAt": "2026-12-04T09:10:35Z",
+   "fans": 4519,
+   "albums": 36
+  },
+  "The Chemical Brothers": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 81,
+   "itunesId": 3726283,
+   "deezer": "https://www.deezer.com/artist/81",
+   "apple": "https://music.apple.com/us/artist/the-chemical-brothers/3726283",
+   "image": "library/artists/the-chemical-brothers.jpg",
+   "color": "#8f0047",
+   "checked": "2026-12-04T09:12:03Z",
+   "verifiedAt": "2026-12-04T09:12:03Z",
+   "fans": 1460972,
+   "albums": 95
+  },
+  "Q-Tip": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 8923,
+   "deezer": "https://www.deezer.com/artist/8923",
+   "image": "library/artists/q-tip.jpg",
+   "color": "#9e7561",
+   "checked": "2026-12-04T09:12:03Z",
+   "verifiedAt": "2026-12-04T09:12:03Z",
+   "fans": 53265,
+   "albums": 11
+  },
+  "Noel Gallagher": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1412054,
+   "deezer": "https://www.deezer.com/artist/1412054",
+   "image": "library/artists/noel-gallagher.jpg",
+   "color": "#b80103",
+   "checked": "2026-12-04T09:12:29Z",
+   "verifiedAt": "2026-12-04T09:12:29Z",
+   "fans": 237215,
+   "albums": 54
+  },
+  "Noel Gallagher's High Flying Birds": {
+   "aliases": [],
+   "verified": false
+  },
+  "Beck": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 408,
+   "deezer": "https://www.deezer.com/artist/408",
+   "image": "library/artists/beck.jpg",
+   "color": "#3a7bc5",
+   "checked": "2026-12-04T09:13:21Z",
+   "verifiedAt": "2026-12-04T09:13:21Z",
+   "fans": 416158,
+   "albums": 71
+  },
+  "Vangelis": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 2639,
+   "itunesId": 78328,
+   "deezer": "https://www.deezer.com/artist/2639",
+   "apple": "https://music.apple.com/us/artist/vangelis/78328",
+   "image": "library/artists/vangelis.jpg",
+   "color": "#808080",
+   "checked": "2026-12-04T09:13:30Z",
+   "verifiedAt": "2026-12-04T09:13:30Z",
+   "fans": 212132,
+   "albums": 55
+  },
+  "Piano in a Living Room": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 13815945,
+   "deezer": "https://www.deezer.com/artist/13815945",
+   "image": "library/artists/piano-in-a-living-room.jpg",
+   "color": "#87776c",
+   "checked": "2026-12-04T09:14:08Z",
+   "verifiedAt": "2026-12-04T09:14:08Z",
+   "fans": 161,
+   "albums": 63
+  },
+  "DoubleTheEffort2": {
+   "aliases": [],
+   "verified": false
+  },
+  "Scotto Moore": {
+   "aliases": [],
+   "verified": false
+  },
+  "Jасk Lоndоn": {
+   "aliases": [],
+   "verified": false
+  },
+  "Jean-Michel Jarre": {
+   "aliases": [
+    "Jean Michel Jarre"
+   ],
+   "verified": true,
+   "itunesId": 165762951,
+   "apple": "https://music.apple.com/us/artist/jean-michel-jarre/165762951",
+   "checked": "2026-12-04T09:15:12Z",
+   "verifiedAt": "2026-12-04T09:15:12Z",
+   "deezerId": 2047,
+   "deezer": "https://www.deezer.com/artist/2047",
+   "image": "library/artists/jean-michel-jarre.jpg",
+   "color": "#0d1c82",
+   "fans": 323188,
+   "albums": 57
+  },
+  "keyboardcovers": {
+   "aliases": [],
+   "verified": false
+  },
+  "EuroMusicForever": {
+   "aliases": [],
+   "verified": false
+  },
+  "casper67cz": {
+   "aliases": [],
+   "verified": false
+  },
+  "M83": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 678,
+   "deezer": "https://www.deezer.com/artist/678",
+   "image": "library/artists/m83.jpg",
+   "color": "#0d968e",
+   "checked": "2026-12-04T09:16:01Z",
+   "verifiedAt": "2026-12-04T09:16:01Z",
+   "fans": 972017,
+   "albums": 38
+  },
+  "Mike Oldfield": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 990,
+   "itunesId": 259271,
+   "deezer": "https://www.deezer.com/artist/990",
+   "apple": "https://music.apple.com/us/artist/mike-oldfield/259271",
+   "image": "library/artists/mike-oldfield.jpg",
+   "color": "#808080",
+   "checked": "2026-12-04T09:16:09Z",
+   "verifiedAt": "2026-12-04T09:16:09Z",
+   "fans": 132068,
+   "albums": 48
+  },
+  "Bonnie Tyler": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 220,
+   "deezer": "https://www.deezer.com/artist/220",
+   "image": "library/artists/bonnie-tyler.jpg",
+   "color": "#713e1e",
+   "checked": "2026-12-04T09:17:19Z",
+   "verifiedAt": "2026-12-04T09:17:19Z",
+   "fans": 603132,
+   "albums": 60
+  },
+  "Sarah McLachlan": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1344,
+   "itunesId": 111192,
+   "deezer": "https://www.deezer.com/artist/1344",
+   "apple": "https://music.apple.com/us/artist/sarah-mclachlan/111192",
+   "image": "library/artists/sarah-mclachlan.jpg",
+   "color": "#7e6351",
+   "checked": "2026-12-04T09:17:39Z",
+   "verifiedAt": "2026-12-04T09:17:39Z",
+   "fans": 125262,
+   "albums": 51
+  },
+  "Sheryl Crow": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 1439,
+   "itunesId": 58757,
+   "deezer": "https://www.deezer.com/artist/1439",
+   "apple": "https://music.apple.com/us/artist/sheryl-crow/58757",
+   "image": "library/artists/sheryl-crow.jpg",
+   "color": "#284966",
+   "checked": "2026-12-04T09:19:15Z",
+   "verifiedAt": "2026-12-04T09:19:15Z",
+   "fans": 220049,
+   "albums": 64
+  },
+  "Alanis Morissette": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 177,
+   "itunesId": 1092859,
+   "deezer": "https://www.deezer.com/artist/177",
+   "apple": "https://music.apple.com/us/artist/alanis-morissette/1092859",
+   "image": "library/artists/alanis-morissette.jpg",
+   "color": "#880a16",
+   "checked": "2026-12-04T09:21:30Z",
+   "verifiedAt": "2026-12-04T09:21:30Z",
+   "fans": 952020,
+   "albums": 56
+  },
+  "Tracy Chapman": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 971,
+   "itunesId": 5796121,
+   "deezer": "https://www.deezer.com/artist/971",
+   "apple": "https://music.apple.com/us/artist/tracy-chapman/5796121",
+   "image": "library/artists/tracy-chapman.jpg",
+   "color": "#00008f",
+   "checked": "2026-12-04T09:26:40Z",
+   "verifiedAt": "2026-12-04T09:26:40Z",
+   "fans": 678793,
+   "albums": 10
   }
  },
  "songs": [
+  {
+   "id": "4a2ba77ce2",
+   "title": "Give Me One Reason",
+   "artist": "Tracy Chapman",
+   "artists": [
+    "Tracy Chapman"
+   ],
+   "album": "New Beginning",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "motivational",
+    "romantic",
+    "sad"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 101,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 268.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4a2ba77ce2.m4a",
+   "cover": "library/covers/4a2ba77ce2.jpg",
+   "color": "#904f57",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:27:56Z",
+   "mime": "audio/mp4",
+   "size": 4341303,
+   "storage": "release",
+   "lufs": -13.8,
+   "gain": -0.2,
+   "via": "audio",
+   "fileKey": "yt:BL1NNW5RWWw",
+   "story": "library/stories/4a2ba77ce2.jpg"
+  },
+  {
+   "id": "f475ec9213",
+   "title": "Talkin' Bout a Revolution",
+   "artist": "Tracy Chapman",
+   "artists": [
+    "Tracy Chapman"
+   ],
+   "album": "Tracy Chapman",
+   "year": 1988,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 161.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f475ec9213.m4a",
+   "cover": "library/covers/f475ec9213.jpg",
+   "color": "#d4882b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:27:15Z",
+   "mime": "audio/mp4",
+   "size": 2615392,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:721JQZw6Spg",
+   "story": "library/stories/f475ec9213.jpg"
+  },
+  {
+   "id": "0675248c7c",
+   "title": "Fast Car",
+   "artist": "Tracy Chapman",
+   "artists": [
+    "Tracy Chapman"
+   ],
+   "album": "Tracy Chapman",
+   "year": 1988,
+   "genre": "Pop",
+   "subgenre": "Singer/Songwriter",
+   "moods": [
+    "nostalgic",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 296.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0675248c7c.m4a",
+   "cover": "library/covers/0675248c7c.jpg",
+   "color": "#d4882b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:26:50Z",
+   "mime": "audio/mp4",
+   "size": 4801931,
+   "storage": "release",
+   "lufs": -19.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:IJ8i49EqgYI",
+   "story": "library/stories/0675248c7c.jpg"
+  },
+  {
+   "id": "0aff5a9567",
+   "title": "Life Uncommon",
+   "artist": "Jewell",
+   "artists": [
+    "Jewell"
+   ],
+   "album": "Spirit",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 296.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0aff5a9567.m4a",
+   "cover": "library/covers/0aff5a9567.jpg",
+   "color": "#8c7a73",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:26:21Z",
+   "mime": "audio/mp4",
+   "size": 4801757,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:l5m5T0lodOY",
+   "story": "library/stories/0aff5a9567.jpg"
+  },
+  {
+   "id": "ee6698a61c",
+   "title": "Break Me",
+   "artist": "Jewell",
+   "artists": [
+    "Jewell"
+   ],
+   "album": "Greatest Hits",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 243.59,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ee6698a61c.m4a",
+   "cover": "library/covers/ee6698a61c.jpg",
+   "color": "#d56a2a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:25:55Z",
+   "mime": "audio/mp4",
+   "size": 3941111,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:vmzl6nBw9r4",
+   "story": "library/stories/ee6698a61c.jpg"
+  },
+  {
+   "id": "718a40d7cd",
+   "title": "Near You Always",
+   "artist": "Jewell",
+   "artists": [
+    "Jewell"
+   ],
+   "album": "Pieces Of You",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.03,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/718a40d7cd.m4a",
+   "cover": "library/covers/718a40d7cd.jpg",
+   "color": "#2f8395",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:25:30Z",
+   "mime": "audio/mp4",
+   "size": 3058863,
+   "storage": "release",
+   "lufs": -16.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:OcMJ_PPp97k",
+   "story": "library/stories/718a40d7cd.jpg"
+  },
+  {
+   "id": "670d442365",
+   "title": "Good Day",
+   "artist": "Jewell",
+   "artists": [
+    "Jewell"
+   ],
+   "album": "Goodbye Alice In Wonderland",
+   "year": 2006,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.8,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/670d442365.m4a",
+   "cover": "library/covers/670d442365.jpg",
+   "color": "#906341",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:25:11Z",
+   "mime": "audio/mp4",
+   "size": 3653333,
+   "storage": "release",
+   "lufs": -7.9,
+   "gain": -6.1,
+   "via": "audio",
+   "fileKey": "yt:FumviOnspzA",
+   "story": "library/stories/670d442365.jpg"
+  },
+  {
+   "id": "6e08195a8a",
+   "title": "Intuition",
+   "artist": "Jewell",
+   "artists": [
+    "Jewell"
+   ],
+   "album": "0304",
+   "year": 2003,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6e08195a8a.m4a",
+   "cover": "library/covers/6e08195a8a.jpg",
+   "color": "#2d84d2",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:24:55Z",
+   "mime": "audio/mp4",
+   "size": 3703631,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:X95V5VoyBow",
+   "story": "library/stories/6e08195a8a.jpg"
+  },
+  {
+   "id": "cf8efaf1e7",
+   "title": "Standing Still",
+   "artist": "Jewell",
+   "artists": [
+    "Jewell"
+   ],
+   "album": "This Way",
+   "year": 2001,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 270.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cf8efaf1e7.m4a",
+   "cover": "library/covers/cf8efaf1e7.jpg",
+   "color": "#474747",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:24:47Z",
+   "mime": "audio/mp4",
+   "size": 4373558,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:b3F5JOgCDaU",
+   "story": "library/stories/cf8efaf1e7.jpg"
+  },
+  {
+   "id": "ca08892f4f",
+   "title": "Hands",
+   "artist": "Jewell",
+   "artists": [
+    "Jewell"
+   ],
+   "album": "Spirit",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ca08892f4f.m4a",
+   "cover": "library/covers/ca08892f4f.jpg",
+   "color": "#8c7a73",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:24:39Z",
+   "mime": "audio/mp4",
+   "size": 3802390,
+   "storage": "release",
+   "lufs": -12.3,
+   "gain": -1.7,
+   "via": "audio",
+   "fileKey": "yt:O3p6MM9xJX8",
+   "story": "library/stories/ca08892f4f.jpg"
+  },
+  {
+   "id": "6f94ba784a",
+   "title": "Who Will Save Your Soul",
+   "artist": "Jewell",
+   "artists": [
+    "Jewell"
+   ],
+   "album": "Pieces Of You",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 239.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6f94ba784a.m4a",
+   "cover": "library/covers/6f94ba784a.jpg",
+   "color": "#2f8395",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:24:31Z",
+   "mime": "audio/mp4",
+   "size": 3871874,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:q7Q5JRubqW0",
+   "story": "library/stories/6f94ba784a.jpg"
+  },
+  {
+   "id": "45762c6eac",
+   "title": "Foolish Games",
+   "artist": "Jewell",
+   "artists": [
+    "Jewell"
+   ],
+   "album": "Pieces Of You (25th Anniversary Edition)",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 340.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/45762c6eac.m4a",
+   "cover": "library/covers/45762c6eac.jpg",
+   "color": "#3d90a9",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:24:18Z",
+   "mime": "audio/mp4",
+   "size": 5511077,
+   "storage": "release",
+   "lufs": -18.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:3RlDaqtFHtA",
+   "story": "library/stories/45762c6eac.jpg"
+  },
+  {
+   "id": "d762b9f83a",
+   "title": "You Were Meant For Me",
+   "artist": "Jewell",
+   "artists": [
+    "Jewell"
+   ],
+   "album": "Pieces Of You (25th Anniversary Edition)",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "sad",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 254.48,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d762b9f83a.m4a",
+   "cover": "library/covers/d762b9f83a.jpg",
+   "color": "#3d90a9",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:24:09Z",
+   "mime": "audio/mp4",
+   "size": 4117489,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:AsVw-cKtbfw",
+   "story": "library/stories/d762b9f83a.jpg"
+  },
+  {
+   "id": "f4dc7c76d5",
+   "title": "Everything",
+   "artist": "Alanis Morissette",
+   "artists": [
+    "Alanis Morissette"
+   ],
+   "album": "So-Called Chaos",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 144,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 273.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f4dc7c76d5.m4a",
+   "cover": "library/covers/f4dc7c76d5.jpg",
+   "color": "#ab3129",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:23:59Z",
+   "mime": "audio/mp4",
+   "size": 4430275,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "yt:OSxIDTKBl_g",
+   "story": "library/stories/f4dc7c76d5.jpg"
+  },
+  {
+   "id": "d9be9031cb",
+   "title": "Hands Clean",
+   "artist": "Alanis Morissette",
+   "artists": [
+    "Alanis Morissette"
+   ],
+   "album": "Under Rug Swept",
+   "year": 2002,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 269.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d9be9031cb.mp3",
+   "cover": "library/covers/d9be9031cb.jpg",
+   "color": "#b30014",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:23:47Z",
+   "mime": "audio/mpeg",
+   "size": 6466907,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:5TXH-aDxPUg",
+   "story": "library/stories/d9be9031cb.jpg"
+  },
+  {
+   "id": "33ff1d01a6",
+   "title": "You Learn",
+   "artist": "Alanis Morissette",
+   "artists": [
+    "Alanis Morissette"
+   ],
+   "album": "Jagged Little Pill (25th Anniversary Deluxe Edition)",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 169,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/33ff1d01a6.m4a",
+   "cover": "library/covers/33ff1d01a6.jpg",
+   "color": "#477f86",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:23:10Z",
+   "mime": "audio/mp4",
+   "size": 3905699,
+   "storage": "release",
+   "lufs": -11.4,
+   "gain": -2.6,
+   "via": "audio",
+   "fileKey": "yt:vZPJYEAf4Mg",
+   "story": "library/stories/33ff1d01a6.jpg"
+  },
+  {
+   "id": "8a18704c7f",
+   "title": "Head Over Feet",
+   "artist": "Alanis Morissette",
+   "artists": [
+    "Alanis Morissette"
+   ],
+   "album": "Jagged Little Pill (2015 Remaster)",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 161,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 273.95,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8a18704c7f.m4a",
+   "cover": "library/covers/8a18704c7f.jpg",
+   "color": "#477f86",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:22:48Z",
+   "mime": "audio/mp4",
+   "size": 4431429,
+   "storage": "release",
+   "lufs": -15.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:IqVnCj8kuyA",
+   "story": "library/stories/8a18704c7f.jpg"
+  },
+  {
+   "id": "0f77147ae5",
+   "title": "Uninvited",
+   "artist": "Alanis Morissette",
+   "artists": [
+    "Alanis Morissette"
+   ],
+   "album": "City of Angels (Music from the Motion Picture)",
+   "year": 1998,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 130,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 275.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0f77147ae5.m4a",
+   "cover": "library/covers/0f77147ae5.jpg",
+   "color": "#9d280d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:22:34Z",
+   "mime": "audio/mp4",
+   "size": 4461883,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:t45g0E1Z6cE",
+   "story": "library/stories/0f77147ae5.jpg"
+  },
+  {
+   "id": "ce85558576",
+   "title": "Thank U",
+   "artist": "Alanis Morissette",
+   "artists": [
+    "Alanis Morissette"
+   ],
+   "album": "Supposed Former Infatuation Junkie",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 92,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 258.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ce85558576.m4a",
+   "cover": "library/covers/ce85558576.jpg",
+   "color": "#af6250",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:22:20Z",
+   "mime": "audio/mp4",
+   "size": 4186579,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:lEkDK6wYu1Q",
+   "story": "library/stories/ce85558576.jpg"
+  },
+  {
+   "id": "d4deacd2e9",
+   "title": "Hand in My Pocket",
+   "artist": "Alanis Morissette",
+   "artists": [
+    "Alanis Morissette"
+   ],
+   "album": "Jagged Little Pill (25th Anniversary Deluxe Edition)",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 185,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 222.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d4deacd2e9.m4a",
+   "cover": "library/covers/d4deacd2e9.jpg",
+   "color": "#477f86",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:22:05Z",
+   "mime": "audio/mp4",
+   "size": 3592156,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:jXd6_D6SBwk",
+   "story": "library/stories/d4deacd2e9.jpg"
+  },
+  {
+   "id": "b07c046ef5",
+   "title": "You Oughta Know",
+   "artist": "Alanis Morissette",
+   "artists": [
+    "Alanis Morissette"
+   ],
+   "album": "The Collection (Standard Edition)",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 252.98,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b07c046ef5.m4a",
+   "cover": "library/covers/b07c046ef5.jpg",
+   "color": "#561f80",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:21:55Z",
+   "mime": "audio/mp4",
+   "size": 4092319,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:iWFE1pekWyI",
+   "story": "library/stories/b07c046ef5.jpg"
+  },
+  {
+   "id": "1a330a7381",
+   "title": "Ironic",
+   "artist": "Alanis Morissette",
+   "artists": [
+    "Alanis Morissette"
+   ],
+   "album": "Jagged Little Pill",
+   "year": 1995,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "calm",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.72,
+   "danceability": 0.77,
+   "bpm": 171,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 246.5,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1a330a7381.m4a",
+   "cover": "library/covers/1a330a7381.jpg",
+   "color": "#8d7a59",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:21:35Z",
+   "mime": "audio/mp4",
+   "size": 3987527,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:AakBK5leleE",
+   "story": "library/stories/1a330a7381.jpg"
+  },
+  {
+   "id": "bf1cf05bb7",
+   "title": "Home",
+   "artist": "Sheryl Crow",
+   "artists": [
+    "Sheryl Crow"
+   ],
+   "album": "The Very Best of Sheryl Crow",
+   "year": 1996,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 288.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bf1cf05bb7.m4a",
+   "cover": "library/covers/bf1cf05bb7.jpg",
+   "color": "#826657",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:21:21Z",
+   "mime": "audio/mp4",
+   "size": 4669475,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:9nYUiCDBQAA",
+   "story": "library/stories/bf1cf05bb7.jpg"
+  },
+  {
+   "id": "c263fe2a8f",
+   "title": "A Change Would Do You Good",
+   "artist": "Sheryl Crow",
+   "artists": [
+    "Sheryl Crow"
+   ],
+   "album": "Sheryl Crow",
+   "year": 1996,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 251.68,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c263fe2a8f.m4a",
+   "cover": "library/covers/c263fe2a8f.jpg",
+   "color": "#8d8272",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:21:01Z",
+   "mime": "audio/mp4",
+   "size": 4071274,
+   "storage": "release",
+   "lufs": -12.6,
+   "gain": -1.4,
+   "via": "audio",
+   "fileKey": "yt:kpkzApq2HK0",
+   "story": "library/stories/c263fe2a8f.jpg"
+  },
+  {
+   "id": "bface67152",
+   "title": "Leaving Las Vegas",
+   "artist": "Sheryl Crow",
+   "artists": [
+    "Sheryl Crow"
+   ],
+   "album": "Tuesday Night Music Club",
+   "year": 1993,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 162,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 309.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bface67152.m4a",
+   "cover": "library/covers/bface67152.jpg",
+   "color": "#915d39",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:20:47Z",
+   "mime": "audio/mp4",
+   "size": 5002477,
+   "storage": "release",
+   "lufs": -13.8,
+   "gain": -0.2,
+   "via": "audio",
+   "fileKey": "yt:P7WsJd7WXfs",
+   "story": "library/stories/bface67152.jpg"
+  },
+  {
+   "id": "783ac79767",
+   "title": "The First Cut Is The Deepest",
+   "artist": "Sheryl Crow",
+   "artists": [
+    "Sheryl Crow"
+   ],
+   "album": "The Very Best of Sheryl Crow",
+   "year": 2003,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 224.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/783ac79767.m4a",
+   "cover": "library/covers/783ac79767.jpg",
+   "color": "#826657",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:20:37Z",
+   "mime": "audio/mp4",
+   "size": 3635691,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:cDOHZBpj2B0",
+   "story": "library/stories/783ac79767.jpg"
+  },
+  {
+   "id": "a10025208b",
+   "title": "Everyday Is A Winding Road",
+   "artist": "Sheryl Crow",
+   "artists": [
+    "Sheryl Crow"
+   ],
+   "album": "Sheryl Crow",
+   "year": 1996,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 113,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 253.35,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a10025208b.m4a",
+   "cover": "library/covers/a10025208b.jpg",
+   "color": "#8d8272",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:20:17Z",
+   "mime": "audio/mp4",
+   "size": 4098311,
+   "storage": "release",
+   "lufs": -10.2,
+   "gain": -3.8,
+   "via": "audio",
+   "fileKey": "yt:e3QK_NwfECg",
+   "story": "library/stories/a10025208b.jpg"
+  },
+  {
+   "id": "8c42d5e254",
+   "title": "Strong Enough",
+   "artist": "Sheryl Crow",
+   "artists": [
+    "Sheryl Crow"
+   ],
+   "album": "Tuesday Night Music Club (Deluxe Edition)",
+   "year": 1993,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 155,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 189.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8c42d5e254.m4a",
+   "cover": "library/covers/8c42d5e254.jpg",
+   "color": "#995d35",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:20:03Z",
+   "mime": "audio/mp4",
+   "size": 3071915,
+   "storage": "release",
+   "lufs": -16.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:z-UexxCPuGA",
+   "story": "library/stories/8c42d5e254.jpg"
+  },
+  {
+   "id": "753ad2f6eb",
+   "title": "My Favorite Mistake",
+   "artist": "Sheryl Crow",
+   "artists": [
+    "Sheryl Crow"
+   ],
+   "album": "The Globe Sessions (Bonus Track Version)",
+   "year": 1998,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "romantic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 248.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/753ad2f6eb.m4a",
+   "cover": "library/covers/753ad2f6eb.jpg",
+   "color": "#868379",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:19:55Z",
+   "mime": "audio/mp4",
+   "size": 4019107,
+   "storage": "release",
+   "lufs": -11.2,
+   "gain": -2.8,
+   "via": "audio",
+   "fileKey": "yt:lZNdFT_4cg4",
+   "story": "library/stories/753ad2f6eb.jpg"
+  },
+  {
+   "id": "bb027a3db8",
+   "title": "Soak Up The Sun",
+   "artist": "Sheryl Crow",
+   "artists": [
+    "Sheryl Crow"
+   ],
+   "album": "The Very Best of Sheryl Crow",
+   "year": 2002,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 229.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bb027a3db8.m4a",
+   "cover": "library/covers/bb027a3db8.jpg",
+   "color": "#826657",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:19:46Z",
+   "mime": "audio/mp4",
+   "size": 3708528,
+   "storage": "release",
+   "lufs": -9.2,
+   "gain": -4.8,
+   "via": "audio",
+   "fileKey": "yt:88HeyQnV6Qk",
+   "story": "library/stories/bb027a3db8.jpg"
+  },
+  {
+   "id": "e61d080f65",
+   "title": "If It Makes You Happy",
+   "artist": "Sheryl Crow",
+   "artists": [
+    "Sheryl Crow"
+   ],
+   "album": "The Very Best of Sheryl Crow",
+   "year": 1996,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 95,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 274.74,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e61d080f65.m4a",
+   "cover": "library/covers/e61d080f65.jpg",
+   "color": "#826657",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:19:32Z",
+   "mime": "audio/mp4",
+   "size": 4444193,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:1Yg-wcPwRa4",
+   "story": "library/stories/e61d080f65.jpg"
+  },
+  {
+   "id": "cfaf864bb1",
+   "title": "All I Wanna Do",
+   "artist": "Sheryl Crow",
+   "artists": [
+    "Sheryl Crow"
+   ],
+   "album": "Tuesday Night Music Club",
+   "year": 1993,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 274.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cfaf864bb1.m4a",
+   "cover": "library/covers/cfaf864bb1.jpg",
+   "color": "#915d39",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:19:23Z",
+   "mime": "audio/mp4",
+   "size": 4435939,
+   "storage": "release",
+   "lufs": -15.6,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:7OwfGDbJ7wQ",
+   "story": "library/stories/cfaf864bb1.jpg"
+  },
+  {
+   "id": "4c141bfee9",
+   "title": "Good Enough",
+   "artist": "Sarah McLachlan",
+   "artists": [
+    "Sarah McLachlan"
+   ],
+   "album": "Fumbling Towards Ecstasy",
+   "year": 1993,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "motivational",
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": 88,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 304.04,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4c141bfee9.m4a",
+   "cover": "library/covers/4c141bfee9.jpg",
+   "color": "#8f0010",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:19:06Z",
+   "mime": "audio/mp4",
+   "size": 4919178,
+   "storage": "release",
+   "lufs": -13.8,
+   "gain": -0.2,
+   "via": "audio",
+   "fileKey": "yt:WCfVty5JrBM",
+   "story": "library/stories/4c141bfee9.jpg"
+  },
+  {
+   "id": "da31802e74",
+   "title": "Stupid",
+   "artist": "Sarah McLachlan",
+   "artists": [
+    "Sarah McLachlan"
+   ],
+   "album": "Closer - The Best of Sarah McLachlan",
+   "year": 2003,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 155,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 203.33,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/da31802e74.m4a",
+   "cover": "library/covers/da31802e74.jpg",
+   "color": "#837e7c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:18:52Z",
+   "mime": "audio/mp4",
+   "size": 3290210,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:9QpZzEENRFE",
+   "story": "library/stories/da31802e74.jpg"
+  },
+  {
+   "id": "95fd8c435e",
+   "title": "World on Fire",
+   "artist": "Sarah McLachlan",
+   "artists": [
+    "Sarah McLachlan"
+   ],
+   "album": "Afterglow",
+   "year": 2003,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.67,
+   "danceability": 0.72,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 262.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/95fd8c435e.m4a",
+   "cover": "library/covers/95fd8c435e.jpg",
+   "color": "#666261",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:18:42Z",
+   "mime": "audio/mp4",
+   "size": 4243262,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:cpxZim7joMs",
+   "story": "library/stories/95fd8c435e.jpg"
+  },
+  {
+   "id": "5058a43104",
+   "title": "Fallen (Album Mix)",
+   "artist": "Sarah McLachlan",
+   "artists": [
+    "Sarah McLachlan"
+   ],
+   "album": "Closer - The Best of Sarah McLachlan",
+   "year": 2003,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 227.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5058a43104.m4a",
+   "cover": "library/covers/5058a43104.jpg",
+   "color": "#837e7c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:18:33Z",
+   "mime": "audio/mp4",
+   "size": 3672982,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:5OXrFRgReKY",
+   "story": "library/stories/5058a43104.jpg"
+  },
+  {
+   "id": "861aecbc8e",
+   "title": "I Will Remember You",
+   "artist": "Sarah McLachlan",
+   "artists": [
+    "Sarah McLachlan"
+   ],
+   "album": "The Essential Sarah McLachlan",
+   "year": 1995,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "nostalgic",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 140,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 291.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/861aecbc8e.m4a",
+   "cover": "library/covers/861aecbc8e.jpg",
+   "color": "#7c756f",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:18:24Z",
+   "mime": "audio/mp4",
+   "size": 4714588,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:KmRqMJE0Uk0",
+   "story": "library/stories/861aecbc8e.jpg"
+  },
+  {
+   "id": "6cd0975901",
+   "title": "Sweet Surrender",
+   "artist": "Sarah McLachlan",
+   "artists": [
+    "Sarah McLachlan"
+   ],
+   "album": "Surfacing",
+   "year": 1997,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 113,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 240.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6cd0975901.m4a",
+   "cover": "library/covers/6cd0975901.jpg",
+   "color": "#887d6a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:18:09Z",
+   "mime": "audio/mp4",
+   "size": 3892900,
+   "storage": "release",
+   "lufs": -12.0,
+   "gain": -2.0,
+   "via": "audio",
+   "fileKey": "yt:k--TkFlV990",
+   "story": "library/stories/6cd0975901.jpg"
+  },
+  {
+   "id": "1ff5fc3668",
+   "title": "Possession",
+   "artist": "Sarah McLachlan",
+   "artists": [
+    "Sarah McLachlan"
+   ],
+   "album": "Fumbling Towards Ecstasy",
+   "year": 1993,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "romantic",
+    "sad",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 195,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 279.16,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1ff5fc3668.m4a",
+   "cover": "library/covers/1ff5fc3668.jpg",
+   "color": "#8f0010",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:18:02Z",
+   "mime": "audio/mp4",
+   "size": 4516613,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:eF53q1Dcyo4",
+   "story": "library/stories/1ff5fc3668.jpg"
+  },
+  {
+   "id": "434c13e0f5",
+   "title": "Building a Mystery",
+   "artist": "Sarah McLachlan",
+   "artists": [
+    "Sarah McLachlan"
+   ],
+   "album": "Afterglow Live",
+   "year": 2004,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 162,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 247.31,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/434c13e0f5.m4a",
+   "cover": "library/covers/434c13e0f5.jpg",
+   "color": "#a57d44",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:17:52Z",
+   "mime": "audio/mp4",
+   "size": 4001433,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:6_xQpi89WoE",
+   "story": "library/stories/434c13e0f5.jpg"
+  },
+  {
+   "id": "694680bc64",
+   "title": "Adia",
+   "artist": "Sarah McLachlan",
+   "artists": [
+    "Sarah McLachlan"
+   ],
+   "album": "Surfacing",
+   "year": 1997,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.87,
+   "danceability": 0.92,
+   "bpm": 152,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/694680bc64.m4a",
+   "cover": "library/covers/694680bc64.jpg",
+   "color": "#887d6a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:17:44Z",
+   "mime": "audio/mp4",
+   "size": 3958605,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:UnrEDFUR7JQ",
+   "story": "library/stories/694680bc64.jpg"
+  },
+  {
+   "id": "193765a6f1",
+   "title": "Heaven's Open (2000 Remaster)",
+   "artist": "Mike Oldfield",
+   "artists": [
+    "Mike Oldfield"
+   ],
+   "album": "Heaven's Open",
+   "year": 2003,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 122,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 271.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/193765a6f1.m4a",
+   "cover": "library/covers/193765a6f1.jpg",
+   "color": "#5d325d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:17:35Z",
+   "mime": "audio/mp4",
+   "size": 4395523,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:1kT0ShC0w98",
+   "story": "library/stories/193765a6f1.jpg"
+  },
+  {
+   "id": "71aa824348",
+   "title": "Islands",
+   "artist": "Mike Oldfield, Bonnie Tyler",
+   "artists": [
+    "Mike Oldfield",
+    "Bonnie Tyler"
+   ],
+   "album": "Two Sides: The Very Best Of Mike Oldfield",
+   "year": 2012,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 132,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 259.76,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/71aa824348.m4a",
+   "cover": "library/covers/71aa824348.jpg",
+   "color": "#194e79",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:17:25Z",
+   "mime": "audio/mp4",
+   "size": 4202741,
+   "storage": "release",
+   "lufs": -13.7,
+   "gain": -0.3,
+   "via": "audio",
+   "fileKey": "yt:A9GV3dwKWOE",
+   "story": "library/stories/71aa824348.jpg"
+  },
+  {
+   "id": "80dadc1354",
+   "title": "Foreign Affair",
+   "artist": "Mike Oldfield",
+   "artists": [
+    "Mike Oldfield"
+   ],
+   "album": "The Mike Oldfield Collection",
+   "year": 1983,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 233.79,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/80dadc1354.m4a",
+   "cover": "library/covers/80dadc1354.jpg",
+   "color": "#474747",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:17:15Z",
+   "mime": "audio/mp4",
+   "size": 3782909,
+   "storage": "release",
+   "lufs": -17.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:IeGe6alIkNM",
+   "story": "library/stories/80dadc1354.jpg"
+  },
+  {
+   "id": "aa5fd92422",
+   "title": "In Dulci Jubilo",
+   "artist": "Mike Oldfield",
+   "artists": [
+    "Mike Oldfield"
+   ],
+   "album": "The Mike Oldfield Collection",
+   "year": 1975,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 170.17,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/aa5fd92422.m4a",
+   "cover": "library/covers/aa5fd92422.jpg",
+   "color": "#474747",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:17:06Z",
+   "mime": "audio/mp4",
+   "size": 2753964,
+   "storage": "release",
+   "lufs": -12.7,
+   "gain": -1.3,
+   "via": "audio",
+   "fileKey": "yt:Lg8NyQlfR24",
+   "story": "library/stories/aa5fd92422.jpg"
+  },
+  {
+   "id": "a1106e7567",
+   "title": "Shadow On The Wall (12\" Single / Remastered 2013)",
+   "artist": "Mike Oldfield",
+   "artists": [
+    "Mike Oldfield"
+   ],
+   "album": "Crises (Deluxe Version)",
+   "year": 1983,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 174,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 309.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a1106e7567.m4a",
+   "cover": "library/covers/a1106e7567.jpg",
+   "color": "#117e67",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:17:01Z",
+   "mime": "audio/mp4",
+   "size": 5015002,
+   "storage": "release",
+   "lufs": -14.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:DQHDuCRiutY",
+   "story": "library/stories/a1106e7567.jpg"
+  },
+  {
+   "id": "a2a4aa8e1d",
+   "title": "Five Miles Out",
+   "artist": "Mike Oldfield",
+   "artists": [
+    "Mike Oldfield"
+   ],
+   "album": "The Mike Oldfield Collection",
+   "year": 1982,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 262.74,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a2a4aa8e1d.m4a",
+   "cover": "library/covers/a2a4aa8e1d.jpg",
+   "color": "#474747",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:16:50Z",
+   "mime": "audio/mp4",
+   "size": 4250803,
+   "storage": "release",
+   "lufs": -11.5,
+   "gain": -2.5,
+   "via": "audio",
+   "fileKey": "yt:sEHed2T6Grk",
+   "story": "library/stories/a2a4aa8e1d.jpg"
+  },
+  {
+   "id": "9e1075cb59",
+   "title": "Family Man",
+   "artist": "Mike Oldfield",
+   "artists": [
+    "Mike Oldfield"
+   ],
+   "album": "The Mike Oldfield Collection",
+   "year": 1982,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.7,
+   "danceability": 0.75,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.78,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9e1075cb59.m4a",
+   "cover": "library/covers/9e1075cb59.jpg",
+   "color": "#474747",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:16:41Z",
+   "mime": "audio/mp4",
+   "size": 3653277,
+   "storage": "release",
+   "lufs": -11.7,
+   "gain": -2.3,
+   "via": "audio",
+   "fileKey": "yt:YF32A5QjQCk",
+   "story": "library/stories/9e1075cb59.jpg"
+  },
+  {
+   "id": "daaed91ca8",
+   "title": "To France",
+   "artist": "Mike Oldfield",
+   "artists": [
+    "Mike Oldfield"
+   ],
+   "album": "Two Sides: The Very Best Of Mike Oldfield",
+   "year": 2012,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 98,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 283.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/daaed91ca8.m4a",
+   "cover": "library/covers/daaed91ca8.jpg",
+   "color": "#194e79",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:16:32Z",
+   "mime": "audio/mp4",
+   "size": 4586029,
+   "storage": "release",
+   "lufs": -13.3,
+   "gain": -0.7,
+   "via": "audio",
+   "fileKey": "yt:181r_ZIQG9M",
+   "story": "library/stories/daaed91ca8.jpg"
+  },
+  {
+   "id": "f6e3ad8d6d",
+   "title": "Moonlight Shadow",
+   "artist": "Mike Oldfield",
+   "artists": [
+    "Mike Oldfield"
+   ],
+   "album": "The Mike Oldfield Collection",
+   "year": 1983,
+   "genre": "Rock",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "angry"
+   ],
+   "language": "en",
+   "energy": 0.92,
+   "danceability": 0.97,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 218.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f6e3ad8d6d.m4a",
+   "cover": "library/covers/f6e3ad8d6d.jpg",
+   "color": "#474747",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:16:22Z",
+   "mime": "audio/mp4",
+   "size": 3542485,
+   "storage": "release",
+   "lufs": -13.1,
+   "gain": -0.9,
+   "via": "audio",
+   "fileKey": "yt:9uYF95jR_ME",
+   "story": "library/stories/f6e3ad8d6d.jpg"
+  },
+  {
+   "id": "cd1f39a803",
+   "title": "Tubular Bells (Opening Theme / From \"The Exorcist\")",
+   "artist": "Mike Oldfield",
+   "artists": [
+    "Mike Oldfield"
+   ],
+   "album": "Tubular Bells (Digital Deluxe Edition)",
+   "year": 2009,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 147,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 196.68,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cd1f39a803.m4a",
+   "cover": "library/covers/cd1f39a803.jpg",
+   "color": "#ffff00",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:16:14Z",
+   "mime": "audio/mp4",
+   "size": 3182495,
+   "storage": "release",
+   "lufs": -14.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:8c-hUWNiG8A",
+   "story": "library/stories/cd1f39a803.jpg"
+  },
+  {
+   "id": "43302b0ef8",
+   "title": "Glory",
+   "artist": "Jean-Michel Jarre, M83",
+   "artists": [
+    "Jean-Michel Jarre",
+    "M83"
+   ],
+   "album": "Glory",
+   "year": 2015,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/43302b0ef8.m4a",
+   "cover": "library/covers/43302b0ef8.jpg",
+   "color": "#10427e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:16:05Z",
+   "mime": "audio/mp4",
+   "size": 3822312,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:jIpPFZ2h1s4",
+   "story": "library/stories/43302b0ef8.jpg"
+  },
+  {
+   "id": "a3c665b13f",
+   "title": "Revolution, Revolutions",
+   "artist": "Jean-Michel Jarre",
+   "artists": [
+    "Jean-Michel Jarre"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 296.7,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a3c665b13f.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:15:57Z",
+   "mime": "audio/mp4",
+   "size": 4800404,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:zRjUBAP54OA",
+   "story": "library/stories/a3c665b13f.jpg"
+  },
+  {
+   "id": "2bfd4857f6",
+   "title": "Jean Michel Jarre - Souvenir Of China - Fantasy",
+   "artist": "casper67cz",
+   "artists": [
+    "casper67cz"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 244.3,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2bfd4857f6.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:15:48Z",
+   "mime": "audio/mp4",
+   "size": 3951817,
+   "storage": "release",
+   "lufs": -8.7,
+   "gain": -5.3,
+   "via": "audio",
+   "fileKey": "yt:K4v0Of8_0fw",
+   "story": "library/stories/2bfd4857f6.jpg"
+  },
+  {
+   "id": "26e1c9f0a6",
+   "title": "Calypso (Part 1)",
+   "artist": "Jean-Michel Jarre",
+   "artists": [
+    "Jean-Michel Jarre"
+   ],
+   "album": "Synthesizer Greatest 6",
+   "year": 2013,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "sad",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 230.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/26e1c9f0a6.m4a",
+   "cover": "library/covers/26e1c9f0a6.jpg",
+   "color": "#609969",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:15:41Z",
+   "mime": "audio/mp4",
+   "size": 3721554,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:LTB2-nVV1Ek",
+   "story": "library/stories/26e1c9f0a6.jpg"
+  },
+  {
+   "id": "b318ccad81",
+   "title": "Jean Michel Jarre - Chronologie Part 4",
+   "artist": "EuroMusicForever",
+   "artists": [
+    "EuroMusicForever"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 238.77,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b318ccad81.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:15:32Z",
+   "mime": "audio/mp4",
+   "size": 3862440,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:ak3-djmzEkA",
+   "story": "library/stories/b318ccad81.jpg"
+  },
+  {
+   "id": "7624f80c66",
+   "title": "Jean Michel Jarre - Rendez-Vous IV | Yamaha PSR SX700",
+   "artist": "keyboardcovers",
+   "artists": [
+    "keyboardcovers"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 164.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7624f80c66.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:15:20Z",
+   "mime": "audio/mp4",
+   "size": 2660788,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:BgcHO3IBhmU",
+   "story": "library/stories/7624f80c66.jpg"
+  },
+  {
+   "id": "51423d2c6f",
+   "title": "Zoolookologie (2024 Remaster)",
+   "artist": "Jean-Michel Jarre",
+   "artists": [
+    "Jean-Michel Jarre"
+   ],
+   "album": "Zoolook (40th Anniversary) [2024 Remaster]",
+   "year": 1984,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 257.84,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/51423d2c6f.m4a",
+   "cover": "library/covers/51423d2c6f.jpg",
+   "color": "#f0c609",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:15:14Z",
+   "mime": "audio/mp4",
+   "size": 4171845,
+   "storage": "release",
+   "lufs": -8.3,
+   "gain": -5.7,
+   "via": "audio",
+   "fileKey": "yt:rfRz83ktcfQ",
+   "story": "library/stories/51423d2c6f.jpg"
+  },
+  {
+   "id": "7607ccb64c",
+   "title": "Jean Michel Jarre - Magnetic Fields Part 2",
+   "artist": "Jасk Lоndоn",
+   "artists": [
+    "Jасk Lоndоn"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 242.28,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7607ccb64c.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:15:08Z",
+   "mime": "audio/mp4",
+   "size": 3919147,
+   "storage": "release",
+   "lufs": -6.6,
+   "gain": -7.4,
+   "via": "audio",
+   "fileKey": "yt:R2wteZAYAkg",
+   "story": "library/stories/7607ccb64c.jpg"
+  },
+  {
+   "id": "cd00d326df",
+   "title": "Jean Michel Jarre - Équinoxe Part 5",
+   "artist": "Scotto Moore",
+   "artists": [
+    "Scotto Moore"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 218.66,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cd00d326df.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:15:00Z",
+   "mime": "audio/mp4",
+   "size": 3537235,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:1r5Cb_0hTMc",
+   "story": "library/stories/cd00d326df.jpg"
+  },
+  {
+   "id": "3522590844",
+   "title": "04. Jean Michel Jarre   Oxygene Part IV",
+   "artist": "DoubleTheEffort2",
+   "artists": [
+    "DoubleTheEffort2"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 200.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3522590844.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:14:49Z",
+   "mime": "audio/mp4",
+   "size": 3237202,
+   "storage": "release",
+   "lufs": -16.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:LR6ZJ-6UWtA",
+   "story": "library/stories/3522590844.jpg"
+  },
+  {
+   "id": "84de11e6cd",
+   "title": "Alpha",
+   "artist": "Vangelis",
+   "artists": [
+    "Vangelis"
+   ],
+   "album": "Albedo 0.39",
+   "year": 1976,
+   "genre": "Other",
+   "subgenre": "New Age",
+   "moods": [],
+   "language": "en",
+   "energy": 0.38,
+   "danceability": 0.43,
+   "bpm": 84,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 344.29,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/84de11e6cd.m4a",
+   "cover": "library/covers/84de11e6cd.jpg",
+   "color": "#513e45",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:14:42Z",
+   "mime": "audio/mp4",
+   "size": 5569964,
+   "storage": "release",
+   "lufs": -17.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Fa-kKVRdJ3g",
+   "story": "library/stories/84de11e6cd.jpg"
+  },
+  {
+   "id": "41d1ecf509",
+   "title": "Ask the Mountains",
+   "artist": "Vangelis",
+   "artists": [
+    "Vangelis"
+   ],
+   "album": "Voices",
+   "year": 1996,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 156,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 473.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/41d1ecf509.m4a",
+   "cover": "library/covers/41d1ecf509.jpg",
+   "color": "#4c7a8d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:14:31Z",
+   "mime": "audio/mp4",
+   "size": 7655236,
+   "storage": "release",
+   "lufs": -18.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:jDPyw9OQ4TM",
+   "story": "library/stories/41d1ecf509.jpg"
+  },
+  {
+   "id": "27793b5c9e",
+   "title": "Theme From Antarctica",
+   "artist": "Vangelis",
+   "artists": [
+    "Vangelis"
+   ],
+   "album": null,
+   "year": null,
+   "genre": "Other",
+   "subgenre": null,
+   "moods": [],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 445.61,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/27793b5c9e.m4a",
+   "cover": null,
+   "color": null,
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:14:17Z",
+   "mime": "audio/mp4",
+   "size": 7208599,
+   "storage": "release",
+   "lufs": -15.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Ts5HzcoAJ8A",
+   "story": "library/stories/27793b5c9e.jpg"
+  },
+  {
+   "id": "c107518419",
+   "title": "La petite fille de la mer",
+   "artist": "Vangelis, Piano in a Living Room",
+   "artists": [
+    "Vangelis",
+    "Piano in a Living Room"
+   ],
+   "album": "La petite fille de la mer",
+   "year": 2023,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 354.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c107518419.m4a",
+   "cover": "library/covers/c107518419.jpg",
+   "color": "#678e98",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:14:10Z",
+   "mime": "audio/mp4",
+   "size": 5741635,
+   "storage": "release",
+   "lufs": -17.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:TkGALUCgEw0",
+   "story": "library/stories/c107518419.jpg"
+  },
+  {
+   "id": "66966a50ff",
+   "title": "To the Unknown Man",
+   "artist": "Vangelis",
+   "artists": [
+    "Vangelis"
+   ],
+   "album": "Spiral",
+   "year": 1977,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 165,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 546.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/66966a50ff.m4a",
+   "cover": "library/covers/66966a50ff.jpg",
+   "color": "#4e75b1",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:14:02Z",
+   "mime": "audio/mp4",
+   "size": 8833620,
+   "storage": "release",
+   "lufs": -18.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:yfPS1M1n5IE",
+   "story": "library/stories/66966a50ff.jpg"
+  },
+  {
+   "id": "1c1e3c70f2",
+   "title": "Pulstar",
+   "artist": "Vangelis",
+   "artists": [
+    "Vangelis"
+   ],
+   "album": "Vangelis - Greatest Hits",
+   "year": 1990,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 122,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 345.09,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/1c1e3c70f2.m4a",
+   "cover": "library/covers/1c1e3c70f2.jpg",
+   "color": "#0a7cad",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:13:55Z",
+   "mime": "audio/mp4",
+   "size": 5583019,
+   "storage": "release",
+   "lufs": -20.7,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:9gja6Nfrm6s",
+   "story": "library/stories/1c1e3c70f2.jpg"
+  },
+  {
+   "id": "c8c61c47e1",
+   "title": "Blade Runner Blues",
+   "artist": "Vangelis",
+   "artists": [
+    "Vangelis"
+   ],
+   "album": "Blade Runner (Original Score from the Motion Picture)",
+   "year": 1994,
+   "genre": "Soundtrack",
+   "subgenre": "Original Score",
+   "moods": [
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 534.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c8c61c47e1.m4a",
+   "cover": "library/covers/c8c61c47e1.jpg",
+   "color": "#82443b",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:13:45Z",
+   "mime": "audio/mp4",
+   "size": 8644746,
+   "storage": "release",
+   "lufs": -25.9,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:ECYLHiXvrBQ",
+   "story": "library/stories/c8c61c47e1.jpg"
+  },
+  {
+   "id": "fb21bc9231",
+   "title": "Conquest of Paradise",
+   "artist": "Vangelis",
+   "artists": [
+    "Vangelis"
+   ],
+   "album": "1492 - Conquest of Paradise (Soundtrack from the Motion Picture)",
+   "year": 1992,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.77,
+   "danceability": 0.82,
+   "bpm": 148,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 278.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/fb21bc9231.m4a",
+   "cover": "library/covers/fb21bc9231.jpg",
+   "color": "#c28d3b",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:13:38Z",
+   "mime": "audio/mp4",
+   "size": 4500935,
+   "storage": "release",
+   "lufs": -15.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Nd-DlMOLCY4",
+   "story": "library/stories/fb21bc9231.jpg"
+  },
+  {
+   "id": "8b47bbf61c",
+   "title": "Chariots Of Fire",
+   "artist": "Vangelis",
+   "artists": [
+    "Vangelis"
+   ],
+   "album": "Chariots of Fire (Music from the Stage Show)",
+   "year": 2012,
+   "genre": "Soundtrack",
+   "subgenre": null,
+   "moods": [
+    "dreamy",
+    "calm"
+   ],
+   "language": "en",
+   "energy": 0.52,
+   "danceability": 0.57,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 209.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8b47bbf61c.m4a",
+   "cover": "library/covers/8b47bbf61c.jpg",
+   "color": "#8c7b73",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:13:32Z",
+   "mime": "audio/mp4",
+   "size": 3383374,
+   "storage": "release",
+   "lufs": -20.8,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:r78QV5Cwiq0",
+   "story": "library/stories/8b47bbf61c.jpg"
+  },
+  {
+   "id": "0ae6adc9ce",
+   "title": "Wide Open",
+   "artist": "The Chemical Brothers, Beck",
+   "artists": [
+    "The Chemical Brothers",
+    "Beck"
+   ],
+   "album": "Born in the Echoes",
+   "year": 2015,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "calm",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 331.07,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0ae6adc9ce.m4a",
+   "cover": "library/covers/0ae6adc9ce.jpg",
+   "color": "#595959",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:13:26Z",
+   "mime": "audio/mp4",
+   "size": 5355218,
+   "storage": "release",
+   "lufs": -10.5,
+   "gain": -3.5,
+   "via": "audio",
+   "fileKey": "yt:jWtPzJvwlRI",
+   "story": "library/stories/0ae6adc9ce.jpg"
+  },
+  {
+   "id": "dc2ddee6ad",
+   "title": "Setting Sun",
+   "artist": "The Chemical Brothers, Noel Gallagher, Noel Gallagher's High Flying Birds",
+   "artists": [
+    "The Chemical Brothers",
+    "Noel Gallagher",
+    "Noel Gallagher's High Flying Birds"
+   ],
+   "album": "Dig Your Own Hole",
+   "year": 1996,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 135,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 328.73,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/dc2ddee6ad.m4a",
+   "cover": "library/covers/dc2ddee6ad.jpg",
+   "color": "#474747",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:13:17Z",
+   "mime": "audio/mp4",
+   "size": 5318080,
+   "storage": "release",
+   "lufs": -4.7,
+   "gain": -9.3,
+   "via": "audio",
+   "fileKey": "yt:JID4X5jttco",
+   "story": "library/stories/dc2ddee6ad.jpg"
+  },
+  {
+   "id": "53b5ced0b3",
+   "title": "The Salmon Dance",
+   "artist": "The Chemical Brothers",
+   "artists": [
+    "The Chemical Brothers"
+   ],
+   "album": "The Salmon Dance",
+   "year": 2007,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 220.23,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/53b5ced0b3.m4a",
+   "cover": "library/covers/53b5ced0b3.jpg",
+   "color": "#b0604f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:13:08Z",
+   "mime": "audio/mp4",
+   "size": 3563582,
+   "storage": "release",
+   "lufs": -8.5,
+   "gain": -5.5,
+   "via": "audio",
+   "fileKey": "yt:T7cuw9WVrGI",
+   "story": "library/stories/53b5ced0b3.jpg"
+  },
+  {
+   "id": "cb40da8fa7",
+   "title": "Do It Again",
+   "artist": "The Chemical Brothers",
+   "artists": [
+    "The Chemical Brothers"
+   ],
+   "album": "We Are the Night",
+   "year": 2007,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 332.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/cb40da8fa7.m4a",
+   "cover": "library/covers/cb40da8fa7.jpg",
+   "color": "#0c6d83",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:12:55Z",
+   "mime": "audio/mp4",
+   "size": 5387072,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:FN_PSKxTl9A",
+   "story": "library/stories/cb40da8fa7.jpg"
+  },
+  {
+   "id": "27f61cd8c7",
+   "title": "Go",
+   "artist": "The Chemical Brothers, Q-Tip",
+   "artists": [
+    "The Chemical Brothers",
+    "Q-Tip"
+   ],
+   "album": "Born In The Echoes",
+   "year": 2015,
+   "genre": "Electronic",
+   "subgenre": "Electro",
+   "moods": [
+    "calm",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 219.75,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/27f61cd8c7.m4a",
+   "cover": "library/covers/27f61cd8c7.jpg",
+   "color": "#545454",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:12:47Z",
+   "mime": "audio/mp4",
+   "size": 3555095,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:w9M3UWD8mTg",
+   "story": "library/stories/27f61cd8c7.jpg"
+  },
+  {
+   "id": "07f01f1845",
+   "title": "Let Forever Be",
+   "artist": "The Chemical Brothers, Noel Gallagher, Noel Gallagher's High Flying Birds",
+   "artists": [
+    "The Chemical Brothers",
+    "Noel Gallagher",
+    "Noel Gallagher's High Flying Birds"
+   ],
+   "album": "Surrender",
+   "year": 1999,
+   "genre": "Other",
+   "subgenre": "Breakbeat",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 236.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/07f01f1845.m4a",
+   "cover": "library/covers/07f01f1845.jpg",
+   "color": "#e0591f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:12:34Z",
+   "mime": "audio/mp4",
+   "size": 3824251,
+   "storage": "release",
+   "lufs": -7.3,
+   "gain": -6.7,
+   "via": "audio",
+   "fileKey": "yt:lJO1qAj7UG4",
+   "story": "library/stories/07f01f1845.jpg"
+  },
+  {
+   "id": "005e22b143",
+   "title": "Block Rockin' Beats",
+   "artist": "The Chemical Brothers",
+   "artists": [
+    "The Chemical Brothers"
+   ],
+   "album": "Dig Your Own Hole",
+   "year": 1997,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 109,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 313.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/005e22b143.m4a",
+   "cover": "library/covers/005e22b143.jpg",
+   "color": "#474747",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:12:25Z",
+   "mime": "audio/mp4",
+   "size": 5075043,
+   "storage": "release",
+   "lufs": -6.7,
+   "gain": -7.3,
+   "via": "audio",
+   "fileKey": "yt:0kMfTYPzSnI",
+   "story": "library/stories/005e22b143.jpg"
+  },
+  {
+   "id": "f8c5980799",
+   "title": "Hey Boy Hey Girl",
+   "artist": "The Chemical Brothers",
+   "artists": [
+    "The Chemical Brothers"
+   ],
+   "album": "Surrender",
+   "year": 1999,
+   "genre": "Other",
+   "subgenre": "Breakbeat",
+   "moods": [],
+   "language": "en",
+   "energy": 0.62,
+   "danceability": 0.67,
+   "bpm": 127,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 290.49,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f8c5980799.m4a",
+   "cover": "library/covers/f8c5980799.jpg",
+   "color": "#e0591f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:12:17Z",
+   "mime": "audio/mp4",
+   "size": 4700228,
+   "storage": "release",
+   "lufs": -8.6,
+   "gain": -5.4,
+   "via": "audio",
+   "fileKey": "yt:Aoc2hHVgbcU",
+   "story": "library/stories/f8c5980799.jpg"
+  },
+  {
+   "id": "e44f091e20",
+   "title": "Galvanize",
+   "artist": "The Chemical Brothers, Q-Tip",
+   "artists": [
+    "The Chemical Brothers",
+    "Q-Tip"
+   ],
+   "album": "Push The Button",
+   "year": 2005,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 393.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e44f091e20.m4a",
+   "cover": "library/covers/e44f091e20.jpg",
+   "color": "#5d7282",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:12:08Z",
+   "mime": "audio/mp4",
+   "size": 6370632,
+   "storage": "release",
+   "lufs": -7.8,
+   "gain": -6.2,
+   "via": "audio",
+   "fileKey": "yt:TXUZwNRYJYo",
+   "story": "library/stories/e44f091e20.jpg"
+  },
+  {
+   "id": "ee664ba193",
+   "title": "Sunset (Bird Of Prey)",
+   "artist": "Fatboy Slim",
+   "artists": [
+    "Fatboy Slim"
+   ],
+   "album": "Halfway Between the Gutter and the Stars",
+   "year": 2000,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 306.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/ee664ba193.m4a",
+   "cover": "library/covers/ee664ba193.jpg",
+   "color": "#ec9013",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:11:58Z",
+   "mime": "audio/mp4",
+   "size": 4951520,
+   "storage": "release",
+   "lufs": -18.1,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:3B9o1pNey-Y",
+   "story": "library/stories/ee664ba193.jpg"
+  },
+  {
+   "id": "a2b7a570c9",
+   "title": "Star 69",
+   "artist": "Fatboy Slim",
+   "artists": [
+    "Fatboy Slim"
+   ],
+   "album": "Star 69 (Remixes)",
+   "year": 2001,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.32,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a2b7a570c9.m4a",
+   "cover": "library/covers/a2b7a570c9.jpg",
+   "color": "#17577a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:11:49Z",
+   "mime": "audio/mp4",
+   "size": 3483371,
+   "storage": "release",
+   "lufs": -14.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:pt_uJ6T4dG0",
+   "story": "library/stories/a2b7a570c9.jpg"
+  },
+  {
+   "id": "c0e614bdac",
+   "title": "Ya Mama",
+   "artist": "Fatboy Slim",
+   "artists": [
+    "Fatboy Slim"
+   ],
+   "album": "Halfway Between the Gutter and the Stars",
+   "year": 2000,
+   "genre": "Indie",
+   "subgenre": "Alternative",
+   "moods": [
+    "dreamy",
+    "melancholic"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": 119,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 291.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c0e614bdac.m4a",
+   "cover": "library/covers/c0e614bdac.jpg",
+   "color": "#ec9013",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:10:59Z",
+   "mime": "audio/mp4",
+   "size": 4714476,
+   "storage": "release",
+   "lufs": -11.0,
+   "gain": -3.0,
+   "via": "audio",
+   "fileKey": "yt:o6mJ-Gefwfw",
+   "story": "library/stories/c0e614bdac.jpg"
+  },
+  {
+   "id": "2fa1223066",
+   "title": "Wonderful Night",
+   "artist": "Fatboy Slim",
+   "artists": [
+    "Fatboy Slim"
+   ],
+   "album": "The Greatest Hits: Why Try Harder",
+   "year": 2004,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 160,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 180.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2fa1223066.m4a",
+   "cover": "library/covers/2fa1223066.jpg",
+   "color": "#7c5630",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:10:50Z",
+   "mime": "audio/mp4",
+   "size": 2919513,
+   "storage": "release",
+   "lufs": -12.8,
+   "gain": -1.2,
+   "via": "audio",
+   "fileKey": "yt:NLac5GEsS8Y",
+   "story": "library/stories/2fa1223066.jpg"
+  },
+  {
+   "id": "723efe3dfc",
+   "title": "Eat Sleep Rave Repeat",
+   "artist": "Fatboy Slim, Riva Starr, Beardyman",
+   "artists": [
+    "Fatboy Slim",
+    "Riva Starr",
+    "Beardyman"
+   ],
+   "album": "Eat Sleep Rave Repeat (feat. Beardyman)",
+   "year": 2013,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "calm",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.8,
+   "danceability": 0.85,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 326.25,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/723efe3dfc.m4a",
+   "cover": "library/covers/723efe3dfc.jpg",
+   "color": "#ffdd00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:10:41Z",
+   "mime": "audio/mp4",
+   "size": 5278517,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:9l4umeST_Ho",
+   "story": "library/stories/723efe3dfc.jpg"
+  },
+  {
+   "id": "d183e2802d",
+   "title": "Gangster Trippin",
+   "artist": "Fatboy Slim",
+   "artists": [
+    "Fatboy Slim"
+   ],
+   "album": "The Greatest Hits: Why Try Harder",
+   "year": 1998,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 102,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 183.86,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d183e2802d.m4a",
+   "cover": "library/covers/d183e2802d.jpg",
+   "color": "#7c5630",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:10:31Z",
+   "mime": "audio/mp4",
+   "size": 2974396,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:rMvRjRz2B0c",
+   "story": "library/stories/d183e2802d.jpg"
+  },
+  {
+   "id": "644a4f012f",
+   "title": "Weapon Of Choice",
+   "artist": "Fatboy Slim",
+   "artists": [
+    "Fatboy Slim"
+   ],
+   "album": "The Greatest Hits: Why Try Harder",
+   "year": 2000,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 98,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/644a4f012f.mp3",
+   "cover": "library/covers/644a4f012f.jpg",
+   "color": "#7c5630",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:10:14Z",
+   "mime": "audio/mpeg",
+   "size": 5406514,
+   "storage": "release",
+   "lufs": -16.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:TsRvbnQVI6I",
+   "story": "library/stories/644a4f012f.jpg"
+  },
+  {
+   "id": "3e63a07916",
+   "title": "Right Here, Right Now",
+   "artist": "Fatboy Slim",
+   "artists": [
+    "Fatboy Slim"
+   ],
+   "album": "The Greatest Hits: Why Try Harder",
+   "year": 1998,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": 124,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 228.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3e63a07916.m4a",
+   "cover": "library/covers/3e63a07916.jpg",
+   "color": "#7c5630",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:09:39Z",
+   "mime": "audio/mp4",
+   "size": 3704051,
+   "storage": "release",
+   "lufs": -12.4,
+   "gain": -1.6,
+   "via": "audio",
+   "fileKey": "yt:vqNIeInr9kA",
+   "story": "library/stories/3e63a07916.jpg"
+  },
+  {
+   "id": "c824169a49",
+   "title": "The Rockafeller Skank",
+   "artist": "Fatboy Slim",
+   "artists": [
+    "Fatboy Slim"
+   ],
+   "album": "The Greatest Hits: Why Try Harder",
+   "year": 1998,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 153,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 241.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c824169a49.m4a",
+   "cover": "library/covers/c824169a49.jpg",
+   "color": "#7c5630",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:09:30Z",
+   "mime": "audio/mp4",
+   "size": 3906839,
+   "storage": "release",
+   "lufs": -8.9,
+   "gain": -5.1,
+   "via": "audio",
+   "fileKey": "yt:wD6jCMn5nq0",
+   "story": "library/stories/c824169a49.jpg"
+  },
+  {
+   "id": "92e3505aae",
+   "title": "Praise You",
+   "artist": "Fatboy Slim",
+   "artists": [
+    "Fatboy Slim"
+   ],
+   "album": "The Greatest Hits: Why Try Harder",
+   "year": 1998,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/92e3505aae.m4a",
+   "cover": "library/covers/92e3505aae.jpg",
+   "color": "#7c5630",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:09:16Z",
+   "mime": "audio/mp4",
+   "size": 3657851,
+   "storage": "release",
+   "lufs": -14.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:wXaRyNgIMCw",
+   "story": "library/stories/92e3505aae.jpg"
+  },
+  {
+   "id": "efffb1cf30",
+   "title": "Invaders Must Die",
+   "artist": "The Prodigy",
+   "artists": [
+    "The Prodigy"
+   ],
+   "album": "Invaders Must Die",
+   "year": 2009,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 295.22,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/efffb1cf30.m4a",
+   "cover": "library/covers/efffb1cf30.jpg",
+   "color": "#6d3722",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:09:07Z",
+   "mime": "audio/mp4",
+   "size": 4775392,
+   "storage": "release",
+   "lufs": -7.7,
+   "gain": -6.3,
+   "via": "audio",
+   "fileKey": "yt:U-jLUxAzaHs",
+   "story": "library/stories/efffb1cf30.jpg"
+  },
+  {
+   "id": "60d63e643e",
+   "title": "Everybody in the Place",
+   "artist": "The Prodigy",
+   "artists": [
+    "The Prodigy"
+   ],
+   "album": "What Evil Lurks",
+   "year": 1991,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 131,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 212.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/60d63e643e.m4a",
+   "cover": "library/covers/60d63e643e.jpg",
+   "color": "#7e7f81",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:08:53Z",
+   "mime": "audio/mp4",
+   "size": 3446048,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:j_x7yCGLZBE",
+   "story": "library/stories/60d63e643e.jpg"
+  },
+  {
+   "id": "942e4bb021",
+   "title": "Out of Space",
+   "artist": "The Prodigy",
+   "artists": [
+    "The Prodigy"
+   ],
+   "album": "Experience: Expanded (Remixes & B-sides)",
+   "year": 1992,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 302.11,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/942e4bb021.m4a",
+   "cover": "library/covers/942e4bb021.jpg",
+   "color": "#777871",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:08:43Z",
+   "mime": "audio/mp4",
+   "size": 4887873,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:FORo1NAfwS0",
+   "story": "library/stories/942e4bb021.jpg"
+  },
+  {
+   "id": "641a7ab277",
+   "title": "Poison",
+   "artist": "The Prodigy",
+   "artists": [
+    "The Prodigy"
+   ],
+   "album": "Their Law the Singles 1990 - 2005",
+   "year": 1995,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 104,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 402.47,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/641a7ab277.m4a",
+   "cover": "library/covers/641a7ab277.jpg",
+   "color": "#78748b",
+   "lyrics": "plain",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:08:35Z",
+   "mime": "audio/mp4",
+   "size": 6510699,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:ah-JquUf5GA",
+   "story": "library/stories/641a7ab277.jpg"
+  },
+  {
+   "id": "47810e84f1",
+   "title": "Voodoo People (Pendulum Mix)",
+   "artist": "The Prodigy, Pendulum",
+   "artists": [
+    "The Prodigy",
+    "Pendulum"
+   ],
+   "album": "Their Law the Singles 1990 - 2005",
+   "year": 2005,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 304.71,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/47810e84f1.m4a",
+   "cover": "library/covers/47810e84f1.jpg",
+   "color": "#78748b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:08:25Z",
+   "mime": "audio/mp4",
+   "size": 4929854,
+   "storage": "release",
+   "lufs": -8.4,
+   "gain": -5.6,
+   "via": "audio",
+   "fileKey": "yt:ZYCm2cUjU7Y",
+   "story": "library/stories/47810e84f1.jpg"
+  },
+  {
+   "id": "b2a1b90e40",
+   "title": "No Good (Start the Dance)",
+   "artist": "The Prodigy",
+   "artists": [
+    "The Prodigy"
+   ],
+   "album": "No Good (Start the Dance)",
+   "year": 1994,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.7,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b2a1b90e40.m4a",
+   "cover": "library/covers/b2a1b90e40.jpg",
+   "color": "#1f429a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:08:16Z",
+   "mime": "audio/mp4",
+   "size": 3845242,
+   "storage": "release",
+   "lufs": -20.5,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:D5NHbejIZxo",
+   "story": "library/stories/b2a1b90e40.jpg"
+  },
+  {
+   "id": "90508818d7",
+   "title": "Omen",
+   "artist": "The Prodigy",
+   "artists": [
+    "The Prodigy"
+   ],
+   "album": "Invaders Must Die",
+   "year": 2009,
+   "genre": "Electronic",
+   "subgenre": "Techno",
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 198.14,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/90508818d7.m4a",
+   "cover": "library/covers/90508818d7.jpg",
+   "color": "#746459",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:08:04Z",
+   "mime": "audio/mp4",
+   "size": 3205328,
+   "storage": "release",
+   "lufs": -25.3,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:Har-Y--77mY",
+   "story": "library/stories/90508818d7.jpg"
+  },
+  {
+   "id": "3e0c8110ad",
+   "title": "Smack My Bitch Up",
+   "artist": "The Prodigy",
+   "artists": [
+    "The Prodigy"
+   ],
+   "album": "The Fat of the Land - Expanded Edition",
+   "year": 2012,
+   "genre": "Electronic",
+   "subgenre": "Electro",
+   "moods": [
+    "motivational",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": true,
+   "duration": 343.39,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3e0c8110ad.m4a",
+   "cover": "library/covers/3e0c8110ad.jpg",
+   "color": "#166c8e",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:07:50Z",
+   "mime": "audio/mp4",
+   "size": 5555357,
+   "storage": "release",
+   "lufs": -8.0,
+   "gain": -6.0,
+   "via": "audio",
+   "fileKey": "yt:4bfrTHAlkz0",
+   "story": "library/stories/3e0c8110ad.jpg"
+  },
+  {
+   "id": "b4338fc805",
+   "title": "Mysterons",
+   "artist": "Portishead",
+   "artists": [
+    "Portishead"
+   ],
+   "album": "Dummy",
+   "year": 1994,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 164,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 305.24,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b4338fc805.m4a",
+   "cover": "library/covers/b4338fc805.jpg",
+   "color": "#01348d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:07:28Z",
+   "mime": "audio/mp4",
+   "size": 4938330,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:slDNOtOQ8oA",
+   "story": "library/stories/b4338fc805.jpg"
+  },
+  {
+   "id": "e7fecd6caa",
+   "title": "Over",
+   "artist": "Portishead",
+   "artists": [
+    "Portishead"
+   ],
+   "album": "Portishead",
+   "year": 1997,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 148,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 235.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e7fecd6caa.m4a",
+   "cover": "library/covers/e7fecd6caa.jpg",
+   "color": "#34415b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:07:20Z",
+   "mime": "audio/mp4",
+   "size": 3811041,
+   "storage": "release",
+   "lufs": -12.9,
+   "gain": -1.1,
+   "via": "audio",
+   "fileKey": "yt:2bADn4V4W2o",
+   "story": "library/stories/e7fecd6caa.jpg"
+  },
+  {
+   "id": "2b0175fd18",
+   "title": "Wandering Star",
+   "artist": "Portishead",
+   "artists": [
+    "Portishead"
+   ],
+   "album": "Dummy",
+   "year": 1994,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.73,
+   "danceability": 0.78,
+   "bpm": 80,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 293.2,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/2b0175fd18.m4a",
+   "cover": "library/covers/2b0175fd18.jpg",
+   "color": "#01348d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:07:12Z",
+   "mime": "audio/mp4",
+   "size": 4743452,
+   "storage": "release",
+   "lufs": -10.7,
+   "gain": -3.3,
+   "via": "audio",
+   "fileKey": "yt:8T0cRt8efsQ",
+   "story": "library/stories/2b0175fd18.jpg"
+  },
+  {
+   "id": "5cc6653c5b",
+   "title": "The Rip",
+   "artist": "Portishead",
+   "artists": [
+    "Portishead"
+   ],
+   "album": "Third",
+   "year": 2008,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 150,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 240.91,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5cc6653c5b.m4a",
+   "cover": "library/covers/5cc6653c5b.jpg",
+   "color": "#00728f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:07:02Z",
+   "mime": "audio/mp4",
+   "size": 3897013,
+   "storage": "release",
+   "lufs": -11.1,
+   "gain": -2.9,
+   "via": "audio",
+   "fileKey": "yt:f9-nAYmLw2A",
+   "story": "library/stories/5cc6653c5b.jpg"
+  },
+  {
+   "id": "a0f04365e9",
+   "title": "Machine Gun",
+   "artist": "Portishead",
+   "artists": [
+    "Portishead"
+   ],
+   "album": "Third",
+   "year": 2008,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 105,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 285.12,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/a0f04365e9.m4a",
+   "cover": "library/covers/a0f04365e9.jpg",
+   "color": "#00728f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:06:54Z",
+   "mime": "audio/mp4",
+   "size": 4612022,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:anfao_kMVGs",
+   "story": "library/stories/a0f04365e9.jpg"
+  },
+  {
+   "id": "9494328dfc",
+   "title": "All Mine",
+   "artist": "Portishead",
+   "artists": [
+    "Portishead"
+   ],
+   "album": "Portishead",
+   "year": 1997,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 240.64,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9494328dfc.m4a",
+   "cover": "library/covers/9494328dfc.jpg",
+   "color": "#34415b",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:06:45Z",
+   "mime": "audio/mp4",
+   "size": 3893647,
+   "storage": "release",
+   "lufs": -7.2,
+   "gain": -6.8,
+   "via": "audio",
+   "fileKey": "yt:ymEjfp_o-yQ",
+   "story": "library/stories/9494328dfc.jpg"
+  },
+  {
+   "id": "6ce13ebae9",
+   "title": "Sour Times",
+   "artist": "Portishead",
+   "artists": [
+    "Portishead"
+   ],
+   "album": "Dummy",
+   "year": 1994,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 188,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 252.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6ce13ebae9.m4a",
+   "cover": "library/covers/6ce13ebae9.jpg",
+   "color": "#01348d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:06:36Z",
+   "mime": "audio/mp4",
+   "size": 4081392,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:VoSoZyiHZ6o",
+   "story": "library/stories/6ce13ebae9.jpg"
+  },
+  {
+   "id": "334eaccafa",
+   "title": "Roads",
+   "artist": "Portishead",
+   "artists": [
+    "Portishead"
+   ],
+   "album": "Dummy",
+   "year": 1994,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 152,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 303.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/334eaccafa.m4a",
+   "cover": "library/covers/334eaccafa.jpg",
+   "color": "#01348d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:06:27Z",
+   "mime": "audio/mp4",
+   "size": 4917684,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:7nxWP9BhI7w",
+   "story": "library/stories/334eaccafa.jpg"
+  },
+  {
+   "id": "780d37883d",
+   "title": "Glory Box",
+   "artist": "Portishead",
+   "artists": [
+    "Portishead"
+   ],
+   "album": "Dummy",
+   "year": 1994,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "romantic",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.95,
+   "danceability": 1.0,
+   "bpm": 120,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 308.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/780d37883d.m4a",
+   "cover": "library/covers/780d37883d.jpg",
+   "color": "#01348d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:06:18Z",
+   "mime": "audio/mp4",
+   "size": 4992808,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:c417rIku6Iw",
+   "story": "library/stories/780d37883d.jpg"
+  },
+  {
+   "id": "874f831396",
+   "title": "Paradise Circus",
+   "artist": "Massive Attack, Hope Sandoval",
+   "artists": [
+    "Massive Attack",
+    "Hope Sandoval"
+   ],
+   "album": "Heligoland",
+   "year": 2010,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 136,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 297.78,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/874f831396.m4a",
+   "cover": "library/covers/874f831396.jpg",
+   "color": "#ed850f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:06:08Z",
+   "mime": "audio/mp4",
+   "size": 4817746,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:6hUkyKBsGtQ",
+   "story": "library/stories/874f831396.jpg"
+  },
+  {
+   "id": "3ece2a203e",
+   "title": "Black Milk",
+   "artist": "Massive Attack, Elizabeth Fraser",
+   "artists": [
+    "Massive Attack",
+    "Elizabeth Fraser"
+   ],
+   "album": "Mezzanine",
+   "year": 1998,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 381.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3ece2a203e.m4a",
+   "cover": "library/covers/3ece2a203e.jpg",
+   "color": "#b6b649",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:05:58Z",
+   "mime": "audio/mp4",
+   "size": 6174353,
+   "storage": "release",
+   "lufs": -10.0,
+   "gain": -4.0,
+   "via": "audio",
+   "fileKey": "yt:Bf9AgX4Ixs4",
+   "story": "library/stories/3ece2a203e.jpg"
+  },
+  {
+   "id": "36c8e4455e",
+   "title": "Karmacoma",
+   "artist": "Massive Attack",
+   "artists": [
+    "Massive Attack"
+   ],
+   "album": "Protection",
+   "year": 1994,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 141,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 316.44,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/36c8e4455e.m4a",
+   "cover": "library/covers/36c8e4455e.jpg",
+   "color": "#654e46",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:05:48Z",
+   "mime": "audio/mp4",
+   "size": 5119647,
+   "storage": "release",
+   "lufs": -14.4,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:GuAwIatmN3U",
+   "story": "library/stories/36c8e4455e.jpg"
+  },
+  {
+   "id": "3fe8061193",
+   "title": "Inertia Creeps",
+   "artist": "Massive Attack",
+   "artists": [
+    "Massive Attack"
+   ],
+   "album": "Mezzanine",
+   "year": 1998,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 167,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 357.13,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3fe8061193.m4a",
+   "cover": "library/covers/3fe8061193.jpg",
+   "color": "#b6b649",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:05:39Z",
+   "mime": "audio/mp4",
+   "size": 5777297,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "audio",
+   "fileKey": "yt:_xjxAXG6xPk",
+   "story": "library/stories/3fe8061193.jpg"
+  },
+  {
+   "id": "fa7f9f4801",
+   "title": "Risingson",
+   "artist": "Massive Attack",
+   "artists": [
+    "Massive Attack"
+   ],
+   "album": "Mezzanine",
+   "year": 1997,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 164,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 298.83,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/fa7f9f4801.m4a",
+   "cover": "library/covers/fa7f9f4801.jpg",
+   "color": "#b6b649",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:05:30Z",
+   "mime": "audio/mp4",
+   "size": 4834343,
+   "storage": "release",
+   "lufs": -9.6,
+   "gain": -4.4,
+   "via": "audio",
+   "fileKey": "yt:rDgacSTLP1s",
+   "story": "library/stories/fa7f9f4801.jpg"
+  },
+  {
+   "id": "71908e22a5",
+   "title": "Safe From Harm (2012 Mix/Master)",
+   "artist": "Massive Attack, Shara Nelson",
+   "artists": [
+    "Massive Attack",
+    "Shara Nelson"
+   ],
+   "album": "Blue Lines (2012 Mix/Master)",
+   "year": 1991,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "sad",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": 165,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 319.0,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/71908e22a5.m4a",
+   "cover": "library/covers/71908e22a5.jpg",
+   "color": "#bb5044",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:05:21Z",
+   "mime": "audio/mp4",
+   "size": 5160725,
+   "storage": "release",
+   "lufs": -9.1,
+   "gain": -4.9,
+   "via": "audio",
+   "fileKey": "yt:YVrMBBR5QW8",
+   "story": "library/stories/71908e22a5.jpg"
+  },
+  {
+   "id": "02792f92f3",
+   "title": "Protection",
+   "artist": "Massive Attack, Tracey Thorn",
+   "artists": [
+    "Massive Attack",
+    "Tracey Thorn"
+   ],
+   "album": "Protection",
+   "year": 1994,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 168,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 471.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/02792f92f3.m4a",
+   "cover": "library/covers/02792f92f3.jpg",
+   "color": "#654e46",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:05:12Z",
+   "mime": "audio/mp4",
+   "size": 7628179,
+   "storage": "release",
+   "lufs": -15.2,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:h3-PvKIc3e4",
+   "story": "library/stories/02792f92f3.jpg"
+  },
+  {
+   "id": "748b87fab7",
+   "title": "Unfinished Sympathy",
+   "artist": "Massive Attack, Shara Nelson",
+   "artists": [
+    "Massive Attack",
+    "Shara Nelson"
+   ],
+   "album": "Singles Collection",
+   "year": 1991,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "party",
+    "energetic"
+   ],
+   "language": "en",
+   "energy": 0.85,
+   "danceability": 0.9,
+   "bpm": 114,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 319.9,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/748b87fab7.m4a",
+   "cover": "library/covers/748b87fab7.jpg",
+   "color": "#4f4040",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:04:58Z",
+   "mime": "audio/mp4",
+   "size": 5174577,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:XdGARIqDFtE",
+   "story": "library/stories/748b87fab7.jpg"
+  },
+  {
+   "id": "5acea3976c",
+   "title": "Teardrop",
+   "artist": "Massive Attack, Elizabeth Fraser",
+   "artists": [
+    "Massive Attack",
+    "Elizabeth Fraser"
+   ],
+   "album": "Mezzanine",
+   "year": 1998,
+   "genre": "Electronic",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 154,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 330.45,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5acea3976c.m4a",
+   "cover": "library/covers/5acea3976c.jpg",
+   "color": "#b6b649",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:04:47Z",
+   "mime": "audio/mp4",
+   "size": 5346111,
+   "storage": "release",
+   "lufs": -11.6,
+   "gain": -2.4,
+   "via": "audio",
+   "fileKey": "yt:Tb0MC0jFv6M",
+   "story": "library/stories/5acea3976c.jpg"
+  },
+  {
+   "id": "7e18cfdb70",
+   "title": "Lose Yourself to Dance",
+   "artist": "Daft Punk, Pharrell Williams",
+   "artists": [
+    "Daft Punk",
+    "Pharrell Williams"
+   ],
+   "album": "Random Access Memories",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 100,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 353.89,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7e18cfdb70.m4a",
+   "cover": "library/covers/7e18cfdb70.jpg",
+   "color": "#385157",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:04:38Z",
+   "mime": "audio/mp4",
+   "size": 5725400,
+   "storage": "release",
+   "lufs": -10.4,
+   "gain": -3.6,
+   "via": "audio",
+   "fileKey": "yt:iU7oF4OXZSE",
+   "story": "library/stories/7e18cfdb70.jpg"
+  },
+  {
+   "id": "8ffb1b7d96",
+   "title": "Robot Rock",
+   "artist": "Daft Punk",
+   "artists": [
+    "Daft Punk"
+   ],
+   "album": "Robot Rock",
+   "year": 2005,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 112,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 196.65,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8ffb1b7d96.m4a",
+   "cover": "library/covers/8ffb1b7d96.jpg",
+   "color": "#728f00",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:04:28Z",
+   "mime": "audio/mp4",
+   "size": 3181287,
+   "storage": "release",
+   "lufs": -8.2,
+   "gain": -5.8,
+   "via": "audio",
+   "fileKey": "yt:KzLlVKXKnyU",
+   "story": "library/stories/8ffb1b7d96.jpg"
+  },
+  {
+   "id": "27912f36d7",
+   "title": "Technologic",
+   "artist": "Daft Punk",
+   "artists": [
+    "Daft Punk"
+   ],
+   "album": "Human After All",
+   "year": 2005,
+   "genre": "Electronic",
+   "subgenre": "House",
+   "moods": [
+    "energetic",
+    "party"
+   ],
+   "language": "en",
+   "energy": 0.97,
+   "danceability": 1.0,
+   "bpm": 128,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 175.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/27912f36d7.m4a",
+   "cover": "library/covers/27912f36d7.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:04:20Z",
+   "mime": "audio/mp4",
+   "size": 2845192,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:R5uHYAIkzgU",
+   "story": "library/stories/27912f36d7.jpg"
+  },
+  {
+   "id": "c80018b845",
+   "title": "Instant Crush",
+   "artist": "Daft Punk, Julian Casablancas",
+   "artists": [
+    "Daft Punk",
+    "Julian Casablancas"
+   ],
+   "album": "Random Access Memories",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 110,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 337.56,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c80018b845.m4a",
+   "cover": "library/covers/c80018b845.jpg",
+   "color": "#385157",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:04:11Z",
+   "mime": "audio/mp4",
+   "size": 5461126,
+   "storage": "release",
+   "lufs": -10.6,
+   "gain": -3.4,
+   "via": "audio",
+   "fileKey": "yt:khnokW3Mw24",
+   "story": "library/stories/c80018b845.jpg"
+  },
+  {
+   "id": "c1bcbb9034",
+   "title": "Get Lucky",
+   "artist": "Daft Punk, Pharrell Williams, Nile Rodgers, Pharrell Williams and Nile Rodgers",
+   "artists": [
+    "Daft Punk",
+    "Pharrell Williams",
+    "Nile Rodgers",
+    "Pharrell Williams and Nile Rodgers"
+   ],
+   "album": "Random Access Memories",
+   "year": 2013,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": 116,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 369.63,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/c1bcbb9034.m4a",
+   "cover": "library/covers/c1bcbb9034.jpg",
+   "color": "#385157",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:04:02Z",
+   "mime": "audio/mp4",
+   "size": 5979739,
+   "storage": "release",
+   "lufs": -10.9,
+   "gain": -3.1,
+   "via": "audio",
+   "fileKey": "yt:4D7u5KF7SP8",
+   "story": "library/stories/c1bcbb9034.jpg"
+  },
+  {
+   "id": "bfd2fcd0e1",
+   "title": "Something About Us",
+   "artist": "Daft Punk",
+   "artists": [
+    "Daft Punk"
+   ],
+   "album": "Discovery",
+   "year": 2001,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.67,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/bfd2fcd0e1.m4a",
+   "cover": "library/covers/bfd2fcd0e1.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:03:53Z",
+   "mime": "audio/mp4",
+   "size": 3764472,
+   "storage": "release",
+   "lufs": -14.0,
+   "gain": 0.0,
+   "via": "audio",
+   "fileKey": "yt:URzOGF_QGls",
+   "story": "library/stories/bfd2fcd0e1.jpg"
+  },
+  {
+   "id": "9308e15bec",
+   "title": "Digital Love",
+   "artist": "Daft Punk",
+   "artists": [
+    "Daft Punk"
+   ],
+   "album": "Discovery",
+   "year": 2001,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 301.37,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/9308e15bec.m4a",
+   "cover": "library/covers/9308e15bec.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:03:44Z",
+   "mime": "audio/mp4",
+   "size": 4875631,
+   "storage": "release",
+   "lufs": -12.2,
+   "gain": -1.8,
+   "via": "audio",
+   "fileKey": "yt:Smi8vAbm_8o",
+   "story": "library/stories/9308e15bec.jpg"
+  },
+  {
+   "id": "82914b1f25",
+   "title": "Around the World",
+   "artist": "Daft Punk",
+   "artists": [
+    "Daft Punk"
+   ],
+   "album": "Homework",
+   "year": 1997,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.9,
+   "danceability": 0.95,
+   "bpm": 121,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 429.53,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/82914b1f25.m4a",
+   "cover": "library/covers/82914b1f25.jpg",
+   "color": "#825452",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:03:35Z",
+   "mime": "audio/mp4",
+   "size": 6948509,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "yt:Jb6gcoR266U",
+   "story": "library/stories/82914b1f25.jpg"
+  },
+  {
+   "id": "84213ddba8",
+   "title": "Harder, Better, Faster, Stronger",
+   "artist": "Daft Punk",
+   "artists": [
+    "Daft Punk"
+   ],
+   "album": "Discovery",
+   "year": 2001,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "motivational",
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 226.41,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/84213ddba8.m4a",
+   "cover": "library/covers/84213ddba8.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:03:26Z",
+   "mime": "audio/mp4",
+   "size": 3663471,
+   "storage": "release",
+   "lufs": -12.1,
+   "gain": -1.9,
+   "via": "audio",
+   "fileKey": "yt:JhulBGMA7G4",
+   "story": "library/stories/84213ddba8.jpg"
+  },
+  {
+   "id": "378826a5c7",
+   "title": "One More Time",
+   "artist": "Daft Punk",
+   "artists": [
+    "Daft Punk"
+   ],
+   "album": "Discovery",
+   "year": 2000,
+   "genre": "Dance",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 1.0,
+   "danceability": 1.0,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 320.36,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/378826a5c7.m4a",
+   "cover": "library/covers/378826a5c7.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:03:17Z",
+   "mime": "audio/mp4",
+   "size": 5182807,
+   "storage": "release",
+   "lufs": -12.5,
+   "gain": -1.5,
+   "via": "audio",
+   "fileKey": "yt:fa5IWHDbftI",
+   "story": "library/stories/378826a5c7.jpg"
+  },
+  {
+   "id": "62c6cfcf5d",
+   "title": "You Give Me Something",
+   "artist": "Jamiroquai",
+   "artists": [
+    "Jamiroquai"
+   ],
+   "album": "A Funk Odyssey",
+   "year": 2001,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "motivational",
+    "romantic",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.6,
+   "danceability": 0.65,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 199.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/62c6cfcf5d.m4a",
+   "cover": "library/covers/62c6cfcf5d.jpg",
+   "color": "#21809c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:03:08Z",
+   "mime": "audio/mp4",
+   "size": 3229739,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "yt:7yUWrNbP144",
+   "story": "library/stories/62c6cfcf5d.jpg"
+  },
+  {
+   "id": "fd9abd34cf",
+   "title": "Alright",
+   "artist": "Jamiroquai",
+   "artists": [
+    "Jamiroquai"
+   ],
+   "album": "Travelling Without Moving (20th Anniversary Edition) [2016 Remaster]",
+   "year": 1996,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "motivational",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 263.92,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/fd9abd34cf.m4a",
+   "cover": "library/covers/fd9abd34cf.jpg",
+   "color": "#a3943f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:02:59Z",
+   "mime": "audio/mp4",
+   "size": 4270264,
+   "storage": "release",
+   "lufs": -9.8,
+   "gain": -4.2,
+   "via": "audio",
+   "fileKey": "yt:5YbfGwuh570",
+   "story": "library/stories/fd9abd34cf.jpg"
+  },
+  {
+   "id": "e9e63028c8",
+   "title": "Love Foolosophy",
+   "artist": "Jamiroquai",
+   "artists": [
+    "Jamiroquai"
+   ],
+   "album": "High Times: Singles 1992-2006 (Deluxe Edition) [2006 Remaster]",
+   "year": 2002,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 225.81,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e9e63028c8.m4a",
+   "cover": "library/covers/e9e63028c8.jpg",
+   "color": "#7b716a",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:02:50Z",
+   "mime": "audio/mp4",
+   "size": 3652983,
+   "storage": "release",
+   "lufs": -9.3,
+   "gain": -4.7,
+   "via": "audio",
+   "fileKey": "yt:oMk1wBPiUIo",
+   "story": "library/stories/e9e63028c8.jpg"
+  },
+  {
+   "id": "094c973eee",
+   "title": "Space Cowboy",
+   "artist": "Jamiroquai",
+   "artists": [
+    "Jamiroquai"
+   ],
+   "album": "The Return of the Space Cowboy (Remastered)",
+   "year": 1994,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 111,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 386.97,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/094c973eee.m4a",
+   "cover": "library/covers/094c973eee.jpg",
+   "color": "#7d776d",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:02:41Z",
+   "mime": "audio/mp4",
+   "size": 6260244,
+   "storage": "release",
+   "lufs": -8.8,
+   "gain": -5.2,
+   "via": "audio",
+   "fileKey": "yt:haRHXaphJpU",
+   "story": "library/stories/094c973eee.jpg"
+  },
+  {
+   "id": "d605471810",
+   "title": "Seven Days in Sunny June",
+   "artist": "Jamiroquai",
+   "artists": [
+    "Jamiroquai"
+   ],
+   "album": "Dynamite",
+   "year": 2005,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "nostalgic",
+    "motivational"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 237.87,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d605471810.m4a",
+   "cover": "library/covers/d605471810.jpg",
+   "color": "#7e8181",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:02:30Z",
+   "mime": "audio/mp4",
+   "size": 3848782,
+   "storage": "release",
+   "lufs": -9.0,
+   "gain": -5.0,
+   "via": "audio",
+   "fileKey": "yt:m-YcRkOQh2s",
+   "story": "library/stories/d605471810.jpg"
+  },
+  {
+   "id": "5ee97b82a5",
+   "title": "Little L",
+   "artist": "Jamiroquai",
+   "artists": [
+    "Jamiroquai"
+   ],
+   "album": "A Funk Odyssey",
+   "year": 2001,
+   "genre": "R&B",
+   "subgenre": "R&B/Soul",
+   "moods": [
+    "romantic",
+    "motivational",
+    "dreamy"
+   ],
+   "language": "en",
+   "energy": 0.5,
+   "danceability": 0.55,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 295.4,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/5ee97b82a5.m4a",
+   "cover": "library/covers/5ee97b82a5.jpg",
+   "color": "#21809c",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:02:19Z",
+   "mime": "audio/mp4",
+   "size": 4779123,
+   "storage": "release",
+   "lufs": -7.6,
+   "gain": -6.4,
+   "via": "audio",
+   "fileKey": "yt:GbxbDeMC0BE",
+   "story": "library/stories/5ee97b82a5.jpg"
+  },
+  {
+   "id": "4870c04888",
+   "title": "Deeper Underground (Full Version)",
+   "artist": "Jamiroquai",
+   "artists": [
+    "Jamiroquai"
+   ],
+   "album": "Synkronized",
+   "year": 1998,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 286.21,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4870c04888.m4a",
+   "cover": "library/covers/4870c04888.jpg",
+   "color": "#00008f",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes"
+   ],
+   "tg": {
+    "msgs": []
+   },
+   "addedAt": "2026-12-04T09:02:07Z",
+   "mime": "audio/mp4",
+   "size": 4630463,
+   "storage": "release",
+   "lufs": -9.7,
+   "gain": -4.3,
+   "via": "audio",
+   "fileKey": "yt:QjcA2xSH25Y",
+   "story": "library/stories/4870c04888.jpg"
+  },
   {
    "id": "caf4e3b175",
    "title": "Canned Heat",
