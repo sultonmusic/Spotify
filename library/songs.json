@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T07:32:14Z",
- "count": 2643,
+ "updatedAt": "2026-12-04T07:55:02Z",
+ "count": 2642,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -6280,7 +6280,24 @@
    "albums": 72,
    "ytPhotoChecked": "2026-11-27T08:19:56Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCm3ai8dGs4olHioc_xL3IXA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCm3ai8dGs4olHioc_xL3IXA",
+   "bioChecked": "2026-12-04T07:51:58Z",
+   "bio": {
+    "en": "Sean Michael Leonard Anderson, known professionally as Big Sean, is an American rapper. He met Kanye West as a teenager, and signed with his record label GOOD Music, an imprint of Def Jam Recordings in 2007. He gained popularity following the release of his third mixtape, Finally Famous Vol. 3: Big (2010). His first two studio albums, Finally Famous (2011) and Hall of Fame (2013), both peaked at number three on the Billboard 200 and spawned the Billboard Hot 100-top 40 singles \"My Last\", \"Marvin & Chardonnay\", \"Dance (Ass)\", and \"Beware\".",
+    "ru": "Шон Майкл-Леонард А́ндерсон — американский рэпер и автор песен. В 2007 году Биг Шон подписал контракт с лейблом Канье Уэста GOOD Music, в 2008 году с Def Jam Recordings и в 2014 году с компанией Jay-Z Roc Nation.",
+    "uz": "Shon Maykl Leonard Anderson, professional darajada Big Shon nomi bilan tanilgan, amerikalik repper. U Kanye Uest bilan o'smirlik chog'ida tanishgan va 2007 yilda Def Jam Recordings nashriyotining GOOD Music rekord yorlig'i bilan shartnoma tuzgan. U o'zining uchinchi mikstaypi \"Nihoyat Mashhur jild\" chiqqandan keyin mashhurlikka erishdi. 3: Katta (2010). Uning birinchi ikkita studiyaviy albomi, Nihoyat Famous (2011) va Hall of Fame (2013), ikkalasi ham Billboard 200 ro'yxatida uchinchi o'rinni egalladi va Billboard Hot 100-ning eng yaxshi 40 singllari \"My Last\", \"Marvin & Chardonnay\", \"Dance (Eshak)\" va \"Ehtiyot bo'ling\"."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Big_Sean",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%B3_%D0%A8%D0%BE%D0%BD"
+   },
+   "desc": {
+    "en": "American rapper (born 1988)",
+    "ru": "американский рэпер"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Ariana Grande": {
    "aliases": [],
@@ -6297,7 +6314,23 @@
    "albums": 71,
    "ytPhotoChecked": "2026-11-27T08:19:57Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC0076UMUgEng8HORUw_MYHA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC0076UMUgEng8HORUw_MYHA",
+   "bioChecked": "2026-12-04T07:52:00Z",
+   "bio": {
+    "en": "Ariana Grande-Butera is an American singer, songwriter, and actress. Known for her four-octave vocal range, which extends into the whistle register, she is an influential figure in popular music. Publications such as Rolling Stone and Billboard have deemed Grande one of the greatest artists in history, while Time included her on its list of the world's 100 most influential people in 2016 and 2019.",
+    "ru": "Ариа́на Гра́нде-Буте́ра — американская певица, автор песен и актриса. Обладательница четырёхоктавного вокального диапазона, охватывающего свистковый регистр, она считается одной из наиболее заметных фигур современной поп-музыки. Издания Rolling Stone и Billboard относят Гранде к числу величайших артистов в истории, а журнал Time включал её в список ста самых влиятельных людей мира в 2016 и 2019 годах.",
+    "uz": "Ariana Grande-Butera amerikalik qoʻshiqchi va aktrisadir. U oʻz karyerasi davomida koʻplab yutuqlarga, jumladan ikki marta Grammy mukofotiga, bir marta Brit mukofotiga, ikki marta Billboard Music Awardsga, uch marta American Music Awards va toʻqqiz marta MTV Video Music Awardsga loyiq topilgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Ariana_Grande",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%BD%D0%B4%D0%B5%2C_%D0%90%D1%80%D0%B8%D0%B0%D0%BD%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Ariana_Grande"
+   },
+   "desc": {
+    "en": "American musician and actress (b. 1993)",
+    "ru": "американская певица и актриса",
+    "uz": "amerikalik qoʻshiqchi va aktrisa"
+   }
   },
   "Nicki Minaj": {
    "aliases": [],
@@ -6312,7 +6345,22 @@
    "albums": 97,
    "ytPhotoChecked": "2026-11-27T08:19:58Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCTTcTeAszDGxALRSMkJH9FQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCTTcTeAszDGxALRSMkJH9FQ",
+   "bioChecked": "2026-12-04T07:52:02Z",
+   "bio": {
+    "en": "Onika Tanya Maraj-Petty, known professionally as Nicki Minaj, is a Trinidadian rapper, singer, and songwriter. Regarded as the \"Queen of Rap\" and one of the most influential rappers of all time, she is noted for her dynamic rap flow, witty lyrics, musical versatility, and alter egos, and is credited as a driving force in the mainstream resurgence of female rap since the 2010s.",
+    "ru": "О́ника Та́ня Мара́ж-Пе́тти, известная под псевдонимом Ни́ки Мина́ж — тринидадская певица, рэперша, автор песен и актриса. Заметил талант молодой девушки Лил Уэйн, который, услышав микстейпы Playtime Is Over, Sucka Free и Beam Me Up Scotty заключил с ней контракт от имени своего лейбла Young Money Entertainment в августе 2009 года.",
+    "uz": "Onika Tanya Maraj, koʻpincha Niki Minaj nomi bilan tanilgan rap ijrochisi. Aynan Lil Ueyn uni kashf etgan, uning Playtime Is Over, Sucka Free va Beam Me Up Scotty mixtaplarini eshitgan va Nikki Minajni 2009-yil avgust oyida Young Money Entertainment kompaniyasi bilan imzolagan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Nicki_Minaj",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BD%D0%B0%D0%B6%2C_%D0%9D%D0%B8%D0%BA%D0%B8",
+    "uz": "https://uz.wikipedia.org/wiki/Nicki_Minaj"
+   },
+   "desc": {
+    "en": "Trinidadian rapper and singer-songwriter (born 1982)",
+    "ru": "тринидадская певица, рэперша, автор песен и актриса"
+   }
   },
   "Iggy Azalea": {
    "aliases": [],
@@ -9915,7 +9963,8 @@
    "image": "library/artists/endshpil-yt.jpg",
    "color": "#a47e53",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCMRoaoevNX-sOL6Ge8S_RZg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCMRoaoevNX-sOL6Ge8S_RZg",
+   "checked": "2026-12-04T07:51:38Z"
   },
   "Рем Дигга": {
    "aliases": [],
@@ -9934,12 +9983,17 @@
   },
   "MiyaGi & Эндшпиль": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-01T02:53:51Z",
    "image": "library/artists/miyagi-and-endshpil-yt.jpg",
    "color": "#653635",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC4nFs7Oo-VsL85Twb_XklCA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC4nFs7Oo-VsL85Twb_XklCA",
+   "checked": "2026-12-04T07:51:39Z",
+   "verifiedAt": "2026-12-04T07:51:40Z",
+   "deezerId": 11028668,
+   "deezer": "https://www.deezer.com/artist/11028668",
+   "fans": 351529
   },
   "Andy Panda": {
    "aliases": [],
@@ -9991,12 +10045,14 @@
   "Bombastic _": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:55Z"
+   "ytPhotoChecked": "2026-12-01T02:53:55Z",
+   "checked": "2026-12-04T07:51:40Z"
   },
   "Andy Panda Привычка😍( музыка для души": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:56Z"
+   "ytPhotoChecked": "2026-12-01T02:53:56Z",
+   "checked": "2026-12-04T07:51:40Z"
   },
   "Castle": {
    "aliases": [],
@@ -10016,12 +10072,14 @@
   "Просто говоря": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:58Z"
+   "ytPhotoChecked": "2026-12-01T02:53:58Z",
+   "checked": "2026-12-04T07:51:41Z"
   },
   "ANDY.Vidual": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:58Z"
+   "ytPhotoChecked": "2026-12-01T02:53:58Z",
+   "checked": "2026-12-04T07:51:41Z"
   },
   "Dmitry Devyatkin": {
    "aliases": [],
@@ -15302,12 +15360,15 @@
    "itunesId": 178834,
    "deezer": "https://www.deezer.com/artist/4762",
    "apple": "https://music.apple.com/us/artist/bruce-springsteen/178834",
-   "image": "library/artists/bruce-springsteen.jpg",
-   "color": "#9e7761",
+   "image": "library/artists/bruce-springsteen-yt.jpg",
+   "color": "#885b46",
    "checked": "2026-12-04T07:06:23Z",
    "verifiedAt": "2026-12-04T07:06:23Z",
    "fans": 1831001,
-   "albums": 96
+   "albums": 96,
+   "ytPhotoChecked": "2026-12-04T07:51:42Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCyFqJ_5TyAeTD7rHpLikbKQ"
   },
   "The Doors": {
    "aliases": [],
@@ -15316,12 +15377,15 @@
    "itunesId": 1248588,
    "deezer": "https://www.deezer.com/artist/847",
    "apple": "https://music.apple.com/us/artist/the-doors/1248588",
-   "image": "library/artists/the-doors.jpg",
-   "color": "#808080",
+   "image": "library/artists/the-doors-yt.jpg",
+   "color": "#9c7662",
    "checked": "2026-12-04T07:10:10Z",
    "verifiedAt": "2026-12-04T07:10:10Z",
    "fans": 3820796,
-   "albums": 56
+   "albums": 56,
+   "ytPhotoChecked": "2026-12-04T07:51:43Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCdx4iSJpg33jNmd9auQT04Q"
   },
   "The Jimi Hendrix Experience": {
    "aliases": [],
@@ -15329,7 +15393,8 @@
    "itunesId": 62819,
    "apple": "https://music.apple.com/us/artist/the-jimi-hendrix-experience/62819",
    "checked": "2026-12-04T07:12:48Z",
-   "verifiedAt": "2026-12-04T07:12:48Z"
+   "verifiedAt": "2026-12-04T07:12:48Z",
+   "ytPhotoChecked": "2026-12-04T07:51:44Z"
   },
   "Jimi Hendrix": {
    "aliases": [],
@@ -15338,24 +15403,30 @@
    "itunesId": 62852,
    "deezer": "https://www.deezer.com/artist/849",
    "apple": "https://music.apple.com/us/artist/jimi-hendrix/62852",
-   "image": "library/artists/jimi-hendrix.jpg",
-   "color": "#421d72",
+   "image": "library/artists/jimi-hendrix-yt.jpg",
+   "color": "#303c5f",
    "checked": "2026-12-04T07:14:43Z",
    "verifiedAt": "2026-12-04T07:14:43Z",
    "fans": 4276235,
-   "albums": 46
+   "albums": 46,
+   "ytPhotoChecked": "2026-12-04T07:51:45Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC5NwXf8hOgZgInaYiOCZmUg"
   },
   "Led Zeppelin": {
    "aliases": [],
    "verified": true,
    "deezerId": 848,
    "deezer": "https://www.deezer.com/artist/848",
-   "image": "library/artists/led-zeppelin.jpg",
-   "color": "#6a6a6a",
+   "image": "library/artists/led-zeppelin-yt.jpg",
+   "color": "#5d5f59",
    "checked": "2026-12-04T07:15:58Z",
    "verifiedAt": "2026-12-04T07:15:58Z",
    "fans": 5566979,
-   "albums": 30
+   "albums": 30,
+   "ytPhotoChecked": "2026-12-04T07:51:46Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCYtap7ujIPaxTS2iCDoMi3g"
   },
   "Black Sabbath": {
    "aliases": [],
@@ -15364,16 +15435,20 @@
    "itunesId": 165907,
    "deezer": "https://www.deezer.com/artist/647",
    "apple": "https://music.apple.com/us/artist/black-sabbath/165907",
-   "image": "library/artists/black-sabbath.jpg",
-   "color": "#645e58",
+   "image": "library/artists/black-sabbath-yt.jpg",
+   "color": "#8f0000",
    "checked": "2026-12-04T07:18:07Z",
    "verifiedAt": "2026-12-04T07:18:07Z",
    "fans": 3050669,
-   "albums": 64
+   "albums": 64,
+   "ytPhotoChecked": "2026-12-04T07:51:47Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCLCELUuoHbkUxZ9EMHTYebg"
   },
   "Black Sabbitch": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-04T07:51:48Z"
   },
   "Deep Purple": {
    "aliases": [],
@@ -15382,12 +15457,15 @@
    "itunesId": 135532,
    "deezer": "https://www.deezer.com/artist/864",
    "apple": "https://music.apple.com/us/artist/deep-purple/135532",
-   "image": "library/artists/deep-purple.jpg",
-   "color": "#24366b",
+   "image": "library/artists/deep-purple-yt.jpg",
+   "color": "#91796e",
    "checked": "2026-12-04T07:21:54Z",
    "verifiedAt": "2026-12-04T07:21:54Z",
    "fans": 2030717,
-   "albums": 102
+   "albums": 102,
+   "ytPhotoChecked": "2026-12-04T07:51:48Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCoPZoa-KzZQRxspnRGZTx7A"
   },
   "Guns N' Roses": {
    "aliases": [],
@@ -15396,12 +15474,15 @@
    "itunesId": 106621,
    "deezer": "https://www.deezer.com/artist/663",
    "apple": "https://music.apple.com/us/artist/guns-n-roses/106621",
-   "image": "library/artists/guns-n-roses.jpg",
-   "color": "#a32008",
+   "image": "library/artists/guns-n-roses-yt.jpg",
+   "color": "#888277",
    "checked": "2026-12-04T07:25:17Z",
    "verifiedAt": "2026-12-04T07:25:17Z",
    "fans": 8647085,
-   "albums": 24
+   "albums": 24,
+   "ytPhotoChecked": "2026-12-04T07:51:49Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCSLbbBoUqpin6BE34whSOvA"
   },
   "AC": {
    "aliases": [],
@@ -15410,20 +15491,33 @@
    "itunesId": 5040714,
    "deezer": "https://www.deezer.com/artist/115",
    "apple": "https://music.apple.com/us/artist/ac-dc/5040714",
-   "image": "library/artists/ac.jpg",
-   "color": "#474747",
+   "image": "library/artists/ac-yt.jpg",
+   "color": "#7e3516",
    "checked": "2026-12-04T07:27:09Z",
    "verifiedAt": "2026-12-04T07:27:09Z",
    "fans": 9991611,
-   "albums": 27
+   "albums": 27,
+   "ytPhotoChecked": "2026-12-04T07:51:50Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCo2eYT3oCdK2voSq42DBuHg"
   },
   "DC": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-04T07:51:51Z",
+   "image": "library/artists/dc-yt.jpg",
+   "color": "#766f6c",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCPiUDtTGz79CKQQGoFh4oVQ"
   },
   "AC/DC": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-04T07:51:52Z",
+   "image": "library/artists/ac-dc-yt.jpg",
+   "color": "#7f7f7f",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCVm4YdI3hobkwsHTTOMVJKg"
   },
   "Nirvana": {
    "aliases": [],
@@ -15432,12 +15526,15 @@
    "itunesId": 112018,
    "deezer": "https://www.deezer.com/artist/415",
    "apple": "https://music.apple.com/us/artist/nirvana/112018",
-   "image": "library/artists/nirvana.jpg",
-   "color": "#777777",
+   "image": "library/artists/nirvana-yt.jpg",
+   "color": "#808080",
    "checked": "2026-12-04T07:28:42Z",
    "verifiedAt": "2026-12-04T07:28:42Z",
    "fans": 10126203,
-   "albums": 26
+   "albums": 26,
+   "ytPhotoChecked": "2026-12-04T07:51:53Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCrPe3hLA51968GwxHSZ1llw"
   },
   "Pearl Jam": {
    "aliases": [],
@@ -15446,12 +15543,15 @@
    "itunesId": 467464,
    "deezer": "https://www.deezer.com/artist/1319",
    "apple": "https://music.apple.com/us/artist/pearl-jam/467464",
-   "image": "library/artists/pearl-jam.jpg",
-   "color": "#374258",
+   "image": "library/artists/pearl-jam-yt.jpg",
+   "color": "#807774",
    "checked": "2026-12-04T07:31:17Z",
    "verifiedAt": "2026-12-04T07:31:17Z",
    "fans": 3560234,
-   "albums": 41
+   "albums": 41,
+   "ytPhotoChecked": "2026-12-04T07:51:54Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCI1tnOMUhNh2QiHTpMrPDbw"
   }
  },
  "songs": [
@@ -82492,51 +82592,6 @@
    "via": "audio",
    "fileKey": "yt:hMauJYpzEAA",
    "story": "library/stories/7c8f4498a9.jpg"
-  },
-  {
-   "id": "dff459227d",
-   "title": "MUHABBAT",
-   "artist": "Yulduz Usmonova",
-   "artists": [
-    "Yulduz Usmonova"
-   ],
-   "album": "MUHABBAT (2022)",
-   "year": 2022,
-   "genre": "Pop",
-   "subgenre": null,
-   "moods": [
-    "happy",
-    "romantic"
-   ],
-   "language": "uz",
-   "energy": 0.65,
-   "danceability": 0.7,
-   "bpm": null,
-   "tags": [],
-   "description": null,
-   "explicit": false,
-   "duration": 516.53,
-   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/dff459227d.m4a",
-   "cover": "library/covers/dff459227d.jpg",
-   "color": "#7e7472",
-   "lyrics": "synced",
-   "confidence": 0.95,
-   "sources": [
-    "deezer",
-    "itunes"
-   ],
-   "tg": {
-    "msgs": []
-   },
-   "addedAt": "2026-11-30T13:23:27Z",
-   "mime": "audio/mp4",
-   "size": 8354848,
-   "storage": "release",
-   "lufs": -8.1,
-   "gain": -5.9,
-   "via": "audio",
-   "fileKey": "yt:O82dCWrY5GQ",
-   "story": "library/stories/dff459227d.jpg"
   },
   {
    "id": "bd4c4260b6",
