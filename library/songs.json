@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T10:30:36Z",
+ "updatedAt": "2026-12-04T18:33:18Z",
  "count": 3214,
  "site": {
   "admins": [
@@ -6461,7 +6461,23 @@
    "albums": 14,
    "ytPhotoChecked": "2026-11-27T08:20:05Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC3Q_uTsHI_ygfSvEzjvSLKA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC3Q_uTsHI_ygfSvEzjvSLKA",
+   "bioChecked": "2026-12-04T18:30:12Z",
+   "bio": {
+    "en": "Colby O'Donis Colón is an American singer. He is best known for his guest appearance on Lady Gaga's 2008 single \"Just Dance\" which peaked atop the Billboard Hot 100, spent over 11 months on the chart, and received diamond certification by the Recording Industry Association of America (RIAA). Due to label conflicts, Senegalese-American singer Akon was unable to perform on the song and recruited O'Donis to do so; O'Donis was Lady Gaga's labelmate on Akon's KonLive Distribution label, to which he signed in 2007.",
+    "ru": "Ко́лби О’До́нис Ко́лон — американский певец, автор песен, продюсер и гитарист. В 2008 году он представил свой дебютный альбом Colby O, а его сингл «What You Got», записанный вместе с Эйконом, достиг № 14 в Billboard Hot 100. Он участвовал в записи трека «Just Dance» известной американской певицы Леди Гаги. Сингл занимал первые места на Billboard Hot 100 почти 12 месяцев. Через три года отдыха он представил свою новую песню «Lean» 12 августа 2013 года под псевдонимом О’Донис. В 2013 году вышел его второй студийный альбом Start Over.",
+    "uz": "Colby O'Donis Colon - amerikalik qo'shiqchi. U Ledi Gaganing 2008-yilda Billboard Hot 100 reytingida eng yuqori cho‘qqiga chiqqan “Just Dance” singlida mehmon sifatida tanilgan, chartda 11 oydan ortiq vaqt o‘tkazgan va Amerika Yozuv sanoati assotsiatsiyasi (RIAA) tomonidan olmos sertifikatini olgan. Yorliqdagi mojarolar tufayli senegallik amerikalik qo'shiqchi Akon qo'shiqni ijro eta olmadi va buning uchun O'Donisni yolladi; O'Donis 2007 yilda imzolangan Akonning KonLive Distribution yorlig'ida Ledi Gaganing yorlig'i edi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Colby_O'Donis",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9E%E2%80%99%D0%94%D0%BE%D0%BD%D0%B8%D1%81%2C_%D0%9A%D0%BE%D0%BB%D0%B1%D0%B8"
+   },
+   "desc": {
+    "en": "American singer (born 1989)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Elecro Party Inc": {
    "aliases": [],
@@ -6488,7 +6504,22 @@
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCuRNYM6vrIAL-e4RUX26cPg",
    "itunesId": 259398,
-   "apple": "https://music.apple.com/us/artist/christina-aguilera/259398"
+   "apple": "https://music.apple.com/us/artist/christina-aguilera/259398",
+   "bioChecked": "2026-12-04T18:30:14Z",
+   "bio": {
+    "en": "Christina María Aguilera is an American singer, songwriter, actress, and television personality. An influential figure in music, Aguilera is noted for her four-octave vocal range, melismatic singing style, use of the whistle register, and continual reinventions of her image and artistry. Referred to as the \"Voice of a Generation\", she was ranked among the greatest singers of all time by Rolling Stone. Her works have incorporated socially conscious and sexual themes, generating both controversy and critical acclaim.",
+    "ru": "Кристи́на Мари́я Агиле́ра — американская певица, автор песен, танцовщица, актриса, продюсер, телезвезда, филантроп, а также посол доброй воли ООН.",
+    "uz": "Christina María Aguilera amerikalik qoʻshiqchi, qoʻshiqnavis, aktrisa va teleboshlovchidir. „Voice of a Generation“ deb nom olgan Aguilera 1990-yillarning oxirida teen popni qayta jonlantirishga masʼul boʻlgan artistlardan biri oʻlaroq eʼtirof etildi. Aguilera oʻzining vokal qobiliyatidan jinsiy aloqa, feminizm va oiladagi zoʻravonlik kabi mavzularni muhokama qilish uchun foydalandi. U, shuningdek, tez-tez oʻz imidjini qayta kashf etdi, oʻzining behayo va noanʼanaviy koʻrinishi ortidan tanildi. Uning ashulalari ommaviy axborot vositalarida xush qarshilandi va koʻplab bahslarga sabab boʻldi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Christina_Aguilera",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%90%D0%B3%D0%B8%D0%BB%D0%B5%D1%80%D0%B0%2C_%D0%9A%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Christina_Aguilera"
+   },
+   "desc": {
+    "en": "American singer and songwriter (born 1980)",
+    "ru": "американская певица, автор песен, танцовщица, актриса, продюсер, телезвезда, филантроп, посол доброй воли ООН"
+   }
   },
   "Cardi B": {
    "aliases": [],
@@ -6503,7 +6534,24 @@
    "albums": 97,
    "ytPhotoChecked": "2026-11-27T08:20:09Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCoIp9Cj1l7k63B90hFg38Zw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCoIp9Cj1l7k63B90hFg38Zw",
+   "bioChecked": "2026-12-04T18:30:18Z",
+   "bio": {
+    "en": "Belcalis Marlenis Almánzar, known professionally as Cardi B, is an American rapper. Born and raised in New York City, she is known for her energetic rap flow and outspoken lyrics. Since launching her music career in 2016 and releasing her two mixtapes, Cardi B has been credited for elevating the relevance of female rappers in popular music.",
+    "ru": "Карди Би — американская хип-хоп-исполнительница. Родилась и была воспитана в Бронксе, Нью-Йорк. Обрела популярность после публикаций юмористических скетчей в Vine и Instagram. С 2015 по 2017 год была участницей реалити-шоу Love & Hip Hop: New York на канале VH1, уже в то время занимаясь музыкой. После завершения съёмок выпустила два микстейпа — Gangsta Bitch Music, Vol. 1 и Vol. 2.",
+    "uz": "Belcalis Marlenis Almánzar, professional ravishda Cardi B nomi bilan tanilgan, amerikalik repper. Nyu-York shahrida tug'ilib o'sgan u o'zining baquvvat rep oqimi va ochiq so'zlari bilan mashhur. 2016 yilda o'zining musiqiy karerasini boshlagan va ikkita mixtapsini chiqarganidan beri Cardi B mashhur musiqada ayol repperlarning ahamiyatini oshirgani uchun hisoblangan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Cardi_B",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B4%D0%B8_%D0%91%D0%B8"
+   },
+   "desc": {
+    "en": "American rapper (born 1992)",
+    "ru": "американская хип-хоп-исполнительница"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Sandro Cavazza": {
    "aliases": [],
@@ -10245,7 +10293,8 @@
   "Navai -- мне всё равно...бравл і майн": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:12Z"
+   "ytPhotoChecked": "2026-12-01T02:54:12Z",
+   "checked": "2026-12-04T18:29:07Z"
   },
   "BELINGO": {
    "aliases": [],
@@ -10254,7 +10303,8 @@
    "image": "library/artists/belingo-yt.jpg",
    "color": "#a4303f",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCwEXFgLyQ2qFoqLRZRHOKag"
+   "youtubeMusic": "https://music.youtube.com/channel/UCwEXFgLyQ2qFoqLRZRHOKag",
+   "checked": "2026-12-04T18:29:09Z"
   },
   "Баста": {
    "aliases": [],
@@ -10370,12 +10420,14 @@
    "image": "library/artists/guf-yt.jpg",
    "color": "#808080",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCfsg3NNK0eN_cxWxegU8ZEg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCfsg3NNK0eN_cxWxegU8ZEg",
+   "checked": "2026-12-04T18:29:11Z"
   },
   "андрей меньшиков": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:22Z"
+   "ytPhotoChecked": "2026-12-01T02:54:22Z",
+   "checked": "2026-12-04T18:29:11Z"
   },
   "Andro": {
    "aliases": [
@@ -10535,7 +10587,8 @@
    "image": "library/artists/music-moments-yt.jpg",
    "color": "#71421e",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCL64Mf2jv0UiJqWwHYKDOvA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCL64Mf2jv0UiJqWwHYKDOvA",
+   "checked": "2026-12-04T18:29:13Z"
   },
   "Руки Вверх": {
    "aliases": [
@@ -10559,7 +10612,8 @@
   "ZZR MEDIA": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:36Z"
+   "ytPhotoChecked": "2026-12-01T02:54:36Z",
+   "checked": "2026-12-04T18:29:14Z"
   },
   "ben benov": {
    "aliases": [],
@@ -16372,12 +16426,15 @@
    "itunesId": 22677,
    "deezer": "https://www.deezer.com/artist/199",
    "apple": "https://music.apple.com/us/artist/bonnie-raitt/22677",
-   "image": "library/artists/bonnie-raitt.jpg",
-   "color": "#897a5f",
+   "image": "library/artists/bonnie-raitt-yt.jpg",
+   "color": "#88795e",
    "checked": "2026-12-04T09:34:01Z",
    "verifiedAt": "2026-12-04T09:34:01Z",
    "fans": 45550,
-   "albums": 33
+   "albums": 33,
+   "ytPhotoChecked": "2026-12-04T18:29:15Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCt3dWNI94rZKmfzuwZyD5Fw"
   },
   "Shania Twain": {
    "aliases": [],
@@ -16386,24 +16443,30 @@
    "itunesId": 129974,
    "deezer": "https://www.deezer.com/artist/3134",
    "apple": "https://music.apple.com/us/artist/shania-twain/129974",
-   "image": "library/artists/shania-twain.jpg",
-   "color": "#8a7e6d",
+   "image": "library/artists/shania-twain-yt.jpg",
+   "color": "#c66339",
    "checked": "2026-12-04T09:35:44Z",
    "verifiedAt": "2026-12-04T09:35:44Z",
    "fans": 954953,
-   "albums": 61
+   "albums": 61,
+   "ytPhotoChecked": "2026-12-04T18:29:16Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC3H5SQg6oJnxeolvQk6ABWA"
   },
   "Bryan White": {
    "aliases": [],
    "verified": true,
    "deezerId": 249253,
    "deezer": "https://www.deezer.com/artist/249253",
-   "image": "library/artists/bryan-white.jpg",
-   "color": "#00008f",
+   "image": "library/artists/bryan-white-yt.jpg",
+   "color": "#04278b",
    "checked": "2026-12-04T09:36:21Z",
    "verifiedAt": "2026-12-04T09:36:21Z",
    "fans": 2782,
-   "albums": 33
+   "albums": 33,
+   "ytPhotoChecked": "2026-12-04T18:29:18Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCyZ-nLRM0uUXz9K04XwERFw"
   },
   "Faith Hill": {
    "aliases": [],
@@ -16412,12 +16475,15 @@
    "itunesId": 168620,
    "deezer": "https://www.deezer.com/artist/1459",
    "apple": "https://music.apple.com/us/artist/faith-hill/168620",
-   "image": "library/artists/faith-hill.jpg",
-   "color": "#b5854a",
+   "image": "library/artists/faith-hill-yt.jpg",
+   "color": "#936f3f",
    "checked": "2026-12-04T09:37:37Z",
    "verifiedAt": "2026-12-04T09:37:37Z",
    "fans": 187180,
-   "albums": 15
+   "albums": 15,
+   "ytPhotoChecked": "2026-12-04T18:29:19Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCiYz468hinIFtTokZ54pQ_g"
   },
   "Tim McGraw": {
    "aliases": [],
@@ -16426,26 +16492,32 @@
    "itunesId": 3496236,
    "deezer": "https://www.deezer.com/artist/333",
    "apple": "https://music.apple.com/us/artist/tim-mcgraw/3496236",
-   "image": "library/artists/tim-mcgraw.jpg",
-   "color": "#174f77",
+   "image": "library/artists/tim-mcgraw-yt.jpg",
+   "color": "#166189",
    "checked": "2026-12-04T09:39:13Z",
    "verifiedAt": "2026-12-04T09:39:13Z",
    "fans": 380769,
-   "albums": 46
+   "albums": 46,
+   "ytPhotoChecked": "2026-12-04T18:29:21Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC9UQ96xNXcV6DUiBlJRTvjA"
   },
   "Keith Urban": {
    "aliases": [],
    "verified": true,
    "deezerId": 3249,
    "deezer": "https://www.deezer.com/artist/3249",
-   "image": "library/artists/keith-urban.jpg",
-   "color": "#5a4735",
+   "image": "library/artists/keith-urban-yt.jpg",
+   "color": "#886950",
    "checked": "2026-12-04T09:40:39Z",
    "verifiedAt": "2026-12-04T09:40:39Z",
    "fans": 399855,
    "albums": 61,
    "itunesId": 549836,
-   "apple": "https://music.apple.com/us/artist/keith-urban/549836"
+   "apple": "https://music.apple.com/us/artist/keith-urban/549836",
+   "ytPhotoChecked": "2026-12-04T18:29:22Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC9yy7XoW6jmzZd0lD2yiEOQ"
   },
   "The Karaoke Crew": {
    "aliases": [],
@@ -16457,7 +16529,8 @@
    "checked": "2026-12-04T09:41:03Z",
    "verifiedAt": "2026-12-04T09:41:03Z",
    "fans": 204,
-   "albums": 498
+   "albums": 498,
+   "ytPhotoChecked": "2026-12-04T18:29:24Z"
   },
   "Garth Brooks Tribute": {
    "aliases": [],
@@ -16466,16 +16539,20 @@
    "itunesId": 79980191,
    "deezer": "https://www.deezer.com/artist/4351425",
    "apple": "https://music.apple.com/us/artist/garth-brooks-tribute/79980191",
-   "image": "library/artists/garth-brooks-tribute.jpg",
+   "image": "library/artists/garth-brooks-tribute-yt.jpg",
    "color": "#8f0047",
    "checked": "2026-12-04T09:41:11Z",
    "verifiedAt": "2026-12-04T09:41:11Z",
    "fans": 70,
-   "albums": 2
+   "albums": 2,
+   "ytPhotoChecked": "2026-12-04T18:29:24Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCZp9dwpG_BAO_5YJATjg-sg"
   },
   "videofundgrube": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-04T18:29:28Z"
   },
   "George Strait": {
    "aliases": [],
@@ -16484,12 +16561,15 @@
    "itunesId": 96353,
    "deezer": "https://www.deezer.com/artist/5235",
    "apple": "https://music.apple.com/us/artist/george-strait/96353",
-   "image": "library/artists/george-strait.jpg",
-   "color": "#2d66d2",
+   "image": "library/artists/george-strait-yt.jpg",
+   "color": "#507e9f",
    "checked": "2026-12-04T09:42:28Z",
    "verifiedAt": "2026-12-04T09:42:28Z",
    "fans": 306949,
-   "albums": 61
+   "albums": 61,
+   "ytPhotoChecked": "2026-12-04T18:29:29Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC4taJzeu74geUcYdnENV1Ig"
   },
   "Kenny Rogers": {
    "aliases": [],
@@ -16498,12 +16578,15 @@
    "itunesId": 200498,
    "deezer": "https://www.deezer.com/artist/2735",
    "apple": "https://music.apple.com/us/artist/kenny-rogers/200498",
-   "image": "library/artists/kenny-rogers.jpg",
-   "color": "#a66e59",
+   "image": "library/artists/kenny-rogers-yt.jpg",
+   "color": "#763119",
    "checked": "2026-12-04T09:45:33Z",
    "verifiedAt": "2026-12-04T09:45:33Z",
    "fans": 413060,
-   "albums": 55
+   "albums": 55,
+   "ytPhotoChecked": "2026-12-04T18:29:30Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCbNthr0IgjARcKaDbJAld8A"
   },
   "Dolly Parton": {
    "aliases": [],
@@ -16512,16 +16595,24 @@
    "itunesId": 535066,
    "deezer": "https://www.deezer.com/artist/8741",
    "apple": "https://music.apple.com/us/artist/dolly-parton/535066",
-   "image": "library/artists/dolly-parton.jpg",
-   "color": "#00ffff",
+   "image": "library/artists/dolly-parton-yt.jpg",
+   "color": "#ffff00",
    "checked": "2026-12-04T09:46:23Z",
    "verifiedAt": "2026-12-04T09:46:23Z",
    "fans": 466751,
-   "albums": 147
+   "albums": 147,
+   "ytPhotoChecked": "2026-12-04T18:29:31Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCXJscayh5BT8m2ZVFQSdeVw"
   },
   "The First Edition": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-04T18:29:32Z",
+   "image": "library/artists/the-first-edition-yt.jpg",
+   "color": "#5f7718",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCUhGrDyHPMhGOvfQW2PQZGw"
   },
   "Reba McEntire": {
    "aliases": [],
@@ -16530,36 +16621,45 @@
    "itunesId": 48529,
    "deezer": "https://www.deezer.com/artist/7503",
    "apple": "https://music.apple.com/us/artist/reba-mcentire/48529",
-   "image": "library/artists/reba-mcentire.jpg",
-   "color": "#02228d",
+   "image": "library/artists/reba-mcentire-yt.jpg",
+   "color": "#864824",
    "checked": "2026-12-04T09:47:22Z",
    "verifiedAt": "2026-12-04T09:47:22Z",
    "fans": 150232,
-   "albums": 103
+   "albums": 103,
+   "ytPhotoChecked": "2026-12-04T18:29:33Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCIVG1NkRCFVNWq5bakgCrPg"
   },
   "Linda Davis": {
    "aliases": [],
    "verified": true,
    "deezerId": 186491,
    "deezer": "https://www.deezer.com/artist/186491",
-   "image": "library/artists/linda-davis.jpg",
-   "color": "#aa0235",
+   "image": "library/artists/linda-davis-yt.jpg",
+   "color": "#808080",
    "checked": "2026-12-04T09:47:33Z",
    "verifiedAt": "2026-12-04T09:47:33Z",
    "fans": 418,
-   "albums": 16
+   "albums": 16,
+   "ytPhotoChecked": "2026-12-04T18:29:35Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCgAKKF1SP4S3iaOK3eEs1dw"
   },
   "Vince Gill": {
    "aliases": [],
    "verified": true,
    "deezerId": 12904,
    "deezer": "https://www.deezer.com/artist/12904",
-   "image": "library/artists/vince-gill.jpg",
-   "color": "#7f572f",
+   "image": "library/artists/vince-gill-yt.jpg",
+   "color": "#e68219",
    "checked": "2026-12-04T09:48:39Z",
    "verifiedAt": "2026-12-04T09:48:39Z",
    "fans": 69822,
-   "albums": 53
+   "albums": 53,
+   "ytPhotoChecked": "2026-12-04T18:29:36Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCkqxt2XVEegqnLS6BN0nfEg"
   },
   "Alan Jackson": {
    "aliases": [],
@@ -16568,24 +16668,30 @@
    "itunesId": 16365,
    "deezer": "https://www.deezer.com/artist/517",
    "apple": "https://music.apple.com/us/artist/alan-jackson/16365",
-   "image": "library/artists/alan-jackson.jpg",
-   "color": "#3d5bc2",
+   "image": "library/artists/alan-jackson-yt.jpg",
+   "color": "#8c7268",
    "checked": "2026-12-04T09:48:59Z",
    "verifiedAt": "2026-12-04T09:48:59Z",
    "fans": 473458,
-   "albums": 44
+   "albums": 44,
+   "ytPhotoChecked": "2026-12-04T18:29:37Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC9KL_2sn3_nuCB0l0w8jV5A"
   },
   "Jimmy Buffett": {
    "aliases": [],
    "verified": true,
    "deezerId": 6076,
    "deezer": "https://www.deezer.com/artist/6076",
-   "image": "library/artists/jimmy-buffett.jpg",
-   "color": "#70584f",
+   "image": "library/artists/jimmy-buffett-yt.jpg",
+   "color": "#666666",
    "checked": "2026-12-04T09:49:32Z",
    "verifiedAt": "2026-12-04T09:49:32Z",
    "fans": 24644,
-   "albums": 61
+   "albums": 61,
+   "ytPhotoChecked": "2026-12-04T18:29:39Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCnCXWrwamQh3NAD3g-odPKg"
   },
   "Carrie Underwood": {
    "aliases": [],
@@ -16594,12 +16700,15 @@
    "itunesId": 63399334,
    "deezer": "https://www.deezer.com/artist/4388",
    "apple": "https://music.apple.com/us/artist/carrie-underwood/63399334",
-   "image": "library/artists/carrie-underwood.jpg",
-   "color": "#f6db09",
+   "image": "library/artists/carrie-underwood-yt.jpg",
+   "color": "#f2bf0d",
    "checked": "2026-12-04T09:50:36Z",
    "verifiedAt": "2026-12-04T09:50:36Z",
    "fans": 518343,
-   "albums": 40
+   "albums": 40,
+   "ytPhotoChecked": "2026-12-04T18:29:40Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCOKZ9VMYXV5HlyLMOuoiKlA"
   },
   "Rascal Flatts": {
    "aliases": [],
@@ -16608,12 +16717,15 @@
    "itunesId": 3300203,
    "deezer": "https://www.deezer.com/artist/315",
    "apple": "https://music.apple.com/us/artist/rascal-flatts/3300203",
-   "image": "library/artists/rascal-flatts.jpg",
-   "color": "#f7b708",
+   "image": "library/artists/rascal-flatts-yt.jpg",
+   "color": "#7f6a61",
    "checked": "2026-12-04T09:52:29Z",
    "verifiedAt": "2026-12-04T09:52:29Z",
    "fans": 235902,
-   "albums": 45
+   "albums": 45,
+   "ytPhotoChecked": "2026-12-04T18:29:41Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCJR30XUkNA12XAUwG8Z4YeQ"
   },
   "Chris Stapleton": {
    "aliases": [],
@@ -16622,12 +16734,15 @@
    "itunesId": 1752134,
    "deezer": "https://www.deezer.com/artist/343290",
    "apple": "https://music.apple.com/us/artist/chris-stapleton/1752134",
-   "image": "library/artists/chris-stapleton.jpg",
-   "color": "#767676",
+   "image": "library/artists/chris-stapleton-yt.jpg",
+   "color": "#474747",
    "checked": "2026-12-04T09:55:43Z",
    "verifiedAt": "2026-12-04T09:55:43Z",
    "fans": 332919,
-   "albums": 26
+   "albums": 26,
+   "ytPhotoChecked": "2026-12-04T18:29:42Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCEBTD8bc2J7wG7Fqhss7Jow"
   },
   "John Denver": {
    "aliases": [],
@@ -16636,24 +16751,30 @@
    "itunesId": 208469,
    "deezer": "https://www.deezer.com/artist/6464",
    "apple": "https://music.apple.com/us/artist/john-denver/208469",
-   "image": "library/artists/john-denver.jpg",
-   "color": "#8f6640",
+   "image": "library/artists/john-denver-yt.jpg",
+   "color": "#76191d",
    "checked": "2026-12-04T10:04:34Z",
    "verifiedAt": "2026-12-04T10:04:34Z",
    "fans": 208732,
-   "albums": 35
+   "albums": 35,
+   "ytPhotoChecked": "2026-12-04T18:29:43Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCV8ZtASJ8X9ZwX3r1Dsei0w"
   },
   "Plácido Domingo": {
    "aliases": [],
    "verified": true,
    "deezerId": 65759,
    "deezer": "https://www.deezer.com/artist/65759",
-   "image": "library/artists/placido-domingo.jpg",
-   "color": "#77685b",
+   "image": "library/artists/placido-domingo-yt.jpg",
+   "color": "#b5744a",
    "checked": "2026-12-04T10:05:31Z",
    "verifiedAt": "2026-12-04T10:05:31Z",
    "fans": 271792,
-   "albums": 213
+   "albums": 213,
+   "ytPhotoChecked": "2026-12-04T18:29:44Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCJ7IXg5jH8d3Um-Ov674UCQ"
   },
   "Jim Croce": {
    "aliases": [],
@@ -16662,12 +16783,15 @@
    "itunesId": 19523393,
    "deezer": "https://www.deezer.com/artist/686",
    "apple": "https://music.apple.com/us/artist/jim-croce/19523393",
-   "image": "library/artists/jim-croce.jpg",
-   "color": "#808080",
+   "image": "library/artists/jim-croce-yt.jpg",
+   "color": "#7f7f7f",
    "checked": "2026-12-04T10:06:06Z",
    "verifiedAt": "2026-12-04T10:06:06Z",
    "fans": 41887,
-   "albums": 18
+   "albums": 18,
+   "ytPhotoChecked": "2026-12-04T18:29:46Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCgHHxoD5eBpYkAVVQ_R-TrA"
   },
   "Cat Stevens": {
    "aliases": [],
@@ -16676,16 +16800,20 @@
    "itunesId": 107587,
    "deezer": "https://www.deezer.com/artist/282417",
    "apple": "https://music.apple.com/us/artist/cat-stevens/107587",
-   "image": "library/artists/cat-stevens.jpg",
-   "color": "#741b1f",
+   "image": "library/artists/cat-stevens-yt.jpg",
+   "color": "#666351",
    "checked": "2026-12-04T10:07:28Z",
    "verifiedAt": "2026-12-04T10:07:28Z",
    "fans": 380214,
-   "albums": 41
+   "albums": 41,
+   "ytPhotoChecked": "2026-12-04T18:29:47Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCpzTj29sgB9oSPIuFqy1ShQ"
   },
   "Yusuf / Cat Stevens": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-04T18:29:48Z"
   },
   "Paul Simon": {
    "aliases": [],
@@ -16694,12 +16822,15 @@
    "itunesId": 152016,
    "deezer": "https://www.deezer.com/artist/1445",
    "apple": "https://music.apple.com/us/artist/paul-simon/152016",
-   "image": "library/artists/paul-simon.jpg",
-   "color": "#89718e",
+   "image": "library/artists/paul-simon-yt.jpg",
+   "color": "#7b675f",
    "checked": "2026-12-04T10:09:02Z",
    "verifiedAt": "2026-12-04T10:09:02Z",
    "fans": 247870,
-   "albums": 28
+   "albums": 28,
+   "ytPhotoChecked": "2026-12-04T18:29:49Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCocuTnrwKDhXqwr6Kv-T4_Q"
   },
   "Simon": {
    "aliases": [],
@@ -16713,15 +16844,22 @@
    "checked": "2026-12-04T10:10:50Z",
    "verifiedAt": "2026-12-04T10:10:50Z",
    "fans": 1174745,
-   "albums": 15
+   "albums": 15,
+   "ytPhotoChecked": "2026-12-04T18:29:50Z"
   },
   "Garfunkel": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-04T18:29:51Z"
   },
   "Simon & Garfunkel": {
    "aliases": [],
-   "verified": false
+   "verified": false,
+   "ytPhotoChecked": "2026-12-04T18:29:52Z",
+   "image": "library/artists/simon-and-garfunkel-yt.jpg",
+   "color": "#5c5c5c",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCOovQ5kcvRFGh4ix6Q1SsKA"
   },
   "James Taylor": {
    "aliases": [],
@@ -16730,12 +16868,15 @@
    "itunesId": 207815,
    "deezer": "https://www.deezer.com/artist/2961",
    "apple": "https://music.apple.com/us/artist/james-taylor/207815",
-   "image": "library/artists/james-taylor.jpg",
-   "color": "#9e6169",
+   "image": "library/artists/james-taylor-yt.jpg",
+   "color": "#765e47",
    "checked": "2026-12-04T10:12:27Z",
    "verifiedAt": "2026-12-04T10:12:27Z",
    "fans": 137726,
-   "albums": 49
+   "albums": 49,
+   "ytPhotoChecked": "2026-12-04T18:29:53Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCZJikx4babgeliqeRPnE9rA"
   },
   "Carole King": {
    "aliases": [],
@@ -16744,12 +16885,15 @@
    "itunesId": 34495,
    "deezer": "https://www.deezer.com/artist/3330",
    "apple": "https://music.apple.com/us/artist/carole-king/34495",
-   "image": "library/artists/carole-king.jpg",
-   "color": "#070788",
+   "image": "library/artists/carole-king-yt.jpg",
+   "color": "#7f6a56",
    "checked": "2026-12-04T10:14:14Z",
    "verifiedAt": "2026-12-04T10:14:14Z",
    "fans": 82728,
-   "albums": 33
+   "albums": 33,
+   "ytPhotoChecked": "2026-12-04T18:29:55Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCf-kt3y-EgwvoznZcOB7Sqg"
   },
   "Leonard Cohen": {
    "aliases": [],
@@ -16758,12 +16902,15 @@
    "itunesId": 485677,
    "deezer": "https://www.deezer.com/artist/1834",
    "apple": "https://music.apple.com/us/artist/leonard-cohen/485677",
-   "image": "library/artists/leonard-cohen.jpg",
-   "color": "#7c7c7c",
+   "image": "library/artists/leonard-cohen-yt.jpg",
+   "color": "#694226",
    "checked": "2026-12-04T10:15:32Z",
    "verifiedAt": "2026-12-04T10:15:32Z",
    "fans": 743997,
-   "albums": 29
+   "albums": 29,
+   "ytPhotoChecked": "2026-12-04T18:29:56Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCWVX22z2KlJCQ0XqtfHIH7w"
   },
   "Tom Waits": {
    "aliases": [],
@@ -16772,12 +16919,15 @@
    "itunesId": 83964,
    "deezer": "https://www.deezer.com/artist/1128",
    "apple": "https://music.apple.com/us/artist/tom-waits/83964",
-   "image": "library/artists/tom-waits.jpg",
-   "color": "#484747",
+   "image": "library/artists/tom-waits-yt.jpg",
+   "color": "#807f7f",
    "checked": "2026-12-04T10:17:34Z",
    "verifiedAt": "2026-12-04T10:17:34Z",
    "fans": 439154,
-   "albums": 44
+   "albums": 44,
+   "ytPhotoChecked": "2026-12-04T18:29:57Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC39N3pyt2Z15oOMjouokl8A"
   },
   "Van Morrison": {
    "aliases": [],
@@ -16786,12 +16936,15 @@
    "itunesId": 253638,
    "deezer": "https://www.deezer.com/artist/2798",
    "apple": "https://music.apple.com/us/artist/van-morrison/253638",
-   "image": "library/artists/van-morrison.jpg",
-   "color": "#00008f",
+   "image": "library/artists/van-morrison-yt.jpg",
+   "color": "#797979",
    "checked": "2026-12-04T10:19:02Z",
    "verifiedAt": "2026-12-04T10:19:02Z",
    "fans": 207311,
-   "albums": 132
+   "albums": 132,
+   "ytPhotoChecked": "2026-12-04T18:29:58Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCCiTDgyKWFNs6GXxMVR2ZbQ"
   },
   "Marvin Gaye": {
    "aliases": [],
@@ -16800,24 +16953,30 @@
    "itunesId": 127329,
    "deezer": "https://www.deezer.com/artist/1154",
    "apple": "https://music.apple.com/us/artist/marvin-gaye/127329",
-   "image": "library/artists/marvin-gaye.jpg",
-   "color": "#696969",
+   "image": "library/artists/marvin-gaye-yt.jpg",
+   "color": "#808080",
    "checked": "2026-12-04T10:21:41Z",
    "verifiedAt": "2026-12-04T10:21:41Z",
    "fans": 1958340,
-   "albums": 81
+   "albums": 81,
+   "ytPhotoChecked": "2026-12-04T18:30:00Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCpMMYJB5GJAYSJr3QpxnHEg"
   },
   "Tammi Terrell": {
    "aliases": [],
    "verified": true,
    "deezerId": 110513,
    "deezer": "https://www.deezer.com/artist/110513",
-   "image": "library/artists/tammi-terrell.jpg",
-   "color": "#7e7e7e",
+   "image": "library/artists/tammi-terrell-yt.jpg",
+   "color": "#735242",
    "checked": "2026-12-04T10:22:14Z",
    "verifiedAt": "2026-12-04T10:22:14Z",
    "fans": 65933,
-   "albums": 11
+   "albums": 11,
+   "ytPhotoChecked": "2026-12-04T18:30:01Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCR29YLFnn-GHbWNDhc5W18w"
   },
   "Stevie Wonder": {
    "aliases": [],
@@ -16826,12 +16985,15 @@
    "itunesId": 46726,
    "deezer": "https://www.deezer.com/artist/166",
    "apple": "https://music.apple.com/us/artist/stevie-wonder/46726",
-   "image": "library/artists/stevie-wonder.jpg",
-   "color": "#3b7451",
+   "image": "library/artists/stevie-wonder-yt.jpg",
+   "color": "#8f0047",
    "checked": "2026-12-04T10:23:14Z",
    "verifiedAt": "2026-12-04T10:23:14Z",
    "fans": 2475063,
-   "albums": 53
+   "albums": 53,
+   "ytPhotoChecked": "2026-12-04T18:30:02Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCR83RRXHzXrEQbu_ZQmPMSg"
   },
   "Ray Charles": {
    "aliases": [],
@@ -16840,12 +17002,15 @@
    "itunesId": 160926,
    "deezer": "https://www.deezer.com/artist/1342",
    "apple": "https://music.apple.com/us/artist/ray-charles/160926",
-   "image": "library/artists/ray-charles.jpg",
-   "color": "#808080",
+   "image": "library/artists/ray-charles-yt.jpg",
+   "color": "#6f6f6f",
    "checked": "2026-12-04T10:24:49Z",
    "verifiedAt": "2026-12-04T10:24:49Z",
    "fans": 2938336,
-   "albums": 29
+   "albums": 29,
+   "ytPhotoChecked": "2026-12-04T18:30:03Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UClapQBGYNOoLYmCct6e3B5Q"
   },
   "Otis Redding": {
    "aliases": [],
@@ -16854,12 +17019,15 @@
    "itunesId": 189254,
    "deezer": "https://www.deezer.com/artist/2945",
    "apple": "https://music.apple.com/us/artist/otis-redding/189254",
-   "image": "library/artists/otis-redding.jpg",
-   "color": "#5e5e5e",
+   "image": "library/artists/otis-redding-yt.jpg",
+   "color": "#505050",
    "checked": "2026-12-04T10:26:07Z",
    "verifiedAt": "2026-12-04T10:26:07Z",
    "fans": 1043644,
-   "albums": 39
+   "albums": 39,
+   "ytPhotoChecked": "2026-12-04T18:30:04Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCqgDLm2XV81s2IdoF4Skgbg"
   },
   "Sam Cooke": {
    "aliases": [],
@@ -16868,12 +17036,15 @@
    "itunesId": 1195231,
    "deezer": "https://www.deezer.com/artist/900",
    "apple": "https://music.apple.com/us/artist/sam-cooke/1195231",
-   "image": "library/artists/sam-cooke.jpg",
-   "color": "#6d6d6d",
+   "image": "library/artists/sam-cooke-yt.jpg",
+   "color": "#545454",
    "checked": "2026-12-04T10:27:33Z",
    "verifiedAt": "2026-12-04T10:27:33Z",
    "fans": 228798,
-   "albums": 29
+   "albums": 29,
+   "ytPhotoChecked": "2026-12-04T18:30:05Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCYW9vMurwIpx1l0bb8gyK7g"
   },
   "Aretha Franklin": {
    "aliases": [],
@@ -16882,12 +17053,15 @@
    "itunesId": 98742,
    "deezer": "https://www.deezer.com/artist/2059",
    "apple": "https://music.apple.com/us/artist/aretha-franklin/98742",
-   "image": "library/artists/aretha-franklin.jpg",
-   "color": "#716063",
+   "image": "library/artists/aretha-franklin-yt.jpg",
+   "color": "#747474",
    "checked": "2026-12-04T10:30:30Z",
    "verifiedAt": "2026-12-04T10:30:30Z",
    "fans": 1879482,
-   "albums": 33
+   "albums": 33,
+   "ytPhotoChecked": "2026-12-04T18:30:06Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCW02f_MjH8n1uMZhSds4mQQ"
   }
  },
  "songs": [
