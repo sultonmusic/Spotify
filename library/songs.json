@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T18:33:18Z",
+ "updatedAt": "2026-12-05T00:10:22Z",
  "count": 3214,
  "site": {
   "admins": [
@@ -6565,7 +6565,23 @@
    "color": "#7a2215",
    "ytPhotoChecked": "2026-11-27T08:20:11Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC9k3oftbtoTLmbynOk1zhYA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC9k3oftbtoTLmbynOk1zhYA",
+   "bioChecked": "2026-12-05T00:07:11Z",
+   "bio": {
+    "en": "Alessandro Michele \"Sandro\" Cavazza is a Swedish singer-songwriter of Italian origin. Besides his solo career he was also a member of the pop group Estraden.",
+    "uz": "Alessandro Mishel \"Sandro\" Kavazza - italyan asli shved qo'shiqchi-qo'shiq muallifi. Yakkaxon karerasidan tashqari, u Estraden pop guruhining a'zosi ham bo'lgan.",
+    "ru": "Алессандро Микеле «Сандро» Кавацца — шведский певец и автор песен итальянского происхождения. Помимо сольной карьеры, он также был участником поп-группы Estraden."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Sandro_Cavazza"
+   },
+   "desc": {
+    "en": "Swedish songwriter and singer (born 1992)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Nicky Romero": {
    "aliases": [],
@@ -6579,7 +6595,24 @@
    "color": "#1d5f72",
    "ytPhotoChecked": "2026-11-27T08:20:12Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCoDLwGqQLut_fVS3Ix9wJzA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCoDLwGqQLut_fVS3Ix9wJzA",
+   "bioChecked": "2026-12-05T00:07:15Z",
+   "bio": {
+    "en": "Nick Rotteveel, professionally known as Nicky Romero or Monocule, is a Dutch DJ, record producer and remixer from Amerongen, Utrecht Province. He has worked with, and received support from DJs, such as Tiësto, Fedde le Grand, Sander van Doorn, David Guetta, Calvin Harris, Armand van Helden, Avicii and Hardwell. He currently ranks at number 20 on DJ Mag's annual Top 100 DJs poll. He is known for his viral hit song \"Toulouse\".",
+    "ru": "Ник Роттевел, более известный под сценическим именем Ники Ромеро — нидерландский диджей и музыкальный продюсер. Он работал с такими диджеями, как Tiësto, Armin Van Buuren, Fedde le Grand, Sander van Doorn, David Guetta, Calvin Harris, Armand Van Helden, Tony Crash, Avicii и Hardwell. На 2018 год занимает 43 место в ежегодном рейтинге диджеев журнала DJ Magazine. Наиболее известен своей песней «Toulouse», а также совместной песней с Avicii «I Could Be The One».",
+    "uz": "Nik Romero yoki Monokul nomi bilan tanilgan Nik Rotteveel, Utrext viloyati, Amerongen shahridan gollandiyalik DJ, rekord prodyuser va remikser. U Tiësto, Fedde le Grand, Sander van Doorn, David Guetta, Calvin Xarris, Armand van Helden, Avicii va Hardwell kabi DJ-lar bilan ishlagan va ulardan yordam olgan. Hozirda u DJ Magning yillik Top 100 DJ so'rovida 20-o'rinni egallaydi. U o'zining \"Tuluza\" qo'shig'i bilan mashhur."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Nicky_Romero",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BA%D0%B8_%D0%A0%D0%BE%D0%BC%D0%B5%D1%80%D0%BE"
+   },
+   "desc": {
+    "en": "Dutch DJ (born 1989)",
+    "ru": "нидерландский диджей"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Aloe Blacc": {
    "aliases": [],
@@ -6614,7 +6647,22 @@
    "color": "#62412c",
    "verifiedAt": "2026-11-30T10:25:08Z",
    "fans": 3237821,
-   "albums": 46
+   "albums": 46,
+   "bioChecked": "2026-12-05T00:07:18Z",
+   "bio": {
+    "en": "Pharrell Lanscilo Williams is an American musician, singer, songwriter, record producer and fashion designer. He initially became known as one half of the music production duo the Neptunes, which he established with Chad Hugo in 1992. Fifteen of their productions have peaked within the top ten of the Billboard Hot 100, which includes four songs that peaked atop the chart. The two also formed the rock and hip-hop band N.E.R.D. with Shay Haley in 1999, for which Williams served as lead vocalist. He has been regarded as one of the most influential producers in modern popular music.",
+    "ru": "Фарре́лл Лэ́нсило Уи́льямс — американский рэпер, певец, автор песен, продюсер и дизайнер одежды. Вместе с Чадом Хьюго продюсирует по большей части хип-хоп музыку. Лидер, вокалист и барабанщик в фанк-рок группе N*E*R*D вместе с Хьюго и Шей Хэйли. Выпускал сольные работы: дебютный сингл Frontin в 2003 году, альбом In My Mind в 2006 году, а также альбом G I R L в марте 2014 года.",
+    "uz": "Pharrell Lanscilo Williams — amerikalik qoʻshiqchi, qoʻshiqnavis, reper, moda dizayneri va tadbirkor. Williams va Chad Hugo 1994-yilda hip hop va R&B prodaksiyasi The Neptunes tashkil etishgan, kim bilan u turli sanʼatkorlar uchun singl ishlab chiqarilgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Pharrell_Williams",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A3%D0%B8%D0%BB%D1%8C%D1%8F%D0%BC%D1%81%2C_%D0%A4%D0%B0%D1%80%D1%80%D0%B5%D0%BB%D0%BB",
+    "uz": "https://uz.wikipedia.org/wiki/Pharrell_Williams"
+   },
+   "desc": {
+    "en": "American musician and songwriter (born 1973)",
+    "ru": "американский рэпер, певец, автор песен, продюсер и дизайнер одежды"
+   }
   },
   "Ellie Goulding": {
    "aliases": [],
@@ -10618,12 +10666,14 @@
   "ben benov": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:37Z"
+   "ytPhotoChecked": "2026-12-01T02:54:37Z",
+   "checked": "2026-12-05T00:07:04Z"
   },
   "faindrix": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:37Z"
+   "ytPhotoChecked": "2026-12-01T02:54:37Z",
+   "checked": "2026-12-05T00:07:05Z"
   },
   "Maksim": {
    "aliases": [
@@ -10652,22 +10702,26 @@
    "image": "library/artists/ico-yt.jpg",
    "color": "#027ec9",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCQvlTtYe36kP_E00AMt_8TQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCQvlTtYe36kP_E00AMt_8TQ",
+   "checked": "2026-12-05T00:07:05Z"
   },
   "DEFI projects": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:41Z"
+   "ytPhotoChecked": "2026-12-01T02:54:41Z",
+   "checked": "2026-12-05T00:07:06Z"
   },
   "Gimme more": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:42Z"
+   "ytPhotoChecked": "2026-12-01T02:54:42Z",
+   "checked": "2026-12-05T00:07:07Z"
   },
   "М.Мышка": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:43Z"
+   "ytPhotoChecked": "2026-12-01T02:54:43Z",
+   "checked": "2026-12-05T00:07:08Z"
   },
   "Евгений Фокин - ЖеNёк": {
    "aliases": [],
