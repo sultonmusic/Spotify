@@ -51,106 +51,7 @@
   "t": 1794853317,
   "chat": 8988775229
  },
- "instagram_jobs": {
-  "b7fa5b86": {
-   "t": 1796429103.957178,
-   "h": "261d4ddb909322ab80526c802e27759a12b3aa0a88b3d0662b2214a7c975cffb",
-   "chat": 8988775229,
-   "candidates": [
-    {
-     "title": "In This Shirt",
-     "artist": "The Irrepressibles",
-     "genre": "Rock",
-     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/24/3d/53243dc4-c830-85ee-5236-99167d447e6c/5052442007272.png/800x800cc.jpg",
-     "isrc": "GBUM70916171",
-     "album": "Mirror Mirror",
-     "label": "Of Naked Design Recordings",
-     "year": 2010,
-     "source": "Shazam",
-     "score": 1.0,
-     "duration": 335.147,
-     "artist_id": 213506136,
-     "artist_url": "https://music.apple.com/us/artist/the-irrepressibles/213506136",
-     "track_url": "https://music.apple.com/us/album/in-this-shirt/1617426709",
-     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/2b/de/e22bde4a-e7bc-d1f6-08a7-5625d77d3a92/mzaf_11327602574603409057.plus.aac.p.m4a",
-     "sources": [
-      "Apple Music",
-      "Deezer",
-      "Shazam"
-     ],
-     "id": 1698799357,
-     "album_id": 306048547,
-     "artist_picture": "https://cdn-images.dzcdn.net/images/artist/b2bc32a004a2175ac815f6a8d8b5a83b/1000x1000-000000-80-0-0.jpg",
-     "rank": 883930
-    },
-    {
-     "score": 0.6775757575757576,
-     "title": "In This Shirt",
-     "artist": "Soothing Sonata",
-     "album": "The Album",
-     "genre": "Ambient",
-     "year": 2023,
-     "duration": 294.635,
-     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/61/aa/d961aa4e-dcd1-d564-3754-778428ab31b0/498181.jpg/600x600bb.jpg",
-     "explicit": false,
-     "artist_id": 1682645580,
-     "artist_url": "https://music.apple.com/us/artist/soothing-sonata/1682645580",
-     "track_url": "https://music.apple.com/us/album/in-this-shirt/1780739410",
-     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/e5/2a/dee52a1d-d695-06b5-43de-9a7a56a8be5a/mzaf_673594099798008824.plus.aac.p.m4a",
-     "source": "Apple Music"
-    },
-    {
-     "score": 0.6411111111111111,
-     "title": "In This Shirt (feat. Melllo)",
-     "artist": "Nick Rezo",
-     "album": "In This Shirt (feat. Melllo)",
-     "genre": "Electronic",
-     "year": 2021,
-     "duration": 299.398,
-     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c4/15/13/c4151316-8a49-edd3-3b01-fe87a63bf687/5056167142362_1.jpg/600x600bb.jpg",
-     "explicit": false,
-     "artist_id": 1162565375,
-     "artist_url": "https://music.apple.com/us/artist/nick-rezo/1162565375",
-     "track_url": "https://music.apple.com/us/album/in-this-shirt-feat-melllo/1553042397",
-     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/98/5c/f5985c00-3b11-4f34-a3ee-aa6370497f62/mzaf_3134771665409950391.plus.aac.p.m4a",
-     "source": "Apple Music"
-    },
-    {
-     "score": 0.6356410256410256,
-     "title": "This Shirt",
-     "artist": "Mary Chapin Carpenter",
-     "album": "State of the Heart",
-     "genre": "Country",
-     "year": 1989,
-     "duration": 227.533,
-     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f1/af/16/f1af160c-0f79-aec4-fb33-1516d820391f/dj.hrunhbao.jpg/600x600bb.jpg",
-     "explicit": false,
-     "artist_id": 535188,
-     "artist_url": "https://music.apple.com/us/artist/mary-chapin-carpenter/535188",
-     "track_url": "https://music.apple.com/us/album/this-shirt/193084950",
-     "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/3f/4c/233f4c82-16df-009c-97d1-f7c669d33618/mzaf_1780257112636929308.plus.aac.p.m4a",
-     "source": "Apple Music"
-    },
-    {
-     "score": 0.4857142857142857,
-     "id": 4090483991,
-     "title": "What I Am! Queer",
-     "artist": "The Irrepressibles",
-     "album": "Sweet & Unique (Pride Version)",
-     "album_id": 1006897231,
-     "duration": 257,
-     "cover": "https://cdn-images.dzcdn.net/images/cover/911e9f641e3a1c28e3e9eef96573c486/1000x1000-000000-80-0-0.jpg",
-     "artist_picture": "https://cdn-images.dzcdn.net/images/artist/b2bc32a004a2175ac815f6a8d8b5a83b/1000x1000-000000-80-0-0.jpg",
-     "artist_id": 329723,
-     "explicit": false,
-     "rank": 67179,
-     "track_url": "https://www.deezer.com/track/4090483991",
-     "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/3/0/ea3db5a424a727dc138839c615677cc7.mp3?hdnea=exp=1796430003~acl=/api/1/1/e/a/3/0/ea3db5a424a727dc138839c615677cc7.mp3*~data=user_id=0,application_id=42~hmac=1f5596eafbe8840747f11329b7f75ae7b79f9370a4c89d10cd9b58106e526c91",
-     "source": "Deezer"
-    }
-   ]
-  }
- },
+ "instagram_jobs": {},
  "catalog_jobs": {},
  "archive_chat": -1005906162341,
  "archived": {
@@ -4425,6 +4326,130 @@
   "4db4e9f184": {
    "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/4db4e9f184.m4a",
    "m": 1075
+  },
+  "c7c55e5c41": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/c7c55e5c41.m4a",
+   "m": 1076
+  },
+  "be52b145b0": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/be52b145b0.m4a",
+   "m": 1077
+  },
+  "80d5c56033": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/80d5c56033.m4a",
+   "m": 1078
+  },
+  "14a3acaa38": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/14a3acaa38.m4a",
+   "m": 1079
+  },
+  "73ebed5956": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/73ebed5956.m4a",
+   "m": 1080
+  },
+  "52153fc03a": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/52153fc03a.m4a",
+   "m": 1081
+  },
+  "46c850961f": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/46c850961f.m4a",
+   "m": 1082
+  },
+  "518c5fc35c": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/518c5fc35c.m4a",
+   "m": 1083
+  },
+  "59e0311919": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/59e0311919.m4a",
+   "m": 1084
+  },
+  "e51ae46504": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e51ae46504.m4a",
+   "m": 1085
+  },
+  "c9300d4a02": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/c9300d4a02.m4a",
+   "m": 1086
+  },
+  "deae7df784": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/deae7df784.m4a",
+   "m": 1087
+  },
+  "578416732c": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/578416732c.m4a",
+   "m": 1088
+  },
+  "01b59412ae": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/01b59412ae.m4a",
+   "m": 1089
+  },
+  "bc06247b39": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/bc06247b39.m4a",
+   "m": 1090
+  },
+  "07b7927254": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/07b7927254.m4a",
+   "m": 1091
+  },
+  "44e5550c5d": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/44e5550c5d.m4a",
+   "m": 1092
+  },
+  "0b1ef6a8bb": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0b1ef6a8bb.m4a",
+   "m": 1093
+  },
+  "bb02d3088e": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/bb02d3088e.m4a",
+   "m": 1094
+  },
+  "a33bf48789": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/a33bf48789.m4a",
+   "m": 1095
+  },
+  "70c32f5e86": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/70c32f5e86.m4a",
+   "m": 1096
+  },
+  "f1a3561983": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/f1a3561983.m4a",
+   "m": 1097
+  },
+  "ad3c9e0014": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ad3c9e0014.m4a",
+   "m": 1098
+  },
+  "2046337098": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2046337098.m4a",
+   "m": 1099
+  },
+  "e0f2c676f3": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e0f2c676f3.m4a",
+   "m": 1100
+  },
+  "2850ed931c": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2850ed931c.m4a",
+   "m": 1101
+  },
+  "2712bd1cdc": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2712bd1cdc.m4a",
+   "m": 1102
+  },
+  "ffa84cb0aa": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ffa84cb0aa.m4a",
+   "m": 1103
+  },
+  "e8f781c1a1": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/e8f781c1a1.m4a",
+   "m": 1104
+  },
+  "3b8f985a8e": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/3b8f985a8e.m4a",
+   "m": 1105
+  },
+  "0764849e71": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0764849e71.m4a",
+   "m": 1106
   }
  },
  "yt_files": {}

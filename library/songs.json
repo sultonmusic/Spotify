@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-05T01:23:04Z",
+ "updatedAt": "2026-12-05T09:22:15Z",
  "count": 3214,
  "site": {
   "admins": [
@@ -6767,7 +6767,22 @@
    "albums": 38,
    "ytPhotoChecked": "2026-11-27T08:20:19Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCgUK1ZcN_Wk-fmqUrOHk69A"
+   "youtubeMusic": "https://music.youtube.com/channel/UCgUK1ZcN_Wk-fmqUrOHk69A",
+   "bioChecked": "2026-12-05T09:19:05Z",
+   "bio": {
+    "en": "Kelendria Trene \"Kelly\" Rowland is an American singer, songwriter, actress, and television personality. She rose to fame in the late 1990s as a member of Destiny's Child, one of the world's best-selling girl groups. During the group's three-year hiatus, Rowland released her debut solo album, Simply Deep (2002), which appeared at number 1 on the UK Albums Chart and sold over five million copies worldwide. It included the Billboard Hot 100 number 1 single \"Dilemma\", as well as the UK hits \"Stole\" and \"Can't Nobody\". Rowland also ventured into acting with starring roles in Freddy vs.",
+    "ru": "Келе́ндрия Трин «Ке́лли» Ро́уленд — американская певица, автор песен актриса. Получила известность в конце 1990-х годов как участница Destiny’s Child — одной из наиболее коммерчески успешных женских групп в истории. В 2002 году, в период творческой паузы коллектива, совместно с рэпером Нелли записала песню «Dilemma», которая стала мировым хитом и принесла обоим исполнителям «Грэмми» в категории «Лучшее совместное рэп-/песенное исполнение».",
+    "uz": "Kelendriya Trin Roland – amerikalik qoʻshiqchi, taniqli aktrisa hamda mashhur shaxs. U 1990-yillarning oxirida dunyoda ijodiy ishlari eng koʻp sotilgan qizlar guruhlaridan biri boʻlgan \"Destiny’s Child\" aʼzosi sifatida shuhrat qozondi. Guruhning uch yillik tanaffus vaqtida Rouland oʻzining ilk yakkaxon ijodiy albomi Simply Deep (2002)ni chiqardi va bu albomBuyuk Britaniya albomlar jadvalida birinchi oʻrinni egalladi hamda butun dunyo boʻylab 3 million nusxadan ortiq sotildi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Kelly_Rowland",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%83%D0%BB%D0%B5%D0%BD%D0%B4%2C_%D0%9A%D0%B5%D0%BB%D0%BB%D0%B8",
+    "uz": "https://uz.wikipedia.org/wiki/Kelly_Rowland"
+   },
+   "desc": {
+    "en": "American singer, songwriter and actress (born 1981)",
+    "ru": "американская певица, автор песен, актриса"
+   }
   },
   "Usher": {
    "aliases": [
@@ -6786,7 +6801,24 @@
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCILuIcqzJMtkxCmftNVjNBQ",
    "itunesId": 15885,
-   "apple": "https://music.apple.com/us/artist/usher/15885"
+   "apple": "https://music.apple.com/us/artist/usher/15885",
+   "bioChecked": "2026-12-05T09:19:08Z",
+   "bio": {
+    "en": "Usher Raymond IV is an American singer, songwriter, dancer, and actor. With over 100 million records sold worldwide, he is one of the best-selling music artists of all time. He was ranked among the greatest singers of all time by Rolling Stone and the greatest pop stars of the 21st century by Billboard.",
+    "ru": "А́шер Ре́ймонд IV — американский певец, актёр, бизнесмен и танцор. В настоящее время продано более 75 миллионов копий его альбомов по всему миру. Лауреат восьми премий «Грэмми», четырёх премий World Music Awards, четырёх премий American Music Awards и девятнадцати премий Billboard Music Awards. Владелец собственной звукозаписывающей компании US Records. Он занимает 21 место в списке самых успешных музыкантов по версии Billboard, а также второе место, уступив Эминему, в списке самых успешных музыкантов 2000-х годов. В 2010 году журнал Glamour включил его в список 50 самых сексуальных мужчин.",
+    "uz": "Usher Raymond IV - amerikalik qo'shiqchi, qo'shiq muallifi, raqqosa va aktyor. Dunyo bo'ylab 100 milliondan ortiq yozuvlari sotilgan, u barcha davrlarning eng ko'p sotilgan musiqa san'atkorlaridan biri hisoblanadi. U Rolling Stone tomonidan barcha davrlarning eng buyuk qo'shiqchilari va Billboard tomonidan 21-asrning eng buyuk pop yulduzlari qatoriga kiritilgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Usher_(musician)",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%90%D1%88%D0%B5%D1%80_(%D0%BF%D0%B5%D0%B2%D0%B5%D1%86)"
+   },
+   "desc": {
+    "en": "American singer (born 1978)",
+    "ru": "американский певец"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Kid Cudi": {
    "aliases": [],
@@ -6801,7 +6833,24 @@
    "albums": 49,
    "ytPhotoChecked": "2026-11-27T08:20:22Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCo2-dPLJcpbZK84FIt0vD-w"
+   "youtubeMusic": "https://music.youtube.com/channel/UCo2-dPLJcpbZK84FIt0vD-w",
+   "bioChecked": "2026-12-05T09:19:11Z",
+   "bio": {
+    "en": "Scott Ramon Seguro Mescudi, also known by his stage name Kid Cudi, is an American rapper, singer, songwriter, record producer, actor, and fashion designer. Born and raised in Cleveland, Cudi moved to New York City in pursuit of a musical career, where he first gained recognition for his song \"Day 'n' Nite\". Initially self-published on his MySpace page, the song became a hit online and led Cudi to work with producers Plain Pat and Emile Haynie to record his first full-length project, a mixtape titled A Kid Named Cudi (2008).",
+    "ru": "Скотт Рэмон Сидже́ро Ме́скади , более известный под сценическим псевдонимом Кид Кади , — американский рэпер, музыкальный продюсер и актёр. Он широко признан как человек, оказавший влияние на несколько современных хип-хоп и альтернативных культур. Кади начал получать большое признание после выпуска своего первого официального полноформатного проекта, микстейпа под названием «A Kid Named Cudi» (2008), который привлек внимание американского музыканта Канье Уэста, который впоследствии подписал контракт с Кади на свой лейбл GOOD Music к концу 2008 года.",
+    "uz": "Skott Ramon Seguro Meskudi, shuningdek, Kid Cudi nomi bilan ham tanilgan, amerikalik reper, qo'shiqchi, qo'shiq muallifi, prodyuser, aktyor va modelyer. Klivlendda tug'ilib o'sgan Kudi musiqiy karera uchun Nyu-York shahriga ko'chib o'tdi va u erda birinchi marta \"Day 'n' Nite\" qo'shig'i bilan tan olindi. Dastlab o'zining MySpace sahifasida o'zi chop etilgan qo'shiq onlaynda xitga aylandi va Cudini prodyuserlar Plain Pat va Emil Hayni bilan hamkorlikda o'zining birinchi to'liq metrajli loyihasi - \"A Kid Named Cudi\" (2008) nomli mikserni yozishga undadi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Kid_Cudi",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D0%B4_%D0%9A%D0%B0%D0%B4%D0%B8"
+   },
+   "desc": {
+    "en": "American rapper (born 1984)",
+    "ru": "американский рэпер"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Sam Martin": {
    "aliases": [],
@@ -10819,12 +10868,14 @@
   "Daniela Streams": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:49Z"
+   "ytPhotoChecked": "2026-12-01T02:54:49Z",
+   "checked": "2026-12-05T09:18:58Z"
   },
   "Right Ways Fund": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:50Z"
+   "ytPhotoChecked": "2026-12-01T02:54:50Z",
+   "checked": "2026-12-05T09:18:58Z"
   },
   "Velvet Music": {
    "aliases": [],
@@ -10833,7 +10884,8 @@
    "image": "library/artists/velvet-music-yt.jpg",
    "color": "#75888a",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCjZZbzDNcgublYdmDI9ArYA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCjZZbzDNcgublYdmDI9ArYA",
+   "checked": "2026-12-05T09:18:59Z"
   },
   "Дима Билан": {
    "aliases": [],
@@ -10857,12 +10909,14 @@
    "image": "library/artists/yaroslava-yt.jpg",
    "color": "#cc3373",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCP5rWsPcEBMEjD3L9lkZ6qA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCP5rWsPcEBMEjD3L9lkZ6qA",
+   "checked": "2026-12-05T09:19:00Z"
   },
   "Nur Akbayev": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:53Z"
+   "ytPhotoChecked": "2026-12-01T02:54:53Z",
+   "checked": "2026-12-05T09:19:00Z"
   },
   "Zivert": {
    "aliases": [],
@@ -10884,7 +10938,8 @@
   "ОЛЕЖЭ": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:55Z"
+   "ytPhotoChecked": "2026-12-01T02:54:55Z",
+   "checked": "2026-12-05T09:19:01Z"
   },
   "ARTIK": {
    "aliases": [],
