@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T07:55:35Z",
+ "updatedAt": "2026-12-06T16:46:44Z",
  "count": 3214,
  "site": {
   "admins": [
@@ -7146,7 +7146,24 @@
    "albums": 61,
    "ytPhotoChecked": "2026-11-27T08:20:32Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCCj0RlDqqahEB5BXVtDcPqg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCCj0RlDqqahEB5BXVtDcPqg",
+   "bioChecked": "2026-12-06T16:43:34Z",
+   "bio": {
+    "en": "5 Seconds of Summer, often shortened to 5SOS, are an Australian pop rock band formed in Sydney in 2011. The group consists of lead vocalist and rhythm guitarist Luke Hemmings, lead guitarist Michael Clifford, bassist Calum Hood, and drummer Ashton Irwin. Originally beginning their career as YouTube celebrities, they rose to international fame while touring with English-Irish boy band One Direction on their Take Me Home Tour.",
+    "ru": "5 Seconds of Summer — австралийская музыкальная рок-группа, играющая в жанрах поп-рок, поп-панк. Коллектив был основан в 2011 году в Сиднее музыкантами Люком Хеммингсом, Майклом Клиффордом, Калумом Худом и Эштоном Ирвином.",
+    "uz": "5 Seconds of Summer, odatda 5SOS ga qisqartiriladi, 2011 yilda Sidneyda tashkil etilgan avstraliyalik pop-rok guruhidir. Guruh bosh vokalchi va ritm gitarachisi Lyuk Xemmings, bosh gitarachi Maykl Klifford, baschi Kalum Hud va barabanchi Eshton Irvindan iborat. Dastlab YouTube mashhurlari sifatida o'z kareralarini boshlagan, ular \"One Direction\" ingliz-irland bolalar guruhi bilan Take Me Home Tourda gastrol safari chog'ida xalqaro shuhrat qozongan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/5_Seconds_of_Summer",
+    "ru": "https://ru.wikipedia.org/wiki/5_Seconds_of_Summer"
+   },
+   "desc": {
+    "en": "Australian pop rock band",
+    "ru": "австралийская рок-группа"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Au": {
    "aliases": [],
@@ -7161,7 +7178,23 @@
    "albums": 71,
    "ytPhotoChecked": "2026-11-27T08:20:33Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCgIvPLM1h8TnmsF3nUxVY3w"
+   "youtubeMusic": "https://music.youtube.com/channel/UCgIvPLM1h8TnmsF3nUxVY3w",
+   "bioChecked": "2026-12-06T16:43:38Z",
+   "bio": {
+    "en": "The Au Go Go Singers were a nine-member folk group formed in New York City in 1964, and best remembered for featuring Stephen Stills and Richie Furay two years before they formed Buffalo Springfield.",
+    "uz": "Au Go Go qo'shiqchilari 1964 yilda Nyu-York shahrida tashkil etilgan to'qqiz a'zodan iborat folklor guruhi bo'lib, Stiven Stills va Richi Furay Buffalo Springfildni tashkil qilishdan ikki yil oldin ishtirok etgani bilan esda qolgan.",
+    "ru": "The Au Go Go Singers — фолк-группа из девяти человек, образованная в Нью-Йорке в 1964 году. Больше всего ее запомнили благодаря участию Стивена Стиллза и Ричи Фьюрея за два года до того, как они сформировали Buffalo Springfield."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/The_Au_Go_Go_Singers"
+   },
+   "desc": {
+    "en": "American folk group (1964–1965)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Ra": {
    "aliases": [],
@@ -7186,7 +7219,8 @@
    "albums": 8,
    "ytPhotoChecked": "2026-11-27T08:20:35Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCYbGmS43uEEgFW5M8oESd7A"
+   "youtubeMusic": "https://music.youtube.com/channel/UCYbGmS43uEEgFW5M8oESd7A",
+   "bioChecked": "2026-12-06T16:43:42Z"
   },
   "Au/Ra": {
    "aliases": [],
@@ -11647,7 +11681,8 @@
   "AlArab Mazika": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:05Z"
+   "ytPhotoChecked": "2026-12-01T20:19:05Z",
+   "checked": "2026-12-06T16:43:27Z"
   },
   "I love music": {
    "aliases": [],
@@ -11656,7 +11691,8 @@
    "image": "library/artists/i-love-music-yt.jpg",
    "color": "#795716",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC43t-Dcg6_ODwiltUsR7qGg"
+   "youtubeMusic": "https://music.youtube.com/channel/UC43t-Dcg6_ODwiltUsR7qGg",
+   "checked": "2026-12-06T16:43:28Z"
   },
   "Abdel Halim Hafez": {
    "aliases": [],
@@ -11676,7 +11712,8 @@
   "wassimelbenny": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:08Z"
+   "ytPhotoChecked": "2026-12-01T20:19:08Z",
+   "checked": "2026-12-06T16:43:28Z"
   },
   "ihab ismail": {
    "aliases": [],
@@ -11685,17 +11722,20 @@
    "image": "library/artists/ihab-ismail-yt.jpg",
    "color": "#0092ff",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCTgJuv5EtTBPGskOmAOXuAQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCTgJuv5EtTBPGskOmAOXuAQ",
+   "checked": "2026-12-06T16:43:29Z"
   },
   "ByMB": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:10Z"
+   "ytPhotoChecked": "2026-12-01T20:19:10Z",
+   "checked": "2026-12-06T16:43:29Z"
   },
   "أغاني القلوب الدافئة": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:11Z"
+   "ytPhotoChecked": "2026-12-01T20:19:11Z",
+   "checked": "2026-12-06T16:43:30Z"
   },
   "Maher Zain": {
    "aliases": [],
