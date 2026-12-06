@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T16:46:44Z",
+ "updatedAt": "2026-12-06T23:02:40Z",
  "count": 3214,
  "site": {
   "admins": [
@@ -7234,7 +7234,23 @@
    "verifiedAt": "2026-11-27T18:19:50Z",
    "deezerId": 11070000,
    "deezer": "https://www.deezer.com/artist/11070000",
-   "fans": 100259
+   "fans": 100259,
+   "bioChecked": "2026-12-06T22:59:28Z",
+   "bio": {
+    "en": "Jamie Lou Stenzel, known professionally as Au/Ra, is a German-Antiguan singer and songwriter. She rose to prominence in 2018 following the release of \"Panic Room\", the lead single of her debut extended play, X Games.",
+    "uz": "Jeymi Lou Stenzel, professional sifatida Au/Ra nomi bilan tanilgan, nemis-Antiguan qo'shiqchisi va qo'shiqchisi. U 2018 yilda X Games debyut kengaytirilgan spektaklining bosh singli \"Vahima xonasi\" chiqqandan keyin mashhurlikka erishdi.",
+    "ru": "Джейми Лу Стензель, профессионально известный как Au/Ra, — немецко-антигуанский певец и автор песен. Она приобрела известность в 2018 году после выпуска «Panic Room», главного сингла ее дебютного мини-альбома X Games."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Au%2FRa"
+   },
+   "desc": {
+    "en": "Antiguan singer and songwriter (born 2002)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Sabrina Carpenter": {
    "aliases": [],
@@ -7248,7 +7264,22 @@
    "verifiedAt": "2026-11-27T18:19:50Z",
    "deezerId": 1176900,
    "deezer": "https://www.deezer.com/artist/1176900",
-   "fans": 1849024
+   "fans": 1849024,
+   "bioChecked": "2026-12-06T22:59:31Z",
+   "bio": {
+    "en": "Sabrina Annlynn Carpenter is an American singer, songwriter, and actress. Her accolades include two Grammy Awards, an Emmy Award, three American Music Awards, a Brit Award and six MTV Video Music Awards. She was recognized by Time in their Time 100 Next list in 2024. Carpenter first gained prominence starring as Maya Hart on the Disney Channel series Girl Meets World (2014–2017). She signed with Hollywood Records and achieved limited success with her studio albums, Eyes Wide Open (2015), Evolution (2016), Singular: Act I (2018), and Singular: Act II (2019).",
+    "ru": "Сабри́на Эннлинн Ка́рпентер — американская актриса и певица. Сабрина известна ролью Майи Харт в сериале канала Дисней «Истории Райли». Выпустила 7 студийных музыкальных альбомов.",
+    "uz": "Sabrina Annlinn Carpenter — amerikalik qoʻshiqchi, qoʻshiq muallifi va aktrisa. Carpenter oʻzining aktyorlik debyutini „Law & Order: Special Victims Unit“ nomli jinoyat seriyasidagi roli bilan qildi va \"The Goodwin Games\" dagi yosh Chloe Goodwin rolida takrorlangan roli uchun eʼtirofga sazovor boʻldi. U Disney kanalidagi „Girl Meets World“ (2014—2017) serialida Maya Hart rolini oʻynagan holda oʻzining muvaffaqiyatiga erishdi. U shuningdek, „Adventures in Babysitting“ (2016) televizion filmida paydo boʻldi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Sabrina_Carpenter",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BF%D0%B5%D0%BD%D1%82%D0%B5%D1%80%2C_%D0%A1%D0%B0%D0%B1%D1%80%D0%B8%D0%BD%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Sabrina_Carpenter"
+   },
+   "desc": {
+    "en": "American singer, songwriter and actress (born 1999)",
+    "ru": "американская актриса и певица"
+   }
   },
   "Farruko": {
    "aliases": [],
@@ -7262,7 +7293,24 @@
    "verifiedAt": "2026-11-27T18:19:51Z",
    "deezerId": 614223,
    "deezer": "https://www.deezer.com/artist/614223",
-   "fans": 3315821
+   "fans": 3315821,
+   "bioChecked": "2026-12-06T22:59:35Z",
+   "bio": {
+    "en": "Carlos Efrén Reyes Rosado, known professionally as Farruko, is a Puerto Rican singer-songwriter, rapper, and record producer. He rose to fame collaborating with Daddy Yankee, J Balvin, Don Omar, and J Álvarez. He came to prominence in 2010 with his first solo album, El Talento del Bloque.",
+    "ru": "Карлос Эфрен Рейес Росадо — пуэрториканский певец, известный под псевдонимом Farruko. Он приобрел свою известность благодаря сотрудничеству с Дэдди Янки, Джей Бальвином, Доном Омаром и Джей Альваресом. Он стал известен в 2010 году благодаря своему первому сольному альбому El Talento del Bloque.",
+    "uz": "Karlos Efren Reyes Rosado, professional sifatida Farruko nomi bilan tanilgan, Puerto-Rikalik qo'shiqchi-qo'shiq muallifi, repper va prodyuser. U Daddy Yankee, J Balvin, Don Omar va J Alvares bilan hamkorlik qilib shuhrat qozondi. U 2010 yilda o'zining birinchi yakkaxon albomi El Talento del Bloque bilan mashhur bo'ldi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Farruko",
+    "ru": "https://ru.wikipedia.org/wiki/Farruko"
+   },
+   "desc": {
+    "en": "Puerto Rican singer (born 1993)",
+    "ru": "пуэрториканский певец"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Noah Cyrus": {
    "aliases": [],
@@ -11757,16 +11805,22 @@
   "Nzzek": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:14Z"
+   "ytPhotoChecked": "2026-12-01T20:19:14Z",
+   "checked": "2026-12-06T22:59:21Z"
   },
   "Mohamed Ramadan": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-01T20:19:15Z",
    "image": "library/artists/mohamed-ramadan-yt.jpg",
    "color": "#757575",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCTCG3OlNx7P9b0P4Lt1eu2w"
+   "youtubeMusic": "https://music.youtube.com/channel/UCTCG3OlNx7P9b0P4Lt1eu2w",
+   "checked": "2026-12-06T22:59:22Z",
+   "verifiedAt": "2026-12-06T22:59:23Z",
+   "deezerId": 7444722,
+   "deezer": "https://www.deezer.com/artist/7444722",
+   "fans": 516723
   },
   "Sanjay Leela Bhansali": {
    "aliases": [],
@@ -11786,12 +11840,14 @@
   "Maryouma Harrachia": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:17Z"
+   "ytPhotoChecked": "2026-12-01T20:19:17Z",
+   "checked": "2026-12-06T22:59:23Z"
   },
   "منتظر الربيعي Manthzer al_rubaie": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:18Z"
+   "ytPhotoChecked": "2026-12-01T20:19:18Z",
+   "checked": "2026-12-06T22:59:23Z"
   },
   "Nancy Ajram": {
    "aliases": [],
@@ -11813,12 +11869,14 @@
   "Kenan NATTurkey": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:21Z"
+   "ytPhotoChecked": "2026-12-01T20:19:21Z",
+   "checked": "2026-12-06T22:59:24Z"
   },
   "Jamaika Jamal": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:22Z"
+   "ytPhotoChecked": "2026-12-01T20:19:22Z",
+   "checked": "2026-12-06T22:59:25Z"
   },
   "Frank “Frank” Coffman": {
    "aliases": [],
