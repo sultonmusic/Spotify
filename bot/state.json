@@ -2,28 +2,6 @@
  "setup": "0a9eade0e683982ed5a9edb9af1670b9bd833d6f",
  "owner": "336f31d9aeea55626bc39096ee1b59bd46aa9eef596af31dd77dc65bf06751b5",
  "asks": {
-  "09c5112c": {
-   "t": 1795896574,
-   "chat": 8988775229,
-   "msg": 1030,
-   "kind": "audio",
-   "caption": "\u200b\u200b\ud83d\udc49 @YuklaydiBot",
-   "media": {
-    "file_id": "CQACAgIAAxkBAAIEBmsLNMMnuh0XkGq2FxNR3xGBcQPFAAIxZQACa8CoS8L7MNWy9r1lPQQ",
-    "file_unique_id": "AgADMWUAAmvAqEs",
-    "file_name": "u3ijs6mbiqzgzl16yipp.m4a",
-    "mime_type": "audio/mp4",
-    "file_size": 3220583,
-    "duration": 199,
-    "performer": "LONOWN",
-    "title": "AVANGARD (SLOWED) [Official Visualizer]"
-   },
-   "base": "Avangard",
-   "artist": "LONOWN",
-   "variant": "slowed",
-   "title": "Avangard (Slowed)",
-   "wait": false
-  },
   "8621b692": {
    "t": 1796342603,
    "chat": 8988775229,
@@ -4570,6 +4548,126 @@
   "d4a0abcf68": {
    "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/d4a0abcf68.m4a",
    "m": 1136
+  },
+  "ce7b6f14de": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ce7b6f14de.m4a",
+   "m": 1137
+  },
+  "ea2b20f4be": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ea2b20f4be.m4a",
+   "m": 1138
+  },
+  "f7b2b8f549": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/f7b2b8f549.m4a",
+   "m": 1139
+  },
+  "108b24e3db": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/108b24e3db.m4a",
+   "m": 1140
+  },
+  "fbcfbeef59": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/fbcfbeef59.m4a",
+   "m": 1141
+  },
+  "cf4045862c": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/cf4045862c.m4a",
+   "m": 1142
+  },
+  "c558dc24ea": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/c558dc24ea.m4a",
+   "m": 1143
+  },
+  "3cc596d077": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/3cc596d077.m4a",
+   "m": 1144
+  },
+  "bbbf1a1e28": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/bbbf1a1e28.m4a",
+   "m": 1145
+  },
+  "128d407644": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/128d407644.m4a",
+   "m": 1146
+  },
+  "5a7a69f041": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/5a7a69f041.m4a",
+   "m": 1147
+  },
+  "66d085b9e9": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/66d085b9e9.m4a",
+   "m": 1148
+  },
+  "217878060e": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/217878060e.m4a",
+   "m": 1149
+  },
+  "db1fa1ed7f": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/db1fa1ed7f.m4a",
+   "m": 1150
+  },
+  "0296eaae70": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0296eaae70.m4a",
+   "m": 1151
+  },
+  "2d4c65dcbb": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/2d4c65dcbb.m4a",
+   "m": 1152
+  },
+  "d53ca0718a": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/d53ca0718a.m4a",
+   "m": 1153
+  },
+  "7e9c53d87f": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/7e9c53d87f.m4a",
+   "m": 1154
+  },
+  "66c06d2f8e": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/66c06d2f8e.m4a",
+   "m": 1155
+  },
+  "ee234fe311": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ee234fe311.m4a",
+   "m": 1156
+  },
+  "ad1eb4ca49": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ad1eb4ca49.m4a",
+   "m": 1157
+  },
+  "0ab9d266f0": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0ab9d266f0.m4a",
+   "m": 1158
+  },
+  "ae91df144a": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ae91df144a.m4a",
+   "m": 1159
+  },
+  "b3df4d5ba6": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b3df4d5ba6.m4a",
+   "m": 1160
+  },
+  "bc3d527f18": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/bc3d527f18.m4a",
+   "m": 1161
+  },
+  "351c2eb3e2": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/351c2eb3e2.m4a",
+   "m": 1162
+  },
+  "84b606b054": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/84b606b054.m4a",
+   "m": 1163
+  },
+  "b2c500e8fe": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/b2c500e8fe.m4a",
+   "m": 1164
+  },
+  "9c30860e9f": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/9c30860e9f.m4a",
+   "m": 1165
+  },
+  "194a022975": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/194a022975.m4a",
+   "m": 1166
   }
  },
  "yt_files": {}

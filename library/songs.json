@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-05T18:17:01Z",
+ "updatedAt": "2026-12-06T00:20:39Z",
  "count": 3214,
  "site": {
   "admins": [
@@ -6958,7 +6958,23 @@
    "albums": 80,
    "ytPhotoChecked": "2026-11-27T08:20:26Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCvL5oPAfOMA8jD0qJLt8JQA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCvL5oPAfOMA8jD0qJLt8JQA",
+   "bioChecked": "2026-12-06T00:17:27Z",
+   "bio": {
+    "en": "Elizabeth McQuiston, known professionally as Rozes, is an American musician, singer and songwriter from Montgomeryville, Pennsylvania. She is best known for her 2015 collaboration, \"Roses\", with duo The Chainsmokers. She also featured in Galantis' song \"Girls on Boys\".",
+    "uz": "Elizabeth McQuiston, professional tarzda Rozes nomi bilan tanilgan, Montgomeryville, Pensilvaniya shtatidagi amerikalik musiqachi, qo'shiqchi va qo'shiq muallifi. U 2015-yilda The Chainsmokers dueti bilan “Roses” nomli hamkorligi bilan tanilgan. U Galantisning \"Girls on Boys\" qo'shig'ida ham ishtirok etgan.",
+    "ru": "Элизабет МакКвистон, профессионально известная как Розес, — американский музыкант, певец и автор песен из Монтгомеривилля, штат Пенсильвания. Она наиболее известна своим сотрудничеством «Roses» 2015 года с дуэтом The Chainsmokers. Она также участвовала в песне Галантиса «Girls on Boys»."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Rozes_(musician)"
+   },
+   "desc": {
+    "en": "American singer (born 1993)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Phoebe Ryan": {
    "aliases": [],
@@ -6973,7 +6989,23 @@
    "albums": 38,
    "ytPhotoChecked": "2026-11-27T08:20:27Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCtEo0UsNwLnXbQxA7LIcT1A"
+   "youtubeMusic": "https://music.youtube.com/channel/UCtEo0UsNwLnXbQxA7LIcT1A",
+   "bioChecked": "2026-12-06T00:17:31Z",
+   "bio": {
+    "en": "Phoebe Holiday Ryan is an American singer and songwriter. In 2015, she released a mashup of R. Kelly's \"Ignition\" and Miguel's \"Do You\", followed by her first single \"Mine\" from her debut EP of the same name. She signed with Columbia Records in 2015.",
+    "ru": "Фиби Холидей Райан — американская певица и автор-исполнитель. В 2015 году выпустила мэшапы на композиции «Ignition» R. Kelly и «Do You» Мигеля, и свой дебютный сольный сингл «Mine», вошедший в одноимённый мини-альбом. В том же году она подписала контракт с лейблом Columbia Records.",
+    "uz": "Phoebe Holiday Ryan - amerikalik qo'shiqchi va qo'shiq muallifi. 2015 yilda u R mashupini chiqardi. Kellining \"Ignition\" va Migelning \"Do You\" qo'shig'i, so'ngra xuddi shu nomdagi debyut EPdan birinchi \"Mine\" singli. U 2015 yilda Columbia Records bilan shartnoma imzolagan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Phoebe_Ryan",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B9%D0%B0%D0%BD%2C_%D0%A4%D0%B8%D0%B1%D0%B8"
+   },
+   "desc": {
+    "en": "American singer and songwriter (born 1990)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Kelsea Ballerini": {
    "aliases": [],
@@ -6988,7 +7020,23 @@
    "albums": 47,
    "ytPhotoChecked": "2026-11-27T08:20:28Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCeX-6wYcWQKBpRHtBQOjqjg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCeX-6wYcWQKBpRHtBQOjqjg",
+   "bioChecked": "2026-12-06T00:17:35Z",
+   "bio": {
+    "en": "Kelsea Nicole Ballerini is an American country singer and songwriter. A five-time Grammy Award nominee, she began having success in the 2010s, being honored with the Gene Weed Milestone Award at the Academy of Country Music Awards and the Rising Star Award at the Billboard Women in Music.",
+    "ru": "Келси Баллерини — американская кантри-поп-певица и автор песен. Лауреат премии ACM Awards в категории «Лучшая новая кантри-певица».",
+    "uz": "Kelsi Nikol Ballerini - amerikalik kantri qo'shiqchisi va qo'shiq muallifi. Besh karra Grammy mukofotiga nomzod, u 2010-yillarda muvaffaqiyatga erisha boshladi, Country Music Awards akademiyasida Gen Weed Milestone mukofoti va Billboard Women in Music da Rising Star mukofoti bilan taqdirlandi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Kelsea_Ballerini",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D0%BB%D0%B5%D1%80%D0%B8%D0%BD%D0%B8%2C_%D0%9A%D0%B5%D0%BB%D1%81%D0%B8"
+   },
+   "desc": {
+    "en": "American country singer and songwriter (born 1993)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Illenium": {
    "aliases": [
@@ -11422,12 +11470,17 @@
   },
   "Angela Dimitriou": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-01T20:18:51Z",
    "image": "library/artists/angela-dimitriou-yt.jpg",
    "color": "#008f8f",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC1bijjTbXrLfeKeoEJzVCmA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC1bijjTbXrLfeKeoEJzVCmA",
+   "checked": "2026-12-06T00:17:19Z",
+   "verifiedAt": "2026-12-06T00:17:20Z",
+   "deezerId": 73956,
+   "deezer": "https://www.deezer.com/artist/73956",
+   "fans": 809
   },
   "Fairouz": {
    "aliases": [
@@ -11468,12 +11521,14 @@
    "image": "library/artists/lifestyle-yt.jpg",
    "color": "#7e1146",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC3izL1Gs9agsV9TOea_YWJg"
+   "youtubeMusic": "https://music.youtube.com/channel/UC3izL1Gs9agsV9TOea_YWJg",
+   "checked": "2026-12-06T00:17:20Z"
   },
   "Mufid Lewis": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:18:56Z"
+   "ytPhotoChecked": "2026-12-01T20:18:56Z",
+   "checked": "2026-12-06T00:17:20Z"
   },
   "Evergreen Ensemble": {
    "aliases": [],
@@ -11482,7 +11537,8 @@
    "image": "library/artists/evergreen-ensemble-yt.jpg",
    "color": "#817263",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCb0u7eIDuxSZ7KFLS5waxyw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCb0u7eIDuxSZ7KFLS5waxyw",
+   "checked": "2026-12-06T00:17:21Z"
   },
   "Haitham Haidar": {
    "aliases": [],
@@ -11491,12 +11547,14 @@
    "image": "library/artists/haitham-haidar-yt.jpg",
    "color": "#c45e3b",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCF2AceQbs4fXFkBn4Y7MJUg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCF2AceQbs4fXFkBn4Y7MJUg",
+   "checked": "2026-12-06T00:17:22Z"
   },
   "أرشيف موسيقى فيروزFAIRUZ MUSIC ARCHIVE": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:18:59Z"
+   "ytPhotoChecked": "2026-12-01T20:18:59Z",
+   "checked": "2026-12-06T00:17:22Z"
   },
   "Ataraxia Piano Dose | 🎶 دوزنة لاونج": {
    "aliases": [],
