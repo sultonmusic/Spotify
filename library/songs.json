@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-07T04:16:10Z",
+ "updatedAt": "2026-12-07T15:36:29Z",
  "count": 3214,
  "site": {
   "admins": [
@@ -7403,7 +7403,24 @@
    "albums": 46,
    "ytPhotoChecked": "2026-11-27T08:20:44Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCvInFYiyeAJOGEjhqJnyaMA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCvInFYiyeAJOGEjhqJnyaMA",
+   "bioChecked": "2026-12-07T15:33:17Z",
+   "bio": {
+    "en": "Chvrches are a Scottish synth-pop band from Glasgow, formed in September 2011. The band consists of Lauren Mayberry, Iain Cook, Martin Doherty and, unofficially since 2018, Jonny Scott. Mostly deriving from the synth-pop genre, Chvrches also incorporate indietronica, indie pop, and electronic dance into their sound.",
+    "ru": "Chvrches — шотландская синти-поп группа из Глазго, образованная в сентябре 2011 года. В состав группы входят Лорен Мэйберри, Иэн Кук, Мартин Доэрти и, неофициально с 2018 года, Джонни Скотт. В основном, основываясь на жанре синти-поп, Chvrches также включают в свое звучание инди-электронику, инди-поп и EDM.",
+    "uz": "Chvrches — 2011-yil sentabr oyida tashkil etilgan Glazgo shahridan Shotlandiyadagi synth-pop guruhi. Guruh tarkibiga Loren Meyberri, Iain Kuk, Martin Doerti va 2018 yildan beri norasmiy ravishda Jonni Skott kiradi. Asosan synth-pop janridan kelib chiqqan Chvrches o'z ovoziga indietronika, indie-pop va elektron raqsni ham qo'shgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Chvrches",
+    "ru": "https://ru.wikipedia.org/wiki/Chvrches"
+   },
+   "desc": {
+    "en": "Scottish synthpop group",
+    "ru": "шотландская синти-поп группа"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Jonas Brothers": {
    "aliases": [],
@@ -7418,7 +7435,22 @@
    "albums": 2,
    "ytPhotoChecked": "2026-11-27T08:20:45Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC150BpcojVsQJTYogTkKTZQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UC150BpcojVsQJTYogTkKTZQ",
+   "bioChecked": "2026-12-07T15:33:19Z",
+   "bio": {
+    "en": "The Jonas Brothers are an American pop rock band formed in 2005 comprising brothers Kevin Jonas, Joe Jonas, and Nick Jonas. Raised in Wyckoff, New Jersey, the Jonas Brothers moved to Little Falls, New Jersey, in 2005, where they wrote their first record that made its release on Hollywood Records, a Disney-owned record label, after which they gained popularity from their appearances on Disney Channel. They starred in the 2008 Disney Channel Original Movie Camp Rock and its 2010 sequel, Camp Rock 2: The Final Jam.",
+    "ru": "Jonas Brothers — американская поп-рок группа, состоящая из трёх братьев, музыкантов и актёров Кевина Джонаса, Джо Джонаса и Ника Джонаса. На данный момент группа выпустила четыре альбома: «It’s About Time» в 2006 году, «Jonas Brothers» в 2007 году, «A Little Bit Longer» в 2008, «Lines, Vines, and Trying Times» в 2009 году. В 2013 году планировался выйти пятый альбом «V», но выход не состоялся.",
+    "uz": "Jonas Brothers—amerikalik pop-rok guruhi. 2005-yilda tashkil topgan ular Disney Channel televizion tarmogʻidagi chiqishlari tufayli mashhurlikka erishdilar. Ular oilada uchta aka-ukadan iborat: Kevin Jonas, Jo Jonas va Nik Jonas. Uikoffda tarbiyalangan Jonas Brothers 2005-yilda Nyu-Jersi shtatining Little Falls shahriga koʻchib oʻtdi va u yerda Hollywood Rekordlari nashr etilgan birinchi rekordini yozdilar. Ular 2008-yilgi Disney Channel Original Movie Camp Rock va uning 2010-yilgi davomi, Camp Rock 2: The Final Jam filmida rol oʻynagan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Jonas_Brothers",
+    "ru": "https://ru.wikipedia.org/wiki/Jonas_Brothers",
+    "uz": "https://uz.wikipedia.org/wiki/Jonas_Brothers"
+   },
+   "desc": {
+    "en": "American pop rock band",
+    "ru": "Американская поп-рок группа"
+   }
   },
   "Leah Culver": {
    "aliases": [],
@@ -7433,7 +7465,8 @@
    "albums": 36,
    "ytPhotoChecked": "2026-11-27T08:20:46Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCMnRpLr9WDR7Mn6jh54zuOA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCMnRpLr9WDR7Mn6jh54zuOA",
+   "bioChecked": "2026-12-07T15:33:22Z"
   },
   "Normani": {
    "aliases": [],
@@ -7859,7 +7892,7 @@
    "aliases": [],
    "verified": false,
    "checked": "2026-11-30T12:22:46Z",
-   "ytPhotoChecked": "2026-11-30T12:22:54Z"
+   "ytPhotoChecked": "2026-12-07T15:32:59Z"
   },
   "Mavis Staples": {
    "aliases": [],
@@ -8036,13 +8069,15 @@
    "verified": true,
    "deezerId": 4604569,
    "deezer": "https://www.deezer.com/artist/4604569",
-   "image": "library/artists/dj-frank-e.jpg",
+   "image": "library/artists/dj-frank-e-yt.jpg",
    "color": "#ae0859",
    "checked": "2026-11-30T09:38:51Z",
    "verifiedAt": "2026-11-30T09:38:51Z",
    "fans": 384,
    "albums": 1,
-   "ytPhotoChecked": "2026-11-30T12:23:09Z"
+   "ytPhotoChecked": "2026-12-07T15:33:00Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCs2djNrWbKeTmmoaNp1wkLQ"
   },
   "Wisin": {
    "aliases": [],
@@ -8133,7 +8168,7 @@
    "verifiedAt": "2026-11-30T09:42:02Z",
    "fans": 4199497,
    "albums": 73,
-   "ytPhotoChecked": "2026-11-30T12:23:16Z"
+   "ytPhotoChecked": "2026-12-07T15:33:01Z"
   },
   "Chris Brown": {
    "aliases": [],
@@ -8250,7 +8285,7 @@
    "verifiedAt": "2026-11-30T10:15:28Z",
    "fans": 27132,
    "albums": 49,
-   "ytPhotoChecked": "2026-11-30T12:23:24Z"
+   "ytPhotoChecked": "2026-12-07T15:33:02Z"
   },
   "Danny Boy": {
    "aliases": [],
@@ -8398,7 +8433,7 @@
    "checked": "2026-11-30T10:25:35Z",
    "verifiedAt": "2026-11-30T10:25:35Z",
    "fans": 169,
-   "ytPhotoChecked": "2026-11-30T12:23:35Z"
+   "ytPhotoChecked": "2026-12-07T15:33:03Z"
   },
   "Charlie Wilson": {
    "aliases": [],
@@ -8640,13 +8675,13 @@
   "Jacques Berman Webster": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-11-30T12:23:55Z",
+   "ytPhotoChecked": "2026-12-07T15:33:04Z",
    "checked": "2026-11-30T13:26:34Z"
   },
   "RookieSubs": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-11-30T12:23:57Z",
+   "ytPhotoChecked": "2026-12-07T15:33:04Z",
    "checked": "2026-11-30T13:26:35Z"
   },
   "December Rose": {
@@ -8730,7 +8765,7 @@
   "PSYVideos": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-11-30T12:24:03Z",
+   "ytPhotoChecked": "2026-12-07T15:33:05Z",
    "checked": "2026-11-30T13:46:23Z"
   },
   "Bad Bunny": {
@@ -8761,7 +8796,7 @@
    "verifiedAt": "2026-11-30T10:54:15Z",
    "fans": 627518,
    "albums": 32,
-   "ytPhotoChecked": "2026-11-30T12:24:05Z"
+   "ytPhotoChecked": "2026-12-07T15:33:06Z"
   },
   "Jhayco": {
    "aliases": [
@@ -9088,7 +9123,7 @@
    "verifiedAt": "2026-11-30T11:08:54Z",
    "fans": 310201,
    "albums": 74,
-   "ytPhotoChecked": "2026-11-30T12:24:29Z"
+   "ytPhotoChecked": "2026-12-07T15:33:07Z"
   },
   "Jeezy": {
    "aliases": [],
@@ -9261,7 +9296,7 @@
   "Curtain Calls by Andrew": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-11-30T12:24:42Z",
+   "ytPhotoChecked": "2026-12-07T15:33:08Z",
    "checked": "2026-11-30T13:46:24Z"
   },
   "Sky One Silver": {
@@ -9277,7 +9312,7 @@
    "verifiedAt": "2026-11-30T11:24:11Z",
    "fans": 0,
    "albums": 1,
-   "ytPhotoChecked": "2026-11-30T12:24:43Z"
+   "ytPhotoChecked": "2026-12-07T15:33:09Z"
   },
   "Future Hitmakers": {
    "aliases": [],
@@ -9290,12 +9325,12 @@
    "verifiedAt": "2026-11-30T11:24:24Z",
    "fans": 2191,
    "albums": 156,
-   "ytPhotoChecked": "2026-11-30T12:24:43Z"
+   "ytPhotoChecked": "2026-12-07T15:33:10Z"
   },
   "Kira Sakura": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-11-30T12:24:44Z",
+   "ytPhotoChecked": "2026-12-07T15:33:11Z",
    "checked": "2026-11-30T13:46:25Z"
   },
   "Karaoke - Ameritz": {
@@ -9511,7 +9546,7 @@
    "checked": "2026-11-30T13:18:27Z",
    "verifiedAt": "2026-11-30T13:18:27Z",
    "fans": 28,
-   "ytPhotoChecked": "2026-11-30T13:26:38Z"
+   "ytPhotoChecked": "2026-12-07T15:33:12Z"
   },
   "Cover Love": {
    "aliases": [],
@@ -10074,7 +10109,7 @@
    "aliases": [],
    "verified": false,
    "checked": "2026-11-30T13:46:25Z",
-   "ytPhotoChecked": "2026-11-30T13:46:26Z"
+   "ytPhotoChecked": "2026-12-07T15:33:12Z"
   },
   "Shohrux Ummon": {
    "aliases": [],
@@ -11988,7 +12023,8 @@
   "Midou Dz (MiiyDoo)": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:31Z"
+   "ytPhotoChecked": "2026-12-01T20:19:31Z",
+   "checked": "2026-12-07T15:32:54Z"
   },
   "Khaled": {
    "aliases": [],
@@ -12010,27 +12046,38 @@
   "Rai Avenue": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:34Z"
+   "ytPhotoChecked": "2026-12-01T20:19:34Z",
+   "checked": "2026-12-07T15:32:55Z"
   },
   "Cheb Khaled": {
    "aliases": [],
-   "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:34Z"
+   "verified": true,
+   "ytPhotoChecked": "2026-12-01T20:19:34Z",
+   "checked": "2026-12-07T15:32:56Z",
+   "verifiedAt": "2026-12-07T15:32:56Z",
+   "deezerId": 75354,
+   "deezer": "https://www.deezer.com/artist/75354",
+   "fans": 713653,
+   "image": "library/artists/cheb-xaled.jpg",
+   "color": "#2a9065"
   },
   "البيضة مون امور": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:36Z"
+   "ytPhotoChecked": "2026-12-01T20:19:36Z",
+   "checked": "2026-12-07T15:32:57Z"
   },
   "Ahmed": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:36Z"
+   "ytPhotoChecked": "2026-12-01T20:19:36Z",
+   "checked": "2026-12-07T15:32:57Z"
   },
   "Mohamed Cedra 27 Mosta": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:37Z"
+   "ytPhotoChecked": "2026-12-01T20:19:37Z",
+   "checked": "2026-12-07T15:32:58Z"
   },
   "Folk Songs International": {
    "aliases": [],
