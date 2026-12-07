@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T23:02:40Z",
+ "updatedAt": "2026-12-07T04:16:10Z",
  "count": 3214,
  "site": {
   "admins": [
@@ -7325,7 +7325,22 @@
    "albums": 58,
    "ytPhotoChecked": "2026-11-27T08:20:40Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCUekv_6fGLPg2V4Lt2-TxWA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCUekv_6fGLPg2V4Lt2-TxWA",
+   "bioChecked": "2026-12-07T04:13:02Z",
+   "bio": {
+    "en": "Noah Lindsey Cyrus is an American singer and actress. As a child actress, she voiced the titular character in the English dub of the film Ponyo (2008), and appeared in minor roles on shows including Hannah Montana and Doc. In 2016, she made her debut as a singer with the single \"Make Me (Cry)\" featuring Labrinth, which peaked at number 46 on the Billboard Hot 100. Cyrus has released three extended plays: Good Cry (2018), The End of Everything (2020), People Don't Change (2021). Her first full-length album, The Hardest Part, was released on September 16, 2022, to widespread critical acclaim.",
+    "ru": "Ноа Сайрус — американская певица и актриса.",
+    "uz": "Noa Lindsi Sayrus — amerikalik qoʻshiqchi, qoʻshiq muallifi va aktrisa. Bolaligidan aktrisa sifatida u Ponyo filmining ingliz tilidagi dublyajida bosh qahramon rolini ijro etgan, shuningdek, Xanna Montana va Doc kabi shoularda kichik rollarni ijro etgan. 2016-yilda u Billboard Hot 100 roʻyxatida 46-oʻrinni egallagan Labrinth ishtirokidagi \" Make Me (Cry) \" musiqasi bilan qoʻshiqchi sifatida debyut qildi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Noah_Cyrus",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B9%D1%80%D1%83%D1%81%2C_%D0%9D%D0%BE%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Noah_Cyrus"
+   },
+   "desc": {
+    "en": "American singer and actress (born 2000)",
+    "ru": "американская актриса и певица"
+   }
   },
   "Digital Farm Animals": {
    "aliases": [],
@@ -7340,7 +7355,24 @@
    "albums": 57,
    "ytPhotoChecked": "2026-11-27T08:20:42Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCtVMOsUqCp53yAjeWrVL4VA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCtVMOsUqCp53yAjeWrVL4VA",
+   "bioChecked": "2026-12-07T04:13:06Z",
+   "bio": {
+    "en": "Nicholas James Gale, known professionally as Digital Farm Animals, is an English DJ and record producer. He has featured on and co-written numerous tracks that have reached the top 10 of the UK Singles Chart, including \"Don't Play\", \"Really Love\", \"Back to You\" and \"Be the One\".",
+    "ru": "Ник Гейл, известный под псевдонимом Digital Farm Animals, — английский диджей и музыкальный продюсер. Он участвовал в создании и был соавтором множества треков, которые вошли в топ-10 британского хит-парада синглов, в том числе «Don’t Play», «Really Love», «Back to You» и «Be the One».",
+    "uz": "Professional ravishda Digital Farm Animals nomi bilan tanilgan Nikolas Jeyms Geyl ingliz di-jeyi va ovoz yozish prodyuseri. U Buyuk Britaniyaning Singles Chart-ning eng yaxshi 10 taligiga kirgan ko'plab treklarda ishtirok etgan va ular bilan birga yozgan, jumladan \"Don't Play\", \"Really Love\", \"Back to You\" va \"Be the One\"."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Digital_Farm_Animals",
+    "ru": "https://ru.wikipedia.org/wiki/Digital_Farm_Animals"
+   },
+   "desc": {
+    "en": "English DJ and record producer",
+    "ru": "британский диджей и продюсер"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Juliander": {
    "aliases": [],
@@ -7355,7 +7387,8 @@
    "albums": 13,
    "ytPhotoChecked": "2026-11-27T08:20:43Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCe_oyno4mprfYNpL8PYHumg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCe_oyno4mprfYNpL8PYHumg",
+   "bioChecked": "2026-12-07T04:13:10Z"
   },
   "CHVRCHES": {
    "aliases": [],
@@ -11881,22 +11914,26 @@
   "Frank “Frank” Coffman": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:23Z"
+   "ytPhotoChecked": "2026-12-01T20:19:23Z",
+   "checked": "2026-12-07T04:12:57Z"
   },
   "HaifaWehbe2308": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:24Z"
+   "ytPhotoChecked": "2026-12-01T20:19:24Z",
+   "checked": "2026-12-07T04:12:58Z"
   },
   "Alia LebGirl": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:25Z"
+   "ytPhotoChecked": "2026-12-01T20:19:25Z",
+   "checked": "2026-12-07T04:12:58Z"
   },
   "baghdad123abc": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:26Z"
+   "ytPhotoChecked": "2026-12-01T20:19:26Z",
+   "checked": "2026-12-07T04:12:59Z"
   },
   "David Vendetta": {
    "aliases": [],
@@ -11935,7 +11972,8 @@
   "REGINA 999": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:29Z"
+   "ytPhotoChecked": "2026-12-01T20:19:29Z",
+   "checked": "2026-12-07T04:12:59Z"
   },
   "Goodmood": {
    "aliases": [],
@@ -11944,7 +11982,8 @@
    "image": "library/artists/goodmood-yt.jpg",
    "color": "#474747",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCaivxhpimUQre0updEHQi6Q"
+   "youtubeMusic": "https://music.youtube.com/channel/UCaivxhpimUQre0updEHQi6Q",
+   "checked": "2026-12-07T04:13:00Z"
   },
   "Midou Dz (MiiyDoo)": {
    "aliases": [],
