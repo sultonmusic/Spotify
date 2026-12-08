@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T16:15:07Z",
- "count": 3214,
+ "updatedAt": "2026-12-08T16:29:18Z",
+ "count": 3215,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -7680,7 +7680,24 @@
    "albums": 65,
    "ytPhotoChecked": "2026-11-27T08:20:54Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCsfPXoStha2wqN8hB9dFR2g"
+   "youtubeMusic": "https://music.youtube.com/channel/UCsfPXoStha2wqN8hB9dFR2g",
+   "bioChecked": "2026-12-08T16:26:06Z",
+   "bio": {
+    "en": "Rakim Athelston Mayers, known professionally as ASAP Rocky, is an American rapper, record producer, actor, fashion designer, and model. Born and raised in Harlem, he embarked on his musical career as a member of the hip-hop collective ASAP Mob, from which he adopted his stage name. In August 2011, Mayers's single \"Peso\" was leaked online and began receiving radio airplay within weeks, propelling cloud rap into mainstream attention. He signed with Polo Grounds Music, an imprint of RCA Records, that October and released his debut mixtape, Live. Love. A$AP to widespread critical acclaim.",
+    "ru": "Раки́м А́телстон Ма́йерс, более известный под псевдонимом A$AP Rocky, — американский рэпер, музыкальный продюсер и руководитель звукозаписывающей компании. C 2025 года — креативный директор Ray-Ban.",
+    "uz": "Rakim Athelston Mayers, professional darajada ASAP Rocky nomi bilan tanilgan, amerikalik reper, rekord prodyuser, aktyor, moda dizayneri va model. Garlemda tug'ilib o'sgan, u o'zining musiqiy karerasini ASAP Mob xip-xop jamoasi a'zosi sifatida boshlagan va undan sahna nomini olgan. 2011-yil avgust oyida Mayersning \"Peso\" singli internetga tarqaldi va bir necha hafta ichida radio eshittirishni qabul qila boshladi, bu esa bulutli rapni asosiy oqimga jalb qildi. O'sha yilning oktyabr oyida u RCA Records nashri bo'lgan Polo Grounds Music bilan shartnoma tuzdi va o'zining debyut mikstaypini \"Live\" chiqardi. Sevgi. A$AP keng tarqalgan tanqidiy e'tirofga sazovor bo'ldi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/ASAP_Rocky",
+    "ru": "https://ru.wikipedia.org/wiki/ASAP_Rocky"
+   },
+   "desc": {
+    "en": "American rapper (born 1988)",
+    "ru": "американский хип-хоп исполнитель, актёр и продюсер"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Sophia Somajo": {
    "aliases": [],
@@ -7694,7 +7711,23 @@
    "verifiedAt": "2026-11-27T18:19:53Z",
    "deezerId": 264388,
    "deezer": "https://www.deezer.com/artist/264388",
-   "fans": 18243
+   "fans": 18243,
+   "bioChecked": "2026-12-08T16:26:09Z",
+   "bio": {
+    "en": "Sophia Somajo Venai, also known as Soso, is a Swedish songwriter and singer of Hungarian descent. She has released two albums and two extended plays, and worked with music producer Max Martin as a songwriter under her name and a number of pseudonyms.",
+    "uz": "Sophia Somajo Venai, shuningdek, Soso nomi bilan ham tanilgan, shved qo'shiq muallifi va vengriyalik qo'shiqchi. U ikkita albom va ikkita kengaytirilgan pyesa chiqardi va musiqa prodyuseri Maks Martin bilan o'z nomi va bir qator taxalluslar ostida qo'shiq muallifi sifatida ishladi.",
+    "ru": "София Сомахо Венай, также известная как Сосо, — шведский автор песен и певица венгерского происхождения. Она выпустила два альбома и два мини-альбома, а также работала с музыкальным продюсером Максом Мартином в качестве автора песен под своим именем и под несколькими псевдонимами."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Sophia_Somajo"
+   },
+   "desc": {
+    "en": "Swedish singer-songwriter (born 1985)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Arash Fouladvand": {
    "aliases": [],
@@ -7708,7 +7741,8 @@
    "verifiedAt": "2026-11-28T01:34:05Z",
    "deezerId": 8607926,
    "deezer": "https://www.deezer.com/artist/8607926",
-   "fans": 101
+   "fans": 101,
+   "bioChecked": "2026-12-08T16:26:12Z"
   },
   "Vahid Taj": {
    "aliases": [],
@@ -12684,12 +12718,17 @@
   },
   "Manoj Muntashir": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-01T20:20:24Z",
    "image": "library/artists/manoj-muntashir-yt.jpg",
    "color": "#ae082e",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCG3sizvQIScbgm6leuBts7g"
+   "youtubeMusic": "https://music.youtube.com/channel/UCG3sizvQIScbgm6leuBts7g",
+   "checked": "2026-12-08T16:25:57Z",
+   "verifiedAt": "2026-12-08T16:25:58Z",
+   "deezerId": 4513271,
+   "deezer": "https://www.deezer.com/artist/4513271",
+   "fans": 150
   },
   "Arko": {
    "aliases": [],
@@ -12728,27 +12767,47 @@
   },
   "Ganesh Chandanshive": {
    "aliases": [],
-   "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:20:28Z"
+   "verified": true,
+   "ytPhotoChecked": "2026-12-01T20:20:28Z",
+   "checked": "2026-12-08T16:25:58Z",
+   "verifiedAt": "2026-12-08T16:25:58Z",
+   "deezerId": 7230072,
+   "deezer": "https://www.deezer.com/artist/7230072",
+   "fans": 347,
+   "image": "library/artists/ganesh-chandanshive.jpg",
+   "color": "#7c6a95"
   },
   "Mujtaba Aziz Naza": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-01T20:20:29Z",
    "image": "library/artists/mujtaba-aziz-naza-yt.jpg",
    "color": "#0b3383",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCFhnPhci9O_CCOSHF3jV8tQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCFhnPhci9O_CCOSHF3jV8tQ",
+   "checked": "2026-12-08T16:25:59Z",
+   "verifiedAt": "2026-12-08T16:25:59Z",
+   "deezerId": 9083144,
+   "deezer": "https://www.deezer.com/artist/9083144",
+   "fans": 295
   },
   "Shahdab Faridi": {
    "aliases": [],
-   "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:20:30Z"
+   "verified": true,
+   "ytPhotoChecked": "2026-12-01T20:20:30Z",
+   "checked": "2026-12-08T16:25:59Z",
+   "verifiedAt": "2026-12-08T16:26:00Z",
+   "deezerId": 2536611,
+   "deezer": "https://www.deezer.com/artist/2536611",
+   "fans": 390,
+   "image": "library/artists/shahdab-faridi.jpg",
+   "color": "#2e92d1"
   },
   "Altmash Faridi and Farhan Sabri": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:20:31Z"
+   "ytPhotoChecked": "2026-12-01T20:20:31Z",
+   "checked": "2026-12-08T16:26:00Z"
   },
   "Ankit Tiwari": {
    "aliases": [],
@@ -12818,12 +12877,17 @@
   },
   "Anu Malik": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-01T20:20:36Z",
    "image": "library/artists/anu-malik-yt.jpg",
    "color": "#4f54b0",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCPgPdd27BUuBdXf3-86qhEw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCPgPdd27BUuBdXf3-86qhEw",
+   "checked": "2026-12-08T16:26:01Z",
+   "verifiedAt": "2026-12-08T16:26:01Z",
+   "deezerId": 10984,
+   "deezer": "https://www.deezer.com/artist/10984",
+   "fans": 7243
   },
   "Sayeed Quadri": {
    "aliases": [],
@@ -17699,6 +17763,57 @@
   }
  },
  "songs": [
+  {
+   "id": "0bc035c49c",
+   "title": "Die With A Smile",
+   "artist": "Lady Gaga, Bruno Mars",
+   "artists": [
+    "Lady Gaga",
+    "Bruno Mars"
+   ],
+   "album": "MAYHEM",
+   "year": 2025,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "party",
+    "happy",
+    "romantic"
+   ],
+   "language": "en",
+   "energy": 0.75,
+   "danceability": 0.8,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 249.27,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/0bc035c49c.m4a",
+   "cover": "library/covers/0bc035c49c.jpg",
+   "color": "#808080",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes",
+    "shazam"
+   ],
+   "tg": {
+    "msgs": [
+     3767,
+     3769
+    ]
+   },
+   "addedAt": "2026-12-08T16:23:57Z",
+   "mime": "audio/mp4",
+   "size": 4032559,
+   "storage": "release",
+   "lufs": -11.5,
+   "gain": -2.5,
+   "via": "audio",
+   "fileKey": "0bc035c49c9c68d8",
+   "story": "library/stories/0bc035c49c.jpg"
+  },
   {
    "id": "5a044002a1",
    "title": "Think",
