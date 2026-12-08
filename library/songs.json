@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-07T15:36:29Z",
+ "updatedAt": "2026-12-08T04:42:29Z",
  "count": 3214,
  "site": {
   "admins": [
@@ -7481,7 +7481,24 @@
    "albums": 22,
    "ytPhotoChecked": "2026-11-27T08:20:47Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCM086fg88OhGvyzezmfRmLA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCM086fg88OhGvyzezmfRmLA",
+   "bioChecked": "2026-12-08T04:39:16Z",
+   "bio": {
+    "en": "Normani Kordei Hamilton is an American singer, dancer, and former member of the girl group Fifth Harmony, which became one of the best-selling girl groups of all time. She embarked on a solo career with her 2018 debut single \"Love Lies\", which peaked within the top ten of the Billboard Hot 100 and received quintuple platinum certification by the Recording Industry Association of America (RIAA).",
+    "ru": "Норма́ни Кордей Хэмилтон — американская певица, танцовщица, модель, участница гёрл-группы Fifth Harmony. Лауреат и номинант нескольких наград. Участница 24-го сезона танцевального шоу Dancing with the Stars. В феврале 2018 году записала первый сингл «Love Lies» вместе с R&B-певцом Халидом, вошедший в саундтрек фильма «С любовью, Саймон».",
+    "uz": "Normani Kordei Hamilton - amerikalik qo'shiqchi, raqqosa va barcha davrlarning eng ko'p sotilgan qizlar guruhidan biriga aylangan Fifth Harmony qizlar guruhining sobiq a'zosi. U yakkaxon karerasini 2018-yilgi “Love Lies” debyut singli bilan boshladi, u Billboard Hot 100 reytingining kuchli o‘ntaligiga kirdi va Amerika Yozuv sanoati assotsiatsiyasi (RIAA) tomonidan besh karra platina sertifikatini oldi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Normani",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%80%D0%BC%D0%B0%D0%BD%D0%B8"
+   },
+   "desc": {
+    "en": "American singer (born 1996)",
+    "ru": "американская певица"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Camila Cabello": {
    "aliases": [],
@@ -7498,7 +7515,22 @@
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCsZIVNwBqtPBX-41kO_rQzQ",
    "itunesId": 935727853,
-   "apple": "https://music.apple.com/us/artist/camila-cabello/935727853"
+   "apple": "https://music.apple.com/us/artist/camila-cabello/935727853",
+   "bioChecked": "2026-12-08T04:39:19Z",
+   "bio": {
+    "en": "Karla Camila Cabello Estrabao is a Cuban-Mexican-American singer-songwriter. She rose to prominence as a member of the girl group, Fifth Harmony, one of the best-selling girl groups of all time (16th). While in the group, Cabello established herself as a solo artist with collaborative singles \"I Know What You Did Last Summer\" and \"Bad Things\", the latter making number four on the US Billboard Hot 100. She left Fifth Harmony in late 2016.",
+    "ru": "Ка́рла Ками́ла Кабе́льо Эстраба́о — американская певица, получившая известность после участия в телевизионном шоу The X Factor в 2012 году в составе группы Fifth Harmony. В группе она выпустила один мини-альбом и два студийных альбома. 18 декабря 2016 года стало известно, что Камила покинула коллектив. Сольный сингл 2017 года Havana возглавлял чарты во многих странах, включая Billboard Hot 100, а дебютный студийный альбом Camila (2018) был на первом месте в Billboard 200.",
+    "uz": "Karla Camila Cabello Estrabao asli kubalik boʻlgan amerikalik qoʻshiqchi va qoʻshiqnavisdir. U 2012-yilda The X Factor USA teleshousida tashkil etilgan Fifth Harmony nomli qizlardan iborat guruh aʼzosi oʻlaroq shuhrat qozonib, Syco Music va Epic Records studiyalari bilan shartnoma imzoladi. Fifth Harmony guruhi aʼzosi boʻlgan paytda, Cabello Shawn Mendes bilan birga ijro etgan „I Know What You Did Last Summer“ va Machine Gun Kelly bilan birga ijro etgan „Bad Things“ singllarini chiqarib, yakkaxon artist sifatida karyerasini boshladi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Camila_Cabello",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%D0%BE%2C_%D0%9A%D0%B0%D0%BC%D0%B8%D0%BB%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Camila_Cabello"
+   },
+   "desc": {
+    "en": "Cuban-Mexican-American singer-songwriter (born 1997)",
+    "ru": "американская певица"
+   }
   },
   "Meghan Trainor": {
    "aliases": [],
@@ -7513,7 +7545,23 @@
    "albums": 84,
    "ytPhotoChecked": "2026-11-27T08:20:49Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC_VCJd8skzwcPktsMLqTz1g"
+   "youtubeMusic": "https://music.youtube.com/channel/UC_VCJd8skzwcPktsMLqTz1g",
+   "bioChecked": "2026-12-08T04:39:23Z",
+   "bio": {
+    "en": "Meghan Elizabeth Trainor is an American singer-songwriter and television personality. She rose to prominence after signing with Epic Records in 2014 and releasing her debut single \"All About That Bass\", which reached number one on the U.S. Billboard Hot 100 chart and sold 11 million copies worldwide. Trainor has released seven studio albums with the label and has received various accolades, including a Grammy Award, four ASCAP Pop Music Awards, and two Billboard Music Awards.",
+    "ru": "Меган Элизабет Трейнор — американская певица, автор песен и музыкальный продюсер, обладательница премии «Грэмми».",
+    "uz": "Meghan Elizabeth Trainor - amerikalik qo'shiqchi-qo'shiq muallifi va televizion shaxs. U 2014-yilda Epic Records bilan shartnoma imzolaganidan so‘ng mashhurlikka erishdi va AQShda birinchi o‘rinni egallagan “All About That Bass” debyut singlini chiqardi. Billboard Hot 100 chartida va butun dunyo bo'ylab 11 million nusxada sotilgan. Trainor yorlig'i bilan ettita studiya albomini chiqardi va turli mukofotlarga sazovor bo'ldi, jumladan Grammy mukofoti, to'rtta ASCAP Pop Music Awards va ikkita Billboard Music Awards."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Meghan_Trainor",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D0%B9%D0%BD%D0%BE%D1%80%2C_%D0%9C%D0%B5%D0%B3%D0%B0%D0%BD"
+   },
+   "desc": {
+    "en": "American singer-songwriter (born 1993)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Kehlani": {
    "aliases": [],
@@ -9584,19 +9632,19 @@
    "aliases": [],
    "verified": false,
    "checked": "2026-12-01T02:52:26Z",
-   "ytPhotoChecked": "2026-12-01T02:52:32Z"
+   "ytPhotoChecked": "2026-12-08T04:38:16Z"
   },
   "Hatam Umar": {
    "aliases": [],
    "verified": false,
    "checked": "2026-12-01T02:52:27Z",
-   "ytPhotoChecked": "2026-12-01T02:52:33Z"
+   "ytPhotoChecked": "2026-12-08T04:38:17Z"
   },
   "Old School_video": {
    "aliases": [],
    "verified": false,
    "checked": "2026-12-01T02:52:28Z",
-   "ytPhotoChecked": "2026-12-01T02:52:34Z"
+   "ytPhotoChecked": "2026-12-08T04:38:18Z"
   },
   "Sevara Nazarkhan": {
    "aliases": [
@@ -9649,7 +9697,7 @@
    "verifiedAt": "2026-11-30T13:24:27Z",
    "fans": 3288,
    "albums": 62,
-   "ytPhotoChecked": "2026-12-01T02:52:37Z"
+   "ytPhotoChecked": "2026-12-08T04:38:19Z"
   },
   "Shoxrux": {
    "aliases": [
@@ -9735,7 +9783,7 @@
    "aliases": [],
    "verified": false,
    "checked": "2026-12-01T02:52:29Z",
-   "ytPhotoChecked": "2026-12-01T02:52:43Z"
+   "ytPhotoChecked": "2026-12-08T04:38:20Z"
   },
   "Lola": {
    "aliases": [],
@@ -9744,13 +9792,15 @@
    "itunesId": 1603087314,
    "deezer": "https://www.deezer.com/artist/84545032",
    "apple": "https://music.apple.com/us/artist/lola/1603087314",
-   "image": "library/artists/lola.jpg",
-   "color": "#7c6a95",
+   "image": "library/artists/lola-yt.jpg",
+   "color": "#9f5980",
    "checked": "2026-11-30T13:29:35Z",
    "verifiedAt": "2026-11-30T13:29:35Z",
    "fans": 420,
    "albums": 367,
-   "ytPhotoChecked": "2026-12-01T02:52:44Z"
+   "ytPhotoChecked": "2026-12-08T04:38:21Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCflHlXqhk8vIVjytZ0akJLw"
   },
   "Bek": {
    "aliases": [],
@@ -9765,7 +9815,7 @@
   "Lola Yuldasheva": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:52:46Z",
+   "ytPhotoChecked": "2026-12-08T04:38:22Z",
    "checked": "2026-12-01T20:18:17Z"
   },
   "Shohruhxon": {
@@ -9820,19 +9870,19 @@
   "Mirazim Khaydarov": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:52:50Z",
+   "ytPhotoChecked": "2026-12-08T04:38:23Z",
    "checked": "2026-12-01T20:18:18Z"
   },
   "Sevimli TV": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:52:51Z",
+   "ytPhotoChecked": "2026-12-08T04:38:24Z",
    "checked": "2026-12-01T20:18:19Z"
   },
   "Ortiqbek Davletov": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:52:52Z",
+   "ytPhotoChecked": "2026-12-08T04:38:24Z",
    "checked": "2026-12-01T20:18:20Z"
   },
   "Botir Qodirov": {
@@ -9855,7 +9905,7 @@
   "нурилло жон": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:52:53Z",
+   "ytPhotoChecked": "2026-12-08T04:38:25Z",
    "checked": "2026-12-01T20:18:21Z"
   },
   "Ozodbek Nazarbekov": {
@@ -9878,13 +9928,13 @@
   "Javohir Qobuljonov": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:52:55Z",
+   "ytPhotoChecked": "2026-12-08T04:38:26Z",
    "checked": "2026-12-01T20:18:21Z"
   },
   "RapSamarkand": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:52:56Z",
+   "ytPhotoChecked": "2026-12-08T04:38:27Z",
    "checked": "2026-12-02T16:16:17Z"
   },
   "Dilso'z": {
@@ -9921,13 +9971,13 @@
   "UZTHEATERMIX": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:52:59Z",
+   "ytPhotoChecked": "2026-12-08T04:38:27Z",
    "checked": "2026-12-02T16:16:18Z"
   },
   "Production House": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:00Z",
+   "ytPhotoChecked": "2026-12-08T04:38:28Z",
    "checked": "2026-12-02T16:16:18Z"
   },
   "Ulug'bek Rahmatullayev": {
@@ -9962,7 +10012,7 @@
   "NevoMusic": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:03Z",
+   "ytPhotoChecked": "2026-12-08T04:38:29Z",
    "checked": "2026-12-02T16:16:20Z"
   },
   "Shaxri": {
@@ -9998,7 +10048,7 @@
   "Jaloliddin Ahmedov": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:06Z",
+   "ytPhotoChecked": "2026-12-08T04:38:30Z",
    "checked": "2026-12-03T18:18:48Z"
   },
   "Dostonbek Turdiyev": {
@@ -10021,13 +10071,13 @@
   "Jaloliddin Arslonov": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:08Z",
+   "ytPhotoChecked": "2026-12-08T04:38:31Z",
    "checked": "2026-12-03T18:18:49Z"
   },
   "UZ navo boot": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:09Z",
+   "ytPhotoChecked": "2026-12-08T04:38:32Z",
    "checked": "2026-12-03T18:18:50Z"
   },
   "Timur Alixonov": {
@@ -10139,12 +10189,12 @@
    "verifiedAt": "2026-11-30T13:51:33Z",
    "fans": 1,
    "albums": 4,
-   "ytPhotoChecked": "2026-12-01T02:53:18Z"
+   "ytPhotoChecked": "2026-12-08T04:38:33Z"
   },
   "ILYOR ORIPOV": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:19Z",
+   "ytPhotoChecked": "2026-12-08T04:38:34Z",
    "checked": "2026-12-04T00:05:25Z"
   },
   "Ummon": {
@@ -10167,7 +10217,7 @@
   "Mohira Tillayeva": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:21Z",
+   "ytPhotoChecked": "2026-12-08T04:38:34Z",
    "checked": "2026-12-04T00:05:26Z"
   },
   "Ummon Yoshlari": {
@@ -10190,7 +10240,7 @@
   "RizaNovaUZ": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:22Z",
+   "ytPhotoChecked": "2026-12-08T04:38:35Z",
    "checked": "2026-12-04T00:05:26Z"
   },
   "Benom guruhi": {
@@ -10213,7 +10263,7 @@
   "UZ Report tv": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:24Z",
+   "ytPhotoChecked": "2026-12-08T04:38:36Z",
    "checked": "2026-12-04T00:05:27Z"
   },
   "Rashid Holiqov": {
@@ -10289,7 +10339,7 @@
   "flucher": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:30Z",
+   "ytPhotoChecked": "2026-12-08T04:38:37Z",
    "checked": "2026-12-04T00:05:27Z"
   },
   "Dj Piligrim": {
@@ -10314,7 +10364,7 @@
   "Uzbek O": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:34Z",
+   "ytPhotoChecked": "2026-12-08T04:38:38Z",
    "checked": "2026-12-04T07:01:44Z"
   },
   "O": {
@@ -10345,31 +10395,31 @@
   "Yana Yana": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:37Z",
+   "ytPhotoChecked": "2026-12-08T04:38:39Z",
    "checked": "2026-12-04T07:01:45Z"
   },
   "CLAY 967 Millions": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:38Z",
+   "ytPhotoChecked": "2026-12-08T04:38:40Z",
    "checked": "2026-12-04T07:01:45Z"
   },
   "Burakyildizizm": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:39Z",
+   "ytPhotoChecked": "2026-12-08T04:38:41Z",
    "checked": "2026-12-04T07:01:46Z"
   },
   "Туби Ру": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:40Z",
+   "ytPhotoChecked": "2026-12-08T04:38:42Z",
    "checked": "2026-12-04T07:01:46Z"
   },
   "NourHan OkasHa": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:40Z",
+   "ytPhotoChecked": "2026-12-08T04:38:43Z",
    "checked": "2026-12-04T07:13:03Z"
   },
   "Hard Musik": {
@@ -10385,19 +10435,19 @@
   "ВИД ВИДНЫЙ": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:42Z",
+   "ytPhotoChecked": "2026-12-08T04:38:43Z",
    "checked": "2026-12-04T07:13:04Z"
   },
   "Müzik ve Estetik": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:43Z",
+   "ytPhotoChecked": "2026-12-08T04:38:44Z",
    "checked": "2026-12-04T07:13:05Z"
   },
   "TUDOR R": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:44Z",
+   "ytPhotoChecked": "2026-12-08T04:38:45Z",
    "checked": "2026-12-04T07:13:05Z"
   },
   "Jah Khalib": {
@@ -10519,7 +10569,7 @@
    "albums": 10,
    "itunesId": 252533,
    "apple": "https://music.apple.com/us/artist/andy-panda/252533",
-   "ytPhotoChecked": "2026-12-01T02:53:52Z"
+   "ytPhotoChecked": "2026-12-08T04:38:46Z"
   },
   "TumaniYO": {
    "aliases": [],
@@ -10556,13 +10606,13 @@
   "Bombastic _": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:55Z",
+   "ytPhotoChecked": "2026-12-08T04:38:47Z",
    "checked": "2026-12-04T07:51:40Z"
   },
   "Andy Panda Привычка😍( музыка для души": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:56Z",
+   "ytPhotoChecked": "2026-12-08T04:38:48Z",
    "checked": "2026-12-04T07:51:40Z"
   },
   "Castle": {
@@ -10583,19 +10633,19 @@
   "Просто говоря": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:58Z",
+   "ytPhotoChecked": "2026-12-08T04:38:48Z",
    "checked": "2026-12-04T07:51:41Z"
   },
   "ANDY.Vidual": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:58Z",
+   "ytPhotoChecked": "2026-12-08T04:38:49Z",
    "checked": "2026-12-04T07:51:41Z"
   },
   "Dmitry Devyatkin": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:59Z",
+   "ytPhotoChecked": "2026-12-08T04:38:50Z",
    "checked": "2026-12-04T09:48:33Z"
   },
   "JONY": {
@@ -10620,7 +10670,7 @@
   "mazorak": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:02Z",
+   "ytPhotoChecked": "2026-12-08T04:38:51Z",
    "checked": "2026-12-04T09:48:33Z"
   },
   "МОТ": {
@@ -10653,7 +10703,7 @@
    "verifiedAt": "2026-11-30T14:28:19Z",
    "fans": 63624,
    "albums": 3,
-   "ytPhotoChecked": "2026-12-01T02:54:04Z"
+   "ytPhotoChecked": "2026-12-08T04:38:52Z"
   },
   "Бьянка": {
    "aliases": [],
@@ -10673,7 +10723,7 @@
   "Музыка~мир2022": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:06Z",
+   "ytPhotoChecked": "2026-12-08T04:38:52Z",
    "checked": "2026-12-04T09:48:34Z"
   },
   "Егор Крид": {
@@ -10709,13 +10759,13 @@
   "Дневник Егора Крида": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:09Z",
+   "ytPhotoChecked": "2026-12-08T04:38:53Z",
    "checked": "2026-12-04T09:48:34Z"
   },
   "_zombik_ _yt_": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:10Z",
+   "ytPhotoChecked": "2026-12-08T04:38:54Z",
    "checked": "2026-12-04T09:48:35Z"
   },
   "hammali": {
@@ -10731,7 +10781,7 @@
   "Navai -- мне всё равно...бравл і майн": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:12Z",
+   "ytPhotoChecked": "2026-12-08T04:38:55Z",
    "checked": "2026-12-04T18:29:07Z"
   },
   "BELINGO": {
@@ -10834,7 +10884,7 @@
    "verifiedAt": "2026-11-30T14:31:16Z",
    "fans": 274580,
    "albums": 112,
-   "ytPhotoChecked": "2026-12-01T02:54:19Z"
+   "ytPhotoChecked": "2026-12-08T04:38:56Z"
   },
   "Ант": {
    "aliases": [],
@@ -10864,7 +10914,7 @@
   "андрей меньшиков": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:22Z",
+   "ytPhotoChecked": "2026-12-08T04:38:56Z",
    "checked": "2026-12-04T18:29:11Z"
   },
   "Andro": {
@@ -10948,7 +10998,7 @@
    "verifiedAt": "2026-11-30T14:34:57Z",
    "fans": 88,
    "albums": 1,
-   "ytPhotoChecked": "2026-12-01T02:54:28Z"
+   "ytPhotoChecked": "2026-12-08T04:38:57Z"
   },
   "Brainstorm": {
    "aliases": [],
@@ -11050,19 +11100,19 @@
   "ZZR MEDIA": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:36Z",
+   "ytPhotoChecked": "2026-12-08T04:38:58Z",
    "checked": "2026-12-04T18:29:14Z"
   },
   "ben benov": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:37Z",
+   "ytPhotoChecked": "2026-12-08T04:38:59Z",
    "checked": "2026-12-05T00:07:04Z"
   },
   "faindrix": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:37Z",
+   "ytPhotoChecked": "2026-12-08T04:39:00Z",
    "checked": "2026-12-05T00:07:05Z"
   },
   "Maksim": {
@@ -11098,25 +11148,25 @@
   "DEFI projects": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:41Z",
+   "ytPhotoChecked": "2026-12-08T04:39:00Z",
    "checked": "2026-12-05T00:07:06Z"
   },
   "Gimme more": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:42Z",
+   "ytPhotoChecked": "2026-12-08T04:39:01Z",
    "checked": "2026-12-05T00:07:07Z"
   },
   "М.Мышка": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:43Z",
+   "ytPhotoChecked": "2026-12-08T04:39:02Z",
    "checked": "2026-12-05T00:07:08Z"
   },
   "Евгений Фокин - ЖеNёк": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:43Z",
+   "ytPhotoChecked": "2026-12-08T04:39:03Z",
    "checked": "2026-12-05T01:19:50Z"
   },
   "StarPro": {
@@ -11132,7 +11182,7 @@
   "Полина Гагарина": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-01T02:54:45Z",
+   "ytPhotoChecked": "2026-12-08T04:39:03Z",
    "checked": "2026-12-05T01:19:52Z",
    "verifiedAt": "2026-12-05T01:19:52Z",
    "deezerId": 4398405,
@@ -11144,31 +11194,31 @@
   "stanozavr🦖": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:46Z",
+   "ytPhotoChecked": "2026-12-08T04:39:04Z",
    "checked": "2026-12-05T01:19:53Z"
   },
   "Лучшие Хиты 2018": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:47Z",
+   "ytPhotoChecked": "2026-12-08T04:39:05Z",
    "checked": "2026-12-05T01:19:53Z"
   },
   "Миша Шарм": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:48Z",
+   "ytPhotoChecked": "2026-12-08T04:39:06Z",
    "checked": "2026-12-05T01:19:54Z"
   },
   "Daniela Streams": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:49Z",
+   "ytPhotoChecked": "2026-12-08T04:39:07Z",
    "checked": "2026-12-05T09:18:58Z"
   },
   "Right Ways Fund": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:50Z",
+   "ytPhotoChecked": "2026-12-08T04:39:08Z",
    "checked": "2026-12-05T09:18:58Z"
   },
   "Velvet Music": {
@@ -11194,7 +11244,7 @@
    "verifiedAt": "2026-11-30T14:47:06Z",
    "fans": 71447,
    "albums": 49,
-   "ytPhotoChecked": "2026-12-01T02:54:51Z"
+   "ytPhotoChecked": "2026-12-08T04:39:09Z"
   },
   "Yaroslava": {
    "aliases": [],
@@ -11209,7 +11259,7 @@
   "Nur Akbayev": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:53Z",
+   "ytPhotoChecked": "2026-12-08T04:39:09Z",
    "checked": "2026-12-05T09:19:00Z"
   },
   "Zivert": {
@@ -11232,7 +11282,7 @@
   "ОЛЕЖЭ": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:54:55Z",
+   "ytPhotoChecked": "2026-12-08T04:39:10Z",
    "checked": "2026-12-05T09:19:01Z"
   },
   "ARTIK": {
@@ -11316,7 +11366,7 @@
    "checked": "2026-11-30T14:57:11Z",
    "verifiedAt": "2026-11-30T14:57:11Z",
    "fans": 0,
-   "ytPhotoChecked": "2026-12-01T02:55:03Z"
+   "ytPhotoChecked": "2026-12-08T04:39:11Z"
   },
   "Мари Краймбрери": {
    "aliases": [],
@@ -12082,12 +12132,14 @@
   "Folk Songs International": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:38Z"
+   "ytPhotoChecked": "2026-12-01T20:19:38Z",
+   "checked": "2026-12-08T04:38:11Z"
   },
   "Özcan Zöngör": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:39Z"
+   "ytPhotoChecked": "2026-12-01T20:19:39Z",
+   "checked": "2026-12-08T04:38:13Z"
   },
   "Anatolian Kiss": {
    "aliases": [],
@@ -12096,12 +12148,14 @@
    "image": "library/artists/anatolian-kiss-yt.jpg",
    "color": "#d9a126",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCr4F_SNQJ0w-OZUTyISXIQA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCr4F_SNQJ0w-OZUTyISXIQA",
+   "checked": "2026-12-08T04:38:13Z"
   },
   "Sisters Shahrazad Maria a n d Lizi": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:42Z"
+   "ytPhotoChecked": "2026-12-01T20:19:42Z",
+   "checked": "2026-12-08T04:38:14Z"
   },
   "Ufuk Uğuriş": {
    "aliases": [],
@@ -12110,7 +12164,8 @@
    "image": "library/artists/ufuk-uguris-yt.jpg",
    "color": "#ca1e44",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCsBlGqm-G_J28PwPXFrKNAQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCsBlGqm-G_J28PwPXFrKNAQ",
+   "checked": "2026-12-08T04:38:15Z"
   },
   "Candan Uzun": {
    "aliases": [],
@@ -12119,7 +12174,8 @@
    "image": "library/artists/candan-uzun-yt.jpg",
    "color": "#ca1e44",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCgODFMNwLZzpaaRj08P_RTQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCgODFMNwLZzpaaRj08P_RTQ",
+   "checked": "2026-12-08T04:38:16Z"
   },
   "Turkish Echo Music": {
    "aliases": [],
