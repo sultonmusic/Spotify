@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T04:42:29Z",
+ "updatedAt": "2026-12-08T16:15:07Z",
  "count": 3214,
  "site": {
   "admins": [
@@ -7576,7 +7576,24 @@
    "albums": 86,
    "ytPhotoChecked": "2026-11-27T08:20:50Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCONwFIjhxe4MR2sY3Cv0adA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCONwFIjhxe4MR2sY3Cv0adA",
+   "bioChecked": "2026-12-08T16:11:57Z",
+   "bio": {
+    "en": "Kehlani Ashley Parrish is an American singer, songwriter and dancer. They initially started as a member of the teen pop group PopLyfe in 2011 as a contestant on America's Got Talent. After leaving the group, Parrish self-released the mixtapes Cloud 19 (2014) and You Should Be Here (2015), both of which were critically acclaimed and received gold certifications by the Recording Industry Association of America (RIAA), while the latter marked their first entry on the US Billboard 200 and was nominated for Best Urban Contemporary Album at the 58th Annual Grammy Awards.",
+    "ru": "Кейла́ни Э́шли Пэ́рриш, известная как Кейла́ни, — американская певица, автор песен и танцовщица.",
+    "uz": "Kehlani Eshli Parrish - amerikalik qo'shiqchi, qo'shiq muallifi va raqqosa. Ular dastlab 2011-yilda \"America's Got Talent\" tanlovida ishtirokchi sifatida PopLyfe o'smirlar pop guruhi a'zosi sifatida boshlangan. Guruhni tark etgandan so'ng, Parrish o'z-o'zidan \"Cloud 19\" (2014) va \"You Should Be Here\" (2015) mikstaplarini chiqardi, ularning ikkalasi ham tanqidchilar tomonidan olqishlandi va Amerika Yozuv Industriyasi Assotsiatsiyasi (RIAA) tomonidan oltin sertifikatlarga sazovor bo'ldi, ikkinchisi esa AQShning Billboard 208-o'rinlari va Urban 5-albomi nominatsiyasida birinchi bo'lib nomini oldi. Yillik Grammy mukofotlari."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Kehlani",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D0%B9%D0%BB%D0%B0%D0%BD%D0%B8"
+   },
+   "desc": {
+    "en": "American singer-songwriter (born 1995)",
+    "ru": "американская певица, автор песен и танцовщица"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Jung Kook": {
    "aliases": [
@@ -7593,7 +7610,23 @@
    "albums": 20,
    "ytPhotoChecked": "2026-11-27T08:20:51Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC-pOuHFcndLpyfWSPVqXt_A"
+   "youtubeMusic": "https://music.youtube.com/channel/UC-pOuHFcndLpyfWSPVqXt_A",
+   "bioChecked": "2026-12-08T16:11:59Z",
+   "bio": {
+    "en": "Jeon Jung-kook, known professionally as Jung Kook, is a South Korean singer and songwriter. He rose to prominence as a member of South Korean boy band BTS. He has performed three solo songs as part of BTS' discography—\"Begin\" in 2016, \"Euphoria\" in 2018, and \"My Time\" in 2020—all of which charted on South Korea's Gaon Digital Chart. He also recorded the soundtrack song \"Stay Alive\" for the BTS-based webtoon 7Fates: Chakho.",
+    "ru": "Чон Джонгу́к, более известный как Чонгу́к , — южнокорейский певец, автор песен и музыкальный продюсер. Самый младший участник (макне) и главный вокалист бой-бэнда BTS.",
+    "uz": "Jeon Jongguk — janubiy koreyalik qoʻshiqchi, qoʻshiq muallifi va produser. U BTS bolalar guruhining eng yosh aʼzosi va asosiy vokalisti. Koreya Yozuv Industriyasi Assotsiatsiyasi (KOMCA) maʼlumotlariga koʻra, Jongguk guruh diskografiyasidagi oltita trek muallifi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Jung_Kook",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A7%D0%BE%D0%BD%D0%B3%D1%83%D0%BA",
+    "uz": "https://uz.wikipedia.org/wiki/Jeon_Jungkook"
+   },
+   "desc": {
+    "en": "South Korean singer (born 1997)",
+    "ru": "южнокорейский певец, автор песен и музыкальный продюсер, участник и вокалист бой-бэнда BTS",
+    "uz": "Janubiy koreyalik qo'shiqchi (BTS azo'si)"
+   }
   },
   "The Scene": {
    "aliases": [],
@@ -7615,7 +7648,24 @@
    "deezer": "https://www.deezer.com/artist/294631",
    "fans": 868446,
    "image": "library/artists/selena-gomez-and-the-scene.jpg",
-   "color": "#a1795e"
+   "color": "#a1795e",
+   "bioChecked": "2026-12-08T16:12:02Z",
+   "bio": {
+    "en": "Selena Gomez & the Scene was an American pop rock band formed in Los Angeles, California, in 2008. Its last lineup consisted of vocalist Selena Gomez, drummer Greg Garman, bassist Joey Clement, keyboardist Dane Forrest, and guitarist Drew Taubenfeld. The band released three studio albums, seven singles, and nine music videos.",
+    "ru": "Selena Gomez & the Scene — американская поп-рок-группа, исполняющая песни на английском и испанском языках. Группа была образована в 2008 году в Голливуде. Наряду с вокалисткой и основательницей группы, Селеной Гомес, группа также состоит из гитариста Этана Робертса, бас-гитариста Джои Клемента, ударника Грега Германа и клавишника Дэна Форреста. По данным Nielsen SoundScan, к декабрю 2012 года, группа продала более 14,3 миллиона цифровых копий дискографии только в США, и более 8,2 миллионов записей по всему миру.",
+    "uz": "Selena Gomez & the Scene 2008 yilda Los-Anjelesda (Kaliforniya) tashkil topgan amerikalik pop-rok guruhi edi. Uning so'nggi tarkibi vokalchi Selena Gomez, barabanchi Greg Garman, baschi Joey Klement, klaviaturachi Deyn Forrest va gitarachi Drew Taubenfelddan iborat edi. Guruh uchta studiya albomi, ettita singl va to'qqizta klip chiqardi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Selena_Gomez_%26_the_Scene",
+    "ru": "https://ru.wikipedia.org/wiki/Selena_Gomez_%26_the_Scene"
+   },
+   "desc": {
+    "en": "American pop rock band",
+    "ru": "американская поп-рок группа"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "A$AP Rocky": {
    "aliases": [],
@@ -12180,17 +12230,20 @@
   "Turkish Echo Music": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:45Z"
+   "ytPhotoChecked": "2026-12-01T20:19:45Z",
+   "checked": "2026-12-08T16:11:47Z"
   },
   "Leah Uijterlinde": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:46Z"
+   "ytPhotoChecked": "2026-12-01T20:19:46Z",
+   "checked": "2026-12-08T16:11:48Z"
   },
   "Rd'CA Channel I": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:47Z"
+   "ytPhotoChecked": "2026-12-01T20:19:47Z",
+   "checked": "2026-12-08T16:11:49Z"
   },
   "Tarkan": {
    "aliases": [],
@@ -12331,7 +12384,8 @@
   "HadiseVEVO": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:59Z"
+   "ytPhotoChecked": "2026-12-01T20:19:59Z",
+   "checked": "2026-12-08T16:11:50Z"
   },
   "İbrahim Tatlıses": {
    "aliases": [],
@@ -12615,7 +12669,8 @@
    "image": "library/artists/vishal-and-sheyxar-yt.jpg",
    "color": "#854c1a",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCGgr20AzOWNvrgaXhfW-YOQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCGgr20AzOWNvrgaXhfW-YOQ",
+   "checked": "2026-12-08T16:11:50Z"
   },
   "Pritam Chakraborty": {
    "aliases": [],
@@ -12624,7 +12679,8 @@
    "image": "library/artists/pritam-chakraborty-yt.jpg",
    "color": "#086986",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCz8iaKUnOLz_HPFQARC_u_w"
+   "youtubeMusic": "https://music.youtube.com/channel/UCz8iaKUnOLz_HPFQARC_u_w",
+   "checked": "2026-12-08T16:11:52Z"
   },
   "Manoj Muntashir": {
    "aliases": [],
