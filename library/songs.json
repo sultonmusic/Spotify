@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T16:29:18Z",
+ "updatedAt": "2026-12-09T01:53:28Z",
  "count": 3215,
  "site": {
   "admins": [
@@ -1239,7 +1239,7 @@
    "verifiedAt": "2026-10-09T19:04:14Z",
    "fans": 311,
    "albums": 6,
-   "bioChecked": "2026-10-09T19:06:23Z",
+   "bioChecked": "2026-12-09T01:50:22Z",
    "ytPhotoChecked": "2026-11-26T21:03:08Z",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UC6ipBVkDdDA27DUywpb2FeQ"
@@ -7766,7 +7766,23 @@
    "verifiedAt": "2026-11-28T01:34:07Z",
    "deezerId": 6791733,
    "deezer": "https://www.deezer.com/artist/6791733",
-   "fans": 316
+   "fans": 316,
+   "bioChecked": "2026-12-09T01:50:25Z",
+   "bio": {
+    "en": "Sara Naeini is an Iranian singer and songwriter.",
+    "uz": "Sara Naeini - eronlik qo'shiqchi va qo'shiq muallifi.",
+    "ru": "Сара Наеини — иранская певица и автор песен."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Sara_Naeini"
+   },
+   "desc": {
+    "en": "Iranian singer and songwriter"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Bahar Choir": {
    "aliases": [],
@@ -7793,7 +7809,22 @@
    "albums": 16,
    "ytPhotoChecked": "2026-11-28T02:30:22Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCoXUei82oXmv4HJW4of7KuA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCoXUei82oXmv4HJW4of7KuA",
+   "bioChecked": "2026-12-09T01:50:27Z",
+   "bio": {
+    "en": "Roza Kostandyan, known professionally as Rosa Linn, is an Armenian singer-songwriter. She started her career getting signed by Nvak Collective and releasing her debut single \"King\" with Kiiara in 2021. In 2022, Linn represented her country in the Eurovision Song Contest 2022 in Turin, Italy with the song \"Snap\" and finished in 20th place. Following the contest, the song went viral on TikTok and charted globally, earning her a recording contract with Columbia Records. Her debut EP, Lay Your Hands Upon My Heart, was released on 22 June 2023.",
+    "ru": "Роза Костандян, более известная как Роза Линн — армянская певица, автор песен и музыкальный продюсер. Она представляла свою страну на конкурсе песни «Евровидение-2022» в Турине, Италия, с песней «Snap».",
+    "uz": "Rosa Kostandyan, Rosa Linn nomi bilan ham mashhur — arman qoʻshiqchisi, qoʻshiqlar muallifi va musiqa produseri. U Italiyaning Turin shahrida boʻlib oʻtgan 2022-yilgi Eurovision qoʻshiqlar tanlovida oʻz mamlakati sharafini „Snap“ qoʻshigʻi bilan himoya qildi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Rosa_Linn",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BD%D0%BD%2C_%D0%A0%D0%BE%D0%B7%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Rosa_Linn"
+   },
+   "desc": {
+    "en": "Armenian musician (born 2000)",
+    "ru": "армянская певица, автор песен и музыкальный продюсер"
+   }
   },
   "RADWIMPS": {
    "aliases": [
@@ -11627,7 +11658,7 @@
    "checked": "2026-11-30T15:08:26Z",
    "verifiedAt": "2026-11-30T15:08:26Z",
    "fans": 1,
-   "ytPhotoChecked": "2026-12-01T20:18:36Z"
+   "ytPhotoChecked": "2026-12-09T01:49:23Z"
   },
   "Robert Chauvigny": {
    "aliases": [],
@@ -11639,7 +11670,7 @@
    "checked": "2026-11-30T15:08:26Z",
    "verifiedAt": "2026-11-30T15:08:26Z",
    "fans": 1,
-   "ytPhotoChecked": "2026-12-01T20:18:37Z"
+   "ytPhotoChecked": "2026-12-09T01:49:24Z"
   },
   "Charles Aznavour": {
    "aliases": [],
@@ -11665,7 +11696,7 @@
    "apple": "https://music.apple.com/ru/artist/pictomusic-karaok%C3%A9/290619068",
    "checked": "2026-11-30T15:09:38Z",
    "verifiedAt": "2026-11-30T15:09:38Z",
-   "ytPhotoChecked": "2026-12-01T20:18:39Z"
+   "ytPhotoChecked": "2026-12-09T01:49:24Z"
   },
   "Joe Dassin": {
    "aliases": [],
@@ -11695,7 +11726,7 @@
    "verifiedAt": "2026-11-30T15:10:45Z",
    "fans": 16988,
    "albums": 197,
-   "ytPhotoChecked": "2026-12-01T20:18:41Z"
+   "ytPhotoChecked": "2026-12-09T01:49:25Z"
   },
   "Serge Gainsbourg": {
    "aliases": [],
@@ -11766,7 +11797,7 @@
   "Jeff Broccia": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:18:47Z",
+   "ytPhotoChecked": "2026-12-09T01:49:26Z",
    "checked": "2026-12-05T18:13:37Z"
   },
   "Amr Diab": {
@@ -11791,13 +11822,13 @@
   "alamfan": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:18:50Z",
+   "ytPhotoChecked": "2026-12-09T01:49:26Z",
    "checked": "2026-12-05T18:13:37Z"
   },
   "Lufashion": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:18:51Z",
+   "ytPhotoChecked": "2026-12-09T01:49:30Z",
    "checked": "2026-12-05T18:13:38Z"
   },
   "Angela Dimitriou": {
@@ -11829,7 +11860,7 @@
    "verifiedAt": "2026-11-30T15:15:52Z",
    "fans": 521683,
    "albums": 98,
-   "ytPhotoChecked": "2026-12-01T20:18:52Z"
+   "ytPhotoChecked": "2026-12-09T01:49:31Z"
   },
   "Ziad Rahbani": {
    "aliases": [],
@@ -11859,7 +11890,7 @@
   "Mufid Lewis": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:18:56Z",
+   "ytPhotoChecked": "2026-12-09T01:49:32Z",
    "checked": "2026-12-06T00:17:20Z"
   },
   "Evergreen Ensemble": {
@@ -11885,13 +11916,13 @@
   "أرشيف موسيقى فيروزFAIRUZ MUSIC ARCHIVE": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:18:59Z",
+   "ytPhotoChecked": "2026-12-09T01:49:32Z",
    "checked": "2026-12-06T00:17:22Z"
   },
   "Ataraxia Piano Dose | 🎶 دوزنة لاونج": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:00Z",
+   "ytPhotoChecked": "2026-12-09T01:49:33Z",
    "checked": "2026-12-06T07:52:20Z"
   },
   "Yakooza": {
@@ -11907,31 +11938,31 @@
   "nailissuf": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:02Z",
+   "ytPhotoChecked": "2026-12-09T01:49:34Z",
    "checked": "2026-12-06T07:52:21Z"
   },
   "أبو الليل - روائع أغانى الزمن الجميل": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:02Z",
+   "ytPhotoChecked": "2026-12-09T01:49:35Z",
    "checked": "2026-12-06T07:52:22Z"
   },
   "عشاق الخيل": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:03Z",
+   "ytPhotoChecked": "2026-12-09T01:49:35Z",
    "checked": "2026-12-06T07:52:22Z"
   },
   "Dror Teboul: Daret El Ayam": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:04Z",
+   "ytPhotoChecked": "2026-12-09T01:49:36Z",
    "checked": "2026-12-06T07:52:22Z"
   },
   "AlArab Mazika": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:05Z",
+   "ytPhotoChecked": "2026-12-09T01:49:37Z",
    "checked": "2026-12-06T16:43:27Z"
   },
   "I love music": {
@@ -11957,12 +11988,12 @@
    "verifiedAt": "2026-11-30T15:19:41Z",
    "fans": 248462,
    "albums": 23,
-   "ytPhotoChecked": "2026-12-01T20:19:07Z"
+   "ytPhotoChecked": "2026-12-09T01:49:38Z"
   },
   "wassimelbenny": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:08Z",
+   "ytPhotoChecked": "2026-12-09T01:49:38Z",
    "checked": "2026-12-06T16:43:28Z"
   },
   "ihab ismail": {
@@ -11978,13 +12009,13 @@
   "ByMB": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:10Z",
+   "ytPhotoChecked": "2026-12-09T01:49:39Z",
    "checked": "2026-12-06T16:43:29Z"
   },
   "أغاني القلوب الدافئة": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:11Z",
+   "ytPhotoChecked": "2026-12-09T01:49:40Z",
    "checked": "2026-12-06T16:43:30Z"
   },
   "Maher Zain": {
@@ -12007,7 +12038,7 @@
   "Nzzek": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:14Z",
+   "ytPhotoChecked": "2026-12-09T01:49:40Z",
    "checked": "2026-12-06T22:59:21Z"
   },
   "Mohamed Ramadan": {
@@ -12042,13 +12073,13 @@
   "Maryouma Harrachia": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:17Z",
+   "ytPhotoChecked": "2026-12-09T01:49:41Z",
    "checked": "2026-12-06T22:59:23Z"
   },
   "منتظر الربيعي Manthzer al_rubaie": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:18Z",
+   "ytPhotoChecked": "2026-12-09T01:49:42Z",
    "checked": "2026-12-06T22:59:23Z"
   },
   "Nancy Ajram": {
@@ -12071,37 +12102,37 @@
   "Kenan NATTurkey": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:21Z",
+   "ytPhotoChecked": "2026-12-09T01:49:43Z",
    "checked": "2026-12-06T22:59:24Z"
   },
   "Jamaika Jamal": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:22Z",
+   "ytPhotoChecked": "2026-12-09T01:49:43Z",
    "checked": "2026-12-06T22:59:25Z"
   },
   "Frank “Frank” Coffman": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:23Z",
+   "ytPhotoChecked": "2026-12-09T01:49:44Z",
    "checked": "2026-12-07T04:12:57Z"
   },
   "HaifaWehbe2308": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:24Z",
+   "ytPhotoChecked": "2026-12-09T01:49:45Z",
    "checked": "2026-12-07T04:12:58Z"
   },
   "Alia LebGirl": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:25Z",
+   "ytPhotoChecked": "2026-12-09T01:49:45Z",
    "checked": "2026-12-07T04:12:58Z"
   },
   "baghdad123abc": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:26Z",
+   "ytPhotoChecked": "2026-12-09T01:49:46Z",
    "checked": "2026-12-07T04:12:59Z"
   },
   "David Vendetta": {
@@ -12141,7 +12172,7 @@
   "REGINA 999": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:29Z",
+   "ytPhotoChecked": "2026-12-09T01:49:47Z",
    "checked": "2026-12-07T04:12:59Z"
   },
   "Goodmood": {
@@ -12157,7 +12188,7 @@
   "Midou Dz (MiiyDoo)": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:31Z",
+   "ytPhotoChecked": "2026-12-09T01:49:47Z",
    "checked": "2026-12-07T15:32:54Z"
   },
   "Khaled": {
@@ -12180,13 +12211,13 @@
   "Rai Avenue": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:34Z",
+   "ytPhotoChecked": "2026-12-09T01:49:48Z",
    "checked": "2026-12-07T15:32:55Z"
   },
   "Cheb Khaled": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-01T20:19:34Z",
+   "ytPhotoChecked": "2026-12-09T01:49:49Z",
    "checked": "2026-12-07T15:32:56Z",
    "verifiedAt": "2026-12-07T15:32:56Z",
    "deezerId": 75354,
@@ -12198,31 +12229,35 @@
   "البيضة مون امور": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:36Z",
+   "ytPhotoChecked": "2026-12-09T01:49:50Z",
    "checked": "2026-12-07T15:32:57Z"
   },
   "Ahmed": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:36Z",
-   "checked": "2026-12-07T15:32:57Z"
+   "ytPhotoChecked": "2026-12-09T01:49:51Z",
+   "checked": "2026-12-07T15:32:57Z",
+   "image": "library/artists/ahmed-yt.jpg",
+   "color": "#4a6f7b",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC-9HODby-yDcHvXLcw8QRWA"
   },
   "Mohamed Cedra 27 Mosta": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:37Z",
+   "ytPhotoChecked": "2026-12-09T01:50:00Z",
    "checked": "2026-12-07T15:32:58Z"
   },
   "Folk Songs International": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:38Z",
+   "ytPhotoChecked": "2026-12-09T01:50:01Z",
    "checked": "2026-12-08T04:38:11Z"
   },
   "Özcan Zöngör": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:39Z",
+   "ytPhotoChecked": "2026-12-09T01:50:02Z",
    "checked": "2026-12-08T04:38:13Z"
   },
   "Anatolian Kiss": {
@@ -12238,7 +12273,7 @@
   "Sisters Shahrazad Maria a n d Lizi": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:42Z",
+   "ytPhotoChecked": "2026-12-09T01:50:03Z",
    "checked": "2026-12-08T04:38:14Z"
   },
   "Ufuk Uğuriş": {
@@ -12264,19 +12299,19 @@
   "Turkish Echo Music": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:45Z",
+   "ytPhotoChecked": "2026-12-09T01:50:04Z",
    "checked": "2026-12-08T16:11:47Z"
   },
   "Leah Uijterlinde": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:46Z",
+   "ytPhotoChecked": "2026-12-09T01:50:05Z",
    "checked": "2026-12-08T16:11:48Z"
   },
   "Rd'CA Channel I": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:47Z",
+   "ytPhotoChecked": "2026-12-09T01:50:05Z",
    "checked": "2026-12-08T16:11:49Z"
   },
   "Tarkan": {
@@ -12418,7 +12453,7 @@
   "HadiseVEVO": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:19:59Z",
+   "ytPhotoChecked": "2026-12-09T01:50:06Z",
    "checked": "2026-12-08T16:11:50Z"
   },
   "İbrahim Tatlıses": {
@@ -12768,7 +12803,7 @@
   "Ganesh Chandanshive": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-01T20:20:28Z",
+   "ytPhotoChecked": "2026-12-09T01:50:07Z",
    "checked": "2026-12-08T16:25:58Z",
    "verifiedAt": "2026-12-08T16:25:58Z",
    "deezerId": 7230072,
@@ -12794,7 +12829,7 @@
   "Shahdab Faridi": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-01T20:20:30Z",
+   "ytPhotoChecked": "2026-12-09T01:50:08Z",
    "checked": "2026-12-08T16:25:59Z",
    "verifiedAt": "2026-12-08T16:26:00Z",
    "deezerId": 2536611,
@@ -12806,7 +12841,7 @@
   "Altmash Faridi and Farhan Sabri": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:20:31Z",
+   "ytPhotoChecked": "2026-12-09T01:50:08Z",
    "checked": "2026-12-08T16:26:00Z"
   },
   "Ankit Tiwari": {
@@ -12891,12 +12926,17 @@
   },
   "Sayeed Quadri": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-01T20:20:37Z",
    "image": "library/artists/sayeed-quadri-yt.jpg",
    "color": "#0b7d84",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCZydMffNlG7hSTNCLB2rfSg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCZydMffNlG7hSTNCLB2rfSg",
+   "checked": "2026-12-09T01:49:19Z",
+   "verifiedAt": "2026-12-09T01:49:19Z",
+   "deezerId": 4491514,
+   "deezer": "https://www.deezer.com/artist/4491514",
+   "fans": 127
   },
   "Ajay-Atul": {
    "aliases": [],
@@ -12911,7 +12951,7 @@
    "verifiedAt": "2026-11-30T16:14:10Z",
    "fans": 4528,
    "albums": 102,
-   "ytPhotoChecked": "2026-12-01T20:20:39Z"
+   "ytPhotoChecked": "2026-12-09T01:50:09Z"
   },
   "Swaroop Khan": {
    "aliases": [],
@@ -12971,7 +13011,7 @@
    "verifiedAt": "2026-11-30T16:15:20Z",
    "fans": 7731,
    "albums": 239,
-   "ytPhotoChecked": "2026-12-01T20:20:43Z"
+   "ytPhotoChecked": "2026-12-09T01:50:10Z"
   },
   "Jaideep Sahni": {
    "aliases": [],
@@ -12991,22 +13031,32 @@
   "Salim-Sulaiman, Rahat Fateh Ali Khan, Jaideep Sahni": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:20:46Z"
+   "ytPhotoChecked": "2026-12-09T01:50:11Z",
+   "checked": "2026-12-09T01:49:19Z"
   },
   "Rahat Fateh Ali Khan | Shreya Ghoshal": {
    "aliases": [],
-   "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:20:46Z"
+   "verified": true,
+   "ytPhotoChecked": "2026-12-09T01:50:11Z",
+   "checked": "2026-12-09T01:49:20Z",
+   "verifiedAt": "2026-12-09T01:49:21Z",
+   "deezerId": 126453,
+   "deezer": "https://www.deezer.com/artist/126453",
+   "fans": 126897,
+   "image": "library/artists/rahat-fateh-ali-xan-shreya-ghoshal.jpg",
+   "color": "#92766d"
   },
   "Vinay Ki Nazar Se": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:20:48Z"
+   "ytPhotoChecked": "2026-12-09T01:50:12Z",
+   "checked": "2026-12-09T01:49:21Z"
   },
   "HD SONGS 5.1 SOUND": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:20:49Z"
+   "ytPhotoChecked": "2026-12-09T01:50:13Z",
+   "checked": "2026-12-09T01:49:21Z"
   },
   "Shankar Ehsaan Loy": {
    "aliases": [],
@@ -13074,12 +13124,17 @@
   },
   "Tulsi Kumar": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-01T20:20:56Z",
    "image": "library/artists/tulsi-kumar-yt.jpg",
    "color": "#a1805e",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCzJRkr4MuVD7sEGHR_zRSEQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCzJRkr4MuVD7sEGHR_zRSEQ",
+   "checked": "2026-12-09T01:49:22Z",
+   "verifiedAt": "2026-12-09T01:49:23Z",
+   "deezerId": 4717745,
+   "deezer": "https://www.deezer.com/artist/4717745",
+   "fans": 3709
   },
   "Irshad Kamil": {
    "aliases": [],
@@ -13093,7 +13148,7 @@
   "Mahalaxmi Iyer": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:21:01Z"
+   "ytPhotoChecked": "2026-12-09T01:50:14Z"
   },
   "Sonu Nigam": {
    "aliases": [],
@@ -13155,12 +13210,12 @@
    "verifiedAt": "2026-11-30T16:30:07Z",
    "fans": 1034,
    "albums": 14,
-   "ytPhotoChecked": "2026-12-01T20:21:05Z"
+   "ytPhotoChecked": "2026-12-09T01:50:15Z"
   },
   "Dileep Bajaj": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:21:06Z"
+   "ytPhotoChecked": "2026-12-09T01:50:16Z"
   },
   "Hema Sardesai": {
    "aliases": [],
@@ -13233,7 +13288,7 @@
   "Hetal Art": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-01T20:21:12Z"
+   "ytPhotoChecked": "2026-12-09T01:50:16Z"
   },
   "Abhijeet Bhattacharya": {
    "aliases": [],
@@ -13285,7 +13340,7 @@
    "verifiedAt": "2026-11-30T16:33:14Z",
    "fans": 0,
    "albums": 1,
-   "ytPhotoChecked": "2026-12-01T20:21:16Z"
+   "ytPhotoChecked": "2026-12-09T01:50:17Z"
   },
   "Chitra": {
    "aliases": [],
