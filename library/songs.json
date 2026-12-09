@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T01:53:28Z",
+ "updatedAt": "2026-12-09T13:51:15Z",
  "count": 3215,
  "site": {
   "admins": [
@@ -7843,7 +7843,24 @@
    "albums": 59,
    "ytPhotoChecked": "2026-11-28T05:53:31Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCT418-ChE6rgGuQlqzFsKZA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCT418-ChE6rgGuQlqzFsKZA",
+   "bioChecked": "2026-12-09T13:48:03Z",
+   "bio": {
+    "en": "Radwimps is a Japanese rock band who debuted independently in 2003 and signed with Toshiba EMI's Virgin Records label in 2005. The band's name, Radwimps, was formed from two English slang terms, \"rad\" and \"wimp\". According to the band, the coined word had several meanings, including \"excellent weakling\" and \"superlative coward\".",
+    "ru": "RADWIMPS (Радвимпс) — японская рок-группа. Название группы было составлено из двух английских сленговых слов, «rad» и «wimp». Как говорит сама группа, это придуманное ими слово «radwimp» имело несколько значений, включая «великолепный слабак» и «превосходный трус».",
+    "uz": "Radwimps - 2003 yilda mustaqil debyut qilgan va 2005 yilda Toshiba EMI Virgin Records yorlig'i bilan imzolangan yapon rok guruhi. Guruhning nomi Radwimps ikkita inglizcha jargon so'zlaridan, \"rad\" va \"wimp\" dan tuzilgan. Guruhning fikriga ko'ra, ixtiro qilingan so'z bir nechta ma'noga ega edi, jumladan \"a'lo zaif\" va \"o'ta qo'rqoq\"."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Radwimps",
+    "ru": "https://ru.wikipedia.org/wiki/RADWIMPS"
+   },
+   "desc": {
+    "en": "Japanese rock band",
+    "ru": "японская рок-группа"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Toaka": {
    "aliases": [],
@@ -7858,7 +7875,8 @@
    "albums": 50,
    "ytPhotoChecked": "2026-11-28T05:53:32Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCaBbPiMpdL5z86bWCFgCItA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCaBbPiMpdL5z86bWCFgCItA",
+   "bioChecked": "2026-12-09T13:48:07Z"
   },
   "Riogeovn": {
    "aliases": [],
@@ -7875,7 +7893,8 @@
    "albums": 38,
    "ytPhotoChecked": "2026-11-28T09:27:34Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCWQC-w1qgbHUvaohr4UkXzw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCWQC-w1qgbHUvaohr4UkXzw",
+   "bioChecked": "2026-12-09T13:48:11Z"
   },
   "David Bowie": {
    "aliases": [],
@@ -13143,12 +13162,20 @@
    "image": "library/artists/irshad-kamil-yt.jpg",
    "color": "#633c2c",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCb1SUoajGn8MrwgQDXZIt5A"
+   "youtubeMusic": "https://music.youtube.com/channel/UCb1SUoajGn8MrwgQDXZIt5A",
+   "checked": "2026-12-09T13:47:53Z"
   },
   "Mahalaxmi Iyer": {
    "aliases": [],
-   "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:14Z"
+   "verified": true,
+   "ytPhotoChecked": "2026-12-09T01:50:14Z",
+   "checked": "2026-12-09T13:47:54Z",
+   "verifiedAt": "2026-12-09T13:47:55Z",
+   "deezerId": 144344,
+   "deezer": "https://www.deezer.com/artist/144344",
+   "fans": 327,
+   "image": "library/artists/mahalaxmi-iyer.jpg",
+   "color": "#93643d"
   },
   "Sonu Nigam": {
    "aliases": [],
@@ -13215,7 +13242,8 @@
   "Dileep Bajaj": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:16Z"
+   "ytPhotoChecked": "2026-12-09T01:50:16Z",
+   "checked": "2026-12-09T13:47:56Z"
   },
   "Hema Sardesai": {
    "aliases": [],
@@ -13288,7 +13316,8 @@
   "Hetal Art": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:16Z"
+   "ytPhotoChecked": "2026-12-09T01:50:16Z",
+   "checked": "2026-12-09T13:47:57Z"
   },
   "Abhijeet Bhattacharya": {
    "aliases": [],
@@ -13297,7 +13326,8 @@
    "image": "library/artists/abhijeet-bhattacharya-yt.jpg",
    "color": "#870817",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC4nQHrz0kvM7LGc7GOnc72g"
+   "youtubeMusic": "https://music.youtube.com/channel/UC4nQHrz0kvM7LGc7GOnc72g",
+   "checked": "2026-12-09T13:47:57Z"
   },
   "Raj Barman": {
    "aliases": [],
@@ -13423,12 +13453,17 @@
    "aliases": [
     "Aastha"
    ],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-02T16:16:26Z",
    "image": "library/artists/aastha-yt.jpg",
    "color": "#d5652a",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCjljWAgmLxjnDN4g3TkhS0g"
+   "youtubeMusic": "https://music.youtube.com/channel/UCjljWAgmLxjnDN4g3TkhS0g",
+   "checked": "2026-12-09T13:47:59Z",
+   "verifiedAt": "2026-12-09T13:47:59Z",
+   "deezerId": 6524243,
+   "deezer": "https://www.deezer.com/artist/6524243",
+   "fans": 64
   },
   "Nikhita Gandhi": {
    "aliases": [],
