@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T13:51:15Z",
+ "updatedAt": "2026-12-10T04:49:57Z",
  "count": 3215,
  "site": {
   "admins": [
@@ -7911,7 +7911,22 @@
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCvY1eVE6lTebXsdFbbXUtkQ",
    "itunesId": 551695,
-   "apple": "https://music.apple.com/us/artist/david-bowie/551695"
+   "apple": "https://music.apple.com/us/artist/david-bowie/551695",
+   "bioChecked": "2026-12-10T04:46:47Z",
+   "bio": {
+    "en": "David Robert Jones, known as David Bowie, was an English singer, songwriter and actor. Regarded as among the most influential musicians of the 20th century, he was known for his frequent reinvention and visual presentation, and is often referred to as the \"chameleon of rock\". His music, stagecraft and fashion have had a significant impact on popular culture.",
+    "ru": "Дэ́вид Бо́уи — британский рок-музыкант, певец и автор песен, а также продюсер, звукорежиссёр, художник и актёр. На протяжении пятидесяти лет часто переосмыслял своё творчество, успешно сочетая креативность с актуальными музыкальными направлениями, благодаря чему получил прозвище «хамелеон рок-музыки». Ему удавалось сохранять собственный узнаваемый стиль за счёт характерной манеры исполнения и интеллектуальной глубины созданных им работ. Боуи считается новатором, в частности, благодаря своим музыкальным экспериментам в конце 1970-х годов.",
+    "uz": "David Bowie ingliz qoʻshiqchi, shoir, produser, musiqachi, rassom va aktyor boʻlgan. Bowie qirq yildan oshiq vaqt mobaynida, ayniqsa 1970-yillardagi innovatstion ishlari tufayli pop musiqaning ahamiyatli yulduzlaridan biri boʻlgan. 1970—1980-yillardagi androgin qiyofasi bilan ajralib chiqqan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/David_Bowie",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%83%D0%B8%2C_%D0%94%D1%8D%D0%B2%D0%B8%D0%B4",
+    "uz": "https://uz.wikipedia.org/wiki/David_Bowie"
+   },
+   "desc": {
+    "en": "English musician and actor (1947–2016)",
+    "ru": "британский рок-музыкант, певец и автор песен, а также продюсер, звукорежиссёр, художник и актёр"
+   }
   },
   "Kiki Dee": {
    "aliases": [],
@@ -7926,7 +7941,24 @@
    "albums": 3,
    "ytPhotoChecked": "2026-11-28T14:17:19Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC22V3hRwVnPIT90xepSN8tA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC22V3hRwVnPIT90xepSN8tA",
+   "bioChecked": "2026-12-10T04:46:50Z",
+   "bio": {
+    "en": "Pauline Matthews, better known by her stage name Kiki Dee, is an English singer. Known for her blue-eyed soul vocals, she was the first female singer from the UK to sign with Motown's Tamla Records.",
+    "ru": "Кики Ди — британская певица.",
+    "uz": "Kiki Di sahna nomi bilan tanilgan Paulin Metyus ingliz qo'shiqchisi. O'zining ko'k ko'zli soul vokallari bilan tanilgan, u Motown's Tamla Records bilan shartnoma imzolagan Buyuk Britaniyadan birinchi ayol qo'shiqchi edi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Kiki_Dee",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D0%BA%D0%B8_%D0%94%D0%B8"
+   },
+   "desc": {
+    "en": "British singer (born 1947)",
+    "ru": "британская поп-певица"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Party Tyme Karaoke": {
    "aliases": [],
@@ -7961,7 +7993,8 @@
    "verifiedAt": "2026-11-28T14:17:19Z",
    "itunesId": 63729,
    "apple": "https://music.apple.com/us/artist/c%C3%A9line-dion/63729",
-   "ytPhotoChecked": "2026-12-05T18:13:42Z"
+   "ytPhotoChecked": "2026-12-05T18:13:42Z",
+   "bioChecked": "2026-12-10T04:46:55Z"
   },
   "Cooltone Karaoke": {
    "aliases": [],
@@ -13398,7 +13431,7 @@
    "verifiedAt": "2026-11-30T16:33:58Z",
    "fans": 4,
    "albums": 2,
-   "ytPhotoChecked": "2026-12-02T16:16:22Z"
+   "ytPhotoChecked": "2026-12-10T04:46:17Z"
   },
   "Badshah": {
    "aliases": [
@@ -13487,7 +13520,8 @@
    "image": "library/artists/jacqueline-fernandez-yt.jpg",
    "color": "#9e6b50",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC08f1Fl3PtV-IgBy6DOlJCg"
+   "youtubeMusic": "https://music.youtube.com/channel/UC08f1Fl3PtV-IgBy6DOlJCg",
+   "checked": "2026-12-10T04:46:11Z"
   },
   "Amaal Mallik": {
    "aliases": [],
@@ -13574,12 +13608,13 @@
    "checked": "2026-11-30T16:42:05Z",
    "verifiedAt": "2026-11-30T16:42:05Z",
    "fans": 2,
-   "ytPhotoChecked": "2026-12-02T16:16:34Z"
+   "ytPhotoChecked": "2026-12-10T04:46:17Z"
   },
   "AS Music Ltd": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:16:35Z"
+   "ytPhotoChecked": "2026-12-10T04:46:18Z",
+   "checked": "2026-12-10T04:46:12Z"
   },
   "YO YO HONEY SINGH": {
    "aliases": [
@@ -13603,12 +13638,14 @@
   "LILL GOLLU": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:16:37Z"
+   "ytPhotoChecked": "2026-12-10T04:46:19Z",
+   "checked": "2026-12-10T04:46:13Z"
   },
   "Planet Recordz": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:16:38Z"
+   "ytPhotoChecked": "2026-12-10T04:46:20Z",
+   "checked": "2026-12-10T04:46:14Z"
   },
   "Singhsta": {
    "aliases": [],
@@ -13636,7 +13673,7 @@
    "verifiedAt": "2026-11-30T16:43:36Z",
    "fans": 2,
    "albums": 5,
-   "ytPhotoChecked": "2026-12-02T16:16:40Z"
+   "ytPhotoChecked": "2026-12-10T04:46:21Z"
   },
   "Sean": {
    "aliases": [],
@@ -13750,7 +13787,8 @@
   "Gurinder Gill | AP Dhillon new song": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:16:49Z"
+   "ytPhotoChecked": "2026-12-10T04:46:21Z",
+   "checked": "2026-12-10T04:46:15Z"
   },
   "Sidhu Moose Wala": {
    "aliases": [],
@@ -13803,8 +13841,12 @@
   },
   "Moose wala": {
    "aliases": [],
-   "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:16:52Z"
+   "verified": true,
+   "ytPhotoChecked": "2026-12-10T04:46:22Z",
+   "checked": "2026-12-10T04:46:16Z",
+   "verifiedAt": "2026-12-10T04:46:17Z",
+   "itunesId": 1257856923,
+   "apple": "https://music.apple.com/us/artist/sidhu-moose-wala/1257856923"
   },
   "Amrit Maan": {
    "aliases": [],
@@ -14022,7 +14064,7 @@
   "Durha King": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:17:11Z"
+   "ytPhotoChecked": "2026-12-10T04:46:23Z"
   },
   "Super King": {
    "aliases": [],
@@ -14036,7 +14078,7 @@
   "SEVENTEEN(세븐틴)": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:17:13Z"
+   "ytPhotoChecked": "2026-12-10T04:46:24Z"
   },
   "Modern Talking": {
    "aliases": [],
@@ -14094,12 +14136,12 @@
   "Milliy TV": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:17:17Z"
+   "ytPhotoChecked": "2026-12-10T04:46:25Z"
   },
   "Arapça Şarkılar": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:17:18Z"
+   "ytPhotoChecked": "2026-12-10T04:46:25Z"
   },
   "Kavita Krishnamurthy": {
    "aliases": [],
@@ -14202,12 +14244,12 @@
   "Gabriella Moon dances El Atlal": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:17:25Z"
+   "ytPhotoChecked": "2026-12-10T04:46:26Z"
   },
   "EK Team": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:17:26Z"
+   "ytPhotoChecked": "2026-12-10T04:46:27Z"
   },
   "YOUZAPROD": {
    "aliases": [],
@@ -14229,7 +14271,7 @@
   "МаксМ555": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:17:28Z"
+   "ytPhotoChecked": "2026-12-10T04:46:28Z"
   },
   "Prince": {
    "aliases": [],
@@ -14260,7 +14302,7 @@
   "Prince And The Revolution": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:17:31Z"
+   "ytPhotoChecked": "2026-12-10T04:46:28Z"
   },
   "Mariah Carey": {
    "aliases": [],
@@ -14282,7 +14324,7 @@
   "Karaoke - Celine Dion": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:17:33Z"
+   "ytPhotoChecked": "2026-12-10T04:46:29Z"
   },
   "Ricky Martin": {
    "aliases": [],
@@ -14469,7 +14511,7 @@
    "checked": "2026-12-02T03:22:02Z",
    "verifiedAt": "2026-12-02T03:22:02Z",
    "fans": 32,
-   "ytPhotoChecked": "2026-12-02T16:17:46Z"
+   "ytPhotoChecked": "2026-12-10T04:46:30Z"
   },
   "Anastacia": {
    "aliases": [],
@@ -14499,7 +14541,7 @@
    "verifiedAt": "2026-12-02T03:25:21Z",
    "fans": 535870,
    "albums": 5,
-   "ytPhotoChecked": "2026-12-02T16:17:49Z"
+   "ytPhotoChecked": "2026-12-10T04:46:31Z"
   },
   "League Of Legends": {
    "aliases": [],
@@ -14626,7 +14668,7 @@
   "Puff Daddy": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:17:59Z"
+   "ytPhotoChecked": "2026-12-10T04:46:32Z"
   },
   "112": {
    "aliases": [],
@@ -14890,7 +14932,7 @@
   "Arash Ghamkhar": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:18:21Z"
+   "ytPhotoChecked": "2026-12-10T04:46:32Z"
   },
   "Arash": {
    "aliases": [],
@@ -14948,38 +14990,40 @@
    "verified": true,
    "deezerId": 134317112,
    "deezer": "https://www.deezer.com/artist/134317112",
-   "image": "library/artists/rebecca.jpg",
-   "color": "#7c6a95",
+   "image": "library/artists/rebecca-yt.jpg",
+   "color": "#8b7f74",
    "checked": "2026-12-02T04:49:26Z",
    "verifiedAt": "2026-12-02T04:49:26Z",
    "fans": 280,
    "albums": 139,
-   "ytPhotoChecked": "2026-12-02T16:18:26Z"
+   "ytPhotoChecked": "2026-12-10T04:46:33Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCqrr8Hf2uorZkHA-LzbNxQQ"
   },
   "Bshara Shammas": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:18:27Z"
+   "ytPhotoChecked": "2026-12-10T04:46:34Z"
   },
   "Ihab's": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:18:27Z"
+   "ytPhotoChecked": "2026-12-10T04:46:35Z"
   },
   "Mohamed El Abassy": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:18:28Z"
+   "ytPhotoChecked": "2026-12-10T04:46:35Z"
   },
   "CHAABI - World Mix": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:18:29Z"
+   "ytPhotoChecked": "2026-12-10T04:46:36Z"
   },
   "Saad Lamjarred Ghaltana": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:18:30Z"
+   "ytPhotoChecked": "2026-12-10T04:46:37Z"
   },
   "VISHAL BHARDWAJ": {
    "aliases": [
@@ -15110,7 +15154,7 @@
    "verifiedAt": "2026-12-02T05:05:25Z",
    "fans": 142,
    "albums": 7,
-   "ytPhotoChecked": "2026-12-02T16:18:41Z"
+   "ytPhotoChecked": "2026-12-10T04:46:38Z"
   },
   "Anuradha": {
    "aliases": [],
@@ -15145,7 +15189,7 @@
   "Music Remastered ♪": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:18:45Z"
+   "ytPhotoChecked": "2026-12-10T04:46:38Z"
   },
   "S.P. Balasubrahmanyam": {
    "aliases": [],
@@ -15245,7 +15289,7 @@
   "Yuvraj Soundalagi Patil": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:18:53Z"
+   "ytPhotoChecked": "2026-12-10T04:46:39Z"
   },
   "Majrooh Sultanpuri": {
    "aliases": [],
@@ -15259,12 +15303,12 @@
   "Pixel Melodies": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:18:55Z"
+   "ytPhotoChecked": "2026-12-10T04:46:40Z"
   },
   "gta  nasim": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:18:56Z"
+   "ytPhotoChecked": "2026-12-10T04:46:41Z"
   },
   "Ryuichi Sakamoto": {
    "aliases": [],
@@ -15296,7 +15340,7 @@
    "albums": 79,
    "itunesId": 18756224,
    "apple": "https://music.apple.com/us/artist/hikaru-utada/18756224",
-   "ytPhotoChecked": "2026-12-02T16:18:58Z"
+   "ytPhotoChecked": "2026-12-10T04:46:41Z"
   },
   "Columbia Music Box": {
    "aliases": [],
@@ -15316,7 +15360,7 @@
   "FJ channel AKA fujoshijanuary": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:19:00Z"
+   "ytPhotoChecked": "2026-12-10T04:46:42Z"
   },
   "Monica": {
    "aliases": [],
@@ -15339,12 +15383,12 @@
   "fuyuka hiiragi": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:19:03Z"
+   "ytPhotoChecked": "2026-12-10T04:46:43Z"
   },
   "Ahmad Izzat": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-02T16:19:04Z"
+   "ytPhotoChecked": "2026-12-10T04:46:43Z"
   },
   "JAPAN": {
    "aliases": [],
