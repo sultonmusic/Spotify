@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T04:49:57Z",
+ "updatedAt": "2026-12-10T20:26:34Z",
  "count": 3215,
  "site": {
   "admins": [
@@ -1247,7 +1247,7 @@
   "تلاوات ياسر الدوسري إمام الحرم المكي": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-10T18:55:36Z",
+   "checked": "2026-12-10T20:22:51Z",
    "bioChecked": "2026-10-11T16:50:41Z",
    "ytPhotoChecked": "2026-12-04T00:05:28Z"
   },
@@ -8009,7 +8009,8 @@
    "albums": 500,
    "ytPhotoChecked": "2026-11-28T14:17:24Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCxWily2l70R1rZFTHjw9cow"
+   "youtubeMusic": "https://music.youtube.com/channel/UCxWily2l70R1rZFTHjw9cow",
+   "bioChecked": "2026-12-10T20:23:21Z"
   },
   "Melanie C": {
    "aliases": [],
@@ -8024,7 +8025,24 @@
    "albums": 55,
    "ytPhotoChecked": "2026-11-28T14:17:25Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCT0jI66GyAHD7GMu8iQpszQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCT0jI66GyAHD7GMu8iQpszQ",
+   "bioChecked": "2026-12-10T20:23:25Z",
+   "bio": {
+    "en": "Melanie Jayne Chisholm, commonly known as Melanie C or Mel C, is an English singer and songwriter. She rose to fame in the mid-1990s as a member of the pop group the Spice Girls, in which she was nicknamed Sporty Spice. With over 100 million records sold worldwide, the Spice Girls are the best-selling female group of all time. The group went on an indefinite hiatus in 2000, before reuniting for a greatest hits album (2007) and two concert tours: the Return of the Spice Girls (2007–2008) and Spice World (2019). She is known for her unique and distinctive tone and her vocal ability.",
+    "ru": "Ме́лани Джейн Чи́схолм — британская певица и автор песен. Наиболее известна как участница самой популярной в истории развития музыкального бизнеса девичьей группы Spice Girls, где выступала под псевдонимом Sporty Spice. Известна как Mel C и Melanie C.",
+    "uz": "Melanie Jayne Chisholm, odatda Melanie C yoki Mel C nomi bilan tanilgan, ingliz qo'shiqchisi va qo'shiq muallifi. U 1990-yillarning oʻrtalarida “Sporty Spice” laqabini olgan Spice Girls pop guruhi aʼzosi sifatida shuhrat qozongan. Dunyo bo'ylab 100 milliondan ortiq yozuvlar sotilgan Spice Girls barcha davrlarning eng ko'p sotilgan ayollar guruhidir. Guruh 2000 yilda noma'lum tanaffusga chiqdi, eng yaxshi hit albomi (2007) va ikkita kontsert gastrollari: Spice Girlsning qaytishi (2007–2008) va Spice World (2019) uchun birlashishdan oldin. U o'zining noyob va o'ziga xos ohangi va vokal qobiliyati bilan mashhur."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Melanie_C",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%2C_%D0%9C%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8"
+   },
+   "desc": {
+    "en": "British pop singer (born 1974)",
+    "ru": "британская певица, автор песен"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Rod Stewart": {
    "aliases": [],
@@ -8041,7 +8059,24 @@
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCE5MST8NSGuWr88dQcNZ0fw",
    "itunesId": 57471,
-   "apple": "https://music.apple.com/us/artist/rod-stewart/57471"
+   "apple": "https://music.apple.com/us/artist/rod-stewart/57471",
+   "bioChecked": "2026-12-10T20:23:29Z",
+   "bio": {
+    "en": "Sir Roderick David Stewart is a British singer and songwriter. Known for his distinctive raspy singing voice, Stewart is among the best-selling music artists of all time, having sold more than 120 million records worldwide. His music career began in 1962 when he took up busking with a harmonica. He was a member of various bands before joining the Jeff Beck Group in 1967. Joining Faces in 1969, he also launched a solo career, releasing his debut album, An Old Raincoat Won't Ever Let You Down, that year. Stewart's early albums were a fusion of rock, folk music, soul music, and R&B.",
+    "ru": "Родерик Дэвид «Род» Стюарт — британский певец и автор песен, получивший известность сначала в The Jeff Beck Group, затем в The Faces. Наибольшего успеха Род Стюарт добился на сольном поприще, в основном в Великобритании, где 7 его альбомов поднимались на первое место UK Albums Chart, а из 62 хит-синглов 22 входили в первую десятку. В списке журнала Q «100 величайших певцов» Род Стюарт занимает 33-е место.",
+    "uz": "Ser Roderik Devid Styuart - britaniyalik qo'shiqchi va qo'shiq muallifi. O'zining o'ziga xos jirkanch qo'shiq ovozi bilan tanilgan Styuart butun dunyo bo'ylab 120 milliondan ortiq yozuvlarni sotgan eng ko'p sotilgan musiqa san'atkorlari qatoriga kiradi. Uning musiqiy karerasi 1962 yilda garmonika chalishni boshlaganida boshlangan. 1967 yilda Jeff Beck guruhiga qo'shilishdan oldin u turli guruhlarning a'zosi edi. 1969 yilda Faces guruhiga qo'shilib, u yakkaxon karerasini ham boshladi va o'sha yili o'zining \"An Old Raincoat Won't Let You Down\" debyut albomini chiqardi. Styuartning dastlabki albomlari rok, folklor musiqasi, soul musiqasi va R&B kombinatsiyasidan iborat edi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Rod_Stewart",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%8E%D0%B0%D1%80%D1%82%2C_%D0%A0%D0%BE%D0%B4"
+   },
+   "desc": {
+    "en": "British singer-songwriter (born 1945)",
+    "ru": "Британский певец"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Sickick": {
    "aliases": [],
@@ -14064,7 +14099,8 @@
   "Durha King": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:23Z"
+   "ytPhotoChecked": "2026-12-10T04:46:23Z",
+   "checked": "2026-12-10T20:22:51Z"
   },
   "Super King": {
    "aliases": [],
@@ -14073,12 +14109,20 @@
    "image": "library/artists/super-king-yt.jpg",
    "color": "#4777b8",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC70BAKjnBZQISiIY6vWlpeA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC70BAKjnBZQISiIY6vWlpeA",
+   "checked": "2026-12-10T20:22:52Z"
   },
   "SEVENTEEN(세븐틴)": {
    "aliases": [],
-   "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:24Z"
+   "verified": true,
+   "ytPhotoChecked": "2026-12-10T04:46:24Z",
+   "checked": "2026-12-10T20:22:53Z",
+   "verifiedAt": "2026-12-10T20:22:54Z",
+   "deezerId": 240582,
+   "deezer": "https://www.deezer.com/artist/240582",
+   "fans": 649520,
+   "image": "library/artists/seventeen.jpg",
+   "color": "#3c6995"
   },
   "Modern Talking": {
    "aliases": [],
@@ -14136,12 +14180,14 @@
   "Milliy TV": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:25Z"
+   "ytPhotoChecked": "2026-12-10T04:46:25Z",
+   "checked": "2026-12-10T20:22:54Z"
   },
   "Arapça Şarkılar": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:25Z"
+   "ytPhotoChecked": "2026-12-10T04:46:25Z",
+   "checked": "2026-12-10T20:22:55Z"
   },
   "Kavita Krishnamurthy": {
    "aliases": [],
@@ -15568,7 +15614,7 @@
   "Ana Tijoux": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:06Z"
+   "ytPhotoChecked": "2026-12-10T20:22:55Z"
   },
   "Buena Vista Social Club": {
    "aliases": [],
@@ -15600,7 +15646,7 @@
    "verifiedAt": "2026-12-02T05:35:02Z",
    "fans": 40,
    "albums": 1,
-   "ytPhotoChecked": "2026-12-03T18:19:08Z"
+   "ytPhotoChecked": "2026-12-10T20:22:56Z"
   },
   "Mel Semé": {
    "aliases": [
@@ -15629,7 +15675,7 @@
    "checked": "2026-12-02T05:35:03Z",
    "verifiedAt": "2026-12-02T05:35:03Z",
    "fans": 107,
-   "ytPhotoChecked": "2026-12-03T18:19:10Z"
+   "ytPhotoChecked": "2026-12-10T20:22:57Z"
   },
   "Isa Antonetti": {
    "aliases": [],
@@ -15641,7 +15687,7 @@
    "checked": "2026-12-02T05:35:03Z",
    "verifiedAt": "2026-12-02T05:35:03Z",
    "fans": 0,
-   "ytPhotoChecked": "2026-12-03T18:19:11Z"
+   "ytPhotoChecked": "2026-12-10T20:22:58Z"
   },
   "Wesley Wray": {
    "aliases": [],
@@ -15653,7 +15699,7 @@
    "checked": "2026-12-02T05:35:03Z",
    "verifiedAt": "2026-12-02T05:35:03Z",
    "fans": 11,
-   "ytPhotoChecked": "2026-12-03T18:19:11Z"
+   "ytPhotoChecked": "2026-12-10T20:23:01Z"
   },
   "Bob Marley": {
    "aliases": [],
@@ -15725,12 +15771,12 @@
   "aseaoffaces": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:19Z"
+   "ytPhotoChecked": "2026-12-10T20:23:02Z"
   },
   "PlanetaCabezon": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:19Z"
+   "ytPhotoChecked": "2026-12-10T20:23:04Z"
   },
   "Cesare Cremonini": {
    "aliases": [],
@@ -15752,7 +15798,7 @@
   "Radio Italia - Solo musica Italiana": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:21Z"
+   "ytPhotoChecked": "2026-12-10T20:23:05Z"
   },
   "Vitaa": {
    "aliases": [],
@@ -15797,7 +15843,7 @@
    "verifiedAt": "2026-12-02T06:00:52Z",
    "fans": 7051104,
    "albums": 124,
-   "ytPhotoChecked": "2026-12-03T18:19:24Z"
+   "ytPhotoChecked": "2026-12-10T20:23:05Z"
   },
   "GIMS": {
    "aliases": [],
@@ -15877,7 +15923,7 @@
   "Marie Petitjean": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:31Z"
+   "ytPhotoChecked": "2026-12-10T20:23:07Z"
   },
   "Alizée": {
    "aliases": [],
@@ -15967,12 +16013,12 @@
   "MrBrightWave": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:37Z"
+   "ytPhotoChecked": "2026-12-10T20:23:08Z"
   },
   "Rysiek18": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:39Z"
+   "ytPhotoChecked": "2026-12-10T20:23:08Z"
   },
   "Chris Rea": {
    "aliases": [],
@@ -16160,12 +16206,12 @@
   "satakieli.vladimir": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:53Z"
+   "ytPhotoChecked": "2026-12-10T20:23:09Z"
   },
   "Priwieriedliwyj": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:54Z"
+   "ytPhotoChecked": "2026-12-10T20:23:10Z"
   },
   "Ирина Шалаева": {
    "aliases": [],
@@ -16177,42 +16223,42 @@
    "checked": "2026-12-02T06:54:04Z",
    "verifiedAt": "2026-12-02T06:54:04Z",
    "fans": 1,
-   "ytPhotoChecked": "2026-12-03T18:19:54Z"
+   "ytPhotoChecked": "2026-12-10T20:23:10Z"
   },
   "RussianSongsEngSub": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:55Z"
+   "ytPhotoChecked": "2026-12-10T20:23:11Z"
   },
   "SIINGERS MASKED": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:56Z"
+   "ytPhotoChecked": "2026-12-10T20:23:12Z"
   },
   "Иннокентий Гудронов": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:57Z"
+   "ytPhotoChecked": "2026-12-10T20:23:12Z"
   },
   "Union of Soviet Socialist Republics": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:58Z"
+   "ytPhotoChecked": "2026-12-10T20:23:13Z"
   },
   "Alla Pugacheva | Archive": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:58Z"
+   "ytPhotoChecked": "2026-12-10T20:23:14Z"
   },
   "Victor-Tsoi": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:19:59Z"
+   "ytPhotoChecked": "2026-12-10T20:23:14Z"
   },
   "Leonid Agutin | Fan Channel": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:20:00Z"
+   "ytPhotoChecked": "2026-12-10T20:23:15Z"
   },
   "Leonid Agutin": {
    "aliases": [],
@@ -16248,12 +16294,12 @@
   "Erdal Tubay": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:20:03Z"
+   "ytPhotoChecked": "2026-12-10T20:23:16Z"
   },
   "Mango Cango": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-03T18:20:04Z"
+   "ytPhotoChecked": "2026-12-10T20:23:17Z"
   },
   "Elley Duhé": {
    "aliases": [],
