@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T20:26:34Z",
+ "updatedAt": "2026-12-11T10:35:25Z",
  "count": 3215,
  "site": {
   "admins": [
@@ -1249,7 +1249,7 @@
    "verified": false,
    "checked": "2026-12-10T20:22:51Z",
    "bioChecked": "2026-10-11T16:50:41Z",
-   "ytPhotoChecked": "2026-12-04T00:05:28Z"
+   "ytPhotoChecked": "2026-12-11T10:31:52Z"
   },
   "Lord Huron": {
    "aliases": [],
@@ -1455,7 +1455,7 @@
    "verifiedAt": "2026-10-23T06:52:27Z",
    "fans": 264,
    "bioChecked": "2026-10-23T06:55:58Z",
-   "ytPhotoChecked": "2026-12-04T00:05:29Z"
+   "ytPhotoChecked": "2026-12-11T10:31:53Z"
   },
   "Mark Eliyahu": {
    "aliases": [],
@@ -1724,7 +1724,7 @@
    "fans": 3103,
    "albums": 3,
    "bioChecked": "2026-11-12T09:36:32Z",
-   "ytPhotoChecked": "2026-12-04T00:05:29Z"
+   "ytPhotoChecked": "2026-12-11T10:31:54Z"
   },
   "John Metcalfe": {
    "aliases": [],
@@ -1770,7 +1770,7 @@
    "fans": 6128,
    "albums": 5,
    "bioChecked": "2026-11-12T10:28:22Z",
-   "ytPhotoChecked": "2026-12-04T00:05:30Z"
+   "ytPhotoChecked": "2026-12-11T10:31:55Z"
   },
   "Nigina Amonqulova": {
    "aliases": [],
@@ -2012,7 +2012,7 @@
    "verified": false,
    "checked": "2026-11-16T18:26:46Z",
    "bioChecked": "2026-11-16T18:26:59Z",
-   "ytPhotoChecked": "2026-12-04T00:05:31Z"
+   "ytPhotoChecked": "2026-12-11T10:31:55Z"
   },
   "GØZEN": {
    "aliases": [],
@@ -2394,7 +2394,7 @@
    "bioTr": [
     "uz"
    ],
-   "ytPhotoChecked": "2026-12-04T00:05:32Z"
+   "ytPhotoChecked": "2026-12-11T10:31:56Z"
   },
   "Emelie Hollow": {
    "aliases": [],
@@ -2525,7 +2525,7 @@
    "checked": "2026-11-25T17:10:23Z",
    "verifiedAt": "2026-11-25T17:10:23Z",
    "bioChecked": "2026-11-25T17:12:32Z",
-   "ytPhotoChecked": "2026-12-04T00:05:33Z"
+   "ytPhotoChecked": "2026-12-11T10:31:57Z"
   },
   "Imagine Dragons": {
    "aliases": [],
@@ -5983,7 +5983,7 @@
    "checked": "2026-11-27T03:25:03Z",
    "verifiedAt": "2026-11-27T03:25:03Z",
    "fans": 122,
-   "ytPhotoChecked": "2026-12-04T09:48:36Z",
+   "ytPhotoChecked": "2026-12-11T10:31:57Z",
    "bioChecked": "2026-12-03T18:20:10Z"
   },
   "Ramses DeNile": {
@@ -5996,7 +5996,7 @@
    "checked": "2026-11-27T03:25:03Z",
    "verifiedAt": "2026-11-27T03:25:03Z",
    "fans": 35,
-   "ytPhotoChecked": "2026-12-04T09:48:37Z",
+   "ytPhotoChecked": "2026-12-11T10:31:58Z",
    "bioChecked": "2026-12-03T18:20:13Z"
   },
   "Monster High": {
@@ -6639,12 +6639,12 @@
     "Pharrell"
    ],
    "verified": true,
-   "ytPhotoChecked": "2026-12-04T09:48:37Z",
+   "ytPhotoChecked": "2026-12-11T10:31:59Z",
    "checked": "2026-11-30T10:25:08Z",
    "deezerId": 103,
    "deezer": "https://www.deezer.com/artist/103",
-   "image": "library/artists/pharrell-williams.jpg",
-   "color": "#62412c",
+   "image": "library/artists/pharrell-williams-yt.jpg",
+   "color": "#6c4429",
    "verifiedAt": "2026-11-30T10:25:08Z",
    "fans": 3237821,
    "albums": 46,
@@ -6662,7 +6662,9 @@
    "desc": {
     "en": "American musician and songwriter (born 1973)",
     "ru": "американский рэпер, певец, автор песен, продюсер и дизайнер одежды"
-   }
+   },
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCJw8VyO6e3v6S0327AsgwcQ"
   },
   "Ellie Goulding": {
    "aliases": [],
@@ -7641,7 +7643,7 @@
   "Selena Gomez & The Scene": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-04T09:48:38Z",
+   "ytPhotoChecked": "2026-12-11T10:32:01Z",
    "checked": "2026-11-27T18:19:52Z",
    "verifiedAt": "2026-11-27T18:19:52Z",
    "deezerId": 294631,
@@ -8091,7 +8093,8 @@
    "albums": 91,
    "ytPhotoChecked": "2026-11-28T14:17:27Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCCI-BD-LAIMQ3QGwm_1x2VQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCCI-BD-LAIMQ3QGwm_1x2VQ",
+   "bioChecked": "2026-12-11T10:32:12Z"
   },
   "Alice Merton": {
    "aliases": [],
@@ -8106,7 +8109,24 @@
    "albums": 27,
    "ytPhotoChecked": "2026-11-30T12:22:50Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCBDBSgLL1WpDTB7pfhDHtbg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCBDBSgLL1WpDTB7pfhDHtbg",
+   "bioChecked": "2026-12-11T10:32:16Z",
+   "bio": {
+    "en": "Alice Florence Clarissa Merton is a British-based German-Canadian singer-songwriter. Merton achieved mainstream success with her debut single, \"No Roots\". In 2017, she released her first EP of the same name, and released her debut studio album Mint in 2019. S.I.D.E.S. was released as her second studio album in 2022. Her third studio album, Visions, was released on 16 January 2026.",
+    "ru": "Алиса (Элис) Мертон — немецкая певица ирландского происхождения, автор песен. Мертон получила мировую известность благодаря своему дебютному синглу «No Roots». В настоящее время проживает в Берлине.",
+    "uz": "Elis Florens Klarissa Merton - Britaniyada joylashgan nemis-kanadalik qo'shiqchi-qo'shiq muallifi. Merton o'zining debyut singli \"No Roots\" bilan asosiy muvaffaqiyatga erishdi. 2017-yilda u xuddi shu nomdagi birinchi EP-ni chiqardi va 2019-yilda Mint debyut studiyaviy albomini chiqardi. S.I.D.E.S. 2022 yilda ikkinchi studiya albomi sifatida chiqdi. Uning uchinchi studiyaviy albomi Visions 2026 yil 16 yanvarda chiqdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Alice_Merton",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%80%D1%82%D0%BE%D0%BD%2C_%D0%AD%D0%BB%D0%B8%D1%81"
+   },
+   "desc": {
+    "en": "German-Canadian singer-songwriter (born 1993)",
+    "ru": "немецкая певица, поэт-песенник"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Birdy": {
    "aliases": [],
@@ -8121,7 +8141,24 @@
    "albums": 85,
    "ytPhotoChecked": "2026-11-30T12:22:52Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC8v5OGljUo7ATs_14mm-aQw"
+   "youtubeMusic": "https://music.youtube.com/channel/UC8v5OGljUo7ATs_14mm-aQw",
+   "bioChecked": "2026-12-11T10:32:21Z",
+   "bio": {
+    "en": "Jasmine Lucilla Elizabeth Jennifer van den Bogaerde, known professionally as Birdy, is a British singer. She won the music competition Open Mic UK in 2008, at the age of 12.",
+    "ru": "Жасмин ван ден Богард, известная под псевдонимом Birdy — британская певица, победительница конкурса Open Mic UK 2008 года в возрасте 12 лет.",
+    "uz": "Jasmin Lucilla Elizabet Jennifer van den Bogaerde, professional ravishda Birdi sifatida tanilgan, britaniyalik qo'shiqchi. U 2008 yilda 12 yoshida Open Mic UK musiqa tanlovida g'olib bo'lgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Birdy_(singer)",
+    "ru": "https://ru.wikipedia.org/wiki/Birdy"
+   },
+   "desc": {
+    "en": "British singer (born 1996)",
+    "ru": "британская певица"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Foy Vance": {
    "aliases": [],
@@ -14290,12 +14327,14 @@
   "Gabriella Moon dances El Atlal": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:26Z"
+   "ytPhotoChecked": "2026-12-10T04:46:26Z",
+   "checked": "2026-12-11T10:31:47Z"
   },
   "EK Team": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:27Z"
+   "ytPhotoChecked": "2026-12-10T04:46:27Z",
+   "checked": "2026-12-11T10:31:47Z"
   },
   "YOUZAPROD": {
    "aliases": [],
@@ -14317,7 +14356,8 @@
   "МаксМ555": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:28Z"
+   "ytPhotoChecked": "2026-12-10T04:46:28Z",
+   "checked": "2026-12-11T10:31:48Z"
   },
   "Prince": {
    "aliases": [],
@@ -14343,12 +14383,20 @@
    "image": "library/artists/the-revolution-yt.jpg",
    "color": "#aa7955",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCbwG1z_ZU6XvEU1QGeRIRTA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCbwG1z_ZU6XvEU1QGeRIRTA",
+   "checked": "2026-12-11T10:31:48Z"
   },
   "Prince And The Revolution": {
    "aliases": [],
-   "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:28Z"
+   "verified": true,
+   "ytPhotoChecked": "2026-12-10T04:46:28Z",
+   "checked": "2026-12-11T10:31:49Z",
+   "verifiedAt": "2026-12-11T10:31:50Z",
+   "deezerId": 633455,
+   "deezer": "https://www.deezer.com/artist/633455",
+   "fans": 11306,
+   "image": "library/artists/prince-and-the-revolution.jpg",
+   "color": "#717171"
   },
   "Mariah Carey": {
    "aliases": [],
@@ -14370,7 +14418,8 @@
   "Karaoke - Celine Dion": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:29Z"
+   "ytPhotoChecked": "2026-12-10T04:46:29Z",
+   "checked": "2026-12-11T10:31:51Z"
   },
   "Ricky Martin": {
    "aliases": [],
@@ -16359,7 +16408,7 @@
    "apple": "https://music.apple.com/us/artist/the-jimi-hendrix-experience/62819",
    "checked": "2026-12-04T07:12:48Z",
    "verifiedAt": "2026-12-04T07:12:48Z",
-   "ytPhotoChecked": "2026-12-04T07:51:44Z"
+   "ytPhotoChecked": "2026-12-11T10:32:01Z"
   },
   "Jimi Hendrix": {
    "aliases": [],
@@ -16413,7 +16462,7 @@
   "Black Sabbitch": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-04T07:51:48Z"
+   "ytPhotoChecked": "2026-12-11T10:32:02Z"
   },
   "Deep Purple": {
    "aliases": [],
@@ -16844,7 +16893,7 @@
   "Pharrell Williams and Nile Rodgers": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-04T09:48:57Z"
+   "ytPhotoChecked": "2026-12-11T10:32:03Z"
   },
   "Julian Casablancas": {
    "aliases": [],
@@ -17084,7 +17133,7 @@
   "Noel Gallagher's High Flying Birds": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-04T09:49:13Z"
+   "ytPhotoChecked": "2026-12-11T10:32:03Z"
   },
   "Beck": {
    "aliases": [],
@@ -17136,17 +17185,17 @@
   "DoubleTheEffort2": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-04T09:49:18Z"
+   "ytPhotoChecked": "2026-12-11T10:32:04Z"
   },
   "Scotto Moore": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-04T09:49:18Z"
+   "ytPhotoChecked": "2026-12-11T10:32:05Z"
   },
   "Jасk Lоndоn": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-04T09:49:19Z"
+   "ytPhotoChecked": "2026-12-11T10:32:05Z"
   },
   "Jean-Michel Jarre": {
    "aliases": [
@@ -17170,17 +17219,17 @@
   "keyboardcovers": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-04T09:49:21Z"
+   "ytPhotoChecked": "2026-12-11T10:32:06Z"
   },
   "EuroMusicForever": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-04T09:49:22Z"
+   "ytPhotoChecked": "2026-12-11T10:32:07Z"
   },
   "casper67cz": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-04T09:49:22Z"
+   "ytPhotoChecked": "2026-12-11T10:32:08Z"
   },
   "M83": {
    "aliases": [],

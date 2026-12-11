@@ -1,30 +1,7 @@
 {
  "setup": "0a9eade0e683982ed5a9edb9af1670b9bd833d6f",
  "owner": "336f31d9aeea55626bc39096ee1b59bd46aa9eef596af31dd77dc65bf06751b5",
- "asks": {
-  "8621b692": {
-   "t": 1796342603,
-   "chat": 8988775229,
-   "msg": 3001,
-   "kind": "audio",
-   "caption": "\u200b\u200b\ud83d\udc49 @YuklaydiBot",
-   "media": {
-    "file_id": "CQACAgIAAxkBAAILuWsR4z2Qde_DUcqIdaohrcU5EiMFAAKoZQACBO6oS2JPygU_X58vPQQ",
-    "file_unique_id": "AgADqGUAAgTuqEs",
-    "file_name": "Katy_Perry_Harleys_In_Hawaii_Slowed_TikTok_Lyrics_You_and_i.m4a",
-    "mime_type": "audio/mp4",
-    "file_size": 3341886,
-    "duration": 207,
-    "performer": "Katy Perry",
-    "title": "Harleys In Hawaii (Slowed TikTok) (Lyrics) You and i"
-   },
-   "base": "Harley Forever",
-   "artist": "Kiran Dhormare",
-   "variant": "slowed",
-   "title": "Harley Forever",
-   "wait": false
-  }
- },
+ "asks": {},
  "ad_draft": {
   "t": 1794853317,
   "chat": 8988775229
@@ -6092,6 +6069,106 @@
   "8726bf3fd6": {
    "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8726bf3fd6.m4a",
    "m": 1522
+  },
+  "f48759b1e5": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f48759b1e5.m4a",
+   "m": 1523
+  },
+  "6930472c75": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6930472c75.m4a",
+   "m": 1524
+  },
+  "f849661aad": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/f849661aad.m4a",
+   "m": 1525
+  },
+  "7f14b314af": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/7f14b314af.m4a",
+   "m": 1526
+  },
+  "7e83ca9870": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/7e83ca9870.mp3",
+   "m": 1527
+  },
+  "121f8e14c4": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/121f8e14c4.m4a",
+   "m": 1528
+  },
+  "0b3bbdd4c6": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0b3bbdd4c6.m4a",
+   "m": 1529
+  },
+  "b7af6a72a2": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/b7af6a72a2.m4a",
+   "m": 1530
+  },
+  "8c931e6f4f": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/8c931e6f4f.m4a",
+   "m": 1531
+  },
+  "188a8cf8f3": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/188a8cf8f3.m4a",
+   "m": 1532
+  },
+  "db86bcd127": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/db86bcd127.m4a",
+   "m": 1533
+  },
+  "6c525c8aef": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6c525c8aef.m4a",
+   "m": 1534
+  },
+  "92f2fa5f50": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/92f2fa5f50.m4a",
+   "m": 1535
+  },
+  "445a3bf5ec": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/445a3bf5ec.m4a",
+   "m": 1536
+  },
+  "0211a003f7": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/0211a003f7.m4a",
+   "m": 1537
+  },
+  "6762ce9486": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6762ce9486.m4a",
+   "m": 1538
+  },
+  "6c6e0d125f": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/6c6e0d125f.m4a",
+   "m": 1539
+  },
+  "e148d94dc9": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/e148d94dc9.m4a",
+   "m": 1540
+  },
+  "d02db34e49": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d02db34e49.m4a",
+   "m": 1541
+  },
+  "95664f6993": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/95664f6993.m4a",
+   "m": 1542
+  },
+  "4ab887669c": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/4ab887669c.m4a",
+   "m": 1543
+  },
+  "3c979c8ceb": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/3c979c8ceb.m4a",
+   "m": 1544
+  },
+  "d71e7bdeab": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/d71e7bdeab.m4a",
+   "m": 1545
+  },
+  "434c0d5fd8": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/434c0d5fd8.m4a",
+   "m": 1546
+  },
+  "69675a1353": {
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-3/69675a1353.m4a",
+   "m": 1547
   }
  },
  "yt_files": {}
