@@ -304,6 +304,7 @@ const S = {
 
   "menu.addFav": { ru: "Добавить в любимые", en: "Add to Liked Songs", uz: "Sevimlilarga qo'shish" },
   "playlist.create": { ru: "Создать плейлист", en: "Create playlist", uz: "Pleylist yaratish" },
+  "playlist.created": { ru: "Плейлист создан", en: "Playlist created", uz: "Pleylist yaratildi" },
   "playlist.new": { ru: "Новый плейлист", en: "New playlist", uz: "Yangi pleylist" },
   "playlist.namePrompt": { ru: "Название плейлиста", en: "Playlist name", uz: "Pleylist nomi" },
   "playlist.count": { ru: "Плейлистов: {n}", en: "Playlists: {n}", uz: "Pleylistlar: {n}" },
