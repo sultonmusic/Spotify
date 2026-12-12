@@ -633,6 +633,16 @@ button.verified-kicker { padding: 0; background: none; border: 0; color: inherit
 .np-video-expanded .np-video-expand { display: none; }
 .np-video-expanded .np-video-exit, .np-video-expanded .np-video-captions, .np-video-expanded .np-video-subtitle { display: inline-flex; }
 .np-video-expanded .np-video-subtitle { display: block; }
+
+.np-video-seek-zone { display: none; position: absolute; z-index: 2; top: 0; bottom: 0; width: 42%; }
+.np-video-seek-zone.left { left: 0; }
+.np-video-seek-zone.right { right: 0; }
+.np-video-seek-feedback { display: none; position: absolute; z-index: 5; top: 50%; transform: translateY(-50%); color: #fff; font-size: clamp(22px, 4vw, 36px); font-weight: 800; text-shadow: 0 2px 8px #000; pointer-events: none; }
+.np-video-seek-feedback.left { left: 18%; }
+.np-video-seek-feedback.right { right: 18%; }
+.np-video-seek-feedback.show { display: block; }
+.np-video-expanded .np-video-seek-zone { display: block; }
+
 .np-video-expanded { overflow: hidden; }
 
 /* Minimal overlay controls in landscape video mode */
