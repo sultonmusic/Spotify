@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T20:59:32Z",
+ "updatedAt": "2026-12-12T21:08:53Z",
  "count": 3217,
  "site": {
   "admins": [
@@ -9311,7 +9311,24 @@
    "albums": 34,
    "ytPhotoChecked": "2026-11-30T12:23:38Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCr4IKNkUPPmkwE_LAjtho0g"
+   "youtubeMusic": "https://music.youtube.com/channel/UCr4IKNkUPPmkwE_LAjtho0g",
+   "bioChecked": "2026-12-12T21:05:43Z",
+   "bio": {
+    "en": "Terrence LeVarr Thornton, better known by his stage name Pusha T, is an American rapper. He rose to prominence as one half of the Virginia-based hip-hop duo Clipse, which he formed with his older brother Malice. Established in 1994, the duo were discovered by Pharrell Williams and signed with his record label Star Trak Entertainment, an imprint of Arista Records, in 2001.",
+    "ru": "Те́рренс Лева́рр То́рнтон, более известный как Pusha T — американский хип-хоп исполнитель. Получил широкую известность будучи участником хип-хоп дуэта Clipse, в котором, помимо него, состоял его брат — Джин Торнтон. Осенью 2010 Pusha T подписал контракт с лейблом Канье Уэста GOOD Music, состоящим под эгидой Def Jam Recordings. Весной 2011 он выпустил свой дебютный сольный проект — микстейп Fear of God; а осенью 2013 вышел первый студийный альбом артиста под названием My Name Is My Name. Осенью 2015 Канье Уэст назначил Pusha T президентом GOOD Music.",
+    "uz": "Pusha T sahna nomi bilan tanilgan Terrence LeVarr Tornton amerikalik reperdir. U o'zining akasi Malice bilan birga tashkil etgan Virjiniya shtatida joylashgan Clipse xip-xop duetining yarmi sifatida mashhurlikka erishdi. 1994-yilda tashkil etilgan duet Pharrell Uilyams tomonidan kashf etilgan va 2001-yilda Arista Records-ning izi bo‘lgan Star Trak Entertainment rekord yorlig‘i bilan imzolangan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Pusha_T",
+    "ru": "https://ru.wikipedia.org/wiki/Pusha_T"
+   },
+   "desc": {
+    "en": "American rapper (born 1977)",
+    "ru": "американский хип-хоп исполнитель"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Dwele": {
    "aliases": [],
@@ -9326,7 +9343,23 @@
    "albums": 12,
    "ytPhotoChecked": "2026-11-30T12:23:39Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCTcMiN5HzwC8HW97e9u6AYg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCTcMiN5HzwC8HW97e9u6AYg",
+   "bioChecked": "2026-12-12T21:05:47Z",
+   "bio": {
+    "en": "Andwele Gardner, known professionally as Dwele, is an American R&B singer, rapper, songwriter and record producer from Detroit, Michigan. He is best known for his guest appearance on Kanye West's 2007 single \"Flashing Lights\" as well as his often-uncredited performance on West's 2010 single \"Power\", both of which peaked within the top 30 of the Billboard Hot 100. Gardner's 2003 debut solo single \"Find a Way\" narrowly entered the chart and led his debut studio album, Subject (2003), released by Virgin Records.",
+    "uz": "Andvel Gardner, professional sifatida Dwele nomi bilan tanilgan, amerikalik R&B qo'shiqchisi, repper, qo'shiq muallifi va Michigan shtatining Detroit shahridan bo'lgan prodyuser. U Kanye Uestning 2007-yildagi \"Flashing Lights\" singlidagi mehmon sifatida tanilgan, shuningdek, Uestning 2010-yilgi \"Power\" singlidagi tez-tez noma'lum ijrosi bilan mashhur bo'lib, ikkalasi ham Billboard Hot 100ning eng yaxshi 30 taligiga kirgan. Gardnerning 2003-yildagi debyut yakkaxon singli \"Yo'l top\" chartga qisqagina kirdi va Virgin Records tomonidan chiqarilgan Subject (2003) debyut studiyaviy albomini boshqardi.",
+    "ru": "Андвел Гарднер, профессионально известный как Двел, — американский R&B певец, рэпер, автор песен и продюсер из Детройта, штат Мичиган. Он наиболее известен своим появлением в качестве гостя на сингле Канье Уэста \"Flashing Lights\" 2007 года, а также своим часто неуказанным выступлением на сингле Уэста \"Power\" 2010 года, оба из которых вошли в топ-30 Billboard Hot 100. Дебютный сольный сингл Гарднера 2003 года «Find a Way» едва вошел в чарты и возглавил его дебютный студийный альбом «Subject» (2003), выпущенный Virgin Records."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Dwele"
+   },
+   "desc": {
+    "en": "American singer"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "T-Pain": {
    "aliases": [],
@@ -9341,7 +9374,24 @@
    "albums": 93,
    "ytPhotoChecked": "2026-11-30T12:23:40Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCLSSupJwk82DYt6OI-iSh_Q"
+   "youtubeMusic": "https://music.youtube.com/channel/UCLSSupJwk82DYt6OI-iSh_Q",
+   "bioChecked": "2026-12-12T21:05:53Z",
+   "bio": {
+    "en": "Faheem Rashad Najm, known professionally as T-Pain, is an American singer, rapper, songwriter, and record producer. He is known for pioneering the creative use of Auto-Tune pitch correction, often used with extreme parameter settings to create electronic-styled vocal performances. Blending its use with R&B and hip-hop sensibilities, T-Pain played a key role in defining rap-singing throughout the 2000s.",
+    "ru": "Фахи́м Раша́д Наджм, более известный под псевдонимом T-Pain — американский рэпер, певец, продюсер и актёр. Его дебютный альбом «Rappa Ternt Sanga», был выпущен в 2005 году. В 2007 году T-Pain выпустил свой второй студийный альбом, «Epiphany», который занял первую строку Billboard 200. Его третий студийный альбом, Thr33 Ringz, был выпущен в 2008 году. RevolveR — это четвёртый студийный альбом, выпущенный 6 декабря 2011 года. Гостями альбома стали Chris Brown, Lil Wayne, Pitbull, Wiz Khalifa, Ne-Yo. В 2014 году к выходу готовится пятый студийный альбом Stoicville: The Phoenix",
+    "uz": "Faxim Rashad Najm, professional ravishda T-Pain nomi bilan tanilgan, amerikalik qo'shiqchi, repper, qo'shiq muallifi va prodyuser. U ko'pincha elektron uslubdagi vokal ijrolarini yaratish uchun ekstremal parametr sozlamalari bilan foydalaniladigan Auto-Tune ovoz balandligini to'g'rilashdan ijodiy foydalanishda kashshof sifatida tanilgan. R&B va xip-xop hissiyotlari bilan qo'llanilishini uyg'unlashtirgan T-Pain 2000-yillarda rap qo'shiqchiligini aniqlashda muhim rol o'ynadi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/T-Pain",
+    "ru": "https://ru.wikipedia.org/wiki/T-Pain"
+   },
+   "desc": {
+    "en": "American singer and rapper (born 1984)",
+    "ru": "американский рэпер"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "New Tribute Kings": {
    "aliases": [],
