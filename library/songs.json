@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T20:11:14Z",
+ "updatedAt": "2026-12-12T20:27:53Z",
  "count": 3217,
  "site": {
   "admins": [
@@ -8941,7 +8941,24 @@
    "verifiedAt": "2026-11-30T10:15:28Z",
    "fans": 27132,
    "albums": 49,
-   "ytPhotoChecked": "2026-12-07T15:33:02Z"
+   "ytPhotoChecked": "2026-12-07T15:33:02Z",
+   "bioChecked": "2026-12-12T20:24:42Z",
+   "bio": {
+    "ru": "Outlawz — американская рэп-группа из Нью-Йорка и Нью-Джерси, основанная Тупаком Шакуром в конце 1995 года после его выхода из тюрьмы. Стали известными после выпуска клипа на песню «Hit 'Em Up».",
+    "en": "Outlawz were an American hip-hop collective founded by Tupac Shakur (Makaveli) and Yafeu Fula in 1995. The group's core members originally performed under the names Thoro Headz and Young Thugz, first gaining recognition for their guest appearance on Shakur's 1993 track \"Flex\", which served as the B-side to his single \"Holler If Ya Hear Me\".",
+    "uz": "Outlawz 1995 yilda Tupak Shakur (Makaveli) va Yafeu Fula tomonidan asos solingan amerikalik xip-xop jamoasi edi. Guruhning asosiy a'zolari dastlab Thoro Headz va Young Thugz nomlari ostida chiqish qilishgan, birinchi bo'lib Shakurning 1993-yilda \"Flex\" trekida mehmon bo'lib, uning \"Holler If Ya Hear Me\" singlining B tomoni bo'lib xizmat qilgan."
+   },
+   "wiki": {
+    "ru": "https://ru.wikipedia.org/wiki/Outlawz",
+    "en": "https://en.wikipedia.org/wiki/Outlawz"
+   },
+   "desc": {
+    "ru": "американская рэп группа",
+    "en": "American hip hop collective"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Danny Boy": {
    "aliases": [],
@@ -8966,7 +8983,24 @@
    "albums": 9,
    "ytPhotoChecked": "2026-11-30T12:23:26Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCvZqhJMDHO5UuhVYrAAHizg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCvZqhJMDHO5UuhVYrAAHizg",
+   "bioChecked": "2026-12-12T20:24:45Z",
+   "bio": {
+    "en": "Tyruss Gerald Himes, better known by his stage names Big Syke and Mussolini, was an American rapper best known for his work with the American hip-hop groups Thug Life and Outlawz. His stage name \"Big Syke\" is a revision of his childhood nickname \"Little Psycho\". He died at his home in Hawthorne, California, on December 5, 2016.",
+    "ru": "Big Syke — американский рэпер.",
+    "uz": "Big Syke va Mussolini nomlari bilan mashhur bo'lgan Tyruss Jerald Xims amerikalik reper bo'lib, Amerikaning Thug Life va Outlawz xip-xop guruhlari bilan ishlashi bilan mashhur edi. Uning \"Katta Sayk\" sahna nomi uning bolalikdagi \"Kichkina Psixo\" laqabini qayta ko'rib chiqishdir. U 2016-yil 5-dekabrda Kaliforniyaning Xotorn shahridagi uyida vafot etdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Big_Syke",
+    "ru": "https://ru.wikipedia.org/wiki/Big_Syke"
+   },
+   "desc": {
+    "en": "American rapper",
+    "ru": "американский рэпер (1968-2016)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Snoop Dogg": {
    "aliases": [],
@@ -8983,7 +9017,22 @@
    "apple": "https://music.apple.com/us/artist/snoop-dogg/21769",
    "ytPhotoChecked": "2026-11-30T12:23:27Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC7xz_YipuZtypOuVALNzeog"
+   "youtubeMusic": "https://music.youtube.com/channel/UC7xz_YipuZtypOuVALNzeog",
+   "bioChecked": "2026-12-12T20:24:48Z",
+   "bio": {
+    "en": "Calvin Cordozar Broadus Jr., known professionally as Snoop Dogg, is an American rapper, singer, record producer, record executive, songwriter, and actor. A key figure in West Coast hip-hop, he helped define G-funk and gangsta rap, and is often regarded as one of the greatest rappers of all time. Known for his signature drawled delivery and melodic flow, his lyrics frequently address social issues such as recreational drug use and gun violence.",
+    "ru": "Snoop Dogg; рус. Снуп Догг; настоящее имя — Ке́лвин Кордоза́р Бро́дус-мла́дший; англ. Calvin Cordozar Broadus Jr.; род. 20 октября 1971, Лонг-Бич, Калифорния) — американский рэпер, автор песен, музыкальный продюсер, актёр кино, телевидения и озвучивания.",
+    "uz": "Calvin Cordozar Broadus Jr. — amerikalik reper va media shaxs. Snoop Dogg AQShda 23 milliondan ortiq albom sotgan va 35 million albomlari dunyo boʻylab."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Snoop_Dogg",
+    "ru": "https://ru.wikipedia.org/wiki/Snoop_Dogg",
+    "uz": "https://uz.wikipedia.org/wiki/Snoop_Dogg"
+   },
+   "desc": {
+    "en": "American rapper (born 1971)",
+    "ru": "американский рэпер, хип-хоп исполнитель, диджей"
+   }
   },
   "Skylar Grey": {
    "aliases": [],
@@ -16963,12 +17012,17 @@
   },
   "AC/DC": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-04T07:51:52Z",
    "image": "library/artists/ac-dc-yt.jpg",
    "color": "#7f7f7f",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCVm4YdI3hobkwsHTTOMVJKg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCVm4YdI3hobkwsHTTOMVJKg",
+   "checked": "2026-12-12T20:24:32Z",
+   "verifiedAt": "2026-12-12T20:24:32Z",
+   "deezerId": 115,
+   "deezer": "https://www.deezer.com/artist/115",
+   "fans": 9998464
   },
   "Nirvana": {
    "aliases": [],
@@ -17330,7 +17384,8 @@
   "Pharrell Williams and Nile Rodgers": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-11T10:32:03Z"
+   "ytPhotoChecked": "2026-12-11T10:32:03Z",
+   "checked": "2026-12-12T20:24:32Z"
   },
   "Julian Casablancas": {
    "aliases": [],
@@ -17570,7 +17625,8 @@
   "Noel Gallagher's High Flying Birds": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-11T10:32:03Z"
+   "ytPhotoChecked": "2026-12-11T10:32:03Z",
+   "checked": "2026-12-12T20:24:33Z"
   },
   "Beck": {
    "aliases": [],
@@ -17622,17 +17678,20 @@
   "DoubleTheEffort2": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-11T10:32:04Z"
+   "ytPhotoChecked": "2026-12-11T10:32:04Z",
+   "checked": "2026-12-12T20:24:35Z"
   },
   "Scotto Moore": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-11T10:32:05Z"
+   "ytPhotoChecked": "2026-12-11T10:32:05Z",
+   "checked": "2026-12-12T20:24:36Z"
   },
   "Jасk Lоndоn": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-11T10:32:05Z"
+   "ytPhotoChecked": "2026-12-11T10:32:05Z",
+   "checked": "2026-12-12T20:24:37Z"
   },
   "Jean-Michel Jarre": {
    "aliases": [
