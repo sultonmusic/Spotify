@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T10:35:25Z",
+ "updatedAt": "2026-12-12T03:46:36Z",
  "count": 3215,
  "site": {
   "admins": [
@@ -8173,7 +8173,23 @@
    "albums": 50,
    "ytPhotoChecked": "2026-11-30T12:22:53Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCTiTo-oRk6lvv7pg1NxDKwg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCTiTo-oRk6lvv7pg1NxDKwg",
+   "bioChecked": "2026-12-12T03:43:25Z",
+   "bio": {
+    "en": "Foy Best Vance is a Northern Irish musician and singer-songwriter, signed to Ed Sheeran's Gingerbread Man record label. Vance has toured as a support act to Sheeran and his music has been featured on numerous TV shows.",
+    "uz": "Foy Best Vance - Shimoliy Irlandiyalik musiqachi va qo'shiqchi-qo'shiq muallifi, Ed Sheeranning Gingerbread Man rekord yorlig'i bilan imzolangan. Vens Sheeranni qo'llab-quvvatlash harakati sifatida gastrol qildi va uning musiqasi ko'plab teleko'rsatuvlarda namoyish etildi.",
+    "ru": "Фой Бест Вэнс — североирландский музыкант, певец и автор песен, подписавший контракт со звукозаписывающим лейблом Эда Ширана «Пряничный человечек». Вэнс гастролировал на разогреве у Ширана, и его музыка была показана в многочисленных телешоу."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Foy_Vance"
+   },
+   "desc": {
+    "en": "Northern Irish singer-songwriter"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Tiarne Lambert": {
    "aliases": [],
@@ -8194,7 +8210,23 @@
    "albums": 27,
    "ytPhotoChecked": "2026-11-30T12:22:55Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCj9qIKeOvV6Dwtyo89QEz9g"
+   "youtubeMusic": "https://music.youtube.com/channel/UCj9qIKeOvV6Dwtyo89QEz9g",
+   "bioChecked": "2026-12-12T03:43:29Z",
+   "bio": {
+    "en": "Mavis Staples is an American rhythm and blues and gospel singer and civil rights activist. Named one of the \"Greatest Singers of all Time\" by Rolling Stone, she rose to fame as a member of her family's band the Staple Singers, of which she is the last surviving member. During her time in the group, she recorded the hit singles \"I'll Take You There\" and \"Let's Do It Again\". In 1969, Staples released her self-titled debut solo album.",
+    "ru": "Мейвис Стейплз — американская певица, исполнительница музыки в жанрах ритм-н-блюз и госпел, а также гражданская активистка, выступающая вместе с группой, состоящей из членов её семьи, The Staple Singers.",
+    "uz": "Mavis Staples - amerikalik ritm va blyuz va gospel qo'shiqchisi va fuqarolik huquqlari faoli. Rolling Stoun tomonidan \"Barcha zamonlarning eng buyuk qo'shiqchilari\" nomiga sazovor bo'lgan u o'z oilasining \"Staple Singers\" guruhining a'zosi sifatida shuhrat qozongan va uning omon qolgan so'nggi a'zosi. Guruhdagi faoliyati davomida u \"I'll Take you there\" va \"Let's Do It Again\" xit singllarini yozgan. 1969 yilda Staples o'zining debyut yakkaxon albomini chiqardi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Mavis_Staples",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B9%D0%BF%D0%BB%D0%B7%2C_%D0%9C%D0%B5%D0%B9%D0%B2%D0%B8%D1%81"
+   },
+   "desc": {
+    "en": "American R&B and gospel singer (born 1939)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Cheb Mami": {
    "aliases": [],
@@ -8209,7 +8241,22 @@
    "albums": 12,
    "ytPhotoChecked": "2026-11-30T12:22:56Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCP2OKETx2DTlrk72i4ZbH9w"
+   "youtubeMusic": "https://music.youtube.com/channel/UCP2OKETx2DTlrk72i4ZbH9w",
+   "bioChecked": "2026-12-12T03:43:31Z",
+   "bio": {
+    "en": "Mohamed Khelifati, better known by his stage name Cheb Mami, is an Algerian raï musician and singer-songwriter. He sings and speaks in Algerian Arabic and sometimes in Eastern Arabic dialects or in French. Internationally, he is known for contributing vocals to the 1999 Sting single \"Desert Rose\".",
+    "ru": "Шеб Мами — алжирский певец, исполнитель музыки в стиле раи. Исполняет песни на алжирском и египетском диалектах арабского языка.",
+    "uz": "Mohamed Khelifati – Cheb Mami nomi bilan tanilgan jazoirlik musiqachi va qoʻshiqchi. U arab tilida, baʼzan esa fransuz yoki Sharqiy arab lahjalarida qoʻshiq aytadi. Xalqaro miqiyosda u 1999-yilda taqdim etilgan Stingning „Desert Rose“ singlidagi vokali orqali tanilgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Cheb_Mami",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D0%B1_%D0%9C%D0%B0%D0%BC%D0%B8",
+    "uz": "https://uz.wikipedia.org/wiki/Cheb_Mami"
+   },
+   "desc": {
+    "en": "Algerian singer (born 1966)",
+    "ru": "алжирский певец"
+   }
   },
   "Count Basie And His Orchestra": {
    "aliases": [],
@@ -14758,12 +14805,14 @@
    "image": "library/artists/mase-yt.jpg",
    "color": "#eb7814",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC5gdSVYYBOKPgOdVdRG-Vdg"
+   "youtubeMusic": "https://music.youtube.com/channel/UC5gdSVYYBOKPgOdVdRG-Vdg",
+   "checked": "2026-12-12T03:43:10Z"
   },
   "Puff Daddy": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:32Z"
+   "ytPhotoChecked": "2026-12-10T04:46:32Z",
+   "checked": "2026-12-12T03:43:12Z"
   },
   "112": {
    "aliases": [],
@@ -14772,7 +14821,8 @@
    "image": "library/artists/112-yt.jpg",
    "color": "#90776f",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCouQztNVI51U1I_urVmuHXw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCouQztNVI51U1I_urVmuHXw",
+   "checked": "2026-12-12T03:43:13Z"
   },
   "B-Real": {
    "aliases": [],
@@ -14796,7 +14846,8 @@
    "image": "library/artists/r-kelly-yt.jpg",
    "color": "#aa183b",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCNRcoQxfabvUAULNbIy7qPg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCNRcoQxfabvUAULNbIy7qPg",
+   "checked": "2026-12-12T03:43:14Z"
   },
   "Master P": {
    "aliases": [],
@@ -15027,7 +15078,8 @@
   "Arash Ghamkhar": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:32Z"
+   "ytPhotoChecked": "2026-12-10T04:46:32Z",
+   "checked": "2026-12-12T03:43:16Z"
   },
   "Arash": {
    "aliases": [],
@@ -15098,7 +15150,8 @@
   "Bshara Shammas": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:34Z"
+   "ytPhotoChecked": "2026-12-10T04:46:34Z",
+   "checked": "2026-12-12T03:43:16Z"
   },
   "Ihab's": {
    "aliases": [],
@@ -17457,7 +17510,7 @@
    "verifiedAt": "2026-12-04T09:41:03Z",
    "fans": 204,
    "albums": 498,
-   "ytPhotoChecked": "2026-12-04T18:29:24Z"
+   "ytPhotoChecked": "2026-12-12T03:43:17Z"
   },
   "Garth Brooks Tribute": {
    "aliases": [],
@@ -17479,7 +17532,7 @@
   "videofundgrube": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-04T18:29:28Z"
+   "ytPhotoChecked": "2026-12-12T03:43:18Z"
   },
   "George Strait": {
    "aliases": [],
@@ -17740,7 +17793,7 @@
   "Yusuf / Cat Stevens": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-04T18:29:48Z"
+   "ytPhotoChecked": "2026-12-12T03:43:18Z"
   },
   "Paul Simon": {
    "aliases": [],
@@ -17766,18 +17819,20 @@
    "itunesId": 461503,
    "deezer": "https://www.deezer.com/artist/2707",
    "apple": "https://music.apple.com/us/artist/simon-garfunkel/461503",
-   "image": "library/artists/simon.jpg",
-   "color": "#555555",
+   "image": "library/artists/simon-yt.jpg",
+   "color": "#817364",
    "checked": "2026-12-04T10:10:50Z",
    "verifiedAt": "2026-12-04T10:10:50Z",
    "fans": 1174745,
    "albums": 15,
-   "ytPhotoChecked": "2026-12-04T18:29:50Z"
+   "ytPhotoChecked": "2026-12-12T03:43:19Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCzifZ-_Gvfr56VDhJjd78Zw"
   },
   "Garfunkel": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-04T18:29:51Z"
+   "ytPhotoChecked": "2026-12-12T03:43:20Z"
   },
   "Simon & Garfunkel": {
    "aliases": [],
