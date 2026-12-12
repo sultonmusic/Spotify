@@ -159,6 +159,7 @@ export function importUser(r) {
   try { localStorage.setItem(LS_KEY, JSON.stringify(user)); } catch { /* ignore */ }
   emit("user", {});
   emit("favs", { sync: true });
+  emit("playlists", { sync: true });
 }
 
 /** Personal playlists. */
@@ -308,6 +309,8 @@ function snapshot() {
   chunk("f", Object.entries(user.favs).map(([id, t]) => `${id}:${b36(t / 1000)}`), out);
   chunk("o", (user.favOrder || []).filter((id) => user.favs[id]), out);
   chunk("d", Object.entries(user.favDel || {}).map(([id, t]) => `${id}:${b36(t / 1000)}`), out);
+  chunk("l", (user.playlists || []).map((p) => encodeURIComponent(JSON.stringify(p))), out);
+  chunk("x", Object.entries(user.playlistDel || {}).map(([id, t]) => `${id}:${b36(t / 1000)}`), out);
   chunk("h", user.history.slice(0, 120).map((h) => `${h.id}:${b36(h.t / 1000)}`), out);
   return out;
 }
@@ -321,7 +324,7 @@ function entries(data, prefix) {
 async function pull() {
   if (!cloudAvailable()) return;
   try {
-    const keys = (await cloud.keys()).filter((k) => /^(m|[psfhod]\d+)$/.test(k));
+    const keys = (await cloud.keys()).filter((k) => /^(m|[psfhodlx]\d+)$/.test(k));
     const data = await cloud.getMany(keys);
     const meta = data.m ? JSON.parse(data.m) : {};
     for (const [id, n, t] of entries(data, "p")) {
@@ -332,6 +335,8 @@ async function pull() {
     mergeFavs(Object.fromEntries(entries(data, "f").map(([id, t]) => [id, unb36(t) * 1000])),
       Object.fromEntries(entries(data, "d").map(([id, t]) => [id, unb36(t) * 1000])),
       entries(data, "o").map(([id]) => id), meta.ft || 0);
+    const cloudLists = entries(data, "l").map(([v]) => { try { return JSON.parse(decodeURIComponent(v)); } catch { return null; } }).filter(Boolean);
+    mergePlaylists(cloudLists, Object.fromEntries(entries(data, "x").map(([id, t]) => [id, unb36(t) * 1000])));
     const seen = new Set(user.history.map((h) => `${h.id}:${Math.floor(h.t / 1000)}`));
     for (const [id, t] of entries(data, "h")) {
       const k = `${id}:${unb36(t)}`;
@@ -347,6 +352,7 @@ async function pull() {
     try { localStorage.setItem(LS_KEY, JSON.stringify(user)); } catch { /* ignore */ }
     emit("user", {});
     emit("favs", { sync: true });
+    emit("playlists", { sync: true });
     pushSoon();
   } catch (e) {
     // never write over the cloud copy without having read it: try again later
