@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T19:10:48Z",
+ "updatedAt": "2026-12-12T19:19:19Z",
  "count": 3217,
  "site": {
   "admins": [
@@ -8763,7 +8763,22 @@
    "apple": "https://music.apple.com/us/artist/chris-brown/95705522",
    "ytPhotoChecked": "2026-11-30T12:23:17Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCMXDyVR2tclKWhbqNforSyA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCMXDyVR2tclKWhbqNforSyA",
+   "bioChecked": "2026-12-12T19:16:12Z",
+   "bio": {
+    "en": "Christopher Maurice Brown is an American singer, songwriter, dancer, and actor. An R&B musician who works in a variety of genres, he has been called the \"King of R&B\" by some contemporaries. His lyrics often address emotional and hedonistic themes.",
+    "ru": "Кристофер Морис (Крис) Браун — американский певец и актёр. Браун выпустил свой дебютный альбом Chris Brown в конце 2005 в 16 лет. Альбом включал в себя сингл «Run It!», возглавивший хит-парад Billboard Hot 100, благодаря чему Браун стал первым афроамериканским певцом, дебютный сингл которого возглавил чарт. Альбом продался количеством более двух миллионов копий в Соединённых штатах и был сертифицирован как дважды платиновый Ассоциацией Звукозаписывающей Индустрии Америки (RIAA).",
+    "uz": "Christopher Maurice Brown — amerikalik qoʻshiqchi, qoʻshiq yozuvchi, raqqos va aktyor. Billboard maʼlumotlariga koʻra, Brown oʻz avlodining eng muvaffaqiyatli R&B qoʻshiqchilaridan biri boʻlib, koʻplab zamondoshlar tomonidan „R&B qiroli“ deb atalgan. U uslubiy jihatdan koʻp qirrali ijodkor deb taʼriflangan. Uning qoʻshiqlari asosan romantika, hayot, pushaymonlik va hissiy ziddiyat mavzularida. Brown oʻzining sahnadagi chiqishlari bilan Michael Jacksonga qiyoslanadi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Chris_Brown",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%83%D0%BD%2C_%D0%9A%D1%80%D0%B8%D1%81",
+    "uz": "https://uz.wikipedia.org/wiki/Chris_Brown"
+   },
+   "desc": {
+    "en": "American singer, songwriter, dancer, and actor (born 1989)",
+    "ru": "американский певец, рэпер и танцор"
+   }
   },
   "John Ryan": {
    "aliases": [],
@@ -8778,7 +8793,23 @@
    "albums": 49,
    "ytPhotoChecked": "2026-11-30T12:23:18Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCp9tBAQWPyI1FG5PXotBBPw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCp9tBAQWPyI1FG5PXotBBPw",
+   "bioChecked": "2026-12-12T19:16:16Z",
+   "bio": {
+    "en": "John Henry Ryan II, also known as John the Blind, is an American songwriter, record producer, music publishing executive, and multi-instrumentalist. He is best known for his work across pop, country, and alternative music, with a catalog exceeding 30 billion global streams and over 30 million records sold.",
+    "uz": "Jon Genri Rayan II, shuningdek, Jon The Blind nomi bilan ham tanilgan, amerikalik qo'shiq yozuvchisi, ovoz yozish prodyuseri, musiqa nashriyotining rahbari va multi-instrumentalist. U estrada, kantri va muqobil musiqalar bo'ylab ishi bilan mashhur bo'lib, katalogi 30 milliarddan ortiq global oqimlar va 30 milliondan ortiq yozuvlar sotilgan.",
+    "ru": "Джон Генри Райан II, также известный как Джон Слепой, — американский автор песен, продюсер, руководитель музыкального издательства и мультиинструменталист. Он наиболее известен своей работой в жанрах поп, кантри и альтернативной музыки: его каталог превышает 30 миллиардов прослушиваний по всему миру и продано более 30 миллионов пластинок."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/John_Ryan_(songwriter)"
+   },
+   "desc": {
+    "en": "American record producer and songwriter"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "TJR": {
    "aliases": [],
@@ -8793,7 +8824,8 @@
    "albums": 38,
    "ytPhotoChecked": "2026-11-30T12:23:20Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCkHbPfLPTVI3RZ-7OStTB0g"
+   "youtubeMusic": "https://music.youtube.com/channel/UCkHbPfLPTVI3RZ-7OStTB0g",
+   "bioChecked": "2026-12-12T19:16:18Z"
   },
   "Marc Anthony": {
    "aliases": [],
@@ -16604,7 +16636,8 @@
   "Priwieriedliwyj": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:10Z"
+   "ytPhotoChecked": "2026-12-10T20:23:10Z",
+   "checked": "2026-12-12T19:16:05Z"
   },
   "Ирина Шалаева": {
    "aliases": [],
@@ -16621,27 +16654,32 @@
   "RussianSongsEngSub": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:11Z"
+   "ytPhotoChecked": "2026-12-10T20:23:11Z",
+   "checked": "2026-12-12T19:16:06Z"
   },
   "SIINGERS MASKED": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:12Z"
+   "ytPhotoChecked": "2026-12-10T20:23:12Z",
+   "checked": "2026-12-12T19:16:07Z"
   },
   "Иннокентий Гудронов": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:12Z"
+   "ytPhotoChecked": "2026-12-10T20:23:12Z",
+   "checked": "2026-12-12T19:16:08Z"
   },
   "Union of Soviet Socialist Republics": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:13Z"
+   "ytPhotoChecked": "2026-12-10T20:23:13Z",
+   "checked": "2026-12-12T19:16:09Z"
   },
   "Alla Pugacheva | Archive": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:14Z"
+   "ytPhotoChecked": "2026-12-10T20:23:14Z",
+   "checked": "2026-12-12T19:16:09Z"
   },
   "Victor-Tsoi": {
    "aliases": [],
