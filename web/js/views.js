@@ -721,11 +721,11 @@ export function viewPlaylist(id) {
     kicker: t("common.playlist"), title: p.name, songs, artEl: collage(songs.slice(0, 4)),
     color: songs[0]?.color || "#315b4b", context: { type: "playlist", id, title: p.name }, playlistId: id,
     extraActions: [
-      h("button", { class: "icon-btn", title: t("playlist.rename"), html: icon("edit", 22), onclick: () => {
+      h("button", { class: "icon-btn", title: t("playlist.rename"), html: icon("sort", 22), onclick: () => {
         const name = prompt(t("playlist.namePrompt"), p.name);
         if (name?.trim() && renamePlaylist(id, name)) { toast(t("playlist.renamed")); rerender(); }
       } }),
-      h("button", { class: "icon-btn", title: t("playlist.delete"), html: icon("trash", 22), onclick: () => {
+      h("button", { class: "icon-btn", title: t("playlist.delete"), html: icon("close", 22), onclick: () => {
         if (confirm(t("playlist.deleteConfirm", { name: p.name }))) { deletePlaylist(id); toast(t("playlist.deleted")); go("library/playlists"); }
       } }),
     ],
