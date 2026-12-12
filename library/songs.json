@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T20:37:05Z",
+ "updatedAt": "2026-12-12T20:49:56Z",
  "count": 3217,
  "site": {
   "admins": [
@@ -9143,7 +9143,8 @@
    "albums": 30,
    "ytPhotoChecked": "2026-11-30T12:23:32Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCLZv-Dn_dtXzOFTNQOgxugA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCLZv-Dn_dtXzOFTNQOgxugA",
+   "bioChecked": "2026-12-12T20:46:48Z"
   },
   "Six-Two": {
    "aliases": [],
@@ -9158,7 +9159,24 @@
    "albums": 1,
    "ytPhotoChecked": "2026-11-30T12:23:33Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCD_0gCV9SFvPsyn4Eoo8gTA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCD_0gCV9SFvPsyn4Eoo8gTA",
+   "bioChecked": "2026-12-12T20:46:51Z",
+   "bio": {
+    "en": "2001 is the second studio album by the American rapper and producer Dr. Dre. It was released on November 16, 1999, by Aftermath Entertainment and Interscope Records as the follow-up to his 1992 debut album, The Chronic. The album was produced mainly by Dr. Dre and Mel-Man, as well as Lord Finesse, and it features eighteen guest contributions. The artists with small appearances include Ms.",
+    "ru": "2001 — студийный альбом американского рэпера и продюсера Dr. Dre, вышедший в 1999 году. В альбоме также представлены такие рэперы, как Snoop Dogg, Hittman, Eminem, Xzibit, Nate Dogg и другие. Эта пластинка — продолжение альбома 1992 года — The Chronic, ставшего классикой хип-хопа. В 2001 году вошёл в чарты Billboard на втором месте. Уже в 2000 году альбом 2001 был удостоен шестикратной платины по сертификации RIAA. В США на июль 2008 года было продано 7,23 миллиона экземпляров альбома.",
+    "uz": "2001 yil - amerikalik reper va prodyuser Dr. Dre. U 1999-yil 16-noyabrda Aftermath Entertainment va Interscope Records tomonidan 1992-yilgi The Chronic debyut albomining davomi sifatida chiqarilgan. Albom asosan Dr. Dre va Mel-Man, shuningdek, Lord Finesse va unda o'n sakkizta mehmon hissasi mavjud. Kichik ko'rinishga ega bo'lgan rassomlar orasida Ms."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/2001_(Dr._Dre_album)",
+    "ru": "https://ru.wikipedia.org/wiki/2001_(%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC)"
+   },
+   "desc": {
+    "en": "1999 studio album by Dr. Dre",
+    "ru": "альбом американского рэпера Dr. Dre"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Kurupt": {
    "aliases": [],
@@ -9173,7 +9191,23 @@
    "albums": 97,
    "ytPhotoChecked": "2026-11-30T12:23:34Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCTfM0xgkmOoEuYGnF7VZtrg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCTfM0xgkmOoEuYGnF7VZtrg",
+   "bioChecked": "2026-12-12T20:46:54Z",
+   "bio": {
+    "en": "Ricardo Emmanuel Brown, better known by his stage name Kurupt, is an American rapper and record producer. Born in Philadelphia and raised in Hawthorne, California, he formed Tha Dogg Pound in 1992 along with Daz Dillinger; the rap duo has released eight albums. He also formed the hip-hop group The Hrsmn in 1996, with whom he has released two albums. His debut solo album, Kuruption! (1998) was released by A&M Records and peaked at number eight on the Billboard 200.",
+    "ru": "Рикардо Эммануэль Браун, более известный под сценическим именем Kurupt (Карапт) — американский рэпер и актер.",
+    "uz": "Kurrupt nomi bilan mashhur Rikardo Emmanuel Braun - amerikalik reper va prodyuser. Filadelfiyada tug'ilgan va Kaliforniyaning Xotorn shahrida o'sgan, u 1992 yilda Daz Dillinger bilan birgalikda Tha Dogg Poundni tashkil qilgan; rap dueti sakkizta albom chiqardi. Shuningdek, u 1996 yilda The Hrsmn hip-hop guruhini tuzgan va u bilan ikkita albom chiqargan. Uning debyut yakkaxon albomi Kuruption! (1998) A&M Records tomonidan chiqarilgan va Billboard 200 da sakkizinchi o'rinni egallagan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Kurupt",
+    "ru": "https://ru.wikipedia.org/wiki/Kurupt"
+   },
+   "desc": {
+    "en": "American rapper and producer (born 1972)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Uncle Charlie Wilson": {
    "aliases": [],
@@ -11064,22 +11098,6 @@
    "ytPhotoChecked": "2026-12-01T02:53:31Z",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UC9djoqu42A011nYFlwWbONA"
-  },
-  "Uzbek O": {
-   "aliases": [],
-   "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:38Z",
-   "checked": "2026-12-04T07:01:44Z"
-  },
-  "O": {
-   "aliases": [],
-   "verified": false,
-   "ytPhotoChecked": "2026-12-01T02:53:35Z",
-   "image": "library/artists/o-yt.jpg",
-   "color": "#7d8877",
-   "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCZGYblyFoNJOC505fNHEZ7Q",
-   "checked": "2026-12-04T07:01:44Z"
   },
   "Shams": {
    "aliases": [],
@@ -18337,17 +18355,29 @@
   },
   "Garfunkel": {
    "aliases": [],
-   "verified": false,
-   "ytPhotoChecked": "2026-12-12T03:43:20Z"
+   "verified": true,
+   "ytPhotoChecked": "2026-12-12T03:43:20Z",
+   "checked": "2026-12-12T20:46:42Z",
+   "verifiedAt": "2026-12-12T20:46:42Z",
+   "deezerId": 391862,
+   "deezer": "https://www.deezer.com/artist/391862",
+   "fans": 67,
+   "image": "library/artists/garfunkel.jpg",
+   "color": "#846846"
   },
   "Simon & Garfunkel": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-04T18:29:52Z",
    "image": "library/artists/simon-and-garfunkel-yt.jpg",
    "color": "#5c5c5c",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCOovQ5kcvRFGh4ix6Q1SsKA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCOovQ5kcvRFGh4ix6Q1SsKA",
+   "checked": "2026-12-12T20:46:43Z",
+   "verifiedAt": "2026-12-12T20:46:44Z",
+   "deezerId": 2707,
+   "deezer": "https://www.deezer.com/artist/2707",
+   "fans": 1175874
   },
   "James Taylor": {
    "aliases": [],
@@ -18567,9 +18597,74 @@
    "ytPhotoChecked": "2026-12-12T13:15:18Z",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UC4-zPB-D3iCuaMVf2QPrMGw"
+  },
+  "Jenisbek Piyazov": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 92241662,
+   "deezer": "https://www.deezer.com/artist/92241662",
+   "image": "library/artists/jenisbek-piyazov-yt.jpg",
+   "color": "#3e5047",
+   "checked": "2026-12-12T20:43:50Z",
+   "verifiedAt": "2026-12-12T20:43:50Z",
+   "fans": 5,
+   "albums": 8,
+   "ytPhotoChecked": "2026-12-12T20:46:44Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCc5uxlj7TUReKDqG5OcNSLw"
   }
  },
  "songs": [
+  {
+   "id": "9666d4b752",
+   "title": "Sog'inch",
+   "artist": "Shohruhxon, Jenisbek Piyazov",
+   "artists": [
+    "Shohruhxon",
+    "Jenisbek Piyazov"
+   ],
+   "album": "Oddiy Bola",
+   "year": 2021,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 208.01,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/9666d4b752.m4a",
+   "cover": "library/covers/9666d4b752.jpg",
+   "color": "#727472",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes",
+    "shazam"
+   ],
+   "tg": {
+    "msgs": [
+     3787,
+     3788
+    ]
+   },
+   "addedAt": "2026-12-12T20:44:19Z",
+   "mime": "audio/mp4",
+   "size": 3365958,
+   "storage": "release",
+   "lufs": -9.5,
+   "gain": -4.5,
+   "via": "audio",
+   "fileKey": "9666d4b7523fae2a",
+   "story": "library/stories/9666d4b752.jpg"
+  },
   {
    "id": "f024835b4f",
    "title": "Ayt Nega",
@@ -105776,46 +105871,6 @@
    "via": "audio",
    "fileKey": "yt:FxQc_BV2w5Y",
    "story": "library/stories/5b8e8dffcb.jpg"
-  },
-  {
-   "id": "3a7359488e",
-   "title": "DJ Piligrim - Sog'indim Jonli Ijro 2018 new",
-   "artist": "Uzbek O, O",
-   "artists": [
-    "Uzbek O",
-    "O"
-   ],
-   "album": null,
-   "year": null,
-   "genre": "Other",
-   "subgenre": null,
-   "moods": [],
-   "language": "uz",
-   "energy": 0.5,
-   "danceability": 0.55,
-   "bpm": null,
-   "tags": [],
-   "description": null,
-   "explicit": false,
-   "duration": 172.94,
-   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/3a7359488e.m4a",
-   "cover": null,
-   "color": null,
-   "lyrics": null,
-   "confidence": 0.95,
-   "sources": [],
-   "tg": {
-    "msgs": []
-   },
-   "addedAt": "2026-11-30T14:03:37Z",
-   "mime": "audio/mp4",
-   "size": 2797838,
-   "storage": "release",
-   "lufs": -9.3,
-   "gain": -4.7,
-   "via": "audio",
-   "fileKey": "yt:6zS4GosLWXM",
-   "story": "library/stories/3a7359488e.jpg"
   },
   {
    "id": "3e68f5e380",
