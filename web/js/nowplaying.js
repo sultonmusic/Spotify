@@ -138,7 +138,7 @@ function artwork(s) {
 function videoModeControl(s) {
   if (!s.video) return null;
   const music = h("button", { class: `np-mode-option${videoMode() === "image" ? " active" : ""}`, onclick: () => selectVideoMode(s, "image"),
-    html: `${icon("image", 15)}<span>${t("np.showCover")}</span>` });
+    html: `${icon("image", 15)}<span>${t("np.showMusic")}</span>` });
   const video = h("button", { class: `np-mode-option${videoMode() === "video" ? " active" : ""}`, onclick: () => selectVideoMode(s, "video"),
     html: `${icon("film", 15)}<span>${t("np.showVideo")}</span>` });
   return h("div", { class: "np-mode-switch", role: "group", "aria-label": t("np.mediaMode") }, music, video);
