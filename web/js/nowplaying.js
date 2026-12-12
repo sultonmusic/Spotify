@@ -109,6 +109,35 @@ const VIDEO_KEY = "ms.videoMode";
 const videoMode = () => { try { return localStorage.getItem(VIDEO_KEY) || "video"; } catch { return "video"; } };
 function setVideoMode(mode) { try { localStorage.setItem(VIDEO_KEY, mode); } catch { /* ignore */ } }
 let artVideo = null;
+let videoSubtitleData = null;
+let videoSubtitlesOn = true;
+let videoSubtitleEl = null;
+
+function updateVideoSubtitle() {
+  if (!videoSubtitleEl || !videoSubtitleData?.synced) return;
+  const lines = videoSubtitleData.synced;
+  const time = currentTime();
+  let lo = 0, hi = lines.length - 1, idx = -1;
+  while (lo <= hi) { const mid = (lo + hi) >> 1; if (lines[mid][0] <= time + 0.2) { idx = mid; lo = mid + 1; } else hi = mid - 1; }
+  videoSubtitleEl.textContent = videoSubtitlesOn && idx >= 0 ? (lines[idx][1] || "") : "";
+}
+
+async function toggleVideoFullscreen(box, song) {
+  const el = root();
+  if (el.classList.contains("np-video-expanded")) {
+    el.classList.remove("np-video-expanded");
+    try { if (document.fullscreenElement) await document.exitFullscreen(); } catch {}
+    try { screen.orientation?.unlock?.(); } catch {}
+    return;
+  }
+  el.classList.add("np-video-expanded");
+  try { await box.requestFullscreen?.(); } catch {}
+  try { await screen.orientation?.lock?.("landscape"); } catch {}
+  if (!videoSubtitleData && song.lyrics) {
+    getLyrics(song).then(data => { videoSubtitleData = data; updateVideoSubtitle(); });
+  }
+  updateVideoSubtitle();
+}
 
 function syncVideo() {
   const v = artVideo, s = player.current;
@@ -131,6 +160,19 @@ function artwork(s) {
     artVideo.muted = true;
     artVideo.addEventListener("loadedmetadata", syncVideo);
     box.append(artVideo);
+    const expand = h("button", { class: "np-video-expand", type: "button", "aria-label": "Kattalashtirish", text: "⛶", onclick: () => toggleVideoFullscreen(box, s) });
+    const exit = h("button", { class: "np-video-exit", type: "button", "aria-label": "Portret holatiga qaytish", text: "‹", onclick: () => toggleVideoFullscreen(box, s) });
+    const captions = h("button", { class: "np-video-captions", type: "button", "aria-label": "Subtitr", text: "CC", onclick: () => { videoSubtitlesOn = !videoSubtitlesOn; captions.classList.toggle("off", !videoSubtitlesOn); updateVideoSubtitle(); } });
+    videoSubtitleEl = h("div", { class: "np-video-subtitle", "aria-live": "polite" });
+    box.append(expand, exit, captions, videoSubtitleEl);
+    if (s.lyrics) getLyrics(s).then(data => { if (player.current?.id === s.id) { videoSubtitleData = data; updateVideoSubtitle(); } });
+    let touchY = null;
+    box.addEventListener("touchstart", e => { if (root().classList.contains("np-video-expanded") && e.touches.length === 1) touchY = e.touches[0].clientY; }, { passive: true });
+    box.addEventListener("touchend", e => {
+      if (touchY == null) return;
+      const delta = e.changedTouches[0].clientY - touchY; touchY = null;
+      if (root().classList.contains("np-video-expanded") && delta > 90) toggleVideoFullscreen(box, s);
+    }, { passive: true });
   }
   return box;
 }
@@ -168,6 +210,8 @@ export function openNowPlaying() {
   requestAnimationFrame(() => el.classList.add("open"));
   pushOverlay(() => {
     isOpen = false;
+    root().classList.remove("np-video-expanded");
+    try { screen.orientation?.unlock?.(); } catch {}
     artVideo?.pause();
     el.classList.remove("open");
     setTimeout(() => { if (!isOpen) el.hidden = true; }, 350);
@@ -417,7 +461,7 @@ export function openQueue() {
 // ------------------------------------------------------------------ events
 on("track", () => { if (isOpen) render(); });
 on("time", ({ t: time }) => {
-  if (isOpen) { updateTime(); lyricsUpdate(time); syncVideo(); }
+  if (isOpen) { updateTime(); lyricsUpdate(time); syncVideo(); updateVideoSubtitle(); }
   if (fullLyricsUpdate) fullLyricsUpdate(time);
 });
 on("state", ({ playing }) => {
