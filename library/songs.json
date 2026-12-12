@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T20:27:53Z",
+ "updatedAt": "2026-12-12T20:37:05Z",
  "count": 3217,
  "site": {
   "admins": [
@@ -9047,7 +9047,22 @@
    "albums": 54,
    "ytPhotoChecked": "2026-11-30T12:23:29Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCGrguTWxL2PQtLLLYwja0Ww"
+   "youtubeMusic": "https://music.youtube.com/channel/UCGrguTWxL2PQtLLLYwja0Ww",
+   "bioChecked": "2026-12-12T20:33:55Z",
+   "bio": {
+    "en": "Holly Brook Hafermann, known professionally as Skylar Grey, is an American singer, songwriter, and record producer. In 2004, Grey signed a publishing deal with Universal Music Publishing Group and a recording contract with Linkin Park's Machine Shop Recordings under the name Holly Brook. Her debut studio album, Like Blood Like Honey (2006), served as her only release with the label.",
+    "ru": "Ска́йлар Грей, настоящее имя — Хо́лли Брук Ха́ферманн — американская певица, автор песен, музыкальный продюсер, гитаристка и пианистка. Номинантка на премию «Грэмми» (2011).",
+    "uz": "Holly Brook Hafermann Skylar Grey taxallusi ostida tanilgan amerikalik reper, qoʻshiqchi, qoʻshiqnavis va produserdir. 2004-yilda, 17 yoshli Grey Holly Brook taxallsui ostida Machine Shop Recordings studiyasi bilan shartnoma imzoladi. 2006-yilda ilk studiyaviy albomi sanalmish Like Blood Like Honeyni ommaga havola etdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Skylar_Grey",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%B0%D0%B9%D0%BB%D0%B0%D1%80_%D0%93%D1%80%D0%B5%D0%B9",
+    "uz": "https://uz.wikipedia.org/wiki/Skylar_Grey"
+   },
+   "desc": {
+    "en": "American singer (born 1986)",
+    "ru": "американская певица и автор песен"
+   }
   },
   "RBX": {
    "aliases": [],
@@ -9062,7 +9077,23 @@
    "albums": 91,
    "ytPhotoChecked": "2026-11-30T12:23:30Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC8tDGrmJu00PBNuR8JPVV8w"
+   "youtubeMusic": "https://music.youtube.com/channel/UC8tDGrmJu00PBNuR8JPVV8w",
+   "bioChecked": "2026-12-12T20:33:57Z",
+   "bio": {
+    "en": "Eric Dwayne Collins, better known by his stage name RBX, is an American rapper from Long Beach, California.",
+    "uz": "RBX sahna nomi bilan tanilgan Erik Dueyn Kollinz Kaliforniyaning Long-Bich shahridan amerikalik reperdir.",
+    "ru": "Эрик Дуэйн Коллинз, более известный под своим сценическим псевдонимом RBX, — американский рэпер из Лонг-Бич, Калифорния."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/RBX"
+   },
+   "desc": {
+    "en": "Musical artist"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Jewell": {
    "aliases": [
@@ -9081,7 +9112,23 @@
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UC0FZ4hg1Dyy63dIvYxlo6aQ",
    "itunesId": 163711259,
-   "apple": "https://music.apple.com/us/artist/jewel/163711259"
+   "apple": "https://music.apple.com/us/artist/jewel/163711259",
+   "bioChecked": "2026-12-12T20:34:02Z",
+   "bio": {
+    "en": "Jewel Lynn Caples, professionally known as Jewell, was an American singer and songwriter best known for her work with Death Row Records in the 1990s, including collaborations with artists including Dr. Dre, Snoop Dogg, and Tupac Shakur, for which she was regarded the \"First Lady of Death Row Records\". As a solo artist, Jewell gained success on the Billboard Hot 100 charts with her 1994 cover of \"Woman to Woman\".",
+    "uz": "Jewel Lynn Caples, professional darajada Jewell nomi bilan tanilgan, amerikalik qo'shiqchi va qo'shiq muallifi bo'lib, 1990-yillarda Death Row Records bilan ishi, shu jumladan san'atkorlar bilan hamkorlikda, jumladan, doktor. Dre, Snoop Dogg va Tupak Shakur, ular uchun u \"O'lim qatorining birinchi xonimi\" deb tan olingan. Yakkaxon ijrochi sifatida Jewell Billboard Hot 100 chartlarida 1994 yilda \"Woman to Woman\" filmining muqovasida muvaffaqiyat qozondi.",
+    "ru": "Джуэл Линн Кейплс, профессионально известная как Джуэлл, была американской певицей и автором песен, наиболее известной своей работой с Death Row Records в 1990-х годах, включая сотрудничество с такими артистами, как Dr. Dre, Snoop Dogg и Тупака Шакура, за что она была названа «Первой леди Death Row Records». Как сольная исполнительница, Джуэлл добилась успеха в чартах Billboard Hot 100 с кавером на песню «Woman to Woman» 1994 года."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Jewell_(singer)"
+   },
+   "desc": {
+    "en": "American R&B singer and songwriter (1968–2022)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Hittman": {
    "aliases": [],
@@ -17715,17 +17762,20 @@
   "keyboardcovers": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-11T10:32:06Z"
+   "ytPhotoChecked": "2026-12-11T10:32:06Z",
+   "checked": "2026-12-12T20:33:49Z"
   },
   "EuroMusicForever": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-11T10:32:07Z"
+   "ytPhotoChecked": "2026-12-11T10:32:07Z",
+   "checked": "2026-12-12T20:33:49Z"
   },
   "casper67cz": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-11T10:32:08Z"
+   "ytPhotoChecked": "2026-12-11T10:32:08Z",
+   "checked": "2026-12-12T20:33:50Z"
   },
   "M83": {
    "aliases": [],
@@ -17975,7 +18025,8 @@
   "videofundgrube": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-12T03:43:18Z"
+   "ytPhotoChecked": "2026-12-12T03:43:18Z",
+   "checked": "2026-12-12T20:33:51Z"
   },
   "George Strait": {
    "aliases": [],
@@ -18030,12 +18081,17 @@
   },
   "The First Edition": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-04T18:29:32Z",
    "image": "library/artists/the-first-edition-yt.jpg",
    "color": "#5f7718",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCUhGrDyHPMhGOvfQW2PQZGw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCUhGrDyHPMhGOvfQW2PQZGw",
+   "checked": "2026-12-12T20:33:51Z",
+   "verifiedAt": "2026-12-12T20:33:52Z",
+   "deezerId": 4627452,
+   "deezer": "https://www.deezer.com/artist/4627452",
+   "fans": 250
   },
   "Reba McEntire": {
    "aliases": [],
@@ -18235,8 +18291,15 @@
   },
   "Yusuf / Cat Stevens": {
    "aliases": [],
-   "verified": false,
-   "ytPhotoChecked": "2026-12-12T03:43:18Z"
+   "verified": true,
+   "ytPhotoChecked": "2026-12-12T03:43:18Z",
+   "checked": "2026-12-12T20:33:52Z",
+   "verifiedAt": "2026-12-12T20:33:52Z",
+   "deezerId": 282417,
+   "deezer": "https://www.deezer.com/artist/282417",
+   "fans": 380593,
+   "image": "library/artists/yusuf-cat-stevens.jpg",
+   "color": "#741b1f"
   },
   "Paul Simon": {
    "aliases": [],
