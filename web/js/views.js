@@ -1,7 +1,7 @@
 // Page views. Each returns a DOM node for #view.
 import { CONFIG } from "./config.js";
 import {
-  lib, song as getSong, songsOf, artistNames, favSongs, setFavOrder, recentlyPlayed, plays, user, totalPlays, artistColor, loadLibrary,
+  lib, song as getSong, songsOf, artistNames, favSongs, setFavOrder, recentlyPlayed, plays, user, totalPlays, artistColor, loadLibrary, playlists, getPlaylist, playlistSongs, createPlaylist, renamePlaylist, deletePlaylist,
 } from "./store.js";
 import * as reco from "./reco.js";
 import { player, playList, playRadio, playSong, isPlaying, setShuffle, toggle } from "./player.js";
@@ -206,9 +206,9 @@ function collectionActions(songs, context, extra = []) {
   return h("div", { class: "actions" }, fab, shuffleBtn, ...extra, h("div", { class: "grow" }));
 }
 
-function trackList(songs, context, { numbered = false } = {}) {
+function trackList(songs, context, { numbered = false, playlistId = null } = {}) {
   const box = h("div", { class: "tracks" });
-  lazyList(box, songs, (s, i) => songRow(s, { list: songs, context, index: numbered ? i : null }));
+  lazyList(box, songs, (s, i) => songRow(s, { list: songs, context, index: numbered ? i : null, playlistId }));
   return box;
 }
 
@@ -604,7 +604,7 @@ let sortKey = "added";
 export function viewLibrary(tab = "favs") {
   const v = h("div", { class: "view" });
   v.append(topbar(t("nav.yourLibrary")));
-  const tabs = [["favs", t("lib.favs")], ["songs", t("lib.songs")], ["artists", t("lib.artists")], ["stats", t("lib.stats")]];
+  const tabs = [["favs", t("lib.favs")], ["playlists", t("lib.playlists")], ["songs", t("lib.songs")], ["artists", t("lib.artists")], ["stats", t("lib.stats")]];
   v.append(h("div", { class: "lib-tabs" }, h("div", { class: "chips" },
     tabs.map(([k, label]) => h("button", { class: `chip${k === tab ? " active" : ""}`, onclick: () => location.replace(`#/library/${k}`) }, label)))));
 
@@ -618,6 +618,18 @@ export function viewLibrary(tab = "favs") {
       if (favs.length > 1) v.append(h("div", { class: "lib-toolbar" }, h("span", null, metaLine(favs)), reorderButton()));
       v.append(trackList(favs, { type: "liked", id: "liked", title: t("home.liked") }));
     }
+  } else if (tab === "playlists") {
+    const lists = playlists();
+    const create = h("button", { class: "btn accent", onclick: () => {
+      const name = prompt(t("playlist.namePrompt"));
+      if (name?.trim()) { const p = createPlaylist(name); if (p) { toast(t("playlist.created")); rerender(); } }
+    } }, "+ " + t("playlist.create"));
+    v.append(h("div", { class: "lib-toolbar" }, h("span", null, t("playlist.count", { n: lists.length })), create));
+    if (!lists.length) v.append(h("div", { class: "empty" }, h("div", { class: "big-ico", html: icon("library", 64) }),
+      h("h3", null, t("playlist.emptyTitle")), h("p", null, t("playlist.emptyDesc"))));
+    else v.append(h("div", { class: "tracks" }, lists.map((p) => link("playlist/" + p.id, { class: "row" },
+      h("div", { class: "cov-wrap" }, collage(playlistSongs(p.id).slice(0, 4))),
+      h("div", { class: "meta" }, h("div", { class: "t" }, p.name), h("div", { class: "s" }, t("common.songs", { n: p.songs.length })))))));
   } else if (tab === "songs") {
     if (!lib.songs.length) { v.append(emptyLibrary()); return v; }
     const sorted = lib.songs.slice().sort(SORTS[sortKey]);
@@ -686,7 +698,7 @@ function statsView() {
 }
 
 // ------------------------------------------------------------------ COLLECTIONS
-function collectionView({ kicker, title, songs, artEl, desc, color, context, round = false, extraMeta, extraActions = [] }) {
+function collectionView({ kicker, title, songs, artEl, desc, color, context, round = false, extraMeta, extraActions = [], playlistId = null }) {
   const v = h("div", { class: "view" });
   v.append(topbar(title, { back: true }));
   const hero = collectionHero({ kicker, title, artEl, desc, color, round, meta: metaLine(songs, extraMeta) });
@@ -697,8 +709,27 @@ function collectionView({ kicker, title, songs, artEl, desc, color, context, rou
     return v;
   }
   v.append(collectionActions(songs, context, extraActions));
-  v.append(trackList(songs, context, { numbered: context.type !== "liked" }));
+  v.append(trackList(songs, context, { numbered: context.type !== "liked", playlistId }));
   return v;
+}
+
+export function viewPlaylist(id) {
+  const p = getPlaylist(id);
+  if (!p) return viewNotFound();
+  const songs = playlistSongs(id);
+  return collectionView({
+    kicker: t("common.playlist"), title: p.name, songs, artEl: collage(songs.slice(0, 4)),
+    color: songs[0]?.color || "#315b4b", context: { type: "playlist", id, title: p.name }, playlistId: id,
+    extraActions: [
+      h("button", { class: "icon-btn", title: t("playlist.rename"), html: icon("edit", 22), onclick: () => {
+        const name = prompt(t("playlist.namePrompt"), p.name);
+        if (name?.trim() && renamePlaylist(id, name)) { toast(t("playlist.renamed")); rerender(); }
+      } }),
+      h("button", { class: "icon-btn", title: t("playlist.delete"), html: icon("trash", 22), onclick: () => {
+        if (confirm(t("playlist.deleteConfirm", { name: p.name }))) { deletePlaylist(id); toast(t("playlist.deleted")); go("library/playlists"); }
+      } }),
+    ],
+  });
 }
 
 export function viewLiked() {
