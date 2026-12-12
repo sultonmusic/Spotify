@@ -276,6 +276,7 @@ const S = {
   "dj.uploadError": { ru: "Не удалось обработать файл. Попробуйте ещё раз.", en: "Could not process the file. Try again.", uz: "Faylni qayta ishlab bo'lmadi. Yana urinib ko'ring." },
   "dj.uploadTooLarge": { ru: "Максимальный размер файла — 20 МБ.", en: "The maximum file size is 20 MB.", uz: "Fayl hajmi 20 MB dan oshmasin." },
   "dj.playAll": { ru: ["Слушать все {n}", "Слушать все {n}", "Слушать все {n}"], en: ["Play all {n}", "Play all {n}"], uz: ["Hammasini tinglash ({n})"] },
+  "np.showMusic": { ru: "Музыка", en: "Music", uz: "Musiqa" },
   "np.showCover": { ru: "Обложка", en: "Cover", uz: "Muqova" },
   "np.showVideo": { ru: "Видео", en: "Video", uz: "Video" },
   "np.playing": { ru: "Сейчас играет", en: "Now playing", uz: "Ijro etilmoqda" },
