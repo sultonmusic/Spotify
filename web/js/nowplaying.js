@@ -132,17 +132,31 @@ function artwork(s) {
     artVideo.addEventListener("loadedmetadata", syncVideo);
     box.append(artVideo);
   }
-  if (s.video) {
-    box.append(h("button", { class: "art-switch", onclick: () => {
-      haptic("select");
-      setVideoMode(withVideo ? "image" : "video");
-      const fresh = artwork(s);
-      box.replaceWith(fresh);
-      if (root()._update) root()._update.art = fresh;
-      syncVideo();
-    }, html: withVideo ? `${icon("image", 16)}<span>${t("np.showCover")}</span>` : `${icon("film", 16)}<span>${t("np.showVideo")}</span>` }));
-  }
   return box;
+}
+
+function videoModeControl(s) {
+  if (!s.video) return null;
+  const music = h("button", { class: `np-mode-option${videoMode() === "image" ? " active" : ""}`, onclick: () => selectVideoMode(s, "image") },
+    `${icon("image", 15)} ${t("np.showCover")}`);
+  const video = h("button", { class: `np-mode-option${videoMode() === "video" ? " active" : ""}`, onclick: () => selectVideoMode(s, "video") },
+    `${icon("film", 15)} ${t("np.showVideo")}`);
+  return h("div", { class: "np-mode-switch", role: "group", "aria-label": t("np.mediaMode") }, music, video);
+}
+
+function selectVideoMode(s, mode) {
+  if (videoMode() === mode) return;
+  haptic("select");
+  setVideoMode(mode);
+  const old = root()._update?.art;
+  if (old?.isConnected) {
+    const fresh = artwork(s);
+    old.replaceWith(fresh);
+    root()._update.art = fresh;
+  }
+  const control = root().querySelector(".np-mode-switch");
+  control?.querySelectorAll(".np-mode-option").forEach((b, i) => b.classList.toggle("active", i === (mode === "image" ? 0 : 1)));
+  syncVideo();
 }
 
 export function openNowPlaying() {
@@ -277,6 +291,7 @@ function render() {
 
   const added = Date.parse(s.addedAt || 0);
   const artBox = artwork(s);
+  const modeControl = videoModeControl(s);
   el.append(
     h("div", { class: "np-bg", style: { background: `linear-gradient(180deg, ${rgba(color, 0.95)} 0%, ${rgba(color, 0.55)} 40%, #121212 85%)` } }),
     h("div", { class: "np-inner" },
@@ -290,6 +305,7 @@ function render() {
           h("div", { class: "np-title" }, s.title),
           h("div", { class: "np-artist" }, s.artists.map((a, i) => [i ? ", " : "", link(`artist/${encodeURIComponent(a)}`, null, a), verifiedBadge(a, 14)]))),
         heartButton(s, 28)),
+      modeControl,
       h("div", { class: "np-seek" }, range, h("div", { class: "np-times" }, tCur, tDur)),
       h("div", { class: "np-controls" },
         shuffleBtn,
