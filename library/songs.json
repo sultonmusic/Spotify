@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T13:18:33Z",
- "count": 3216,
+ "updatedAt": "2026-12-12T13:33:56Z",
+ "count": 3217,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -8368,7 +8368,23 @@
    "albums": 31,
    "ytPhotoChecked": "2026-11-30T12:23:02Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCuubAXN9AYgtcmSrD0frggQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCuubAXN9AYgtcmSrD0frggQ",
+   "bioChecked": "2026-12-12T13:30:48Z",
+   "bio": {
+    "en": "Ghulam Abbas is a Pakistani radio, television, and film singer. He is known for his ghazals, geets, and playback singing for Urdu and Punjabi movies. Besides winning 4 Nigar Awards as a playback singer, he was also honored with the Tamgha-i-Imtiaz in 2011 and the Pride of Performance Award in 2020 by the President of Pakistan.",
+    "uz": "Gʻulom Abbos — pokistonlik radio, televideniye va kino xonandasi. U o'zining g'azallari, g'azallari va urdu va panjob filmlari uchun kuylashi bilan tanilgan. Qo'shiqchi sifatida 4 ta Nigar mukofotini qo'lga kiritishdan tashqari, u 2011 yilda Tamgha-i-Imtiaz va 2020 yilda Pokiston Prezidenti tomonidan \"Ijro faxri\" mukofoti bilan taqdirlangan.",
+    "ru": "Гулам Аббас — пакистанский певец радио, телевидения и кино. Он известен своими газелями, гитами и пением для фильмов на урду и пенджаби. Помимо получения 4 премий Нигяр как певец, он также был удостоен премии Тамга-и-Имтиаз в 2011 году и премии Pride of Performance в 2020 году от президента Пакистана."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Ghulam_Abbas_(singer)"
+   },
+   "desc": {
+    "en": "Pakistani film and television singer"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Bee Gees": {
    "aliases": [],
@@ -8385,7 +8401,24 @@
    "albums": 41,
    "ytPhotoChecked": "2026-11-30T12:23:03Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC4GVf3NpBzQiuNVf5EYsI5A"
+   "youtubeMusic": "https://music.youtube.com/channel/UC4GVf3NpBzQiuNVf5EYsI5A",
+   "bioChecked": "2026-12-12T13:30:52Z",
+   "bio": {
+    "en": "The Bee Gees were a musical group formed in 1958 by brothers Barry, Robin, and Maurice Gibb. They were especially successful in popular music in the late 1960s and the 1970s. The group sang recognisable three-part tight harmonies: Robin's clear vibrato lead vocals were a hallmark of their earlier hits, while Barry's R&B falsetto became their signature sound during the mid-to-late 1970s and 1980s.",
+    "ru": "The Bee Gees — британско-австралийская музыкальная группа, основанная в 1958 году. Состояла из троих братьев: лидера-вокалиста Барри Гибба, второго лидера-вокалиста Робина Гибба и клавишника-гитариста Мориса Гибба. Мировые продажи пластинок группы превышают 220 миллионов копий, что делает их одним из самых успешных коллективов в истории музыкальной индустрии.",
+    "uz": "Bee Gees 1958 yilda aka-uka Barri, Robin va Moris Gibb tomonidan tashkil etilgan musiqiy guruh edi. Ular, ayniqsa, 1960-yillarning oxiri va 1970-yillarda mashhur musiqada muvaffaqiyat qozongan. Guruh taniqli uch qismli qattiq garmoniyalarni kuyladi: Robinning aniq vibratoli vokallari ularning oldingi xitlarining o'ziga xos belgisi edi, Barrining R&B falsettosi esa 1970-yillarning o'rtalari va 1980-yillar o'rtalarida ularning o'ziga xos ovoziga aylandi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Bee_Gees",
+    "ru": "https://ru.wikipedia.org/wiki/Bee_Gees"
+   },
+   "desc": {
+    "en": "British-Australian musical group, 1958–2012",
+    "ru": "британско-австралийская музыкальная группа"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Backstreet Boys": {
    "aliases": [],
@@ -8402,7 +8435,22 @@
    "albums": 31,
    "ytPhotoChecked": "2026-11-30T12:23:04Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCQsJi7L4_zXzYRN2X0Fw3Zg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCQsJi7L4_zXzYRN2X0Fw3Zg",
+   "bioChecked": "2026-12-12T13:30:54Z",
+   "bio": {
+    "en": "Backstreet Boys are an American vocal group and pop boy band consisting of Nick Carter, Howie Dorough, AJ McLean, and cousins Brian Littrell and Kevin Richardson. The band formed in 1993 in Orlando, Florida.",
+    "ru": "Backstreet Boys — американская музыкальная группа (бой-бэнд), которая была образована 20 апреля 1993 года в городе Орландо. Backstreet Boys являются первой из групп после Sade, первые 9 альбомов которых стартовали в первой десятке хит-парада альбомов в США. Начиная с одноимённого дебютного альбома 1996 года, группа продала около 130 миллионов экземпляров своих записей.",
+    "uz": "Backstreet Boys — 1993-yil tuzilgan Amerika vokal guruhi. Guruh aʼzolari A. J. McLean, Howie Dorough, Brian Littrell, Nick Carter va Kevin Richardsondan iborat. Backstreet Boysning debut albomi „Backstreet Boys“ (1996) guruhga katta shuhrat olib keldi. Keyingi yili guruhning ikkinchi xalqaro albomi „Backstreet's Back“ (1997) chiqarildi. „Millennium“ (1999) albomi va undan keyin chiqqan albom „Black & Blue“ (2000) guruhga xalqaro shuhrat keltirdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Backstreet_Boys",
+    "ru": "https://ru.wikipedia.org/wiki/Backstreet_Boys",
+    "uz": "https://uz.wikipedia.org/wiki/Backstreet_Boys"
+   },
+   "desc": {
+    "en": "American vocal group",
+    "ru": "американский бойз-бэнд"
+   }
   },
   "*NSYNC": {
    "aliases": [],
@@ -15417,7 +15465,8 @@
    "image": "library/artists/suresh-peters-yt.jpg",
    "color": "#985627",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCnudrjh0jAxf_gm74kda3rg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCnudrjh0jAxf_gm74kda3rg",
+   "checked": "2026-12-12T13:30:39Z"
   },
   "Shahul Hameed": {
    "aliases": [],
@@ -15426,7 +15475,8 @@
    "image": "library/artists/shahul-hameed-yt.jpg",
    "color": "#634a41",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCtY9nRiXdFq60IwvZ82na2w"
+   "youtubeMusic": "https://music.youtube.com/channel/UCtY9nRiXdFq60IwvZ82na2w",
+   "checked": "2026-12-12T13:30:40Z"
   },
   "Noel James": {
    "aliases": [],
@@ -15493,7 +15543,8 @@
   "Yuvraj Soundalagi Patil": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:39Z"
+   "ytPhotoChecked": "2026-12-10T04:46:39Z",
+   "checked": "2026-12-12T13:30:41Z"
   },
   "Majrooh Sultanpuri": {
    "aliases": [],
@@ -15502,17 +15553,20 @@
    "image": "library/artists/majrooh-sultanpuri-yt.jpg",
    "color": "#093e86",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCmiS3FsqKmFSL0C0xyMoQrw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCmiS3FsqKmFSL0C0xyMoQrw",
+   "checked": "2026-12-12T13:30:41Z"
   },
   "Pixel Melodies": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:40Z"
+   "ytPhotoChecked": "2026-12-10T04:46:40Z",
+   "checked": "2026-12-12T13:30:42Z"
   },
   "gta  nasim": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:41Z"
+   "ytPhotoChecked": "2026-12-10T04:46:41Z",
+   "checked": "2026-12-12T13:30:43Z"
   },
   "Ryuichi Sakamoto": {
    "aliases": [],
@@ -18120,6 +18174,61 @@
   }
  },
  "songs": [
+  {
+   "id": "f024835b4f",
+   "title": "Ayt Nega",
+   "artist": "Rayhon",
+   "artists": [
+    "Rayhon"
+   ],
+   "album": "Mayli Manda",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "happy"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 247.9,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/f024835b4f.m4a",
+   "cover": "library/covers/f024835b4f.jpg",
+   "color": "#806961",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes",
+    "shazam"
+   ],
+   "tg": {
+    "msgs": [
+     3778,
+     3780,
+     3779
+    ]
+   },
+   "addedAt": "2026-12-12T13:27:25Z",
+   "mime": "audio/mp4",
+   "size": 4010040,
+   "storage": "release",
+   "lufs": -11.3,
+   "gain": -2.7,
+   "via": "video",
+   "fileKey": "f024835b4ff331f5",
+   "story": "library/stories/f024835b4f.jpg",
+   "video": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/f024835b4f-v1797082111.mp4",
+   "videoSize": 17360854,
+   "videoOffset": 0.0,
+   "videoKey": "f024835b4ff331f5",
+   "updatedAt": "2026-12-12T13:28:33Z"
+  },
   {
    "id": "ed357f397f",
    "title": "Ketayapsan",
