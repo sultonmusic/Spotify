@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T20:49:56Z",
+ "updatedAt": "2026-12-12T20:59:32Z",
  "count": 3217,
  "site": {
   "admins": [
@@ -9219,7 +9219,23 @@
    "checked": "2026-11-30T10:25:35Z",
    "verifiedAt": "2026-11-30T10:25:35Z",
    "fans": 169,
-   "ytPhotoChecked": "2026-12-07T15:33:03Z"
+   "ytPhotoChecked": "2026-12-07T15:33:03Z",
+   "bioChecked": "2026-12-12T20:56:27Z",
+   "bio": {
+    "en": "Charles Kent Wilson, also known as Uncle Charlie, is an American singer, songwriter, and record producer who served as lead vocalist for the Gap Band from its 1967 formation until its 2010 disbandment. As a solo act, Wilson has been nominated for 13 Grammy Awards and 11 NAACP Image Awards, received a 2009 Soul Train Icon Award, and was a recipient of a BMI Icon Award in 2005. In 2009 and 2020, he was named Billboard magazine's No. 1 Adult R&B Artist, and his song \"There Goes My Baby\" was named the No. 1 Urban Adult Song for 2009 in Billboard.",
+    "uz": "Charlz Kent Uilson, shuningdek, Charli amaki sifatida ham tanilgan, amerikalik qo'shiqchi, qo'shiq muallifi va prodyuser bo'lib, Gap Band guruhining 1967 yilda tashkil etilganidan 2010 yilgacha tarqalgunga qadar bosh vokalist bo'lib ishlagan. Yakkaxon aktyor sifatida Uilson 13 ta Grammy mukofotiga va 11 ta NAACP Image mukofotiga nomzod bo'lgan, 2009 yilda Soul Train Icon mukofotiga sazovor bo'lgan va 2005 yilda BMI Icon mukofoti sovrindori bo'lgan. 2009 va 2020 yillarda u Billboard jurnalining № 1-o'rinini egalladi. 1 kattalar R&B artisti va uning \"There Goes My Baby\" qo'shig'i 1-o'rinni egalladi. Billboardda 2009 yil uchun 1 ta shahar kattalar qo'shig'i.",
+    "ru": "Чарльз Кент Уилсон, также известный как Дядя Чарли, — американский певец, автор песен и продюсер, который был ведущим вокалистом группы Gap Band с момента ее образования в 1967 году до ее расформирования в 2010 году. Как сольный исполнитель Уилсон был номинирован на 13 премий Грэмми и 11 премий NAACP Image Awards, получил премию Soul Train Icon Award в 2009 году и был лауреатом премии BMI Icon Award в 2005 году. В 2009 и 2020 годах он был назван номером номер один по версии журнала Billboard. 1 взрослый R&B исполнитель, а его песня « There Goes My Baby» была названа № 1 среди взрослых R&B исполнителей. 1 городская песня для взрослых за 2009 год в Billboard."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Charlie_Wilson_(singer)"
+   },
+   "desc": {
+    "en": "American singer (born 1953)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Charlie Wilson": {
    "aliases": [],
@@ -9234,7 +9250,23 @@
    "albums": 25,
    "ytPhotoChecked": "2026-11-30T12:23:36Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCB17xuDLH-kqEQ-euSD-RgA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCB17xuDLH-kqEQ-euSD-RgA",
+   "bioChecked": "2026-12-12T20:56:29Z",
+   "bio": {
+    "en": "Charles Kent Wilson, also known as Uncle Charlie, is an American singer, songwriter, and record producer who served as lead vocalist for the Gap Band from its 1967 formation until its 2010 disbandment. As a solo act, Wilson has been nominated for 13 Grammy Awards and 11 NAACP Image Awards, received a 2009 Soul Train Icon Award, and was a recipient of a BMI Icon Award in 2005. In 2009 and 2020, he was named Billboard magazine's No. 1 Adult R&B Artist, and his song \"There Goes My Baby\" was named the No. 1 Urban Adult Song for 2009 in Billboard.",
+    "uz": "Charlz Kent Uilson, shuningdek, Charli amaki sifatida ham tanilgan, amerikalik qo'shiqchi, qo'shiq muallifi va prodyuser bo'lib, Gap Band guruhining 1967 yilda tashkil etilganidan 2010 yilgacha tarqalgunga qadar bosh vokalist bo'lib ishlagan. Yakkaxon aktyor sifatida Uilson 13 ta Grammy mukofotiga va 11 ta NAACP Image mukofotiga nomzod bo'lgan, 2009 yilda Soul Train Icon mukofotiga sazovor bo'lgan va 2005 yilda BMI Icon mukofoti sovrindori bo'lgan. 2009 va 2020 yillarda u Billboard jurnalining № 1-o'rinini egalladi. 1 kattalar R&B artisti va uning \"There Goes My Baby\" qo'shig'i 1-o'rinni egalladi. Billboardda 2009 yil uchun 1 ta shahar kattalar qo'shig'i.",
+    "ru": "Чарльз Кент Уилсон, также известный как Дядя Чарли, — американский певец, автор песен и продюсер, который был ведущим вокалистом группы Gap Band с момента ее образования в 1967 году до ее расформирования в 2010 году. Как сольный исполнитель Уилсон был номинирован на 13 премий Грэмми и 11 премий NAACP Image Awards, получил премию Soul Train Icon Award в 2009 году и был лауреатом премии BMI Icon Award в 2005 году. В 2009 и 2020 годах он был назван номером номер один по версии журнала Billboard. 1 взрослый R&B исполнитель, а его песня « There Goes My Baby» была названа № 1 среди взрослых R&B исполнителей. 1 городская песня для взрослых за 2009 год в Billboard."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Charlie_Wilson_(singer)"
+   },
+   "desc": {
+    "en": "American singer (born 1953)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Jamie Foxx": {
    "aliases": [],
@@ -9249,7 +9281,22 @@
    "albums": 27,
    "ytPhotoChecked": "2026-11-30T12:23:37Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UClAwmyyLqLfHbTVYwIIwVAw"
+   "youtubeMusic": "https://music.youtube.com/channel/UClAwmyyLqLfHbTVYwIIwVAw",
+   "bioChecked": "2026-12-12T20:56:30Z",
+   "bio": {
+    "en": "Jamie Foxx is an American actor, comedian, singer, and film producer. He gained his career breakthrough as a featured player in the sketch comedy show In Living Color from 1991 to 1994. Following this success, he was given his own sitcom, The Jamie Foxx Show, in which he starred, co-created and produced from 1996 to 2001.",
+    "ru": "Э́рик Ма́рлон Би́шоп — американский актёр, певец и стендапер, известный по ролям в фильмах «Соучастник», «Законопослушный гражданин», «Джанго освобождённый», «Штурм Белого дома», «Новый Человек-паук: Высокое напряжение», «Али», «Человек-паук: Нет пути домой», лауреат премии «Оскар» за роль Рэя Чарльза в биографическом фильме «Рэй».",
+    "uz": "Eric Marlon Bishop Jamie Foxx ismi ostida tanilgan amerikalik aktyor, qoʻshiqchi va qiziqchidir."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Jamie_Foxx",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D0%B8_%D0%A4%D0%BE%D0%BA%D1%81",
+    "uz": "https://uz.wikipedia.org/wiki/Jamie_Foxx"
+   },
+   "desc": {
+    "en": "American comedian, actor and singer (born 1967)",
+    "ru": "американский актёр, комик и певец"
+   }
   },
   "Pusha T": {
    "aliases": [],
@@ -18652,7 +18699,10 @@
    "tg": {
     "msgs": [
      3787,
-     3788
+     3788,
+     3789,
+     3791,
+     3790
     ]
    },
    "addedAt": "2026-12-12T20:44:19Z",
@@ -18663,7 +18713,12 @@
    "gain": -4.5,
    "via": "audio",
    "fileKey": "9666d4b7523fae2a",
-   "story": "library/stories/9666d4b752.jpg"
+   "story": "library/stories/9666d4b752.jpg",
+   "video": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-2/9666d4b752-v1797108859.mp4",
+   "videoSize": 19095569,
+   "videoOffset": 1.18,
+   "videoKey": "fde11e6683886116",
+   "updatedAt": "2026-12-12T20:54:22Z"
   },
   {
    "id": "f024835b4f",
