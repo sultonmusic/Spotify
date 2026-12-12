@@ -296,7 +296,6 @@ document.addEventListener("keydown", (e) => {
 // ------------------------------------------------------------------ live updates
 on("favs", () => { refreshMarks(); if (/^\/(library(\/favs)?|liked)$/.test(currentPath || "")) render(currentPath, { keepScroll: true }); });
 on("playlists", () => { sidebarFill(); if (/^\/(library(\/playlists)?|playlist\/)/.test(currentPath || "")) render(currentPath, { keepScroll: true }); });
-on("playlists", () => { sidebarFill(); if (/^\/(library(\/playlists)?|playlist\/)/.test(currentPath || "")) render(currentPath, { keepScroll: true }); });
 on("user", () => { V.invalidateMixes(); if (ROOT_TABS.has(currentTab || "")) render(currentPath, { keepScroll: true }); });
 
 async function refresh(manual = false) {
