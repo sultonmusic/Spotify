@@ -475,7 +475,7 @@ function openPlaylistPicker(s) {
         if (p) { addSongToPlaylist(p.id, s.id); toast(t("playlist.trackAdded")); }
       }, 120);
     }));
-    for (const p of playlists()) sheet.append(sheetItem("list", p.name, () => {
+    for (const p of playlists()) sheet.append(sheetItem("library", p.name, () => {
       dismiss();
       setTimeout(() => toast(addSongToPlaylist(p.id, s.id) ? t("playlist.trackAdded") : t("playlist.trackExists")), 120);
     }));
@@ -490,8 +490,8 @@ export function songMenu(s, opts = {}) {
       h("div", { class: "sheet-head" }, art(s), h("div", { style: { minWidth: 0 } }, h("b", null, s.title), h("span", null, s.artist))),
       sheetItem(isFav(s.id) ? "heartFill" : "heart", isFav(s.id) ? t("menu.removeFav") : t("menu.addFav"),
         act(() => { const f = toggleFav(s.id); toast(f ? t("toast.faved") : t("toast.unfaved")); }), isFav(s.id) ? "accent" : ""),
-      sheetItem("list", t("playlist.addTo"), act(() => openPlaylistPicker(s))),
-      opts.playlistId ? sheetItem("trash", t("playlist.removeTrack"), act(() => {
+      sheetItem("library", t("playlist.addTo"), act(() => openPlaylistPicker(s))),
+      opts.playlistId ? sheetItem("close", t("playlist.removeTrack"), act(() => {
         if (removeSongFromPlaylist(opts.playlistId, s.id)) { toast(t("playlist.trackRemoved")); window.dispatchEvent(new Event("app:rerender")); }
       })) : null,
       sheetItem("playNext", t("menu.playNext"), act(() => { playNext(s); toast(t("toast.playNext")); })),
