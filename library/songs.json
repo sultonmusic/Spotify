@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T14:28:20Z",
+ "updatedAt": "2026-12-12T19:01:18Z",
  "count": 3217,
  "site": {
   "admins": [
@@ -1774,8 +1774,8 @@
   },
   "Nigina Amonqulova": {
    "aliases": [],
-   "verified": false,
-   "checked": "2026-11-12T17:48:01Z",
+   "verified": true,
+   "checked": "2026-12-12T18:58:00Z",
    "bioChecked": "2026-11-12T17:48:13Z",
    "bio": {
     "en": "Nigina Amonkulova is a Tajik folk singer, who performs in traditional dress. Tajik state television is nicknamed \"Nigina TV\" due to her frequent appearances. She sings traditional Persian songs from Iran and Afghanistan as well.",
@@ -1794,7 +1794,11 @@
    "image": "library/artists/nigina-amonqulova-yt.jpg",
    "color": "#d2712d",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UClkjZk2vcts1RAouHUoF-4A"
+   "youtubeMusic": "https://music.youtube.com/channel/UClkjZk2vcts1RAouHUoF-4A",
+   "verifiedAt": "2026-12-12T18:58:01Z",
+   "deezerId": 52091232,
+   "deezer": "https://www.deezer.com/artist/52091232",
+   "fans": 266
   },
   "Ziyoda": {
    "aliases": [],
@@ -7976,7 +7980,7 @@
    "aliases": [],
    "verified": false,
    "checked": "2026-11-28T14:17:17Z",
-   "ytPhotoChecked": "2026-12-05T18:13:39Z"
+   "ytPhotoChecked": "2026-12-12T18:58:04Z"
   },
   "Chart Collective": {
    "aliases": [],
@@ -7995,7 +7999,7 @@
    "verifiedAt": "2026-11-28T14:17:19Z",
    "itunesId": 63729,
    "apple": "https://music.apple.com/us/artist/c%C3%A9line-dion/63729",
-   "ytPhotoChecked": "2026-12-05T18:13:42Z",
+   "ytPhotoChecked": "2026-12-12T18:58:05Z",
    "bioChecked": "2026-12-10T04:46:55Z"
   },
   "Cooltone Karaoke": {
@@ -8573,7 +8577,23 @@
    "albums": 93,
    "ytPhotoChecked": "2026-11-30T12:23:09Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCFVg6y3fZO7OVFbmoGfNdhQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCFVg6y3fZO7OVFbmoGfNdhQ",
+   "bioChecked": "2026-12-12T18:58:10Z",
+   "bio": {
+    "en": "Juan Luis Morera Luna, known professionally as Wisin, is a Puerto Rican rapper, singer and record producer, best known as a member of the reggaeton duo Wisin & Yandel. Wisin is noted for his unique and aggressive style of rapping.",
+    "ru": "Виси́н[откуда такое ударение?] — пуэрто-риканский рэпер, певец и продюсер. Лауреат нескольких наград за достижения в латиноамериканской музыке. Участник дуэта Wisin & Yandel.",
+    "uz": "Xuan Luis Morera Luna, professional ravishda Visin nomi bilan tanilgan, Puerto-Rikalik repper, qo'shiqchi va prodyuser, Wisin & Yandel reggaeton dueti a'zosi sifatida tanilgan. Visin o'zining noyob va tajovuzkor rap uslubi bilan ajralib turadi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Wisin",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D1%81%D0%B8%D0%BD"
+   },
+   "desc": {
+    "en": "Puerto Rican rapper (born 1978)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Nicole Scherzinger": {
    "aliases": [],
@@ -8588,7 +8608,22 @@
    "albums": 27,
    "ytPhotoChecked": "2026-11-30T12:23:11Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCjvEJL9uQUewmBN9L1rWZig"
+   "youtubeMusic": "https://music.youtube.com/channel/UCjvEJL9uQUewmBN9L1rWZig",
+   "bioChecked": "2026-12-12T18:58:13Z",
+   "bio": {
+    "en": "Nicole Prascovia Elikolani Scherzinger is an American singer, songwriter, dancer, actress and television personality. She is the lead singer of the R&B and pop group the Pussycat Dolls, one of the world's best-selling female groups of all time.",
+    "ru": "Нико́ль Праско́вья Эликола́ни Ва́лиенте Ше́рзингер — американская поп/R&B-певица, танцовщица, автор песен, музыкальный продюсер, актриса и фотомодель, больше всего известная как вокалистка группы The Pussycat Dolls.",
+    "uz": "Nicole Scherzinger - amerikalik qoʻshiqchi, qoʻshiq muallifi, raqqosa, aktrisa va televideniye boshlovchisi. U The Pussycat Dolls qizlar guruhining yetakchisi va asosiy vokalisti sifatida keng e’tirof etilgan. Nikol Sherzinger musiqa va shou-biznesdagi faoliyati bilan xalqaro miqyosda katta muvaffaqiyatlarga erishgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Nicole_Scherzinger",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D1%80%D0%B7%D0%B8%D0%BD%D0%B3%D0%B5%D1%80%2C_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D1%8C",
+    "uz": "https://uz.wikipedia.org/wiki/Nicole_Scherzinger"
+   },
+   "desc": {
+    "en": "American singer (born 1978)",
+    "ru": "американская певица, танцовщица, автор песен, музыкальный продюсер, актриса и фотомодель"
+   }
   },
   "Jennifer Lopez": {
    "aliases": [],
@@ -8605,7 +8640,22 @@
    "albums": 107,
    "ytPhotoChecked": "2026-11-30T12:23:12Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCXDcGa1H1axtr1wkxOR3hZQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCXDcGa1H1axtr1wkxOR3hZQ",
+   "bioChecked": "2026-12-12T18:58:15Z",
+   "bio": {
+    "en": "Jennifer Lynn Lopez is an American singer, songwriter, actress, dancer, and businesswoman. Lopez is regarded as one of the most influential entertainers of her time, credited with breaking barriers for Latino Americans in Hollywood and helping propel the Latin pop movement in music. She is also known for her cultural impact through fashion, branding, and shifting mainstream beauty standards.",
+    "ru": "Дже́ннифер Линн А́ффлек — американская актриса кино, телевидения и озвучивания, певица, танцовщица, модельер, продюсер, предпринимательница. Впервые получила известность в 1991 году в качестве танцовщицы труппы Fly Girl в телешоу In Living Color. Она оставалась постоянной участницей коллектива до 1993 года, когда решила начать полноценную актёрскую карьеру. Свою первую главную роль Лопес получила в биографическом фильме о певице Селене в 1997 году. Эта роль принесла ей номинацию на «Золотой глобус».",
+    "uz": "Jennifer Lynn Lopez amerikalik qoʻshiqchi, aktrisa, raqqosa va film produserdir. 1997-yilda Selena biopikasida birinchi oʻrinni egallagan Lopez, filmdagi roli uchun 1 million AQSh dollari miqdorida pul topgan birinchi lotin aktrisasi oʻlaroq Oltin globus mukofoti bilan taqdirlandi. Keyinchalik, Anaconda (1997) va Out of Sight (1998) filmlarida suratga tushdi. Shuningdek, Lopez Hollywoodning eng koʻp haq toʻlanadigan lotin aktrisalaridan biridir."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Jennifer_Lopez",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%BF%D0%B5%D1%81%2C_%D0%94%D0%B6%D0%B5%D0%BD%D0%BD%D0%B8%D1%84%D0%B5%D1%80",
+    "uz": "https://uz.wikipedia.org/wiki/Jennifer_Lopez"
+   },
+   "desc": {
+    "en": "American singer-songwriter and actress (born 1969)",
+    "ru": "американская актриса и певица (род. 1969)"
+   }
   },
   "Lil Wayne": {
    "aliases": [
@@ -15884,8 +15934,15 @@
   },
   "Ana Tijoux": {
    "aliases": [],
-   "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:22:55Z"
+   "verified": true,
+   "ytPhotoChecked": "2026-12-10T20:22:55Z",
+   "checked": "2026-12-12T18:58:01Z",
+   "verifiedAt": "2026-12-12T18:58:01Z",
+   "deezerId": 466533,
+   "deezer": "https://www.deezer.com/artist/466533",
+   "fans": 83451,
+   "image": "library/artists/ana-tijoux.jpg",
+   "color": "#b21505"
   },
   "Buena Vista Social Club": {
    "aliases": [],
@@ -15991,21 +16048,31 @@
   },
   "The Wailers": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-03T18:19:13Z",
    "image": "library/artists/the-wailers-yt.jpg",
    "color": "#6d6050",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCIoJ4M0MjsC9gOKuFdlnAGA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCIoJ4M0MjsC9gOKuFdlnAGA",
+   "checked": "2026-12-12T18:58:02Z",
+   "verifiedAt": "2026-12-12T18:58:02Z",
+   "deezerId": 7010,
+   "deezer": "https://www.deezer.com/artist/7010",
+   "fans": 904018
   },
   "Bob Marley & The Wailers": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-03T18:19:15Z",
    "image": "library/artists/bob-marley-and-the-wailers-yt.jpg",
    "color": "#c9a536",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC9gJmCtcTQX7K56kTaewv4g"
+   "youtubeMusic": "https://music.youtube.com/channel/UC9gJmCtcTQX7K56kTaewv4g",
+   "checked": "2026-12-12T18:58:02Z",
+   "verifiedAt": "2026-12-12T18:58:03Z",
+   "deezerId": 719,
+   "deezer": "https://www.deezer.com/artist/719",
+   "fans": 12315392
   },
   "Fela Kuti": {
    "aliases": [],
@@ -16042,12 +16109,14 @@
   "aseaoffaces": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:02Z"
+   "ytPhotoChecked": "2026-12-10T20:23:02Z",
+   "checked": "2026-12-12T18:58:03Z"
   },
   "PlanetaCabezon": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:04Z"
+   "ytPhotoChecked": "2026-12-10T20:23:04Z",
+   "checked": "2026-12-12T18:58:03Z"
   },
   "Cesare Cremonini": {
    "aliases": [],
