@@ -165,7 +165,20 @@ function artwork(s) {
     const captions = h("button", { class: "np-video-captions", type: "button", "aria-label": "Subtitr", text: "CC", onclick: () => { videoSubtitlesOn = !videoSubtitlesOn; captions.classList.toggle("off", !videoSubtitlesOn); updateVideoSubtitle(); } });
     videoSubtitleEl = h("div", { class: "np-video-subtitle", "aria-live": "polite" });
     box.append(expand, exit, captions, videoSubtitleEl);
-    if (s.lyrics) getLyrics(s).then(data => { if (player.current?.id === s.id) { videoSubtitleData = data; updateVideoSubtitle(); } });
+    captions.title = "Subtitrlarni yoqish / o‘chirish";
+    if (s.lyrics) getLyrics(s).then(data => {
+      if (player.current?.id !== s.id) return;
+      videoSubtitleData = data;
+      captions.disabled = !data?.synced?.length;
+      captions.title = data?.synced?.length ? "Subtitrlarni yoqish / o‘chirish" : "Bu qo‘shiq uchun sinxron subtitr mavjud emas";
+      captions.classList.toggle("unavailable", !data?.synced?.length);
+      updateVideoSubtitle();
+    });
+    else {
+      captions.disabled = true;
+      captions.title = "Bu qo‘shiq uchun sinxron subtitr mavjud emas";
+      captions.classList.add("unavailable");
+    }
     let touchY = null;
     box.addEventListener("touchstart", e => { if (root().classList.contains("np-video-expanded") && e.touches.length === 1) touchY = e.touches[0].clientY; }, { passive: true });
     box.addEventListener("touchend", e => {
