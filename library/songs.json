@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T03:46:36Z",
- "count": 3215,
+ "updatedAt": "2026-12-12T13:18:33Z",
+ "count": 3216,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -8271,7 +8271,23 @@
    "albums": 41,
    "ytPhotoChecked": "2026-11-30T12:22:57Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC2C5LKX_qE6BzyMehXA0ClA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC2C5LKX_qE6BzyMehXA0ClA",
+   "bioChecked": "2026-12-12T13:15:24Z",
+   "bio": {
+    "en": "The Count Basie Orchestra is a 16- to 18-piece big band, one of the most prominent jazz performing groups of the swing era, founded by Count Basie in 1935 and recording regularly from 1936. Despite a brief disbandment at the beginning of the 1950s, the band has survived long past the big band era itself and the death of Basie in 1984. It continues under the direction of trumpeter Scotty Barnhart.",
+    "uz": "Count Basie orkestri 16 dan 18 gacha bo'lgan katta guruh bo'lib, belanchak davrining eng ko'zga ko'ringan jazz ijrochilaridan biri bo'lib, 1935 yilda Count Basie tomonidan asos solingan va 1936 yildan muntazam ravishda yozib olinadi. 1950-yillarning boshlarida qisqa vaqt ichida tarqalib ketganiga qaramay, guruh katta guruh davridan va 1984-yilda Besi vafotidan ancha o‘tib omon qoldi. U trubachi Skotti Barnxart rahbarligida davom etadi.",
+    "ru": "The Count Basie Orchestra — это биг-бэнд из 16–18 человек, одна из самых выдающихся джазовых исполнительских групп эпохи свинга, основанная Каунтом Бэйси в 1935 году и регулярно записывающаяся с 1936 года. Несмотря на краткое расформирование в начале 1950-х годов, группа пережила эпоху биг-бэндов и смерть Бэйси в 1984 году. Он продолжается под руководством трубача Скотти Барнхарта."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Count_Basie_Orchestra"
+   },
+   "desc": {
+    "en": "American big band"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Nancy Sinatra": {
    "aliases": [],
@@ -8286,7 +8302,24 @@
    "albums": 27,
    "ytPhotoChecked": "2026-11-30T12:22:59Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCc7PoVuPYUBao6v6mCVIzdg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCc7PoVuPYUBao6v6mCVIzdg",
+   "bioChecked": "2026-12-12T13:15:28Z",
+   "bio": {
+    "en": "Nancy Sandra Sinatra is an American singer, actress, film producer, and author. She is the elder daughter of Frank Sinatra and his first wife Nancy Barbato, and is best known for her 1965 signature hit \"These Boots Are Made for Walkin'\".",
+    "ru": "Нэ́нси Са́ндра Сина́тра — американская певица, пик популярности которой пришёлся на вторую половину 1960-х годов.",
+    "uz": "Nensi Sandra Sinatra - amerikalik qo'shiqchi, aktrisa, kino prodyuseri va yozuvchi. U Frenk Sinatra va uning birinchi rafiqasi Nensi Barbatoning to'ng'ich qizi bo'lib, 1965-yilda \"These Boots Are Made for Walkin\" qo'shig'i bilan tanilgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Nancy_Sinatra",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B0%D1%82%D1%80%D0%B0%2C_%D0%9D%D1%8D%D0%BD%D1%81%D0%B8"
+   },
+   "desc": {
+    "en": "American singer (born 1940)",
+    "ru": "Американская певица"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Kane Brown": {
    "aliases": [],
@@ -8301,7 +8334,24 @@
    "albums": 65,
    "ytPhotoChecked": "2026-11-30T12:23:01Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCa_Ms_ohpCja-0ULzuLAQGQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCa_Ms_ohpCja-0ULzuLAQGQ",
+   "bioChecked": "2026-12-12T13:15:32Z",
+   "bio": {
+    "en": "Kane Allen Brown is an American country singer and songwriter. First garnering a mass following on social media, he released his debut extended play (EP) Closer in June 2015, and followed it up with the single, \"Used to Love You Sober\" in October of that year. After Brown signed with RCA Nashville in early 2016, the song was included on his second EP and major label debut, Chapter 1 in March 2016. He released his eponymous debut studio album later that year in December.",
+    "ru": "Кейн Браун — американский кантри-певец, автор-исполнитель. Номинант премий ACM Awards и CMT Music Awards в категории «Лучший новый кантри-вокалист» и «Лучшее видео». Сингл «What Ifs» с дебютного альбома занял первую строчку кантри-чарта США, как и альбом, а сам певец в октябре 2017 года стал первым в истории, имеющим одновременно хиты № 1 сразу во всех 5 кантри-чартах своей страны: Top Country Albums, Hot Country Songs, Country Airplay, Country Digital Song Sales и Country Streaming Songs.",
+    "uz": "Keyn Allen Braun - amerikalik kantri qo'shiqchisi va qo'shiq muallifi. Birinchi marta ijtimoiy tarmoqlarda ommaviy izdoshlar to'pladi, u 2015 yil iyun oyida o'zining debyut kengaytirilgan pyesasi (EP) Closerni chiqardi va o'sha yilning oktyabr oyida \"Used to Love You Sober\" singli bilan davom etdi. Braun 2016 yil boshida RCA Nashville bilan shartnoma imzolaganidan so'ng, qo'shiq uning ikkinchi EP va asosiy yorlig'i debyuti, 2016 yil mart oyida 1-bobga kiritilgan. O'sha yilning dekabr oyida u o'zining nomli debyut studiya albomini chiqardi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Kane_Brown",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%83%D0%BD%2C_%D0%9A%D0%B5%D0%B9%D0%BD"
+   },
+   "desc": {
+    "en": "American country singer and songwriter (born 1993)",
+    "ru": "американский кантри-певец"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "ABBA": {
    "aliases": [],
@@ -15156,22 +15206,26 @@
   "Ihab's": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:35Z"
+   "ytPhotoChecked": "2026-12-10T04:46:35Z",
+   "checked": "2026-12-12T13:15:13Z"
   },
   "Mohamed El Abassy": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:35Z"
+   "ytPhotoChecked": "2026-12-10T04:46:35Z",
+   "checked": "2026-12-12T13:15:14Z"
   },
   "CHAABI - World Mix": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:36Z"
+   "ytPhotoChecked": "2026-12-10T04:46:36Z",
+   "checked": "2026-12-12T13:15:14Z"
   },
   "Saad Lamjarred Ghaltana": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:37Z"
+   "ytPhotoChecked": "2026-12-10T04:46:37Z",
+   "checked": "2026-12-12T13:15:15Z"
   },
   "VISHAL BHARDWAJ": {
    "aliases": [
@@ -15212,7 +15266,8 @@
    "image": "library/artists/amitabh-bhattacharya-yt.jpg",
    "color": "#95706a",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCRQmZ4lsrzXAyvKRV1DSMYA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCRQmZ4lsrzXAyvKRV1DSMYA",
+   "checked": "2026-12-12T13:15:16Z"
   },
   "K.K": {
    "aliases": [
@@ -15337,7 +15392,8 @@
   "Music Remastered ♪": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:38Z"
+   "ytPhotoChecked": "2026-12-10T04:46:38Z",
+   "checked": "2026-12-12T13:15:17Z"
   },
   "S.P. Balasubrahmanyam": {
    "aliases": [],
@@ -18044,9 +18100,82 @@
    "ytPhotoChecked": "2026-12-04T18:30:06Z",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCW02f_MjH8n1uMZhSds4mQQ"
+  },
+  "Hilola Hamidova": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 5329284,
+   "itunesId": 739068172,
+   "deezer": "https://www.deezer.com/artist/5329284",
+   "apple": "https://music.apple.com/us/artist/hilola-hamidova/739068172",
+   "image": "library/artists/hilola-hamidova-yt.jpg",
+   "color": "#93554f",
+   "checked": "2026-12-12T13:09:21Z",
+   "verifiedAt": "2026-12-12T13:09:21Z",
+   "fans": 15,
+   "albums": 25,
+   "ytPhotoChecked": "2026-12-12T13:15:18Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UC4-zPB-D3iCuaMVf2QPrMGw"
   }
  },
  "songs": [
+  {
+   "id": "ed357f397f",
+   "title": "Ketayapsan",
+   "artist": "Hilola Hamidova",
+   "artists": [
+    "Hilola Hamidova"
+   ],
+   "album": "Begim",
+   "year": 2020,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "happy",
+    "romantic"
+   ],
+   "language": "uz",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 215.6,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ed357f397f.m4a",
+   "cover": "library/covers/ed357f397f.jpg",
+   "color": "#682926",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes",
+    "shazam"
+   ],
+   "tg": {
+    "msgs": [
+     3770,
+     3772,
+     3771,
+     3773
+    ]
+   },
+   "addedAt": "2026-12-12T13:09:24Z",
+   "mime": "audio/mp4",
+   "size": 3487698,
+   "storage": "release",
+   "lufs": -10.8,
+   "gain": -3.2,
+   "via": "audio",
+   "fileKey": "ed357f397f2e732d",
+   "story": "library/stories/ed357f397f.jpg",
+   "video": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/ed357f397f-v1797081025.mp4",
+   "videoSize": 14308464,
+   "videoOffset": 0.0,
+   "videoKey": "8ca06a2239f658db",
+   "updatedAt": "2026-12-12T13:10:27Z"
+  },
   {
    "id": "0bc035c49c",
    "title": "Die With A Smile",
@@ -158438,7 +158567,10 @@
    "tg": {
     "msgs": [
      291,
-     293
+     293,
+     3774,
+     3775,
+     3776
     ]
    },
    "addedAt": "2026-11-13T23:52:59Z",
@@ -158449,7 +158581,12 @@
    "gain": -5.8,
    "via": "audio",
    "fileKey": "6036ded00a1ef868",
-   "story": "library/stories/6036ded00a.jpg"
+   "story": "library/stories/6036ded00a.jpg",
+   "video": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/6036ded00a-v1797081190.mp4",
+   "videoSize": 16879077,
+   "videoOffset": 0.0,
+   "videoKey": "837afa1975b02a5d",
+   "updatedAt": "2026-12-12T13:13:12Z"
   },
   {
    "id": "320ad75b9d",
