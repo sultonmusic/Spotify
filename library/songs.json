@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T19:19:19Z",
+ "updatedAt": "2026-12-12T20:11:14Z",
  "count": 3217,
  "site": {
   "admins": [
@@ -8840,7 +8840,22 @@
    "albums": 43,
    "ytPhotoChecked": "2026-11-30T12:23:21Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC22hscWzcVvD_CEPiuaOIbQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UC22hscWzcVvD_CEPiuaOIbQ",
+   "bioChecked": "2026-12-12T20:08:04Z",
+   "bio": {
+    "en": "Marco Antonio Muñiz, known professionally as Marc Anthony, is an American singer and actor. The top-selling salsa artist of all time, he has won four Grammy Awards, eight Latin Grammy Awards, and 29 Lo Nuestro Awards. As of 2014, he had sold more than 12 million albums worldwide.",
+    "ru": "Марк Э́нтони (англ. Marc Anthony, настоящее имя Марко Антонио Муньис Руис, — американский певец стиля «сальса», музыкант и композитор, актёр. Популярен как в странах Латинской Америки, так и за их пределами. Бывший муж певицы и актрисы Дженнифер Лопес.",
+    "uz": "Marco Antonio Muñiz Marc Anthony nomi ostida tanilgan amerikalik qoʻshiqchi, qoʻshiqnavis, aktyor va teleproduserdir. U barcha zamonlarning singllari eng koʻp sotilgan tropical salsa janrida ijod qiluvchi artistidir. Latin salsa balladalari bilan tanilgan Anthony koʻplab yutuqlarga, jumladan, uch marta Grammy Award, olti marta Latin Grammy Awardga loyiq topilgan hamda hozirga qadar umumjahon boʻylab 12 milliondan oshiq albomlarini sotishga muvaffaq boʻlgan. U, shuningdek, 2009-yilda Congressional Hispanic Caucus Institute (CHCI) ning Lifetime Achievement mukofotiga sazovor boʻlgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Marc_Anthony",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D1%82%D0%BE%D0%BD%D0%B8%2C_%D0%9C%D0%B0%D1%80%D0%BA",
+    "uz": "https://uz.wikipedia.org/wiki/Marc_Anthony"
+   },
+   "desc": {
+    "en": "American singer (born 1968)",
+    "ru": "американский певец"
+   }
   },
   "Olivia": {
    "aliases": [],
@@ -8855,7 +8870,23 @@
    "albums": 124,
    "ytPhotoChecked": "2026-11-30T12:23:22Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCVx_I_csW9OQS_j6TMAjfEg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCVx_I_csW9OQS_j6TMAjfEg",
+   "bioChecked": "2026-12-12T20:08:08Z",
+   "bio": {
+    "en": "Olivia Theresa Longott is an American R&B singer. She is best known for performing with the hip hop group G-Unit and also formerly known as a cast member on the VH1 reality television series Love & Hip Hop: New York.",
+    "ru": "Оливия Тереза Лонготт — американская певица.",
+    "uz": "Oliviya Tereza Longott - amerikalik R&B qo'shiqchisi. U G-Unit xip-xop guruhi bilan chiqishlari bilan tanilgan va ilgari VH1 Love & Hip Hop: Nyu-York realiti-serialida aktyor sifatida tanilgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Olivia_Longott",
+    "ru": "https://ru.wikipedia.org/wiki/Olivia"
+   },
+   "desc": {
+    "en": "American R&B singer"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Roger Troutman": {
    "aliases": [],
@@ -8882,7 +8913,22 @@
    "albums": 22,
    "ytPhotoChecked": "2026-11-30T12:23:24Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC1g7JmTw4Gv8W9YINg3M1FA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC1g7JmTw4Gv8W9YINg3M1FA",
+   "bioChecked": "2026-12-12T20:08:10Z",
+   "bio": {
+    "en": "Andre Romell Young, known professionally as Dr. Dre, is an American rapper, record producer, record executive, and actor. He is the founder and CEO of Aftermath Entertainment and Beats Electronics, and co-founder of Death Row Records. Dre began his career as a member of the World Class Wreckin' Cru in 1984, and later found fame with the gangsta rap group N.W.A, which he formed in 1987 with Eazy-E, Ice Cube and Arabian Prince. The group popularized explicit lyrics in hip-hop to detail the violence of street life.",
+    "ru": "А́ндре Роме́лл Янг, более известный под сценическим именем Доктор Дре — американский рэпер и продюсер, один из наиболее успешных битмейкеров в рэп-музыке. Считается важнейшей фигурой в популяризации и одним из отцов-основателей стиля джи-фанк — одного из стилей хип-хопа Западного побережья, который появился в начале 1990-х в Лос-Анджелесе.",
+    "uz": "Andre Romelle Young Dr. Dre taxallusi ostida tanilgan amerikalik reper, produser va tadbirkordir. U Aftermath Entertainment va Beats Electronics shirkatlari asoschisi va bosh ijrochi direktoridir. Shuningdek, Death Row Records studiyasi prezidenti hamdir. Dr. Dre musiqadagi karyerasini 1985-yilda World Class Wreckin' Cru guruhi aʼzosi oʻlaroq boshladi. Keyinchalik, Gangsta rap janrida ijod qiluvchi N.W.A musiqiy guruhiga qoʻshilganidan soʻng, shuhrat qozondi. Guruh qoʻshiqlarida koʻcha hayoti zoʻravonliklarini batafsil bayon etish uchun ochiq oydin koʻcha soʻzlaridan foydalangan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Dr._Dre",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80_%D0%94%D1%80%D0%B5",
+    "uz": "https://uz.wikipedia.org/wiki/Dr._Dre"
+   },
+   "desc": {
+    "en": "American rapper (born 1965)",
+    "ru": "американский рэпер и продюсер"
+   }
   },
   "Outlawz": {
    "aliases": [],
@@ -16684,12 +16730,14 @@
   "Victor-Tsoi": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:14Z"
+   "ytPhotoChecked": "2026-12-10T20:23:14Z",
+   "checked": "2026-12-12T20:07:56Z"
   },
   "Leonid Agutin | Fan Channel": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:15Z"
+   "ytPhotoChecked": "2026-12-10T20:23:15Z",
+   "checked": "2026-12-12T20:07:56Z"
   },
   "Leonid Agutin": {
    "aliases": [],
@@ -16725,12 +16773,14 @@
   "Erdal Tubay": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:16Z"
+   "ytPhotoChecked": "2026-12-10T20:23:16Z",
+   "checked": "2026-12-12T20:07:57Z"
   },
   "Mango Cango": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:17Z"
+   "ytPhotoChecked": "2026-12-10T20:23:17Z",
+   "checked": "2026-12-12T20:07:58Z"
   },
   "Elley Duhé": {
    "aliases": [],
@@ -16843,8 +16893,12 @@
   },
   "Black Sabbitch": {
    "aliases": [],
-   "verified": false,
-   "ytPhotoChecked": "2026-12-11T10:32:02Z"
+   "verified": true,
+   "ytPhotoChecked": "2026-12-11T10:32:02Z",
+   "checked": "2026-12-12T20:07:59Z",
+   "verifiedAt": "2026-12-12T20:08:00Z",
+   "itunesId": 1837175948,
+   "apple": "https://music.apple.com/us/artist/black-sabbitch/1837175948"
   },
   "Deep Purple": {
    "aliases": [],
@@ -16904,7 +16958,8 @@
    "image": "library/artists/dc-yt.jpg",
    "color": "#766f6c",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCPiUDtTGz79CKQQGoFh4oVQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCPiUDtTGz79CKQQGoFh4oVQ",
+   "checked": "2026-12-12T20:08:00Z"
   },
   "AC/DC": {
    "aliases": [],
