@@ -1,5 +1,5 @@
 // Small DOM toolkit + shared components (icons, rows, cards, sheets, toast).
-import { coverUrl, isFav, toggleFav, plays, emit, artistImage, lib, songsOf } from "./store.js";
+import { coverUrl, isFav, toggleFav, plays, emit, artistImage, lib, songsOf, playlists, createPlaylist, addSongToPlaylist, removeSongFromPlaylist } from "./store.js";
 import { player, playSong, playRadio, playNext, addToQueue, isPlaying } from "./player.js";
 import { t, fmtNum, fmtCompact, fmtDate, fmtDateShort, LANG } from "./i18n.js";
 import { haptic, shareLink, canDownload, download } from "./tg.js";
@@ -463,6 +463,26 @@ export function downloadSong(s) {
   toast(t("toast.downloading"));
 }
 
+function openPlaylistPicker(s) {
+  openSheet((sheet, dismiss) => {
+    sheet.append(h("div", { class: "sheet-head" }, art(s), h("div", null, h("b", null, t("playlist.addTo")), h("span", null, s.title))));
+    sheet.append(sheetItem("plus", t("playlist.new"), () => {
+      dismiss();
+      setTimeout(() => {
+        const name = prompt(t("playlist.namePrompt"));
+        if (!name?.trim()) return;
+        const p = createPlaylist(name);
+        if (p) { addSongToPlaylist(p.id, s.id); toast(t("playlist.trackAdded")); }
+      }, 120);
+    }));
+    for (const p of playlists()) sheet.append(sheetItem("library", p.name, () => {
+      dismiss();
+      setTimeout(() => toast(addSongToPlaylist(p.id, s.id) ? t("playlist.trackAdded") : t("playlist.trackExists")), 120);
+    }));
+    if (!playlists().length) sheet.append(h("p", { class: "muted", style: { padding: "8px 20px" } }, t("playlist.emptyDesc")));
+  });
+}
+
 export function songMenu(s, opts = {}) {
   openSheet((sheet, dismiss) => {
     const act = (fn) => () => { dismiss(); setTimeout(fn, 120); };
@@ -470,6 +490,10 @@ export function songMenu(s, opts = {}) {
       h("div", { class: "sheet-head" }, art(s), h("div", { style: { minWidth: 0 } }, h("b", null, s.title), h("span", null, s.artist))),
       sheetItem(isFav(s.id) ? "heartFill" : "heart", isFav(s.id) ? t("menu.removeFav") : t("menu.addFav"),
         act(() => { const f = toggleFav(s.id); toast(f ? t("toast.faved") : t("toast.unfaved")); }), isFav(s.id) ? "accent" : ""),
+      sheetItem("library", t("playlist.addTo"), act(() => openPlaylistPicker(s))),
+      opts.playlistId ? sheetItem("close", t("playlist.removeTrack"), act(() => {
+        if (removeSongFromPlaylist(opts.playlistId, s.id)) { toast(t("playlist.trackRemoved")); window.dispatchEvent(new Event("app:rerender")); }
+      })) : null,
       sheetItem("playNext", t("menu.playNext"), act(() => { playNext(s); toast(t("toast.playNext")); })),
       sheetItem("addQueue", t("menu.addQueue"), act(() => { addToQueue(s); toast(t("toast.queued")); })),
       sheetItem("radio", t("menu.radio"), act(() => playRadio(s))),

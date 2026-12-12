@@ -83,13 +83,13 @@ export function artistColor(name) {
 const LS_KEY = "ms.user.v1";
 
 function blankUser() {
-  return { plays: {}, last: {}, skips: {}, favs: {}, favDel: {}, favOrder: [], favTs: 0, history: [], listen: 0, since: Date.now() };
+  return { plays: {}, last: {}, skips: {}, favs: {}, favDel: {}, favOrder: [], favTs: 0, playlists: [], playlistDel: {}, history: [], listen: 0, since: Date.now() };
 }
 
 function loadUser() {
   try {
     const raw = localStorage.getItem(LS_KEY);
-    if (raw) { const u = { ...blankUser(), ...JSON.parse(raw) }; u.favDel = u.favDel || {}; return u; }
+    if (raw) { const u = { ...blankUser(), ...JSON.parse(raw) }; u.favDel = u.favDel || {}; u.playlists = Array.isArray(u.playlists) ? u.playlists : []; u.playlistDel = u.playlistDel || {}; return u; }
   } catch { /* storage unavailable */ }
   return blankUser();
 }
@@ -114,7 +114,7 @@ export function setRemoteSync(fn) { remoteSync = fn; }
 export function exportUser() {
   return {
     plays: user.plays, last: user.last, skips: user.skips, favs: user.favs, favDel: user.favDel || {}, favOrder: user.favOrder || [],
-    favTs: user.favTs || 0, history: user.history.slice(0, 120), listen: Math.round(user.listen || 0), since: user.since,
+    favTs: user.favTs || 0, playlists: user.playlists || [], playlistDel: user.playlistDel || {}, history: user.history.slice(0, 120), listen: Math.round(user.listen || 0), since: user.since,
   };
 }
 
@@ -145,6 +145,7 @@ export function importUser(r) {
   for (const [id, n] of Object.entries(r.last || {})) user.last[id] = Math.max(user.last[id] || 0, n);
   for (const [id, n] of Object.entries(r.skips || {})) user.skips[id] = Math.max(user.skips[id] || 0, n);
   mergeFavs(r.favs, r.favDel, r.favOrder, r.favTs);
+  mergePlaylists(r.playlists, r.playlistDel);
   const seen = new Set(user.history.map((h) => `${h.id}:${Math.floor(h.t / 1000)}`));
   for (const h of r.history || []) {
     const k = `${h.id}:${Math.floor(h.t / 1000)}`;
@@ -158,8 +159,53 @@ export function importUser(r) {
   try { localStorage.setItem(LS_KEY, JSON.stringify(user)); } catch { /* ignore */ }
   emit("user", {});
   emit("favs", { sync: true });
+  emit("playlists", { sync: true });
 }
 
+/** Personal playlists. */
+function mergePlaylists(incoming = [], deleted = {}) {
+  user.playlists = Array.isArray(user.playlists) ? user.playlists : [];
+  user.playlistDel = user.playlistDel || {};
+  for (const [id, at] of Object.entries(deleted || {})) user.playlistDel[id] = Math.max(user.playlistDel[id] || 0, Number(at) || 0);
+  const byId = new Map(user.playlists.map((p) => [p.id, p]));
+  for (const p of incoming || []) {
+    if (!p?.id || (user.playlistDel[p.id] || 0) >= (p.updatedAt || p.createdAt || 0)) continue;
+    const old = byId.get(p.id);
+    if (!old || (p.updatedAt || 0) > (old.updatedAt || 0)) byId.set(p.id, p);
+  }
+  user.playlists = [...byId.values()].filter((p) => (user.playlistDel[p.id] || 0) < (p.updatedAt || p.createdAt || 0));
+}
+const makePlaylistId = () => globalThis.crypto?.randomUUID?.() || ('pl-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 9));
+export const playlists = () => user.playlists.slice().sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+export const getPlaylist = (id) => user.playlists.find((p) => p.id === id) || null;
+export const playlistSongs = (id) => (getPlaylist(id)?.songs || []).map((sid) => lib.byId.get(sid)).filter(Boolean);
+function savePlaylists() { saveUser(); emit("playlists", {}); }
+export function createPlaylist(name) {
+  name = String(name || "").trim().slice(0, 60);
+  if (!name) return null;
+  const now = Date.now(), p = { id: makePlaylistId(), name, songs: [], createdAt: now, updatedAt: now };
+  user.playlists.unshift(p); delete user.playlistDel[p.id]; savePlaylists(); return p;
+}
+export function renamePlaylist(id, name) {
+  const p = getPlaylist(id); name = String(name || "").trim().slice(0, 60);
+  if (!p || !name) return false;
+  p.name = name; p.updatedAt = Date.now(); savePlaylists(); return true;
+}
+export function deletePlaylist(id) {
+  if (!getPlaylist(id)) return false;
+  user.playlists = user.playlists.filter((p) => p.id !== id);
+  user.playlistDel[id] = Date.now(); savePlaylists(); return true;
+}
+export function addSongToPlaylist(id, songId) {
+  const p = getPlaylist(id);
+  if (!p || !lib.byId.has(songId) || p.songs.includes(songId)) return false;
+  p.songs.push(songId); p.updatedAt = Date.now(); savePlaylists(); return true;
+}
+export function removeSongFromPlaylist(id, songId) {
+  const p = getPlaylist(id);
+  if (!p || !p.songs.includes(songId)) return false;
+  p.songs = p.songs.filter((x) => x !== songId); p.updatedAt = Date.now(); savePlaylists(); return true;
+}
 export const isFav = (id) => !!user.favs[id];
 export const plays = (id) => user.plays[id] || 0;
 
@@ -263,6 +309,8 @@ function snapshot() {
   chunk("f", Object.entries(user.favs).map(([id, t]) => `${id}:${b36(t / 1000)}`), out);
   chunk("o", (user.favOrder || []).filter((id) => user.favs[id]), out);
   chunk("d", Object.entries(user.favDel || {}).map(([id, t]) => `${id}:${b36(t / 1000)}`), out);
+  chunk("l", (user.playlists || []).map((p) => encodeURIComponent(JSON.stringify(p))), out);
+  chunk("x", Object.entries(user.playlistDel || {}).map(([id, t]) => `${id}:${b36(t / 1000)}`), out);
   chunk("h", user.history.slice(0, 120).map((h) => `${h.id}:${b36(h.t / 1000)}`), out);
   return out;
 }
@@ -276,7 +324,7 @@ function entries(data, prefix) {
 async function pull() {
   if (!cloudAvailable()) return;
   try {
-    const keys = (await cloud.keys()).filter((k) => /^(m|[psfhod]\d+)$/.test(k));
+    const keys = (await cloud.keys()).filter((k) => /^(m|[psfhodlx]\d+)$/.test(k));
     const data = await cloud.getMany(keys);
     const meta = data.m ? JSON.parse(data.m) : {};
     for (const [id, n, t] of entries(data, "p")) {
@@ -287,6 +335,8 @@ async function pull() {
     mergeFavs(Object.fromEntries(entries(data, "f").map(([id, t]) => [id, unb36(t) * 1000])),
       Object.fromEntries(entries(data, "d").map(([id, t]) => [id, unb36(t) * 1000])),
       entries(data, "o").map(([id]) => id), meta.ft || 0);
+    const cloudLists = entries(data, "l").map(([v]) => { try { return JSON.parse(decodeURIComponent(v)); } catch { return null; } }).filter(Boolean);
+    mergePlaylists(cloudLists, Object.fromEntries(entries(data, "x").map(([id, t]) => [id, unb36(t) * 1000])));
     const seen = new Set(user.history.map((h) => `${h.id}:${Math.floor(h.t / 1000)}`));
     for (const [id, t] of entries(data, "h")) {
       const k = `${id}:${unb36(t)}`;
@@ -302,6 +352,7 @@ async function pull() {
     try { localStorage.setItem(LS_KEY, JSON.stringify(user)); } catch { /* ignore */ }
     emit("user", {});
     emit("favs", { sync: true });
+    emit("playlists", { sync: true });
     pushSoon();
   } catch (e) {
     // never write over the cloud copy without having read it: try again later
