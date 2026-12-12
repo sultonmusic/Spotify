@@ -1,6 +1,6 @@
 // App shell: boot, router, player bar, sidebar, keyboard shortcuts, live refresh.
 import { CONFIG } from "./config.js";
-import { loadLibrary, on, initSync, favSongs, songsOf, toggleFav } from "./store.js";
+import { loadLibrary, on, initSync, favSongs, songsOf, toggleFav, playlists, playlistSongs } from "./store.js";
 import { player, restore, toggle, next, prev, seek, setVolume, isPlaying, pruneMissing, setShuffle, cycleRepeat, currentTime, duration, playList, resumeOnFirstTap } from "./player.js";
 import { h, icon, art, artistArt, likedArt, collage, fmtTime, refreshMarks, toast, go, link, overlayOpen, popOverlay, heartButton, nav, back, verifiedBadge, setShareImpl, setOpenPlayerImpl } from "./ui.js";
 import { t, LANG } from "./i18n.js";
@@ -22,6 +22,7 @@ const ROUTES = [
   [/^\/search(?:\/(.*))?$/, (q) => V.viewSearch(q), "search"],
   [/^\/library(?:\/(\w+))?$/, (t) => V.viewLibrary(t || "favs"), "library"],
   [/^\/liked$/, () => V.viewLiked(), "library"],
+  [/^\/playlist\/([^/]+)$/, (id) => V.viewPlaylist(id), "library"],
   [/^\/artist\/(.+)$/, (a) => V.viewArtist(a)],
   [/^\/album\/(.+)$/, (a) => V.viewAlbum(a)],
   [/^\/genre\/(.+)$/, (g) => V.viewGenre(g)],
@@ -232,6 +233,7 @@ function buildSidebar() {
     libBox.replaceChildren(
       h("a", { class: "side-title", href: "#/library", dataset: { tab: "library" }, html: `${icon("library")}<span>${t("nav.yourLibrary")}</span>` }),
       link("liked", { class: "side-item" }, likedArt(), h("div", { style: { minWidth: 0 } }, h("div", { class: "t" }, t("home.liked")), h("div", { class: "s" }, `${t("common.playlist")} • ${t("common.songs", { n: favSongs().length })}`))),
+      ...playlists().map((p) => link(`playlist/${p.id}`, { class: "side-item" }, collage(playlistSongs(p.id).slice(0, 4)), h("div", { style: { minWidth: 0 } }, h("div", { class: "t" }, p.name), h("div", { class: "s" }, t("common.songs", { n: p.songs.length }))))),
       ...V.mixes().slice(0, 4).map((m, i) => link(`mix/${m.id}`, { class: "side-item" }, collage(m.songs),
         h("div", { style: { minWidth: 0 } }, h("div", { class: "t" }, t("home.dailyMix", { n: i + 1 })), h("div", { class: "s" }, t("common.mix"))))),
       ...artistsRanked(12).map((a) => link(`artist/${encodeURIComponent(a)}`, { class: "side-item round" }, artistArt(a),
@@ -293,6 +295,7 @@ document.addEventListener("keydown", (e) => {
 
 // ------------------------------------------------------------------ live updates
 on("favs", () => { refreshMarks(); if (/^\/(library(\/favs)?|liked)$/.test(currentPath || "")) render(currentPath, { keepScroll: true }); });
+on("playlists", () => { sidebarFill(); if (/^\/(library(\/playlists)?|playlist\/)/.test(currentPath || "")) render(currentPath, { keepScroll: true }); });
 on("user", () => { V.invalidateMixes(); if (ROOT_TABS.has(currentTab || "")) render(currentPath, { keepScroll: true }); });
 
 async function refresh(manual = false) {
