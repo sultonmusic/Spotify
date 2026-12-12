@@ -164,7 +164,41 @@ function artwork(s) {
     const exit = h("button", { class: "np-video-exit", type: "button", "aria-label": "Portret holatiga qaytish", text: "‹", onclick: () => toggleVideoFullscreen(box, s) });
     const captions = h("button", { class: "np-video-captions", type: "button", "aria-label": "Subtitr", text: "CC", onclick: () => { videoSubtitlesOn = !videoSubtitlesOn; captions.classList.toggle("off", !videoSubtitlesOn); updateVideoSubtitle(); } });
     videoSubtitleEl = h("div", { class: "np-video-subtitle", "aria-live": "polite" });
-    box.append(expand, exit, captions, videoSubtitleEl);
+    const seekLeft = h("div", { class: "np-video-seek-zone left", "aria-hidden": "true" });
+    const seekRight = h("div", { class: "np-video-seek-zone right", "aria-hidden": "true" });
+    const seekFeedback = h("div", { class: "np-video-seek-feedback", "aria-live": "polite" });
+    box.append(seekLeft, seekRight, expand, exit, captions, videoSubtitleEl, seekFeedback);
+    let lastTapAt = 0, lastTapSide = "", feedbackTimer = null;
+    const seekByTen = (side) => {
+      const delta = side === "left" ? -10 : 10;
+      const nextTime = Math.max(0, Math.min(duration() || s.duration || Infinity, currentTime() + delta));
+      seek(nextTime);
+      seekFeedback.textContent = delta > 0 ? "+10s" : "−10s";
+      seekFeedback.classList.remove("show", "left", "right");
+      seekFeedback.classList.add("show", side);
+      clearTimeout(feedbackTimer);
+      feedbackTimer = setTimeout(() => seekFeedback.classList.remove("show"), 650);
+    };
+    box.addEventListener("dblclick", e => {
+      if (e.target.closest("button")) return;
+      const rect = box.getBoundingClientRect();
+      seekByTen(e.clientX < rect.left + rect.width / 2 ? "left" : "right");
+    });
+    box.addEventListener("touchend", e => {
+      if (!root().classList.contains("np-video-expanded") || e.changedTouches.length !== 1) return;
+      if (e.target.closest("button")) return;
+      const touch = e.changedTouches[0];
+      const rect = box.getBoundingClientRect();
+      const side = touch.clientX < rect.left + rect.width / 2 ? "left" : "right";
+      const now = Date.now();
+      if (now - lastTapAt < 300 && lastTapSide === side) {
+        e.preventDefault();
+        seekByTen(side);
+        lastTapAt = 0; lastTapSide = "";
+      } else {
+        lastTapAt = now; lastTapSide = side;
+      }
+    }, { passive: false });
     captions.title = "Subtitrlarni yoqish / o‘chirish";
     if (s.lyrics) getLyrics(s).then(data => {
       if (player.current?.id !== s.id) return;
