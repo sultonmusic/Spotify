@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T13:33:56Z",
+ "updatedAt": "2026-12-12T14:28:20Z",
  "count": 3217,
  "site": {
   "admins": [
@@ -8467,7 +8467,22 @@
    "albums": 15,
    "ytPhotoChecked": "2026-11-30T12:23:06Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCm-wsxhI_OOhg4O1TwDJ98A"
+   "youtubeMusic": "https://music.youtube.com/channel/UCm-wsxhI_OOhg4O1TwDJ98A",
+   "bioChecked": "2026-12-12T14:25:07Z",
+   "bio": {
+    "en": "NSYNC was an American vocal group and pop boy band formed by Chris Kirkpatrick in Orlando, Florida, in 1995 and launched in Germany by BMG Ariola Munich. The group consisted of Kirkpatrick, JC Chasez, Joey Fatone, Justin Timberlake, and Lance Bass. Their debut album NSYNC was successfully released in European countries in 1997 and later entered the American market with the single \"I Want You Back\".",
+    "ru": "NSYNC — американский бой-бэнд, образованный в городе Орландо, штат Флорида, в 1995 году. В него входили: Джастин Тимберлейк, Джей Си Шазе, Крис Киркпатрик, Джоуи Фатон и Лэнс Басс. Их одноимённый дебютный альбом был успешно выпущен в европейских странах в 1997 году, а позже дебютировал на американском рынке с синглом «I Want You Back».",
+    "uz": "NSYNC AQShda tashkil topgan musiqa guruhidir. Ushbu guruh 1995-yil AQShning Florida shtatidagi Orlando shahrida tashkil topgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/NSYNC",
+    "ru": "https://ru.wikipedia.org/wiki/NSYNC",
+    "uz": "https://uz.wikipedia.org/wiki/NSYNC"
+   },
+   "desc": {
+    "en": "American boy band",
+    "ru": "американский бой-бэнд"
+   }
   },
   "Party Tyme": {
    "aliases": [],
@@ -8494,7 +8509,24 @@
    "albums": 66,
    "ytPhotoChecked": "2026-11-30T12:23:08Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCl7iFb9YK6ij2JPn7wUCqtg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCl7iFb9YK6ij2JPn7wUCqtg",
+   "bioChecked": "2026-12-12T14:25:11Z",
+   "bio": {
+    "en": "Gloria María Milagrosa Estefan is a Cuban-American singer, songwriter, actress, and businesswoman. Estefan is a five-time Grammy Award winner and a Presidential Medal of Freedom recipient, and has been named one of the Top 100 greatest artists of all time by both VH1 and Billboard. Estefan's record sales exceed 100 million worldwide, making her one of the best-selling music artists of all time.",
+    "ru": "Гло́рия Эсте́фан — американская певица и автор песен кубинского происхождения. Продав свыше 100 миллионов своих записей и выиграв пять наград «Грэмми», Эстефан претендует на титул королевы латиноамериканской поп-музыки.",
+    "uz": "Gloria Maria Milagrosa Estefan - kubalik amerikalik qo'shiqchi, qo'shiq muallifi, aktrisa va ishbilarmon ayol. Estefan besh karra Grammy mukofoti sovrindori va Prezidentning Ozodlik medali sohibi bo‘lib, VH1 va Billboard tomonidan barcha davrlarning eng zo‘r 100 ta rassomidan biri deb topilgan. Estefanning rekord sotuvi butun dunyo bo'ylab 100 milliondan oshib, uni barcha davrlarning eng ko'p sotilgan musiqa san'atkorlaridan biriga aylantiradi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Gloria_Estefan",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%AD%D1%81%D1%82%D0%B5%D1%84%D0%B0%D0%BD%2C_%D0%93%D0%BB%D0%BE%D1%80%D0%B8%D1%8F"
+   },
+   "desc": {
+    "en": "Cuban-American singer and songwriter (born 1957)",
+    "ru": "американская певица и автор песен кубинского происхождения"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "DJ Frank E": {
    "aliases": [],
@@ -8509,7 +8541,24 @@
    "albums": 1,
    "ytPhotoChecked": "2026-12-07T15:33:00Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCs2djNrWbKeTmmoaNp1wkLQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCs2djNrWbKeTmmoaNp1wkLQ",
+   "bioChecked": "2026-12-12T14:25:14Z",
+   "bio": {
+    "en": "Justin Scott Franks, known professionally as DJ Frank E, is an American DJ and music producer from Denver, Colorado.",
+    "ru": "Джастин Скотт Фрэнкс, более известный как DJ Frank E, — американский диджей и музыкальный продюсер из Денвера, штат Колорадо.",
+    "uz": "Professional ravishda DJ Frank E nomi bilan tanilgan Justin Scott Franks, Kolorado shtatining Denver shahridan kelgan amerikalik DJ va musiqa prodyuseri."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/DJ_Frank_E",
+    "ru": "https://ru.wikipedia.org/wiki/DJ_Frank_E"
+   },
+   "desc": {
+    "en": "American DJ, record producer, and songwriter from Colorado",
+    "ru": "американский диджей, продюсер и автор песен"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Wisin": {
    "aliases": [],
@@ -15618,7 +15667,8 @@
   "FJ channel AKA fujoshijanuary": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:42Z"
+   "ytPhotoChecked": "2026-12-10T04:46:42Z",
+   "checked": "2026-12-12T14:24:59Z"
   },
   "Monica": {
    "aliases": [],
@@ -15627,7 +15677,8 @@
    "image": "library/artists/monica-yt.jpg",
    "color": "#830c1b",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCUnkCfh0kAFNIDpZ9WwAitA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCUnkCfh0kAFNIDpZ9WwAitA",
+   "checked": "2026-12-12T14:25:00Z"
   },
   "Vega Orgel": {
    "aliases": [],
@@ -15636,17 +15687,20 @@
    "image": "library/artists/vega-orgel-yt.jpg",
    "color": "#4488bb",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCKz0UKYudGAA7zpbHLWmphg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCKz0UKYudGAA7zpbHLWmphg",
+   "checked": "2026-12-12T14:25:01Z"
   },
   "fuyuka hiiragi": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:43Z"
+   "ytPhotoChecked": "2026-12-10T04:46:43Z",
+   "checked": "2026-12-12T14:25:02Z"
   },
   "Ahmad Izzat": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T04:46:43Z"
+   "ytPhotoChecked": "2026-12-10T04:46:43Z",
+   "checked": "2026-12-12T14:25:03Z"
   },
   "JAPAN": {
    "aliases": [],
@@ -15667,12 +15721,17 @@
   },
   "X Japan": {
    "aliases": [],
-   "verified": false,
+   "verified": true,
    "ytPhotoChecked": "2026-12-03T18:18:54Z",
    "image": "library/artists/x-japan-yt.jpg",
    "color": "#253069",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCBqNtvs0HJBBiroJZUCj5bA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCBqNtvs0HJBBiroJZUCj5bA",
+   "checked": "2026-12-12T14:25:04Z",
+   "verifiedAt": "2026-12-12T14:25:05Z",
+   "deezerId": 969,
+   "deezer": "https://www.deezer.com/artist/969",
+   "fans": 36279
   },
   "YOSHIKI": {
    "aliases": [
