@@ -186,7 +186,7 @@ function artwork(s) {
     });
     box.addEventListener("touchend", e => {
       if (!root().classList.contains("np-video-expanded") || e.changedTouches.length !== 1) return;
-      if (e.target.closest("button")) return;
+      if (e.target.closest("button") || box.dataset.swiping === "1") return;
       const touch = e.changedTouches[0];
       const rect = box.getBoundingClientRect();
       const side = touch.clientX < rect.left + rect.width / 2 ? "left" : "right";
@@ -213,12 +213,52 @@ function artwork(s) {
       captions.title = "Bu qo‘shiq uchun sinxron subtitr mavjud emas";
       captions.classList.add("unavailable");
     }
-    let touchY = null;
-    box.addEventListener("touchstart", e => { if (root().classList.contains("np-video-expanded") && e.touches.length === 1) touchY = e.touches[0].clientY; }, { passive: true });
-    box.addEventListener("touchend", e => {
+    let touchY = null, touchX = null, dragY = 0;
+    const finishDrag = () => {
+      box.dataset.swiping = "0";
+      box.style.removeProperty("--video-drag-y");
+      box.classList.remove("video-dragging");
+      dragY = 0;
+    };
+    box.addEventListener("touchstart", e => {
+      if (root().classList.contains("np-video-expanded") && e.touches.length === 1 && !e.target.closest("button")) {
+        touchY = e.touches[0].clientY; touchX = e.touches[0].clientX; dragY = 0;
+      }
+    }, { passive: true });
+    box.addEventListener("touchmove", e => {
+      if (touchY == null || !root().classList.contains("np-video-expanded") || e.touches.length !== 1) return;
+      const dy = e.touches[0].clientY - touchY, dx = e.touches[0].clientX - touchX;
+      if (dy > 8 && Math.abs(dy) > Math.abs(dx)) {
+        box.dataset.swiping = "1";
+        dragY = Math.max(0, dy);
+        box.classList.add("video-dragging");
+        box.style.setProperty("--video-drag-y", `${dragY}px`);
+      }
+    }, { passive: true });
+    box.addEventListener("touchend", () => {
       if (touchY == null) return;
-      const delta = e.changedTouches[0].clientY - touchY; touchY = null;
-      if (root().classList.contains("np-video-expanded") && delta > 90) toggleVideoFullscreen(box, s);
+      const shouldClose = dragY > Math.min(140, window.innerHeight * 0.18);
+      touchY = null; touchX = null;
+      if (shouldClose) {
+        box.classList.remove("video-dragging");
+        box.classList.add("video-dismissing");
+        box.style.setProperty("--video-drag-y", "100vh");
+        box.style.opacity = "0";
+        setTimeout(() => {
+          box.style.removeProperty("opacity");
+          box.style.removeProperty("--video-drag-y");
+          box.classList.remove("video-dismissing");
+          box.dataset.swiping = "0";
+          toggleVideoFullscreen(box, s);
+        }, 220);
+      } else {
+        box.classList.remove("video-dragging");
+        box.classList.add("video-snap-back");
+        box.style.removeProperty("--video-drag-y");
+        setTimeout(() => box.classList.remove("video-snap-back"), 240);
+        box.dataset.swiping = "0";
+      }
+      dragY = 0;
     }, { passive: true });
   }
   return box;
