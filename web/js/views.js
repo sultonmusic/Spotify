@@ -607,6 +607,11 @@ export function viewLibrary(tab = "favs") {
   const tabs = [["favs", t("lib.favs")], ["playlists", t("lib.playlists")], ["songs", t("lib.songs")], ["artists", t("lib.artists")], ["stats", t("lib.stats")]];
   v.append(h("div", { class: "lib-tabs" }, h("div", { class: "chips" },
     tabs.map(([k, label]) => h("button", { class: `chip${k === tab ? " active" : ""}`, onclick: () => location.replace(`#/library/${k}`) }, label)))));
+  const createPlaylistButton = h("button", { class: "btn accent", style: { margin: "12px 0 16px", width: "100%" }, onclick: () => {
+    const name = prompt(t("playlist.namePrompt"));
+    if (name?.trim()) { const p = createPlaylist(name); if (p) { toast(t("playlist.created")); go(`playlist/${p.id}`); } }
+  } }, "+ " + t("playlist.create"));
+  v.append(createPlaylistButton);
 
   if (tab === "favs") {
     const favs = favSongs();
@@ -620,11 +625,7 @@ export function viewLibrary(tab = "favs") {
     }
   } else if (tab === "playlists") {
     const lists = playlists();
-    const create = h("button", { class: "btn accent", onclick: () => {
-      const name = prompt(t("playlist.namePrompt"));
-      if (name?.trim()) { const p = createPlaylist(name); if (p) { toast(t("playlist.created")); rerender(); } }
-    } }, "+ " + t("playlist.create"));
-    v.append(h("div", { class: "lib-toolbar" }, h("span", null, t("playlist.count", { n: lists.length })), create));
+    v.append(h("div", { class: "lib-toolbar" }, h("span", null, t("playlist.count", { n: lists.length }))));
     if (!lists.length) v.append(h("div", { class: "empty" }, h("div", { class: "big-ico", html: icon("library", 64) }),
       h("h3", null, t("playlist.emptyTitle")), h("p", null, t("playlist.emptyDesc"))));
     else v.append(h("div", { class: "tracks" }, lists.map((p) => link("playlist/" + p.id, { class: "row" },
