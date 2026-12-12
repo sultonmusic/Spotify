@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T19:01:18Z",
+ "updatedAt": "2026-12-12T19:10:48Z",
  "count": 3217,
  "site": {
   "admins": [
@@ -8672,7 +8672,22 @@
    "albums": 122,
    "ytPhotoChecked": "2026-11-30T12:23:13Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC4IAZ3dowcXyvVYBx4hucSQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UC4IAZ3dowcXyvVYBx4hucSQ",
+   "bioChecked": "2026-12-12T19:07:37Z",
+   "bio": {
+    "en": "Dwayne Michael Carter Jr., known professionally as Lil Wayne, is an American rapper, singer, songwriter, and record executive. He is often regarded as one of the most influential hip-hop artists of his generation, as well as one of the greatest rappers of all time. Born and raised in New Orleans, he was discovered by hometown rapper Birdman in 1993 and signed with his record label, Cash Money Records, at age 11. He emerged as the label's flagship artist until his departure in 2018.",
+    "ru": "Lil Wayne — американский рэпер из Нового Орлеана, Луизиана. Считается одним из самых влиятельных хип-хоп-исполнителей своего поколения, а также одним из величайших рэперов всех времен, является одним из самых продаваемых музыкантов в истории.",
+    "uz": "Dwayne Michael Carter Jr. Lil Wayne taxallusi bilan tanilgan amerikalik reperdir."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Lil_Wayne",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BB_%D0%A3%D1%8D%D0%B9%D0%BD",
+    "uz": "https://uz.wikipedia.org/wiki/Lil_Wayne"
+   },
+   "desc": {
+    "en": "American rapper (born 1982)",
+    "ru": "американский хип-хоп-исполнитель"
+   }
   },
   "Kesha": {
    "aliases": [],
@@ -8686,7 +8701,23 @@
    "color": "#9f7360",
    "ytPhotoChecked": "2026-11-30T12:23:15Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC4dTCL_is1o-dQLksanXmRg"
+   "youtubeMusic": "https://music.youtube.com/channel/UC4dTCL_is1o-dQLksanXmRg",
+   "bioChecked": "2026-12-12T19:07:39Z",
+   "bio": {
+    "en": "Kesha Rose Sebert, stylized as Ke$ha until 2014, is an American singer, songwriter, and rapper. She has attained two number-one albums on the US Billboard 200 to date, with Animal (2010) and Rainbow (2017), and the top-ten records Warrior (2012) and High Road (2020). She has also attained ten top-ten singles and three number ones on the US Billboard Hot 100, including \"Tik Tok\", \"We R Who We R\", \"Timber\" with Pitbull, \"Die Young\", \"Till The World Ends\" with Nicki Minaj and Britney Spears, \"Your Love Is My Drug\", \"Blow\", \"Blah Blah Blah\" and \"My First Kiss\" with 3OH!3, and \"Take It Off\".",
+    "ru": "Ке́ша Ро́уз Се́берт, более известная мононимно как Ке́ша — американская певица, рэпер, автор и композитор песен и музыкальный продюсер. Кеша родилась в семье певицы, что сподвигло её начать музыкальную карьеру, и в 17 лет она познакомилась с музыкальными продюсерами Максом Мартином и Лукашем Готтвальдом, после чего последний стал её продюсером.",
+    "uz": "Kesha Rose Sebert amerikalik qoʻshiqchi va qoʻshiqnavisdir. 2005-yili 18 yoshida Kesha Kemosabe Records studiyasi bilan shartnoma imzoladi. 2009-yilda u amerikalik rapper Flo Rida bilan birgalikda ijro etgan „Right Round“ ashulasi ortidan shuhrat qozondi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Kesha",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D1%88%D0%B0_(%D0%BF%D0%B5%D0%B2%D0%B8%D1%86%D0%B0)",
+    "uz": "https://uz.wikipedia.org/wiki/Kesha"
+   },
+   "desc": {
+    "en": "American singer and rapper (born 1987)",
+    "ru": "американская певица, рэпер и автор песен",
+    "uz": "amerikalik qoʻshiqchi va qoʻshiqnavis"
+   }
   },
   "Ke$ha": {
    "aliases": [],
@@ -8699,7 +8730,23 @@
    "verifiedAt": "2026-11-30T09:42:02Z",
    "fans": 4199497,
    "albums": 73,
-   "ytPhotoChecked": "2026-12-07T15:33:01Z"
+   "ytPhotoChecked": "2026-12-07T15:33:01Z",
+   "bioChecked": "2026-12-12T19:07:41Z",
+   "bio": {
+    "en": "Kesha Rose Sebert, stylized as Ke$ha until 2014, is an American singer, songwriter, and rapper. She has attained two number-one albums on the US Billboard 200 to date, with Animal (2010) and Rainbow (2017), and the top-ten records Warrior (2012) and High Road (2020). She has also attained ten top-ten singles and three number ones on the US Billboard Hot 100, including \"Tik Tok\", \"We R Who We R\", \"Timber\" with Pitbull, \"Die Young\", \"Till The World Ends\" with Nicki Minaj and Britney Spears, \"Your Love Is My Drug\", \"Blow\", \"Blah Blah Blah\" and \"My First Kiss\" with 3OH!3, and \"Take It Off\".",
+    "ru": "Ке́ша Ро́уз Се́берт, более известная мононимно как Ке́ша — американская певица, рэпер, автор и композитор песен и музыкальный продюсер. Кеша родилась в семье певицы, что сподвигло её начать музыкальную карьеру, и в 17 лет она познакомилась с музыкальными продюсерами Максом Мартином и Лукашем Готтвальдом, после чего последний стал её продюсером.",
+    "uz": "Kesha Rose Sebert amerikalik qoʻshiqchi va qoʻshiqnavisdir. 2005-yili 18 yoshida Kesha Kemosabe Records studiyasi bilan shartnoma imzoladi. 2009-yilda u amerikalik rapper Flo Rida bilan birgalikda ijro etgan „Right Round“ ashulasi ortidan shuhrat qozondi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Kesha",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D1%88%D0%B0_(%D0%BF%D0%B5%D0%B2%D0%B8%D1%86%D0%B0)",
+    "uz": "https://uz.wikipedia.org/wiki/Kesha"
+   },
+   "desc": {
+    "en": "American singer and rapper (born 1987)",
+    "ru": "американская певица, рэпер и автор песен",
+    "uz": "amerikalik qoʻshiqchi va qoʻshiqnavis"
+   }
   },
   "Chris Brown": {
    "aliases": [],
@@ -16138,7 +16185,8 @@
   "Radio Italia - Solo musica Italiana": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:05Z"
+   "ytPhotoChecked": "2026-12-10T20:23:05Z",
+   "checked": "2026-12-12T19:07:30Z"
   },
   "Vitaa": {
    "aliases": [],
@@ -16192,7 +16240,8 @@
    "image": "library/artists/gims-yt.jpg",
    "color": "#545257",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCanUjmTDohFr8OMpfk5xWBQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCanUjmTDohFr8OMpfk5xWBQ",
+   "checked": "2026-12-12T19:07:30Z"
   },
   "JUL": {
    "aliases": [
@@ -16263,7 +16312,8 @@
   "Marie Petitjean": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:07Z"
+   "ytPhotoChecked": "2026-12-10T20:23:07Z",
+   "checked": "2026-12-12T19:07:31Z"
   },
   "Alizée": {
    "aliases": [],
@@ -16353,12 +16403,14 @@
   "MrBrightWave": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:08Z"
+   "ytPhotoChecked": "2026-12-10T20:23:08Z",
+   "checked": "2026-12-12T19:07:32Z"
   },
   "Rysiek18": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:08Z"
+   "ytPhotoChecked": "2026-12-10T20:23:08Z",
+   "checked": "2026-12-12T19:07:33Z"
   },
   "Chris Rea": {
    "aliases": [],
@@ -16546,7 +16598,8 @@
   "satakieli.vladimir": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:09Z"
+   "ytPhotoChecked": "2026-12-10T20:23:09Z",
+   "checked": "2026-12-12T19:07:33Z"
   },
   "Priwieriedliwyj": {
    "aliases": [],
