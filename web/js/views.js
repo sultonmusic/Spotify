@@ -704,11 +704,11 @@ function collectionView({ kicker, title, songs, artEl, desc, color, context, rou
   const hero = collectionHero({ kicker, title, artEl, desc, color, round, meta: metaLine(songs, extraMeta) });
   hero.style.marginTop = "-58px";
   v.append(hero);
+  v.append(collectionActions(songs, context, extraActions));
   if (!songs.length) {
     v.append(h("div", { class: "empty" }, h("h3", null, t("collection.empty"))));
     return v;
   }
-  v.append(collectionActions(songs, context, extraActions));
   v.append(trackList(songs, context, { numbered: context.type !== "liked", playlistId }));
   return v;
 }
