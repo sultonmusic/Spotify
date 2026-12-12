@@ -635,6 +635,25 @@ button.verified-kicker { padding: 0; background: none; border: 0; color: inherit
 .np-video-expanded .np-video-subtitle { display: block; }
 .np-video-expanded { overflow: hidden; }
 
+/* Minimal overlay controls in landscape video mode */
+.np-video-expanded .np-video-exit {
+  display: inline-flex; left: max(18px, env(safe-area-inset-left)); right: auto;
+  top: max(14px, env(safe-area-inset-top)); width: auto; height: auto; padding: 0;
+  border: 0; border-radius: 0; background: transparent; backdrop-filter: none;
+  color: #fff; font-size: 42px; line-height: 1; font-weight: 400; transform: none;
+  text-shadow: 0 1px 5px rgba(0,0,0,.45);
+}
+.np-video-expanded .np-video-captions {
+  display: inline-flex; left: auto; right: max(22px, env(safe-area-inset-right));
+  top: max(20px, env(safe-area-inset-top)); bottom: auto; min-width: 0; width: auto; height: auto;
+  padding: 0; border: 0; border-radius: 0; background: transparent; backdrop-filter: none;
+  color: #fff; font-size: 18px; line-height: 1; font-weight: 700;
+  text-shadow: 0 1px 5px rgba(0,0,0,.55);
+}
+.np-video-expanded .np-video-captions.off { opacity: .5; }
+.np-video-expanded .np-video-captions.unavailable { opacity: .35; }
+
+
 
 /* ---------- DJ ---------- */
 .app-banner { position: relative; display: flex; align-items: center; gap: 12px; margin: 0 16px 16px; padding: 10px 10px 10px 12px; border-radius: 12px; background: rgba(255,255,255,.08); box-shadow: inset 0 0 0 1px rgba(255,255,255,.08); }
