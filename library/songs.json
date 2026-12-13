@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T21:08:53Z",
+ "updatedAt": "2026-12-13T08:02:19Z",
  "count": 3217,
  "site": {
   "admins": [
@@ -9426,7 +9426,23 @@
    "albums": 15,
    "ytPhotoChecked": "2026-11-30T12:23:44Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCx99x_CxsKt_z_qS4CoSRiA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCx99x_CxsKt_z_qS4CoSRiA",
+   "bioChecked": "2026-12-13T07:59:07Z",
+   "bio": {
+    "en": "UGK was an American hip-hop duo from Port Arthur, Texas, formed in 1987 by Mitchell \"Big Mitch\" Queen and Chad \"Pimp C\" Butler. Big Mitch later left the group to pursue a football career, and was replaced with Bernard \"Bun B\" Freeman, although Mitch remained a frequent collaborator of the duo.",
+    "ru": "UGK — американский хип-хоп дуэт из Порт-Артура, штат Техас, образованный в 1987 году рэперами Pimp C и Bun B. Они выпустили свой первый альбом «Too Hard to Swallow» в 1992 году. За всё время существования группы они выпустили 6 альбомов. Pimp C основал UGK Records в конце 2005 года. 4 декабря 2007 года Pimp С скончался в своём гостиничном номере.",
+    "uz": "UGK 1987 yilda Mitchell \"Big Mitch\" Queen va Chad \"Pimp C\" Butler tomonidan tashkil etilgan Port Artur (Texas) amerikalik xip-xop dueti edi. Keyinchalik Big Mitch futbolchilik faoliyatini davom ettirish uchun guruhni tark etdi va uning o'rniga Bernard \"Bun B\" Friman keldi, garchi Mitch duetning tez-tez hamkori bo'lib qoldi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/UGK",
+    "ru": "https://ru.wikipedia.org/wiki/UGK"
+   },
+   "desc": {
+    "en": "American hip-hop duo"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Super Hot All-Stars": {
    "aliases": [],
@@ -9461,7 +9477,23 @@
    "albums": 1,
    "ytPhotoChecked": "2026-11-30T12:23:47Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCXO4Tn7YKDB15nOumLTacxg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCXO4Tn7YKDB15nOumLTacxg",
+   "bioChecked": "2026-12-13T07:59:10Z",
+   "bio": {
+    "en": "Kacy Anne Hill is an American singer-songwriter, record producer, and former model. She is best known for her guest appearance on Travis Scott's 2015 single \"90210\", which received quadruple platinum certification by the Recording Industry Association of America (RIAA).",
+    "uz": "Keysi Anne Xill - amerikalik qo'shiqchi-qo'shiq muallifi, prodyuser va sobiq model. U Travis Skottning 2015 yildagi \"90210\" singlida mehmon sifatida tanilgan, u Amerika Yozuv sanoati assotsiatsiyasi (RIAA) tomonidan to'rt karra platina sertifikatini olgan.",
+    "ru": "Кейси Энн Хилл — американская певица и автор песен, продюсер и бывшая модель. Она наиболее известна своим появлением в качестве гостя на сингле Трэвиса Скотта «90210» 2015 года, который получил четырехкратный платиновый сертификат Американской ассоциации звукозаписывающей индустрии (RIAA)."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Kacy_Hill"
+   },
+   "desc": {
+    "en": "American singer-songwriter and model (born 1994)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Swae Lee": {
    "aliases": [],
@@ -9476,7 +9508,24 @@
    "albums": 30,
    "ytPhotoChecked": "2026-11-30T12:23:48Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCOrhSH-BVuBUAKk_rWRJFqQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCOrhSH-BVuBUAKk_rWRJFqQ",
+   "bioChecked": "2026-12-13T07:59:13Z",
+   "bio": {
+    "en": "Khalif Malik Ibn Shaman Brown, known professionally as Swae Lee, is an American rapper and singer from Inglewood, California. Known for his wide-ranged, reverb-heavy vocals and genre-blending, Lee is one half of the Mississippi-based hip-hop duo Rae Sremmurd, which he formed in 2010 with his older brother Slim Jxmmi.",
+    "ru": "Халиф Малик ибн Шаман Браун, известный по псевдониму Swae Lee — американский рэпер, певец и автор песен. Он является участником хип-хоп-дуэта Rae Sremmurd вместе со своим братом, выступающим под псевдонимом Slim Jxmmi. В 2017 году он поучаствовал на сингле «Unforgettable» French Montana, который вошел в тройку лидеров на Billboard Hot 100. Его дебютный студийный альбом, Swaecation был выпущен 4 мая 2018 года как часть издания из трех лонгплеев, которое также содержало студийные альбомы SR3MM Rae Sremmurd и Jxmtro Slim Jxmmi.",
+    "uz": "Xalif Malik Ibn Shaman Braun, professional ravishda Swae Li nomi bilan tanilgan, Kaliforniyaning Inglvud shahridan kelgan amerikalik reper va qo'shiqchi. Keng diapazonli, reverbga boy vokal va janr uyg'unligi bilan tanilgan Li Missisipi shtatida joylashgan Rae Sremmurd xip-xop duetining yarmi bo'lib, u 2010 yilda akasi Slim Jxmmi bilan tuzgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Swae_Lee",
+    "ru": "https://ru.wikipedia.org/wiki/Swae_Lee"
+   },
+   "desc": {
+    "en": "American rapper and singer (born 1993)",
+    "ru": "американский певец, рэпер и композитор"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "21 Savage": {
    "aliases": [],
