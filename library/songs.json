@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-13T08:02:19Z",
+ "updatedAt": "2026-12-13T23:47:41Z",
  "count": 3217,
  "site": {
   "admins": [
@@ -9540,7 +9540,24 @@
    "albums": 55,
    "ytPhotoChecked": "2026-11-30T12:23:49Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCoC_a7lWbj2v7rt4ujp4n2A"
+   "youtubeMusic": "https://music.youtube.com/channel/UCoC_a7lWbj2v7rt4ujp4n2A",
+   "bioChecked": "2026-12-13T23:44:29Z",
+   "bio": {
+    "en": "Shéyaa Bin Abraham-Joseph, known professionally as 21 Savage, is a rapper based in Atlanta, Georgia. Born in London and raised in the US, he began his recording career in 2013 and released three independent mixtapes to regional acclaim. His breakout project—the collaborative extended play (EP) with record producer Metro Boomin titled Savage Mode (2016)—peaked at number 23 on the Billboard 200. Its lead singles, \"X\" and \"No Heart\" both peaked within the top 40 of the Billboard Hot 100. Later that year, he saw further recognition for his guest appearance on Drake's single \"Sneakin'\".",
+    "ru": "21 Savage — американский рэпер, автор песен и музыкальный продюсер, проживающий в Атланте, Джорджия, США. Получил широкую известность после выпуска микстейпа The Slaughter Tape (2015) и мини-альбома Savage Mode (2016), совместно с Metro Boomin. Лауреат премии «Грэмми» за совместный с Джей Коулом трек «A Lot» в номинации «Лучшая рэп-песня».",
+    "uz": "Shéyaa Bin Abraham-Joseph, professional tarzda 21 Savage nomi bilan tanilgan, Atlanta, Jorjiya shahrida joylashgan reper. Londonda tug'ilgan va AQShda o'sgan, u 2013 yilda ovoz yozish karerasini boshlagan va mintaqaviy e'tirofga sazovor bo'lgan uchta mustaqil mixtapni chiqargan. Uning asosiy loyihasi - rekord prodyuser Metro Boomin bilan \"Savage Mode\" (2016) nomli hamkorlikdagi kengaytirilgan o'yin (EP) Billboard 200da 23-o'rinni egalladi. Uning etakchi singllari \"X\" va \"Yurak yo'q\" Billboard Hot 100 ning eng yaxshi 40 taligiga kirdi. O'sha yilning oxirida u Drakening \"Sneakin'\" singlida mehmon sifatida ishtirok etgani uchun yana bir e'tirofga sazovor bo'ldi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/21_Savage",
+    "ru": "https://ru.wikipedia.org/wiki/21_Savage"
+   },
+   "desc": {
+    "en": "Rapper (born 1992)",
+    "ru": "рэпер, автор песен и музыкальный продюсер"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Quavo": {
    "aliases": [],
@@ -9555,7 +9572,22 @@
    "albums": 92,
    "ytPhotoChecked": "2026-11-30T12:23:50Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC5IkSn-EFsUu3XANYklXc8g"
+   "youtubeMusic": "https://music.youtube.com/channel/UC5IkSn-EFsUu3XANYklXc8g",
+   "bioChecked": "2026-12-13T23:44:31Z",
+   "bio": {
+    "en": "Quavious Keyate Marshall, better known by his stage name Quavo, is an American rapper and record producer. He is the frontman of the hip-hop trio Migos. Formed with Takeoff and their mutual friend Offset in 2008, the group released four commercially successful studio albums before disbanding a year after Takeoff’s death in 2022, and reuniting in 2026.",
+    "ru": "Куэ́йвиус Кейа́те Ма́ршалл, более известный как Куэ́йво — американский рэпер, певец, автор песен и продюсер. Бывший участник хип-хоп-группы Migos, в состав которой также входили его племянник Takeoff и двоюродный брат Offset.",
+    "uz": "Quavious Keyate Marshall, professional sifatida Quavo nomi bilan tanilgan, amerikalik reper, qoʻshiqchi, qoʻshiq muallifi va prodyuser. U Migos xip-xop triosining asoschisi va hozirgi solisti sifatida tanilgan. Quavo shuningdek, FCF Glacier Boyz kompaniyasining qisman egasidir."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Quavo",
+    "ru": "https://ru.wikipedia.org/wiki/Quavo",
+    "uz": "https://uz.wikipedia.org/wiki/Quavo"
+   },
+   "desc": {
+    "en": "American rapper (born 1991)",
+    "ru": "американский рэпер"
+   }
   },
   "Young Thug": {
    "aliases": [],
@@ -9570,7 +9602,24 @@
    "albums": 144,
    "ytPhotoChecked": "2026-11-30T12:23:51Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCm6WwhIkHJFRGQd7ttnr9lQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCm6WwhIkHJFRGQd7ttnr9lQ",
+   "bioChecked": "2026-12-13T23:44:35Z",
+   "bio": {
+    "en": "Jeffery Lamar Williams II, known professionally as Young Thug, is an American rapper and singer-songwriter. Known for his eccentric vocal style and fashion, he is considered an influential figure in modern hip-hop and trap music, and a popularizer of the mumble rap microgenre. Williams began his musical career in 2011, releasing a series of mixtapes beginning with I Came from Nothing. In 2013, he signed with fellow Atlanta rapper Gucci Mane's 1017 Records and gained further attention for his debut mixtape with the label, 1017 Thug, released in February of that year.",
+    "ru": "Young Thug — американский рэпер, певец и автор песен. Известный своим эксцентричным стилем вокала и отношением к моде, первое внимание к себе он привлёк совместными работами с такими рэперами, как Рич Хоуми Куан, Бёрдман и Гуччи Мейн. В самом начале Янг Таг выпустил серию инди-микстейпов, первый из которых — I Came from Nothing 2011 года. В 2013-м он заключил контракт с 1017 Records Гуччи Мейна и выпустил свой дебютный микстейп на лейбле, получивший название 1017 Thug и положительные отзывы критиков.",
+    "uz": "Jyefferi Lamar Uilyams II, professional ravishda \"Young Thug\" nomi bilan tanilgan, amerikalik reper va qo'shiqchi-qo'shiq muallifi. O'zining ekssentrik vokal uslubi va modasi bilan tanilgan, u zamonaviy xip-xop va trap musiqasining nufuzli vakili va mumbl rap mikrojanrini ommalashtiruvchi hisoblanadi. Uilyams o'zining musiqiy karerasini 2011 yilda boshlagan va \"Men hech narsadan kelganman\" bilan boshlangan bir qator mixtaplarni chiqargan. 2013-yilda u atlantalik reper Gucci Manening 1017 Records albomi bilan shartnoma tuzdi va shu yilning fevral oyida chiqarilgan 1017 Thug yorlig'i bilan debyut mikstaypiga ko'proq e'tibor qaratdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Young_Thug",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BD%D0%B3_%D0%A2%D0%B0%D0%B3"
+   },
+   "desc": {
+    "en": "American rapper (born 1991)",
+    "ru": "американский рэпер"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Doja Cat": {
    "aliases": [],
