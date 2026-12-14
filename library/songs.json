@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-13T23:47:41Z",
+ "updatedAt": "2026-12-14T11:07:34Z",
  "count": 3217,
  "site": {
   "admins": [
@@ -9636,7 +9636,23 @@
    "albums": 56,
    "ytPhotoChecked": "2026-11-30T12:23:53Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCwgX_dLqGYna_7Fm8ecf4Ng"
+   "youtubeMusic": "https://music.youtube.com/channel/UCwgX_dLqGYna_7Fm8ecf4Ng",
+   "bioChecked": "2026-12-14T11:04:24Z",
+   "bio": {
+    "en": "Amala Ratna Zandile Dlamini, known professionally as Doja Cat, is an American rapper and singer-songwriter. Regarded as the \"Queen of Pop-Rap\", she is known for her musical versatility, live performance skills and humorous internet presence. Billboard named her \"one of the world's biggest pop stars\" and \"one of the defining pop stars of this era\", and Time listed her as one of the world's most influential people in 2023.",
+    "ru": "Амала Ратна Зандиле Дламини, более известна как Doja Cat , — американская рэперша, певица, автор песен, продюсер. Стала известна благодаря песне «Mooo!» 2018 года, которая стала вирусной на YouTube и попала в списки лучших видео года. В 2018 году свет увидел её дебютный студийный альбом Amala.",
+    "uz": "Amala Ratna Zandile Dlamini Doja Cat taxallusi ostida tanilgan amerikalik reper, qoʻshiqchi, qoʻshiqnavis va produserdir. Los Angelesda tugʻilib oʻsgan Doja Cat oʻsmirligida qoʻshiqlarini SoundCloud platformasiga joylashtirish orqali musiqadagi karyerasini boshladi. Uning „So High“ nomli ashulasi Kemosabe va RCA Records studiyalari eʼtiboriga tushadi. Buning ortidan Doja Cat ushbu studiyalar bilan shartnoma imzoladi, bu paytda u 17 yoshda edi. Keyinchalik, 2014-yilda ilk mini-albomi — Purrr!ni ommaga havola etdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Doja_Cat",
+    "ru": "https://ru.wikipedia.org/wiki/Doja_Cat",
+    "uz": "https://uz.wikipedia.org/wiki/Doja_Cat"
+   },
+   "desc": {
+    "en": "American rapper (born 1995)",
+    "ru": "американская рэпер, певица и автор",
+    "uz": "amerikalik rapper, qoʻshiqchi, qoʻshiqnavis va produserdir"
+   }
   },
   "Tyga": {
    "aliases": [],
@@ -9651,7 +9667,24 @@
    "albums": 166,
    "ytPhotoChecked": "2026-11-30T12:23:54Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC2-zLDHEP2rEkqwgutb2ctA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC2-zLDHEP2rEkqwgutb2ctA",
+   "bioChecked": "2026-12-14T11:04:28Z",
+   "bio": {
+    "en": "Micheal Ray Stevenson, known professionally as Tyga, is an American rapper, singer, and actor. He first signed with Decaydence Records to release his debut studio album No Introduction (2008), but came to mainstream recognition after signing with Lil Wayne's Young Money Entertainment, an imprint of Cash Money Records and Republic Records in 2008. His second album and major label debut, Careless World: Rise of the Last King (2012), peaked at number four on the Billboard 200 and received platinum certification by the Recording Industry Association of America (RIAA).",
+    "ru": "Майкл Рэй Нгуе́н-Сти́венсон, более известный под сценическим именем Tyga — американский рэпер и автор песен. После ряда независимых релизов Tyga подписал контракт с Young Money Entertainment, Cash Money Records и Republic Records в 2008 году. Его дебютный альбом Careless World: Rise of the Last King был выпущен в 2011 году. Вслед за успешным альбомом последовали Hotel California (2013) и Fan of a Fan: The Album (2015) записанный совместно с певцом Крисом Брауном.",
+    "uz": "Maykl Rey Stivenson, professional darajada Tyga nomi bilan tanilgan, amerikalik repper, qo'shiqchi va aktyor. U birinchi marta Decaydence Records bilan o'zining \"No Introduction\" (2008) debyut studiyaviy albomini chiqarish uchun imzolagan, lekin 2008 yilda Cash Money Records va Republic Records nashri bo'lgan Lil Wayne's Young Money Entertainment bilan imzolangandan so'ng asosiy e'tirofga sazovor bo'ldi. Uning ikkinchi albomi va asosiy yorlig'i debyuti \"Careless World: Rise of the Last King\" (2012) Billboard 200da to'rtinchi o'rinni egalladi va Amerika Yozuv Industriyasi Assotsiatsiyasi (RIAA) tomonidan platina sertifikatini oldi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Tyga",
+    "ru": "https://ru.wikipedia.org/wiki/Tyga"
+   },
+   "desc": {
+    "en": "American rapper (born 1989)",
+    "ru": "американский рэпер, певец и актёр из Калифорнии"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Jacques Berman Webster": {
    "aliases": [],
@@ -9680,7 +9713,23 @@
    "albums": 30,
    "ytPhotoChecked": "2026-11-30T12:23:57Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCkueKFdqTUAELYzbwxiUbxw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCkueKFdqTUAELYzbwxiUbxw",
+   "bioChecked": "2026-12-14T11:04:30Z",
+   "bio": {
+    "en": "Roseanne Park, known mononymously as Rosé (Korean: 로제), is a New Zealand and South Korean singer. Born in New Zealand and raised in Australia, Rosé moved to South Korea and signed with label YG Entertainment following a successful audition in 2012. She rose to prominence as a member of the South Korean girl group Blackpink, which debuted in August 2016 and became one of the best-selling girl groups of all time.",
+    "ru": "Роза́нна Пак или Пак Чхэён, более известная как Розэ́ , — новозеландская и южнокорейская певица и танцовщица. Является участницей южнокорейской гёрл-группы Blackpink, сформированной в 2016 году лейблом YG Entertainment. Как сольный артист с 2023 года подписана на The Black Label.",
+    "uz": "Roseanne Park — koreys-yangi zelandiyalik qoʻshiqchi va raqqosa. Yangi Zelandiyada tugʻilgan va Avstraliyada oʻsgan ROSÉ 2012-yilda muvaffaqiyatli tinglovdan soʻng Janubiy Koreyaning YG Entertainment leybl bilan shartnoma tuzdi va 2016-yil avgust oyida BLACKPINK qizlar guruhi aʼzosi sifatida debyut qilishdan oldin toʻrt yil davomida taʼlim oldi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Ros%C3%A9_(singer)",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D1%8D",
+    "uz": "https://uz.wikipedia.org/wiki/Ros%C3%A9"
+   },
+   "desc": {
+    "en": "New Zealand and South Korean singer (born 1997)",
+    "ru": "новозеландская и южнокорейская певица и танцовщица",
+    "uz": "Janubiy Koreyalik qo'shiqchi va raqqosa (BLACKPINK a'zosi)"
+   }
   },
   "BLACKPINK": {
    "aliases": [],
