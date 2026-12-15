@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T11:07:34Z",
+ "updatedAt": "2026-12-15T08:39:58Z",
  "count": 3217,
  "site": {
   "admins": [
@@ -8199,7 +8199,7 @@
    "aliases": [],
    "verified": false,
    "checked": "2026-11-30T12:22:46Z",
-   "ytPhotoChecked": "2026-12-07T15:32:59Z"
+   "ytPhotoChecked": "2026-12-15T08:35:57Z"
   },
   "Mavis Staples": {
    "aliases": [],
@@ -8730,7 +8730,7 @@
    "verifiedAt": "2026-11-30T09:42:02Z",
    "fans": 4199497,
    "albums": 73,
-   "ytPhotoChecked": "2026-12-07T15:33:01Z",
+   "ytPhotoChecked": "2026-12-15T08:35:58Z",
    "bioChecked": "2026-12-12T19:07:41Z",
    "bio": {
     "en": "Kesha Rose Sebert, stylized as Ke$ha until 2014, is an American singer, songwriter, and rapper. She has attained two number-one albums on the US Billboard 200 to date, with Animal (2010) and Rainbow (2017), and the top-ten records Warrior (2012) and High Road (2020). She has also attained ten top-ten singles and three number ones on the US Billboard Hot 100, including \"Tik Tok\", \"We R Who We R\", \"Timber\" with Pitbull, \"Die Young\", \"Till The World Ends\" with Nicki Minaj and Britney Spears, \"Your Love Is My Drug\", \"Blow\", \"Blah Blah Blah\" and \"My First Kiss\" with 3OH!3, and \"Take It Off\".",
@@ -8941,7 +8941,7 @@
    "verifiedAt": "2026-11-30T10:15:28Z",
    "fans": 27132,
    "albums": 49,
-   "ytPhotoChecked": "2026-12-07T15:33:02Z",
+   "ytPhotoChecked": "2026-12-15T08:35:58Z",
    "bioChecked": "2026-12-12T20:24:42Z",
    "bio": {
     "ru": "Outlawz — американская рэп-группа из Нью-Йорка и Нью-Джерси, основанная Тупаком Шакуром в конце 1995 года после его выхода из тюрьмы. Стали известными после выпуска клипа на песню «Hit 'Em Up».",
@@ -9219,7 +9219,7 @@
    "checked": "2026-11-30T10:25:35Z",
    "verifiedAt": "2026-11-30T10:25:35Z",
    "fans": 169,
-   "ytPhotoChecked": "2026-12-07T15:33:03Z",
+   "ytPhotoChecked": "2026-12-15T08:35:59Z",
    "bioChecked": "2026-12-12T20:56:27Z",
    "bio": {
     "en": "Charles Kent Wilson, also known as Uncle Charlie, is an American singer, songwriter, and record producer who served as lead vocalist for the Gap Band from its 1967 formation until its 2010 disbandment. As a solo act, Wilson has been nominated for 13 Grammy Awards and 11 NAACP Image Awards, received a 2009 Soul Train Icon Award, and was a recipient of a BMI Icon Award in 2005. In 2009 and 2020, he was named Billboard magazine's No. 1 Adult R&B Artist, and his song \"There Goes My Baby\" was named the No. 1 Urban Adult Song for 2009 in Billboard.",
@@ -9689,13 +9689,13 @@
   "Jacques Berman Webster": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-07T15:33:04Z",
+   "ytPhotoChecked": "2026-12-15T08:36:00Z",
    "checked": "2026-11-30T13:26:34Z"
   },
   "RookieSubs": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-07T15:33:04Z",
+   "ytPhotoChecked": "2026-12-15T08:36:00Z",
    "checked": "2026-11-30T13:26:35Z"
   },
   "December Rose": {
@@ -9746,7 +9746,23 @@
    "albums": 21,
    "ytPhotoChecked": "2026-11-30T12:23:58Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCkbbMCA40i18i7UdjayMPAg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCkbbMCA40i18i7UdjayMPAg",
+   "bioChecked": "2026-12-15T08:36:52Z",
+   "bio": {
+    "ru": "Blackpink — южнокорейская гёрл-группа, сформированная в 2016 году компанией YG Entertainment. Коллектив состоит из четырёх участниц: Джису, Дженни, Розэ и Ли́сы. Дебют состоялся 8 августа 2016 года с сингл-альбомом Square One.",
+    "en": "Blackpink is a South Korean girl group formed by YG Entertainment. The group is composed of four members: Jisoo, Jennie, Rosé, and Lisa. Regarded by various publications as the \"biggest girl group in the world\", they are recognized as a leading force in the Korean Wave and an ambassador of the \"girl crush\" concept in K-pop, which explores themes of self-confidence and women's empowerment. They were the first girl group to receive South Korea's Okgwan (fourth-grade) Order of Cultural Merit for their contributions to Korean culture.",
+    "uz": "BLACKPINK - YG Entertainment tomonidan tashkil topgan Janubiy Koreyalik qizlar guruhi. Guruh a'zolari to'rt kishidan iborat: Jisoo, Jennie, Rosé va Lisa. BLACKPINK 2016-yil avgust oyida debyut qilgan va guruh \"Square One\" nomli ilk albomini chiqargan. Albomga kiritilgan \"Whistle\" va \"BOOMBAYAH\" nomli qo'shiqlari mos ravishda Gaon Digital Chart va 'Billboard World Digital Song Sales (AQSh) chartlarida birinchi pogʻonani egallagan."
+   },
+   "wiki": {
+    "ru": "https://ru.wikipedia.org/wiki/Blackpink",
+    "en": "https://en.wikipedia.org/wiki/Blackpink",
+    "uz": "https://uz.wikipedia.org/wiki/Blackpink"
+   },
+   "desc": {
+    "ru": "южнокорейская поп-группа",
+    "en": "South Korean girl group",
+    "uz": "Janubiy Koreya qizlar guruhi"
+   }
   },
   "PSY": {
    "aliases": [
@@ -9765,7 +9781,23 @@
    "albums": 14,
    "ytPhotoChecked": "2026-11-30T12:24:00Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC3gsgELlsob7AFi-mHOqNkg"
+   "youtubeMusic": "https://music.youtube.com/channel/UC3gsgELlsob7AFi-mHOqNkg",
+   "bioChecked": "2026-12-15T08:36:55Z",
+   "bio": {
+    "en": "Park Jae-sang, better known as Psy, is a South Korean singer, songwriter, and record producer. He has received numerous accolades, including an American Music Award, a World Music Award, and 10 MAMA Awards. He is the founder of the talent agency P Nation.",
+    "ru": "Пак Чэсан — южнокорейский исполнитель и автор песен, выступающий под псевдонимом Psy. Известен своими юмористическими видеоклипами и концертными выступлениями.",
+    "uz": "Psy, asl ismi Park Jae-Sang Janubiy Koreyalik rapper va pop-musiqachidir."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Psy",
+    "ru": "https://ru.wikipedia.org/wiki/Psy",
+    "uz": "https://uz.wikipedia.org/wiki/Psy"
+   },
+   "desc": {
+    "en": "South Korean singer (born 1977)",
+    "ru": "южнокорейский певец",
+    "uz": "Janubiy koreyalik xonanda"
+   }
   },
   "SUGA": {
    "aliases": [],
@@ -9780,7 +9812,23 @@
    "albums": 1,
    "ytPhotoChecked": "2026-11-30T12:24:01Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCSyrT2rUnVA2Wf1ZYR9YL3A"
+   "youtubeMusic": "https://music.youtube.com/channel/UCSyrT2rUnVA2Wf1ZYR9YL3A",
+   "bioChecked": "2026-12-15T08:36:56Z",
+   "bio": {
+    "en": "Min Yoon-gi, known professionally by his stage names Suga and Agust D, is a South Korean rapper, songwriter and record producer. He debuted as a member of the South Korean boy band BTS in June 2013 under Big Hit Entertainment. His first solo mixtape, Agust D, was released in 2016 and re-released in 2018 to digital download and streaming platforms, reaching number three on Billboard's World Albums Chart. In 2020, he released his second solo mixtape, D-2; it peaked at number 11 on the US Billboard 200, number seven on the UK Albums Chart, and number two on Australia's ARIA Album Chart.",
+    "ru": "Мин Юнги, более известный как Suga или Agust D, — южнокорейский рэпер, автор песен и звукозаписывающий продюсер. Наиболее известен как участник бой-бэнда BTS. Согласно данным Корейской ассоциации звукозаписывающих компаний (KOMCA), на его имя было зарегистрировано 169 композиций.",
+    "uz": "Min Yoongi (koreyscha: 민윤기, xitoycha: 閔玧其 ; 1993-yil 9-mart, Suga nomi bilan mashhur – Janubiy Koreyalik reper, qoʻshiq muallifi va prodyuser. U BTS bolalar guruhining aʼzosi sifatida tanilgan. U yakkaxon ijrochi sifatida debyutini 2016-yil 15-avgustda xuddi shu nomdagi sahna nomi ostida Agust D mikstaypini chiqardi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Suga",
+    "ru": "https://ru.wikipedia.org/wiki/Suga",
+    "uz": "https://uz.wikipedia.org/wiki/Suga"
+   },
+   "desc": {
+    "en": "South Korean rapper (born 1993)",
+    "ru": "южнокорейский рэпер, автор песен и звукозаписывающий продюсер",
+    "uz": "Janubiy Koreyalik repper, prodyuser va qo'shiq muallifi"
+   }
   },
   "CL": {
    "aliases": [],
@@ -9795,7 +9843,7 @@
   "PSYVideos": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-07T15:33:05Z",
+   "ytPhotoChecked": "2026-12-15T08:36:01Z",
    "checked": "2026-11-30T13:46:23Z"
   },
   "Bad Bunny": {
@@ -9826,7 +9874,7 @@
    "verifiedAt": "2026-11-30T10:54:15Z",
    "fans": 627518,
    "albums": 32,
-   "ytPhotoChecked": "2026-12-07T15:33:06Z"
+   "ytPhotoChecked": "2026-12-15T08:36:02Z"
   },
   "Jhayco": {
    "aliases": [
@@ -10153,7 +10201,7 @@
    "verifiedAt": "2026-11-30T11:08:54Z",
    "fans": 310201,
    "albums": 74,
-   "ytPhotoChecked": "2026-12-07T15:33:07Z"
+   "ytPhotoChecked": "2026-12-15T08:36:03Z"
   },
   "Jeezy": {
    "aliases": [],
@@ -10326,7 +10374,7 @@
   "Curtain Calls by Andrew": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-07T15:33:08Z",
+   "ytPhotoChecked": "2026-12-15T08:36:03Z",
    "checked": "2026-11-30T13:46:24Z"
   },
   "Sky One Silver": {
@@ -10342,7 +10390,7 @@
    "verifiedAt": "2026-11-30T11:24:11Z",
    "fans": 0,
    "albums": 1,
-   "ytPhotoChecked": "2026-12-07T15:33:09Z"
+   "ytPhotoChecked": "2026-12-15T08:36:04Z"
   },
   "Future Hitmakers": {
    "aliases": [],
@@ -10355,12 +10403,12 @@
    "verifiedAt": "2026-11-30T11:24:24Z",
    "fans": 2191,
    "albums": 156,
-   "ytPhotoChecked": "2026-12-07T15:33:10Z"
+   "ytPhotoChecked": "2026-12-15T08:36:05Z"
   },
   "Kira Sakura": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-07T15:33:11Z",
+   "ytPhotoChecked": "2026-12-15T08:36:05Z",
    "checked": "2026-11-30T13:46:25Z"
   },
   "Karaoke - Ameritz": {
@@ -10576,7 +10624,7 @@
    "checked": "2026-11-30T13:18:27Z",
    "verifiedAt": "2026-11-30T13:18:27Z",
    "fans": 28,
-   "ytPhotoChecked": "2026-12-07T15:33:12Z"
+   "ytPhotoChecked": "2026-12-15T08:36:06Z"
   },
   "Cover Love": {
    "aliases": [],
@@ -10614,19 +10662,19 @@
    "aliases": [],
    "verified": false,
    "checked": "2026-12-01T02:52:26Z",
-   "ytPhotoChecked": "2026-12-08T04:38:16Z"
+   "ytPhotoChecked": "2026-12-15T08:36:07Z"
   },
   "Hatam Umar": {
    "aliases": [],
    "verified": false,
    "checked": "2026-12-01T02:52:27Z",
-   "ytPhotoChecked": "2026-12-08T04:38:17Z"
+   "ytPhotoChecked": "2026-12-15T08:36:08Z"
   },
   "Old School_video": {
    "aliases": [],
    "verified": false,
    "checked": "2026-12-01T02:52:28Z",
-   "ytPhotoChecked": "2026-12-08T04:38:18Z"
+   "ytPhotoChecked": "2026-12-15T08:36:08Z"
   },
   "Sevara Nazarkhan": {
    "aliases": [
@@ -10679,7 +10727,7 @@
    "verifiedAt": "2026-11-30T13:24:27Z",
    "fans": 3288,
    "albums": 62,
-   "ytPhotoChecked": "2026-12-08T04:38:19Z"
+   "ytPhotoChecked": "2026-12-15T08:36:09Z"
   },
   "Shoxrux": {
    "aliases": [
@@ -10765,7 +10813,7 @@
    "aliases": [],
    "verified": false,
    "checked": "2026-12-01T02:52:29Z",
-   "ytPhotoChecked": "2026-12-08T04:38:20Z"
+   "ytPhotoChecked": "2026-12-15T08:36:10Z"
   },
   "Lola": {
    "aliases": [],
@@ -10797,7 +10845,7 @@
   "Lola Yuldasheva": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:22Z",
+   "ytPhotoChecked": "2026-12-15T08:36:10Z",
    "checked": "2026-12-01T20:18:17Z"
   },
   "Shohruhxon": {
@@ -10852,19 +10900,19 @@
   "Mirazim Khaydarov": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:23Z",
+   "ytPhotoChecked": "2026-12-15T08:36:11Z",
    "checked": "2026-12-01T20:18:18Z"
   },
   "Sevimli TV": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:24Z",
+   "ytPhotoChecked": "2026-12-15T08:36:12Z",
    "checked": "2026-12-01T20:18:19Z"
   },
   "Ortiqbek Davletov": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:24Z",
+   "ytPhotoChecked": "2026-12-15T08:36:12Z",
    "checked": "2026-12-01T20:18:20Z"
   },
   "Botir Qodirov": {
@@ -10887,7 +10935,7 @@
   "нурилло жон": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:25Z",
+   "ytPhotoChecked": "2026-12-15T08:36:13Z",
    "checked": "2026-12-01T20:18:21Z"
   },
   "Ozodbek Nazarbekov": {
@@ -10910,13 +10958,13 @@
   "Javohir Qobuljonov": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:26Z",
+   "ytPhotoChecked": "2026-12-15T08:36:14Z",
    "checked": "2026-12-01T20:18:21Z"
   },
   "RapSamarkand": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:27Z",
+   "ytPhotoChecked": "2026-12-15T08:36:14Z",
    "checked": "2026-12-02T16:16:17Z"
   },
   "Dilso'z": {
@@ -10953,13 +11001,13 @@
   "UZTHEATERMIX": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:27Z",
+   "ytPhotoChecked": "2026-12-15T08:36:15Z",
    "checked": "2026-12-02T16:16:18Z"
   },
   "Production House": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:28Z",
+   "ytPhotoChecked": "2026-12-15T08:36:16Z",
    "checked": "2026-12-02T16:16:18Z"
   },
   "Ulug'bek Rahmatullayev": {
@@ -10994,7 +11042,7 @@
   "NevoMusic": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:29Z",
+   "ytPhotoChecked": "2026-12-15T08:36:16Z",
    "checked": "2026-12-02T16:16:20Z"
   },
   "Shaxri": {
@@ -11030,7 +11078,7 @@
   "Jaloliddin Ahmedov": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:30Z",
+   "ytPhotoChecked": "2026-12-15T08:36:17Z",
    "checked": "2026-12-03T18:18:48Z"
   },
   "Dostonbek Turdiyev": {
@@ -11053,13 +11101,13 @@
   "Jaloliddin Arslonov": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:31Z",
+   "ytPhotoChecked": "2026-12-15T08:36:18Z",
    "checked": "2026-12-03T18:18:49Z"
   },
   "UZ navo boot": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:32Z",
+   "ytPhotoChecked": "2026-12-15T08:36:18Z",
    "checked": "2026-12-03T18:18:50Z"
   },
   "Timur Alixonov": {
@@ -11141,7 +11189,7 @@
    "aliases": [],
    "verified": false,
    "checked": "2026-11-30T13:46:25Z",
-   "ytPhotoChecked": "2026-12-07T15:33:12Z"
+   "ytPhotoChecked": "2026-12-15T08:36:19Z"
   },
   "Shohrux Ummon": {
    "aliases": [],
@@ -11171,12 +11219,12 @@
    "verifiedAt": "2026-11-30T13:51:33Z",
    "fans": 1,
    "albums": 4,
-   "ytPhotoChecked": "2026-12-08T04:38:33Z"
+   "ytPhotoChecked": "2026-12-15T08:36:20Z"
   },
   "ILYOR ORIPOV": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:34Z",
+   "ytPhotoChecked": "2026-12-15T08:36:20Z",
    "checked": "2026-12-04T00:05:25Z"
   },
   "Ummon": {
@@ -11199,8 +11247,12 @@
   "Mohira Tillayeva": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:34Z",
-   "checked": "2026-12-04T00:05:26Z"
+   "ytPhotoChecked": "2026-12-15T08:36:21Z",
+   "checked": "2026-12-04T00:05:26Z",
+   "image": "library/artists/mohira-tillayeva-yt.jpg",
+   "color": "#24246b",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCGfrFRg05yP-YbOae0U-yqA"
   },
   "Ummon Yoshlari": {
    "aliases": [],
@@ -11222,7 +11274,7 @@
   "RizaNovaUZ": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:35Z",
+   "ytPhotoChecked": "2026-12-15T08:36:22Z",
    "checked": "2026-12-04T00:05:26Z"
   },
   "Benom guruhi": {
@@ -11245,7 +11297,7 @@
   "UZ Report tv": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:36Z",
+   "ytPhotoChecked": "2026-12-15T08:36:23Z",
    "checked": "2026-12-04T00:05:27Z"
   },
   "Rashid Holiqov": {
@@ -11321,7 +11373,7 @@
   "flucher": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:37Z",
+   "ytPhotoChecked": "2026-12-15T08:36:23Z",
    "checked": "2026-12-04T00:05:27Z"
   },
   "Dj Piligrim": {
@@ -11361,31 +11413,31 @@
   "Yana Yana": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:39Z",
+   "ytPhotoChecked": "2026-12-15T08:36:24Z",
    "checked": "2026-12-04T07:01:45Z"
   },
   "CLAY 967 Millions": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:40Z",
+   "ytPhotoChecked": "2026-12-15T08:36:24Z",
    "checked": "2026-12-04T07:01:45Z"
   },
   "Burakyildizizm": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:41Z",
+   "ytPhotoChecked": "2026-12-15T08:36:25Z",
    "checked": "2026-12-04T07:01:46Z"
   },
   "Туби Ру": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:42Z",
+   "ytPhotoChecked": "2026-12-15T08:36:26Z",
    "checked": "2026-12-04T07:01:46Z"
   },
   "NourHan OkasHa": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:43Z",
+   "ytPhotoChecked": "2026-12-15T08:36:26Z",
    "checked": "2026-12-04T07:13:03Z"
   },
   "Hard Musik": {
@@ -11401,19 +11453,19 @@
   "ВИД ВИДНЫЙ": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:43Z",
+   "ytPhotoChecked": "2026-12-15T08:36:27Z",
    "checked": "2026-12-04T07:13:04Z"
   },
   "Müzik ve Estetik": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:44Z",
+   "ytPhotoChecked": "2026-12-15T08:36:27Z",
    "checked": "2026-12-04T07:13:05Z"
   },
   "TUDOR R": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:45Z",
+   "ytPhotoChecked": "2026-12-15T08:36:28Z",
    "checked": "2026-12-04T07:13:05Z"
   },
   "Jah Khalib": {
@@ -11535,7 +11587,7 @@
    "albums": 10,
    "itunesId": 252533,
    "apple": "https://music.apple.com/us/artist/andy-panda/252533",
-   "ytPhotoChecked": "2026-12-08T04:38:46Z"
+   "ytPhotoChecked": "2026-12-15T08:36:29Z"
   },
   "TumaniYO": {
    "aliases": [],
@@ -11572,13 +11624,13 @@
   "Bombastic _": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:47Z",
+   "ytPhotoChecked": "2026-12-15T08:36:29Z",
    "checked": "2026-12-04T07:51:40Z"
   },
   "Andy Panda Привычка😍( музыка для души": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:48Z",
+   "ytPhotoChecked": "2026-12-15T08:36:30Z",
    "checked": "2026-12-04T07:51:40Z"
   },
   "Castle": {
@@ -11599,19 +11651,19 @@
   "Просто говоря": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:48Z",
+   "ytPhotoChecked": "2026-12-15T08:36:31Z",
    "checked": "2026-12-04T07:51:41Z"
   },
   "ANDY.Vidual": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:49Z",
+   "ytPhotoChecked": "2026-12-15T08:36:31Z",
    "checked": "2026-12-04T07:51:41Z"
   },
   "Dmitry Devyatkin": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:50Z",
+   "ytPhotoChecked": "2026-12-15T08:36:32Z",
    "checked": "2026-12-04T09:48:33Z"
   },
   "JONY": {
@@ -11636,7 +11688,7 @@
   "mazorak": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:51Z",
+   "ytPhotoChecked": "2026-12-15T08:36:33Z",
    "checked": "2026-12-04T09:48:33Z"
   },
   "МОТ": {
@@ -11669,7 +11721,7 @@
    "verifiedAt": "2026-11-30T14:28:19Z",
    "fans": 63624,
    "albums": 3,
-   "ytPhotoChecked": "2026-12-08T04:38:52Z"
+   "ytPhotoChecked": "2026-12-15T08:36:33Z"
   },
   "Бьянка": {
    "aliases": [],
@@ -11689,7 +11741,7 @@
   "Музыка~мир2022": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:52Z",
+   "ytPhotoChecked": "2026-12-15T08:36:34Z",
    "checked": "2026-12-04T09:48:34Z"
   },
   "Егор Крид": {
@@ -11725,13 +11777,13 @@
   "Дневник Егора Крида": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:53Z",
+   "ytPhotoChecked": "2026-12-15T08:36:35Z",
    "checked": "2026-12-04T09:48:34Z"
   },
   "_zombik_ _yt_": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:54Z",
+   "ytPhotoChecked": "2026-12-15T08:36:35Z",
    "checked": "2026-12-04T09:48:35Z"
   },
   "hammali": {
@@ -11747,7 +11799,7 @@
   "Navai -- мне всё равно...бравл і майн": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:55Z",
+   "ytPhotoChecked": "2026-12-15T08:36:36Z",
    "checked": "2026-12-04T18:29:07Z"
   },
   "BELINGO": {
@@ -11850,7 +11902,7 @@
    "verifiedAt": "2026-11-30T14:31:16Z",
    "fans": 274580,
    "albums": 112,
-   "ytPhotoChecked": "2026-12-08T04:38:56Z"
+   "ytPhotoChecked": "2026-12-15T08:36:36Z"
   },
   "Ант": {
    "aliases": [],
@@ -11880,7 +11932,7 @@
   "андрей меньшиков": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:56Z",
+   "ytPhotoChecked": "2026-12-15T08:36:37Z",
    "checked": "2026-12-04T18:29:11Z"
   },
   "Andro": {
@@ -11964,7 +12016,7 @@
    "verifiedAt": "2026-11-30T14:34:57Z",
    "fans": 88,
    "albums": 1,
-   "ytPhotoChecked": "2026-12-08T04:38:57Z"
+   "ytPhotoChecked": "2026-12-15T08:36:38Z"
   },
   "Brainstorm": {
    "aliases": [],
@@ -12066,19 +12118,19 @@
   "ZZR MEDIA": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:58Z",
+   "ytPhotoChecked": "2026-12-15T08:36:38Z",
    "checked": "2026-12-04T18:29:14Z"
   },
   "ben benov": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:38:59Z",
+   "ytPhotoChecked": "2026-12-15T08:36:39Z",
    "checked": "2026-12-05T00:07:04Z"
   },
   "faindrix": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:39:00Z",
+   "ytPhotoChecked": "2026-12-15T08:36:40Z",
    "checked": "2026-12-05T00:07:05Z"
   },
   "Maksim": {
@@ -12114,25 +12166,25 @@
   "DEFI projects": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:39:00Z",
+   "ytPhotoChecked": "2026-12-15T08:36:40Z",
    "checked": "2026-12-05T00:07:06Z"
   },
   "Gimme more": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:39:01Z",
+   "ytPhotoChecked": "2026-12-15T08:36:41Z",
    "checked": "2026-12-05T00:07:07Z"
   },
   "М.Мышка": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:39:02Z",
+   "ytPhotoChecked": "2026-12-15T08:36:42Z",
    "checked": "2026-12-05T00:07:08Z"
   },
   "Евгений Фокин - ЖеNёк": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:39:03Z",
+   "ytPhotoChecked": "2026-12-15T08:36:42Z",
    "checked": "2026-12-05T01:19:50Z"
   },
   "StarPro": {
@@ -12148,7 +12200,7 @@
   "Полина Гагарина": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-08T04:39:03Z",
+   "ytPhotoChecked": "2026-12-15T08:36:43Z",
    "checked": "2026-12-05T01:19:52Z",
    "verifiedAt": "2026-12-05T01:19:52Z",
    "deezerId": 4398405,
@@ -12160,31 +12212,31 @@
   "stanozavr🦖": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:39:04Z",
+   "ytPhotoChecked": "2026-12-15T08:36:44Z",
    "checked": "2026-12-05T01:19:53Z"
   },
   "Лучшие Хиты 2018": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:39:05Z",
+   "ytPhotoChecked": "2026-12-15T08:36:44Z",
    "checked": "2026-12-05T01:19:53Z"
   },
   "Миша Шарм": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:39:06Z",
+   "ytPhotoChecked": "2026-12-15T08:36:45Z",
    "checked": "2026-12-05T01:19:54Z"
   },
   "Daniela Streams": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:39:07Z",
+   "ytPhotoChecked": "2026-12-15T08:36:45Z",
    "checked": "2026-12-05T09:18:58Z"
   },
   "Right Ways Fund": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:39:08Z",
+   "ytPhotoChecked": "2026-12-15T08:36:46Z",
    "checked": "2026-12-05T09:18:58Z"
   },
   "Velvet Music": {
@@ -12210,7 +12262,7 @@
    "verifiedAt": "2026-11-30T14:47:06Z",
    "fans": 71447,
    "albums": 49,
-   "ytPhotoChecked": "2026-12-08T04:39:09Z"
+   "ytPhotoChecked": "2026-12-15T08:36:47Z"
   },
   "Yaroslava": {
    "aliases": [],
@@ -12225,7 +12277,7 @@
   "Nur Akbayev": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:39:09Z",
+   "ytPhotoChecked": "2026-12-15T08:36:48Z",
    "checked": "2026-12-05T09:19:00Z"
   },
   "Zivert": {
@@ -12248,7 +12300,7 @@
   "ОЛЕЖЭ": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-08T04:39:10Z",
+   "ytPhotoChecked": "2026-12-15T08:36:48Z",
    "checked": "2026-12-05T09:19:01Z"
   },
   "ARTIK": {
@@ -12332,7 +12384,7 @@
    "checked": "2026-11-30T14:57:11Z",
    "verifiedAt": "2026-11-30T14:57:11Z",
    "fans": 0,
-   "ytPhotoChecked": "2026-12-08T04:39:11Z"
+   "ytPhotoChecked": "2026-12-15T08:36:49Z"
   },
   "Мари Краймбрери": {
    "aliases": [],
