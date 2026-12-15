@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T08:39:58Z",
- "count": 3217,
+ "updatedAt": "2026-12-15T21:14:24Z",
+ "count": 3218,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -9861,7 +9861,24 @@
    "apple": "https://music.apple.com/us/artist/bad-bunny/1126808565",
    "ytPhotoChecked": "2026-11-30T12:24:04Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCiY3z8HAGD6BlSNKVn2kSvQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCiY3z8HAGD6BlSNKVn2kSvQ",
+   "bioChecked": "2026-12-15T21:11:14Z",
+   "bio": {
+    "en": "Benito Antonio Martínez Ocasio, known professionally as Bad Bunny, is a Puerto Rican rapper, singer, record producer, and actor. Dubbed the \"King of Latin Trap\", he is widely credited with helping Spanish-language rap reach mainstream global popularity by incorporating elements of salsa, rock, and other Latin genres into his recordings.",
+    "ru": "Бени́то Анто́нио Марти́нес Ока́сио, известный под псевдонимом Бэд Ба́нни , — пуэрториканский рэпер, певец, автор песен, профессиональный рестлер и актёр. Прозванный «Королём латинского трэпа», Бэд Банни считается одним из самых влиятельных исполнителей в жанре и способствовал популяризации испаноязычного рэпа в мире. Он признан одним из лучших латинских рэперов всех времён.",
+    "uz": "Benito Antonio Martines Okasio, professional ravishda Bad Bunny nomi bilan tanilgan, Puerto-Rikalik repper, qo'shiqchi, prodyuser va aktyor. “Lotin tuzog‘i qiroli” nomini olgan u o‘z yozuvlariga salsa, rok va boshqa lotin janrlari elementlarini kiritish orqali ispan tilidagi rapning jahon miqyosida ommalashishiga yordam bergani bilan mashhur."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Bad_Bunny",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D1%8D%D0%B4_%D0%91%D0%B0%D0%BD%D0%BD%D0%B8"
+   },
+   "desc": {
+    "en": "Puerto Rican rapper (born 1994)",
+    "ru": "Пуэрториканский рэпер, певец и музыкальный продюсер (родился в 1994 году)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Chencho Corleone": {
    "aliases": [],
@@ -9874,7 +9891,23 @@
    "verifiedAt": "2026-11-30T10:54:15Z",
    "fans": 627518,
    "albums": 32,
-   "ytPhotoChecked": "2026-12-15T08:36:02Z"
+   "ytPhotoChecked": "2026-12-15T08:36:02Z",
+   "bioChecked": "2026-12-15T21:11:19Z",
+   "bio": {
+    "en": "Orlando Javier Valle Vega, known professionally as Chencho Corleone or simply Chencho, is a Puerto Rican singer, songwriter and record producer. Considered one of the most important figures in the history of reggaeton, he is distinguished by his characteristic voice, which is considered one of the most distinctive and emblematic of the urban genre.",
+    "uz": "Orlando Javier Valle Vega, known professionally as Chencho Corleone or simply Chencho, is a Puerto Rican singer, songwriter and record producer. Reggaeton tarixidagi eng muhim shaxslardan biri hisoblangan u o'zining o'ziga xos ovozi bilan ajralib turadi, u shahar janrining eng o'ziga xos va timsollaridan biri hisoblanadi.",
+    "ru": "Орландо Хавьер Валле Вега, профессионально известный как Ченчо Корлеоне или просто Ченчо, — пуэрториканский певец, автор песен и продюсер. Считающийся одной из самых важных фигур в истории реггетона, он отличается своим характерным голосом, который считается одним из самых характерных и символических в городском жанре."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Chencho_Corleone"
+   },
+   "desc": {
+    "en": "Puerto Rican singer (born 1979)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Jhayco": {
    "aliases": [
@@ -9891,7 +9924,23 @@
    "albums": 78,
    "ytPhotoChecked": "2026-11-30T12:24:06Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UChZEzxer-QvRMbADJJGOMuQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UChZEzxer-QvRMbADJJGOMuQ",
+   "bioChecked": "2026-12-15T21:11:21Z",
+   "bio": {
+    "en": "Jesús Manuel Nieves Cortés, known professionally as Jhayco, is a Puerto Rican rapper and singer. After releasing multiple EPs, his debut studio album, Famouz, was released in 2019.",
+    "uz": "Xesus Manuel Nieves Kortes, professional darajada Jhayko nomi bilan tanilgan, Puerto-Rikolik repper va qo'shiqchi. Bir nechta RaI chiqqach, uning Famouz debyut studiyaviy albomi 2019 yilda chiqdi.",
+    "ru": "Хесус Мануэль Ньевес Кортес, профессионально известный как Jhayco, — пуэрториканский рэпер и певец. После выпуска нескольких EP в 2019 году вышел его дебютный студийный альбом Famouz."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Jhayco"
+   },
+   "desc": {
+    "en": "Puerto Rican singer (born 1993)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Tainy": {
    "aliases": [],
@@ -18908,9 +18957,76 @@
    "ytPhotoChecked": "2026-12-12T20:46:44Z",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCc5uxlj7TUReKDqG5OcNSLw"
+  },
+  "Paloma Faith": {
+   "aliases": [],
+   "verified": true,
+   "deezerId": 259131,
+   "itunesId": 298591627,
+   "deezer": "https://www.deezer.com/artist/259131",
+   "apple": "https://music.apple.com/us/artist/paloma-faith/298591627",
+   "image": "library/artists/paloma-faith-yt.jpg",
+   "color": "#04a6f4",
+   "checked": "2026-12-15T21:09:02Z",
+   "verifiedAt": "2026-12-15T21:09:02Z",
+   "fans": 775623,
+   "albums": 47,
+   "ytPhotoChecked": "2026-12-15T21:11:09Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCKIydHm7U40M-ZHjHvOFJWw"
   }
  },
  "songs": [
+  {
+   "id": "338b4238f3",
+   "title": "Only Love Can Hurt Like This",
+   "artist": "Paloma Faith",
+   "artists": [
+    "Paloma Faith"
+   ],
+   "album": "A Perfect Contradiction",
+   "year": 2014,
+   "genre": "Pop",
+   "subgenre": null,
+   "moods": [
+    "romantic",
+    "sad",
+    "happy"
+   ],
+   "language": "en",
+   "energy": 0.65,
+   "danceability": 0.7,
+   "bpm": 91,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 232.62,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/338b4238f3.m4a",
+   "cover": "library/covers/338b4238f3.jpg",
+   "color": "#6e2132",
+   "lyrics": "synced",
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes",
+    "shazam"
+   ],
+   "tg": {
+    "msgs": [
+     3793,
+     3794
+    ]
+   },
+   "addedAt": "2026-12-15T21:09:08Z",
+   "mime": "audio/mp4",
+   "size": 3762987,
+   "storage": "release",
+   "lufs": -7.4,
+   "gain": -6.6,
+   "via": "audio",
+   "fileKey": "338b4238f332d49a",
+   "story": "library/stories/338b4238f3.jpg"
+  },
   {
    "id": "9666d4b752",
    "title": "Sog'inch",
