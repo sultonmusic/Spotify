@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T04:03:22Z",
+ "updatedAt": "2026-12-16T15:22:58Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -10054,7 +10054,22 @@
    "albums": 61,
    "ytPhotoChecked": "2026-11-30T12:24:11Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCOJWc19GlDjPJFunqIoz4Bw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCOJWc19GlDjPJFunqIoz4Bw",
+   "bioChecked": "2026-12-16T15:19:47Z",
+   "bio": {
+    "en": "Willy Fauade William is a French DJ, record producer and rapper famous for his club remixes and vocal collaborations with a number of dance music artists. He is most famous for his French hit \"Ego\" and his Latin hit \"Mi Gente\", the latter with J Balvin.",
+    "ru": "Уилли Уильям — французский DJ, исполнитель и композитор.",
+    "uz": "Willy Fauade William – fransiyalik DJ, prodyuser va qoʻshiqchi boʻlib, oʻzining remikslari hamda bir qator sanʼatkorlar bilan ijro etgan vokallari bilan mashhur. Shuningdek, fransuzcha „Ego“ va lotincha „Mi Gente“ xitlari bilan jahon miqiyosida mashhurlikka erishgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Willy_William",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A3%D0%B8%D0%BB%D1%8C%D1%8F%D0%BC%2C_%D0%A3%D0%B8%D0%BB%D0%BB%D0%B8",
+    "uz": "https://uz.wikipedia.org/wiki/Willy_William"
+   },
+   "desc": {
+    "en": "French DJ (born 1979)",
+    "ru": "французский диджей, музыкальный продюсер и певец"
+   }
   },
   "BIA": {
    "aliases": [],
@@ -10069,7 +10084,23 @@
    "albums": 72,
    "ytPhotoChecked": "2026-11-30T12:24:11Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCwhMCNiJ9vDq4dThxowB6Sg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCwhMCNiJ9vDq4dThxowB6Sg",
+   "bioChecked": "2026-12-16T15:19:52Z",
+   "bio": {
+    "en": "Bianca Miquela Landrau, known professionally as Bia, is an American rapper, singer, and songwriter who debuted on the Oxygen reality television series Sisterhood of Hip Hop. She signed to Pharrell Williams' I Am Other record label, in partnership with RCA Records in 2014. Her first EP, Nice Girls Finish Last: Cuidado, was released in 2018. She is best recognized for featuring on the 2016 single \"Safari\" by J Balvin and \"Best on Earth\" by Russ in 2019. In early 2020, Bia signed a new record deal with Epic Records, releasing her second EP, For Certain, on December 11, 2020.",
+    "uz": "Bianca Miquela Landrau 1990-yil 16-avgustda tugʻilgan.Professional sifatida Bia nomi bilan tanilgan, Amerikalik reper boʻlib, u Kislorod realiti-shousida \"Sisterhood of Hip Hop\" debyut qilgan. U 2014-yilda RCA Records bilan hamkorlikda Pharrell 's I Am Other rekordi yorligʻiga imzo chekdi. Uning birinchi EP, Nice Girls Finish Last: Cuidado 2018-yilda chiqarilgan. U 2016-yilda J Balvinning \" Safari \" va 2019-yilda Russning \" Est on Earth \" singllarida ishtirok etgani uchun eng yaxshi deb tan olingan. 2020-yil boshida Bia Epic Records bilan yangi rekord shartnomasini imzoladi.",
+    "ru": "Бьянка Микела Ландрау, профессионально известная как Биа, — американский рэпер, певица и автор песен, дебютировавшая в реалити-шоу Oxygen «Сестричество хип-хопа». В 2014 году она подписала контракт с лейблом I Am Other Фаррелла Уильямса в партнерстве с RCA Records. Ее первый EP Nice Girls Finish Last: Cuidado вышел в 2018 году. Наибольшую известность она получила благодаря участию в сингле Джей Бэлвина «Safari» 2016 года и «Best on Earth» Расса в 2019 году. В начале 2020 года Биа подписала новый контракт с Epic Records, выпустив свой второй мини-альбом For Political 11 декабря 2020 года."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Bia_(rapper)",
+    "uz": "https://uz.wikipedia.org/wiki/Bia"
+   },
+   "desc": {
+    "en": "American rapper (born 1991)"
+   },
+   "bioTr": [
+    "ru"
+   ]
   },
   "Sky": {
    "aliases": [],
@@ -10084,7 +10115,24 @@
    "albums": 22,
    "ytPhotoChecked": "2026-11-30T12:24:12Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCitONX_IvSEiiGQ7Q7yeNGQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCitONX_IvSEiiGQ7Q7yeNGQ",
+   "bioChecked": "2026-12-16T15:19:57Z",
+   "bio": {
+    "en": "Skyler Austen Gordy, better known by his stage name Sky Blu, is an American rapper, singer, record producer, DJ, and dancer. He is known as part of the EDM duo LMFAO, which he formed with his half-uncle Redfoo in 2006. The duo are best known for their 2011 singles \"Party Rock Anthem\" and \"Sexy and I Know It,\" both of which peaked atop the Billboard Hot 100. They released two studio albums, Party Rock (2009) and Sorry for Party Rocking (2011), before disbanding in 2012. As a solo act, Gordy has released the albums Rebel Music (2013) and Fxck Yeah: Chaos To Consciousness (2016).",
+    "ru": "Скайлер Остин Горди, более известный под сценическим псевдонимом Sky Blu, — американский певец, рэпер, музыкальный продюсер, диджей и танцор. Он известен как участник EDM-дуэта LMFAO, который он создал со своим сводным дядей Редфу в 2006 году. Дуэт наиболее известен своими синглами 2011 года «Party Rock Anthem» и «Sexy and I Know It», оба из которых возглавили чарт Billboard Hot 100. Они выпустили два студийных альбома, Party Rock (2009) и Sorry for Party Rocking (2011), прежде чем распались в 2012 году.",
+    "uz": "Sky Blu sahna nomi bilan mashhur bo'lgan Skyler Austen Gordy - amerikalik reper, qo'shiqchi, rekord prodyuser, DJ va raqqosa. U 2006 yilda yarim amakisi Redfoo bilan tuzilgan EDM dueti LMFAOning bir qismi sifatida tanilgan. Bu duet 2011 yilgi \"Party Rock Anthem\" va \"Sexy and I Know It\" singllari bilan mashhur bo'lib, ikkalasi ham Billboard Hot 100 ro'yxatida birinchi o'rinni egallagan. Ular 2012 yilda tarqalishdan oldin Party Rock (2009) va Sorry for Party Rocking (2011) nomli ikkita studiya albomlarini chiqarishdi. Yakkaxon ijro sifatida Gordi Rebel Music (2013) va Fxck Yeah: Chaos To Consciousness (2016) albomlarini chiqardi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Sky_Blu_(rapper)",
+    "ru": "https://ru.wikipedia.org/wiki/Sky_Blu"
+   },
+   "desc": {
+    "en": "American singer (born 1986)",
+    "ru": "американский певец и рэпер"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Maria Becerra": {
    "aliases": [],
