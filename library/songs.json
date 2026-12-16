@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T15:22:58Z",
+ "updatedAt": "2026-12-16T22:48:17Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -2014,7 +2014,7 @@
   "Gozen": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-16T18:26:46Z",
+   "checked": "2026-12-16T22:45:03Z",
    "bioChecked": "2026-11-16T18:26:59Z",
    "ytPhotoChecked": "2026-12-11T10:31:55Z"
   },
@@ -10147,7 +10147,23 @@
    "albums": 77,
    "ytPhotoChecked": "2026-11-30T12:24:13Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCyE23CF-5Be1FgN-VcFGg8A"
+   "youtubeMusic": "https://music.youtube.com/channel/UCyE23CF-5Be1FgN-VcFGg8A",
+   "bioChecked": "2026-12-16T22:45:06Z",
+   "bio": {
+    "en": "María de los Ángeles Becerra is an Argentine singer-songwriter. She has been dubbed as \"a leading voice in Argentina's urban pop movement\". Becerra has received eight nominations for Latin Grammy Awards, including the category Best New Artist.",
+    "uz": "Maria de los Ángeles Becerra - argentinalik qo'shiqchi-qo'shiq muallifi. U \"Argentinaning shahar pop harakatining etakchi ovozi\" deb nomlangan. Becerra Lotin Grammy mukofotlari uchun sakkizta nominatsiyani oldi, jumladan, eng yaxshi yangi rassom nominatsiyasi.",
+    "ru": "Мария де лос Анхелес Бесерра — аргентинская певица и автор песен. Ее называют «ведущим голосом городского поп-движения Аргентины». Бесерра получил восемь номинаций на премию Latin Grammy Awards, включая категорию «Лучший новый артист»."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Becerra"
+   },
+   "desc": {
+    "en": "Argentine singer-songwriter (born 2000)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Maluma": {
    "aliases": [],
@@ -10164,7 +10180,24 @@
    "albums": 136,
    "ytPhotoChecked": "2026-11-30T12:24:15Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCtKIuEMDzPlUmPgdwBhiGcg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCtKIuEMDzPlUmPgdwBhiGcg",
+   "bioChecked": "2026-12-16T22:45:10Z",
+   "bio": {
+    "en": "Juan Luis Londoño Arias, known professionally as Maluma, is a Colombian rapper, singer-songwriter, and actor. Born and raised in Medellín, he developed an interest in music at a young age, recording songs since age sixteen. Arias released his debut album, Magia, a year later in 2012. But, his breakthrough album was 2015's Pretty Boy, Dirty Boy, which led to successful collaborations with many artists. He released F.A.M.E. in 2018, another commercial success. He followed it with 11:11 in 2019, and Papi Juancho, surprise-released in 2020.",
+    "ru": "Хуан Луис Лондоньо Ариас, более известный по сценическому имени Малума — колумбийский певец и композитор в жанре реггетон. Наиболее известен такими песнями, как «El Perdedor», «Felices los 4», «Sin Contrato», «Cuatro Babys» и «Borro Cassette». «El Perdedor» имеет более миллиарда просмотров на видеохостинге YouTube.",
+    "uz": "Xuan Luis Londoño Arias, professional ravishda Maluma nomi bilan tanilgan, kolumbiyalik repper, qo'shiqchi-qo'shiq muallifi va aktyor. Medellinda tug'ilib o'sgan, u yoshligida musiqaga qiziqib, o'n olti yoshidan qo'shiq yozgan. Arias bir yil o'tib, 2012 yilda o'zining \"Magia\" debyut albomini chiqardi. Biroq, uning 2015-yilgi \"Pretty Boy, Dirty Boy\" albomi ko'plab rassomlar bilan muvaffaqiyatli hamkorlik qilishga olib keldi. U F.A.M.E.ni ozod qildi. 2018 yilda yana bir tijorat muvaffaqiyati. U 2019-yilda 11:11 va 2020-yilda kutilmaganda chiqarilgan Papi Xuancho bilan unga ergashdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Maluma",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D1%83%D0%BC%D0%B0"
+   },
+   "desc": {
+    "en": "Colombian rapper, singer, songwriter and actor (born 1994)",
+    "ru": "колумбийский певец и композитор"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Nego do Borel": {
    "aliases": [
@@ -10181,7 +10214,23 @@
    "albums": 7,
    "ytPhotoChecked": "2026-11-30T12:24:16Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCdMeBahY6PRF2GOk3HZqt9A"
+   "youtubeMusic": "https://music.youtube.com/channel/UCdMeBahY6PRF2GOk3HZqt9A",
+   "bioChecked": "2026-12-16T22:45:13Z",
+   "bio": {
+    "en": "Leno Maycon Viana Gomes, known professionally as Nego do Borel, is a Brazilian singer of funk ostentação, songwriter, actor, and boxer. He is known for hits \"Os Cara do Momento\", \"Diamante de Lama\", \"Bonde dos Brabos\" and \"Você Partiu Meu Coração\", with Wesley Safadão and Anitta. Currently he has two albums released by Sony Music. Nego do Borel was the sixth Brazilian artist to enter the US Billboard Hot 100.",
+    "uz": "Leno Maykon Viana Gomes, professional ravishda Nego do Borel nomi bilan tanilgan, braziliyalik funk ostentação qo'shiqchisi, qo'shiq muallifi, aktyor va bokschi. U \"Os Cara do Momento\", \"Diamante de Lama\", \"Bonde dos Brabos\" va \"Você Partiu Meu Coração\" hitlari, Uesli Safadão va Anitta bilan mashhur. Hozirda uning Sony Music tomonidan chiqarilgan ikkita albomi bor. Nego do Borel AQShning Billboard Hot 100 reytingiga kirgan oltinchi braziliyalik rassom edi.",
+    "ru": "Лено Майкон Виана Гомес, профессионально известный как Него ду Борел, — бразильский певец фанк-показана, автор песен, актер и боксер. Он известен своими хитами «Os Cara do Momento», «Diamante de Lama», «Bonde dos Brabos» и «Você Partiu Meu Coração» с Уэсли Сафадао и Аниттой. В настоящее время у него есть два альбома, выпущенные Sony Music. Него ду Борел стал шестым бразильским артистом, вошедшим в Billboard Hot 100 США."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Nego_do_Borel"
+   },
+   "desc": {
+    "en": "Musical artist"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Trap Capos": {
    "aliases": [],
