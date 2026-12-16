@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T21:14:24Z",
+ "updatedAt": "2026-12-16T04:03:22Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -9955,7 +9955,23 @@
    "albums": 49,
    "ytPhotoChecked": "2026-11-30T12:24:07Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCeN6GRz4bN054slorYxms0w"
+   "youtubeMusic": "https://music.youtube.com/channel/UCeN6GRz4bN054slorYxms0w",
+   "bioChecked": "2026-12-16T04:00:09Z",
+   "bio": {
+    "en": "Marco Efraín Masís Fernández, known professionally as Tainy, is a Puerto Rican record producer, songwriter and recording engineer. Born and raised in San Juan, Puerto Rico, he entered the world of reggaeton with his work on Mas Flow 2 by Luny Tunes. A repeated Grammy and BMI Award winner, Tainy has produced for artists including Wisin & Yandel, Janet Jackson, and Jennifer Lopez. His debut EP, Neon16 Tape: The Kids That Grew Up on Reggaeton (2020), consists of tracks with several other artists.",
+    "uz": "Marko Efrain Masis Fernandes, professional ravishda Tainy nomi bilan tanilgan, Puerto-Rikalik prodyuser, qo'shiq muallifi va ovoz yozish muhandisi. Puerto-Rikoning San-Xuan shahrida tug'ilib o'sgan u Luny Tunesning Mas Flow 2 filmidagi ishi bilan reggaeton olamiga kirdi. Bir necha marta Grammy va BMI mukofotlari sovrindori, Tainy Visin & Yandel, Janet Jekson va Jennifer Lopez kabi rassomlar uchun prodyuserlik qilgan. Uning debyut EP, Neon16 Tape: Reggaetonda o'sgan bolalar (2020) boshqa bir qancha rassomlar ishtirokidagi treklardan iborat.",
+    "ru": "Марко Эфраин Масис Фернандес, профессионально известный как Тайни, — пуэрториканский продюсер, автор песен и инженер звукозаписи. Он родился и вырос в Сан-Хуане, Пуэрто-Рико, и вошел в мир реггетона со своей работой над Mas Flow 2 от Luny Tunes. Неоднократный обладатель премий Грэмми и BMI, Тэйни продюсировал такие артисты, как Wisin & Yandel, Джанет Джексон и Дженнифер Лопес. Его дебютный EP Neon16 Tape: The Kids That Grow Up on Reggaeton (2020) состоит из треков с участием нескольких других исполнителей."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Tainy"
+   },
+   "desc": {
+    "en": "Puerto Rican record producer (born 1989)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Bomba Estéreo": {
    "aliases": [],
@@ -9970,7 +9986,24 @@
    "albums": 46,
    "ytPhotoChecked": "2026-11-30T12:24:08Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCt7E5esO1UIPkZifW08r9hA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCt7E5esO1UIPkZifW08r9hA",
+   "bioChecked": "2026-12-16T04:00:12Z",
+   "bio": {
+    "en": "Bomba Estéreo is a Colombian band founded in Bogotá in 2005 by Simón Mejía. Their music has been described as \"electro tropical\" or \"psychedelic cumbia\".",
+    "ru": "Bomba Estéreo — колумбийская музыкальная группа. В творчестве сочетает кумбию с электронной музыкой.",
+    "uz": "Bomba Estéreo — 2005 yilda Bogotada Simon Mejía tomonidan asos solingan kolumbiyalik guruh. Ularning musiqasi \"elektrotropik\" yoki \"psixedel kumbiya\" deb ta'riflangan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Bomba_Est%C3%A9reo",
+    "ru": "https://ru.wikipedia.org/wiki/Bomba_Est%C3%A9reo"
+   },
+   "desc": {
+    "en": "Colombian band",
+    "ru": "Колумбийская музыкальная группа"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "J Balvin": {
    "aliases": [
@@ -9989,7 +10022,24 @@
    "albums": 177,
    "ytPhotoChecked": "2026-11-30T12:24:10Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCWw-Guyr5ul9B-d5kJlHMng"
+   "youtubeMusic": "https://music.youtube.com/channel/UCWw-Guyr5ul9B-d5kJlHMng",
+   "bioChecked": "2026-12-16T04:00:16Z",
+   "bio": {
+    "en": "José Álvaro Osorio Balvín, known professionally as J Balvin, is a Colombian singer. He is one of the best-selling Latin artists, with 35 million records sold worldwide. Balvin was born in Medellín. At age 17, he moved to the United States to learn English, living in both Oklahoma and New York. He then returned to Medellín and gained popularity performing at clubs in the city.",
+    "ru": "Хосе А́льваро Осо́рио Бальви́н, более известный как Джей Ба́львин , — колумбийский певец в стиле реггетон.",
+    "uz": "Xose Alvaro Osorio Balvin, professional sifatida J Balvin nomi bilan tanilgan, kolumbiyalik qo'shiqchi. U butun dunyo bo'ylab 35 million nusxada sotilgan lotin san'atkorlarining eng ko'p sotilganlaridan biridir. Balvin Medellin shahrida tug'ilgan. 17 yoshida u Oklaxoma va Nyu-Yorkda yashab, ingliz tilini o'rganish uchun Qo'shma Shtatlarga ko'chib o'tdi. Keyin u Medellinga qaytib keldi va shahardagi klublarda chiqish qilib mashhurlikka erishdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/J_Balvin",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D1%8C%D0%B2%D0%B8%D0%BD%2C_%D0%94%D0%B6%D0%B5%D0%B9"
+   },
+   "desc": {
+    "en": "Colombian singer (born 1985)",
+    "ru": "колумбийский певец, рэпер и продюсер"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Willy William": {
    "aliases": [],
@@ -12610,7 +12660,7 @@
    "checked": "2026-11-30T15:08:26Z",
    "verifiedAt": "2026-11-30T15:08:26Z",
    "fans": 1,
-   "ytPhotoChecked": "2026-12-09T01:49:23Z"
+   "ytPhotoChecked": "2026-12-16T03:59:20Z"
   },
   "Robert Chauvigny": {
    "aliases": [],
@@ -12622,7 +12672,7 @@
    "checked": "2026-11-30T15:08:26Z",
    "verifiedAt": "2026-11-30T15:08:26Z",
    "fans": 1,
-   "ytPhotoChecked": "2026-12-09T01:49:24Z"
+   "ytPhotoChecked": "2026-12-16T03:59:22Z"
   },
   "Charles Aznavour": {
    "aliases": [],
@@ -12648,7 +12698,7 @@
    "apple": "https://music.apple.com/ru/artist/pictomusic-karaok%C3%A9/290619068",
    "checked": "2026-11-30T15:09:38Z",
    "verifiedAt": "2026-11-30T15:09:38Z",
-   "ytPhotoChecked": "2026-12-09T01:49:24Z"
+   "ytPhotoChecked": "2026-12-16T03:59:22Z"
   },
   "Joe Dassin": {
    "aliases": [],
@@ -12678,7 +12728,7 @@
    "verifiedAt": "2026-11-30T15:10:45Z",
    "fans": 16988,
    "albums": 197,
-   "ytPhotoChecked": "2026-12-09T01:49:25Z"
+   "ytPhotoChecked": "2026-12-16T03:59:23Z"
   },
   "Serge Gainsbourg": {
    "aliases": [],
@@ -12749,7 +12799,7 @@
   "Jeff Broccia": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:26Z",
+   "ytPhotoChecked": "2026-12-16T03:59:24Z",
    "checked": "2026-12-05T18:13:37Z"
   },
   "Amr Diab": {
@@ -12774,13 +12824,13 @@
   "alamfan": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:26Z",
+   "ytPhotoChecked": "2026-12-16T03:59:25Z",
    "checked": "2026-12-05T18:13:37Z"
   },
   "Lufashion": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:30Z",
+   "ytPhotoChecked": "2026-12-16T03:59:25Z",
    "checked": "2026-12-05T18:13:38Z"
   },
   "Angela Dimitriou": {
@@ -12812,7 +12862,7 @@
    "verifiedAt": "2026-11-30T15:15:52Z",
    "fans": 521683,
    "albums": 98,
-   "ytPhotoChecked": "2026-12-09T01:49:31Z"
+   "ytPhotoChecked": "2026-12-16T03:59:26Z"
   },
   "Ziad Rahbani": {
    "aliases": [],
@@ -12842,7 +12892,7 @@
   "Mufid Lewis": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:32Z",
+   "ytPhotoChecked": "2026-12-16T03:59:27Z",
    "checked": "2026-12-06T00:17:20Z"
   },
   "Evergreen Ensemble": {
@@ -12868,13 +12918,13 @@
   "أرشيف موسيقى فيروزFAIRUZ MUSIC ARCHIVE": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:32Z",
+   "ytPhotoChecked": "2026-12-16T03:59:28Z",
    "checked": "2026-12-06T00:17:22Z"
   },
   "Ataraxia Piano Dose | 🎶 دوزنة لاونج": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:33Z",
+   "ytPhotoChecked": "2026-12-16T03:59:29Z",
    "checked": "2026-12-06T07:52:20Z"
   },
   "Yakooza": {
@@ -12890,31 +12940,31 @@
   "nailissuf": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:34Z",
+   "ytPhotoChecked": "2026-12-16T03:59:29Z",
    "checked": "2026-12-06T07:52:21Z"
   },
   "أبو الليل - روائع أغانى الزمن الجميل": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:35Z",
+   "ytPhotoChecked": "2026-12-16T03:59:30Z",
    "checked": "2026-12-06T07:52:22Z"
   },
   "عشاق الخيل": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:35Z",
+   "ytPhotoChecked": "2026-12-16T03:59:31Z",
    "checked": "2026-12-06T07:52:22Z"
   },
   "Dror Teboul: Daret El Ayam": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:36Z",
+   "ytPhotoChecked": "2026-12-16T03:59:32Z",
    "checked": "2026-12-06T07:52:22Z"
   },
   "AlArab Mazika": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:37Z",
+   "ytPhotoChecked": "2026-12-16T03:59:33Z",
    "checked": "2026-12-06T16:43:27Z"
   },
   "I love music": {
@@ -12940,12 +12990,12 @@
    "verifiedAt": "2026-11-30T15:19:41Z",
    "fans": 248462,
    "albums": 23,
-   "ytPhotoChecked": "2026-12-09T01:49:38Z"
+   "ytPhotoChecked": "2026-12-16T03:59:33Z"
   },
   "wassimelbenny": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:38Z",
+   "ytPhotoChecked": "2026-12-16T03:59:34Z",
    "checked": "2026-12-06T16:43:28Z"
   },
   "ihab ismail": {
@@ -12961,13 +13011,13 @@
   "ByMB": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:39Z",
+   "ytPhotoChecked": "2026-12-16T03:59:35Z",
    "checked": "2026-12-06T16:43:29Z"
   },
   "أغاني القلوب الدافئة": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:40Z",
+   "ytPhotoChecked": "2026-12-16T03:59:35Z",
    "checked": "2026-12-06T16:43:30Z"
   },
   "Maher Zain": {
@@ -12990,7 +13040,7 @@
   "Nzzek": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:40Z",
+   "ytPhotoChecked": "2026-12-16T03:59:36Z",
    "checked": "2026-12-06T22:59:21Z"
   },
   "Mohamed Ramadan": {
@@ -13025,13 +13075,13 @@
   "Maryouma Harrachia": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:41Z",
+   "ytPhotoChecked": "2026-12-16T03:59:37Z",
    "checked": "2026-12-06T22:59:23Z"
   },
   "منتظر الربيعي Manthzer al_rubaie": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:42Z",
+   "ytPhotoChecked": "2026-12-16T03:59:37Z",
    "checked": "2026-12-06T22:59:23Z"
   },
   "Nancy Ajram": {
@@ -13054,37 +13104,37 @@
   "Kenan NATTurkey": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:43Z",
+   "ytPhotoChecked": "2026-12-16T03:59:38Z",
    "checked": "2026-12-06T22:59:24Z"
   },
   "Jamaika Jamal": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:43Z",
+   "ytPhotoChecked": "2026-12-16T03:59:39Z",
    "checked": "2026-12-06T22:59:25Z"
   },
   "Frank “Frank” Coffman": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:44Z",
+   "ytPhotoChecked": "2026-12-16T03:59:40Z",
    "checked": "2026-12-07T04:12:57Z"
   },
   "HaifaWehbe2308": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:45Z",
+   "ytPhotoChecked": "2026-12-16T03:59:41Z",
    "checked": "2026-12-07T04:12:58Z"
   },
   "Alia LebGirl": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:45Z",
+   "ytPhotoChecked": "2026-12-16T03:59:41Z",
    "checked": "2026-12-07T04:12:58Z"
   },
   "baghdad123abc": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:46Z",
+   "ytPhotoChecked": "2026-12-16T03:59:42Z",
    "checked": "2026-12-07T04:12:59Z"
   },
   "David Vendetta": {
@@ -13124,7 +13174,7 @@
   "REGINA 999": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:47Z",
+   "ytPhotoChecked": "2026-12-16T03:59:43Z",
    "checked": "2026-12-07T04:12:59Z"
   },
   "Goodmood": {
@@ -13140,7 +13190,7 @@
   "Midou Dz (MiiyDoo)": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:47Z",
+   "ytPhotoChecked": "2026-12-16T03:59:43Z",
    "checked": "2026-12-07T15:32:54Z"
   },
   "Khaled": {
@@ -13163,13 +13213,13 @@
   "Rai Avenue": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:48Z",
+   "ytPhotoChecked": "2026-12-16T03:59:44Z",
    "checked": "2026-12-07T15:32:55Z"
   },
   "Cheb Khaled": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-09T01:49:49Z",
+   "ytPhotoChecked": "2026-12-16T03:59:45Z",
    "checked": "2026-12-07T15:32:56Z",
    "verifiedAt": "2026-12-07T15:32:56Z",
    "deezerId": 75354,
@@ -13181,7 +13231,7 @@
   "البيضة مون امور": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:49:50Z",
+   "ytPhotoChecked": "2026-12-16T03:59:46Z",
    "checked": "2026-12-07T15:32:57Z"
   },
   "Ahmed": {
@@ -13197,19 +13247,19 @@
   "Mohamed Cedra 27 Mosta": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:00Z",
+   "ytPhotoChecked": "2026-12-16T03:59:47Z",
    "checked": "2026-12-07T15:32:58Z"
   },
   "Folk Songs International": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:01Z",
+   "ytPhotoChecked": "2026-12-16T03:59:47Z",
    "checked": "2026-12-08T04:38:11Z"
   },
   "Özcan Zöngör": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:02Z",
+   "ytPhotoChecked": "2026-12-16T03:59:48Z",
    "checked": "2026-12-08T04:38:13Z"
   },
   "Anatolian Kiss": {
@@ -13225,7 +13275,7 @@
   "Sisters Shahrazad Maria a n d Lizi": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:03Z",
+   "ytPhotoChecked": "2026-12-16T03:59:49Z",
    "checked": "2026-12-08T04:38:14Z"
   },
   "Ufuk Uğuriş": {
@@ -13251,19 +13301,19 @@
   "Turkish Echo Music": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:04Z",
+   "ytPhotoChecked": "2026-12-16T03:59:50Z",
    "checked": "2026-12-08T16:11:47Z"
   },
   "Leah Uijterlinde": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:05Z",
+   "ytPhotoChecked": "2026-12-16T03:59:50Z",
    "checked": "2026-12-08T16:11:48Z"
   },
   "Rd'CA Channel I": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:05Z",
+   "ytPhotoChecked": "2026-12-16T03:59:51Z",
    "checked": "2026-12-08T16:11:49Z"
   },
   "Tarkan": {
@@ -13405,7 +13455,7 @@
   "HadiseVEVO": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:06Z",
+   "ytPhotoChecked": "2026-12-16T03:59:52Z",
    "checked": "2026-12-08T16:11:50Z"
   },
   "İbrahim Tatlıses": {
@@ -13755,7 +13805,7 @@
   "Ganesh Chandanshive": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-09T01:50:07Z",
+   "ytPhotoChecked": "2026-12-16T03:59:53Z",
    "checked": "2026-12-08T16:25:58Z",
    "verifiedAt": "2026-12-08T16:25:58Z",
    "deezerId": 7230072,
@@ -13781,7 +13831,7 @@
   "Shahdab Faridi": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-09T01:50:08Z",
+   "ytPhotoChecked": "2026-12-16T03:59:54Z",
    "checked": "2026-12-08T16:25:59Z",
    "verifiedAt": "2026-12-08T16:26:00Z",
    "deezerId": 2536611,
@@ -13793,7 +13843,7 @@
   "Altmash Faridi and Farhan Sabri": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:08Z",
+   "ytPhotoChecked": "2026-12-16T03:59:54Z",
    "checked": "2026-12-08T16:26:00Z"
   },
   "Ankit Tiwari": {
@@ -13903,7 +13953,7 @@
    "verifiedAt": "2026-11-30T16:14:10Z",
    "fans": 4528,
    "albums": 102,
-   "ytPhotoChecked": "2026-12-09T01:50:09Z"
+   "ytPhotoChecked": "2026-12-16T03:59:55Z"
   },
   "Swaroop Khan": {
    "aliases": [],
@@ -13963,7 +14013,7 @@
    "verifiedAt": "2026-11-30T16:15:20Z",
    "fans": 7731,
    "albums": 239,
-   "ytPhotoChecked": "2026-12-09T01:50:10Z"
+   "ytPhotoChecked": "2026-12-16T03:59:56Z"
   },
   "Jaideep Sahni": {
    "aliases": [],
@@ -13983,13 +14033,13 @@
   "Salim-Sulaiman, Rahat Fateh Ali Khan, Jaideep Sahni": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:11Z",
+   "ytPhotoChecked": "2026-12-16T03:59:57Z",
    "checked": "2026-12-09T01:49:19Z"
   },
   "Rahat Fateh Ali Khan | Shreya Ghoshal": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-09T01:50:11Z",
+   "ytPhotoChecked": "2026-12-16T03:59:58Z",
    "checked": "2026-12-09T01:49:20Z",
    "verifiedAt": "2026-12-09T01:49:21Z",
    "deezerId": 126453,
@@ -14001,13 +14051,13 @@
   "Vinay Ki Nazar Se": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:12Z",
+   "ytPhotoChecked": "2026-12-16T03:59:59Z",
    "checked": "2026-12-09T01:49:21Z"
   },
   "HD SONGS 5.1 SOUND": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:13Z",
+   "ytPhotoChecked": "2026-12-16T04:00:00Z",
    "checked": "2026-12-09T01:49:21Z"
   },
   "Shankar Ehsaan Loy": {
@@ -14101,7 +14151,7 @@
   "Mahalaxmi Iyer": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-09T01:50:14Z",
+   "ytPhotoChecked": "2026-12-16T04:00:01Z",
    "checked": "2026-12-09T13:47:54Z",
    "verifiedAt": "2026-12-09T13:47:55Z",
    "deezerId": 144344,
@@ -14170,12 +14220,12 @@
    "verifiedAt": "2026-11-30T16:30:07Z",
    "fans": 1034,
    "albums": 14,
-   "ytPhotoChecked": "2026-12-09T01:50:15Z"
+   "ytPhotoChecked": "2026-12-16T04:00:02Z"
   },
   "Dileep Bajaj": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:16Z",
+   "ytPhotoChecked": "2026-12-16T04:00:03Z",
    "checked": "2026-12-09T13:47:56Z"
   },
   "Hema Sardesai": {
@@ -14249,7 +14299,7 @@
   "Hetal Art": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-09T01:50:16Z",
+   "ytPhotoChecked": "2026-12-16T04:00:03Z",
    "checked": "2026-12-09T13:47:57Z"
   },
   "Abhijeet Bhattacharya": {
@@ -14303,7 +14353,7 @@
    "verifiedAt": "2026-11-30T16:33:14Z",
    "fans": 0,
    "albums": 1,
-   "ytPhotoChecked": "2026-12-09T01:50:17Z"
+   "ytPhotoChecked": "2026-12-16T04:00:04Z"
   },
   "Chitra": {
    "aliases": [],
