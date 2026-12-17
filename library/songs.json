@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T22:48:17Z",
+ "updatedAt": "2026-12-17T02:58:45Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -10245,7 +10245,8 @@
    "albums": 6,
    "ytPhotoChecked": "2026-11-30T12:24:17Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCTDPbxewR8RNvhnOQJWELQw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCTDPbxewR8RNvhnOQJWELQw",
+   "bioChecked": "2026-12-17T02:55:38Z"
   },
   "Noriel": {
    "aliases": [],
@@ -10260,7 +10261,23 @@
    "albums": 120,
    "ytPhotoChecked": "2026-11-30T12:24:19Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCYWVGrOjgB0mJgMuy84vQxA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCYWVGrOjgB0mJgMuy84vQxA",
+   "bioChecked": "2026-12-17T02:55:40Z",
+   "bio": {
+    "en": "Noel Santos Román, known by his stage name Noriel, is a Puerto Rican rapper and songwriter. Noriel became known after singing with Maluma on his track \"Cuatro Babys\" and releasing a popular album called Trap Capos: Season 1.",
+    "uz": "Noel Santos Roman, Noriel nomi bilan tanilgan, Puerto-Rikalik repper va qo'shiq muallifi. Noriel Maluma bilan \"Cuatro Babys\" trekida qo'shiq kuylaganidan va Trap Capos: Season 1 deb nomlangan mashhur albomini chiqarganidan keyin tanildi.",
+    "ru": "Ноэль Сантос Роман, известный под своим сценическим псевдонимом Нориэль, — пуэрториканский рэпер и автор песен. Нориэль стал известен после того, как спел с Малумой его трек «Cuatro Babys» и выпустил популярный альбом под названием Trap Capos: Season 1."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Noriel"
+   },
+   "desc": {
+    "en": "Puerto Rican rapper"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Bryant Myers": {
    "aliases": [],
@@ -10275,7 +10292,23 @@
    "albums": 130,
    "ytPhotoChecked": "2026-11-30T12:24:20Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCH-xlT-Cq4cNCGi54pqdwkg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCH-xlT-Cq4cNCGi54pqdwkg",
+   "bioChecked": "2026-12-17T02:55:44Z",
+   "bio": {
+    "en": "Bryan Robert Rohena Pérez, known professionally as Bryant Myers, is a Puerto Rican rapper, singer and songwriter. Rohena was born in Loma Alta, Puerto Rico. He began sampling and making his own songs in 2013 and launched them on social media via his SoundCloud, Instagram and YouTube accounts. He is best known for his single \"Esclava\", which gained him popularity in his hometown.",
+    "uz": "Brayan Robert Rohena Peres, professional ravishda Brayant Mayers nomi bilan tanilgan, Puerto-Rikalik repper, qo'shiqchi va qo'shiq muallifi. Rohena Puerto-Rikoning Loma-Alta shahrida tug'ilgan. U 2013 yilda o'z qo'shiqlarini tanlab, yaratishni boshladi va ularni SoundCloud, Instagram va YouTube akkauntlari orqali ijtimoiy tarmoqlarda ishga tushirdi. U o'zining tug'ilgan shahrida mashhurlikka erishgan \"Esklava\" singli bilan mashhur.",
+    "ru": "Брайан Роберт Роэна Перес, профессионально известный как Брайант Майерс, — пуэрториканский рэпер, певец и автор песен. Роэна родилась в Лома-Альта, Пуэрто-Рико. Он начал сэмплировать и создавать свои собственные песни в 2013 году и запустил их в социальных сетях через свои аккаунты SoundCloud, Instagram и YouTube. Он наиболее известен своим синглом «Esclava», который принес ему популярность в его родном городе."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Bryant_Myers"
+   },
+   "desc": {
+    "en": "Puerto Rican rapper and singer"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Juhn": {
    "aliases": [],
