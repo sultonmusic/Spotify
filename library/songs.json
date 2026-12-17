@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T20:33:53Z",
+ "updatedAt": "2026-12-17T23:52:41Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -10602,7 +10602,23 @@
    "albums": 46,
    "ytPhotoChecked": "2026-11-30T12:24:32Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCE7i0KnBoA_rwFYRqvcavmA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCE7i0KnBoA_rwFYRqvcavmA",
+   "bioChecked": "2026-12-17T23:49:32Z",
+   "bio": {
+    "en": "LaRon Louis James Sr., better known by his stage name Juelz Santana, is an American rapper. A member of now-defunct hip-hop group the Diplomats, he is best known for his appearances on Cam'ron's 2002 singles \"Oh Boy\" and \"Hey Ma\", both of which peaked within the top five of the Billboard Hot 100. He later guest appeared on Chris Brown's 2005 single, \"Run It!\", which peaked atop the chart for five weeks and received triple platinum certification by the Recording Industry Association of America (RIAA).",
+    "ru": "ЛаРон Луис Джеймс более известный как Juelz Santana — американский рэпер, продюсер и актер. Известность получил после участия в создании синглов Cam'ron'а «Oh Boy» и «Hey Ma». В 2003 м вышел его дебютный альбом From Me to U, выпущенный Def Jam Recordings. Следующий альбом What the Game’s Been Missing! поднялся на вершины хит-парадов, как и сингл There It Go \". В 2011 году вышел альбом Born to Lose, Built to Win.",
+    "uz": "LaRon Lui Jeyms Sr., uning sahna nomi bilan yaxshi tanilgan Juelz Santana, amerikalik repper. Hozirda faoliyatini yo‘qotgan Diplomats xip-xop guruhi a’zosi, u Cam’ronning 2002-yilda “Oh Boy” va “Hey Ma” singllaridagi chiqishlari bilan mashhur bo‘lib, ikkalasi ham Billboard Hot 100 reytingining kuchli beshligiga kirgan. Keyinchalik u Chris Braunning 2005 yildagi \"Run It!\" singlida mehmon bo'ldi, u besh hafta davomida chartning eng yuqori cho'qqisiga chiqdi va Amerika Yozuv Industriyasi Assotsiatsiyasi (RIAA) tomonidan uch karra platina sertifikatini oldi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Juelz_Santana",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D1%83%D0%BB%D0%B7_%D0%A1%D0%B0%D0%BD%D1%82%D0%B0%D0%BD%D0%B0"
+   },
+   "desc": {
+    "en": "American rapper (born 1982)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Busta Rhymes": {
    "aliases": [],
@@ -10617,7 +10633,22 @@
    "albums": 7,
    "ytPhotoChecked": "2026-11-30T12:24:33Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCaSeNTljGkpoj1ijhs72nag"
+   "youtubeMusic": "https://music.youtube.com/channel/UCaSeNTljGkpoj1ijhs72nag",
+   "bioChecked": "2026-12-17T23:49:35Z",
+   "bio": {
+    "en": "Trevor George Smith Jr., known professionally as Busta Rhymes, is an American rapper, record producer, record executive, and actor. He has received 12 Grammy Award nominations, making him one of the most-nominated artists without a win. Billboard and Vibe ranked him among the 50 Greatest Rappers of All Time, while Forbes listed him among the greatest rappers on their list of the \"50 Top Rappers of All Time\". Chuck D of Public Enemy gave him the moniker Busta Rhymes, after NFL and CFL wide receiver George \"Buster\" Rhymes.",
+    "ru": "Тре́вор Джордж Смит-младший, более известный под псевдонимом Busta Rhymes — американский исполнитель рэпа, продюсер и актёр. Chuck D из Public Enemy дал ему псевдоним Busta Rhymes, ранее называл себя Chill-O-Ski — производное от Kool Rock-Ski из Fat Boys и Kool Moe Dee из Treacherous Three. Получил 11 номинаций на «Грэмми» и не победил ни в одной.",
+    "uz": "Trevor George Smith Jr — amerikalik reper, musiqachi, qoʻshiqchi, rekord ishlab chiqaruvchi va aktyor."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Busta_Rhymes",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D1%82%D0%B0_%D0%A0%D0%B0%D0%B9%D0%BC%D1%81",
+    "uz": "https://uz.wikipedia.org/wiki/Busta_Rhymes"
+   },
+   "desc": {
+    "en": "American rapper (born 1972)",
+    "ru": "американский east-coast-рэпер и актёр"
+   }
   },
   "Benny Benassi": {
    "aliases": [],
@@ -10632,7 +10663,24 @@
    "albums": 1,
    "ytPhotoChecked": "2026-11-30T12:24:34Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC0rp__Z5Xi4nZ4DEmCyCZTg"
+   "youtubeMusic": "https://music.youtube.com/channel/UC0rp__Z5Xi4nZ4DEmCyCZTg",
+   "bioChecked": "2026-12-17T23:49:39Z",
+   "bio": {
+    "en": "Marco \"Benny\" Benassi is an Italian DJ and music producer. He is widely seen as a pioneer of electro house, a genre brought into the mainstream by his 2002 summer club hit \"Satisfaction\".",
+    "ru": "Бенни Бенасси — итальянский диджей, композитор, продюсер, записавший в 2002 году вместе с братом Алле популярнейший сингл «Satisfaction».",
+    "uz": "Marko \"Benni\" Benassi - italiyalik DJ va musiqa prodyuseri. U 2002 yil yozgi klubining \"Qoniqish\" hiti tomonidan asosiy oqimga kiritilgan elektro-xausning kashshofi sifatida ko'riladi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Benny_Benassi",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BD%D0%B0%D1%81%D1%81%D0%B8%2C_%D0%91%D0%B5%D0%BD%D0%BD%D0%B8"
+   },
+   "desc": {
+    "en": "Italian DJ and producer (born 1967)",
+    "ru": "итальянский диджей и музыкальный исполнитель"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Flo Rida": {
    "aliases": [],
