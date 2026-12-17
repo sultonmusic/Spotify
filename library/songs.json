@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T16:00:45Z",
+ "updatedAt": "2026-12-17T20:33:53Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -10500,7 +10500,24 @@
    "albums": 2,
    "ytPhotoChecked": "2026-11-30T12:24:28Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC-TDzpXxJndgBvyX4dZXVzA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC-TDzpXxJndgBvyX4dZXVzA",
+   "bioChecked": "2026-12-17T20:28:22Z",
+   "bio": {
+    "en": "Jonathan H. Smith, better known by his stage name Lil Jon, is an American rapper and record producer. Regarded as a progenitor of the club-oriented hip-hop subgenre crunk, his production and voice presence were instrumental in the genre's commercial breakthrough in the early 2000s. He was also the frontman of the group Lil Jon & the East Side Boyz, with whom he has released five albums.",
+    "ru": "Джо́натан Мо́ртимер Смит. Более известный под псевдонимом Лил Джон — американский рэпер, продюсер и промоутер. Также известен как пионер недавно образовавшегося суб-жанра хип-хопа — «кранк». Его группа The East Side Boyz, включающая в себя Биг Сэма и Лил Бо — это один из самых примечательных рэп-коллективов, исполняющих кранк. Также Lil Jon успешно продюсирует других исполнителей. Является основателем записывающего лейбла BME Recordings.",
+    "uz": "Jonatan H. Lil Jon nomi bilan mashhur bo'lgan Smit amerikalik reper va prodyuserdir. Klubga yo'naltirilgan xip-xop subjanrining asoschisi sifatida ko'rib chiqiladigan uning ishlab chiqarishi va ovozi 2000-yillarning boshlarida janrning tijorat yutug'ida muhim rol o'ynadi. U, shuningdek, Lil Jon & the East Side Boyz guruhining solisti bo'lib, u bilan birga beshta albom chiqargan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Lil_Jon",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BB_%D0%94%D0%B6%D0%BE%D0%BD"
+   },
+   "desc": {
+    "en": "American rapper (born 1971)",
+    "ru": "американский рэпер и музыкальный продюсер"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Young Jeezy": {
    "aliases": [],
@@ -10513,7 +10530,24 @@
    "verifiedAt": "2026-11-30T11:08:54Z",
    "fans": 310201,
    "albums": 74,
-   "ytPhotoChecked": "2026-12-15T08:36:03Z"
+   "ytPhotoChecked": "2026-12-15T08:36:03Z",
+   "bioChecked": "2026-12-17T20:28:26Z",
+   "bio": {
+    "en": "Jay Wayne Jenkins, known by his stage name Jeezy, is an American rapper. He is credited, alongside fellow Georgia-based rappers T.I. and Gucci Mane, with pioneering the hip hop subgenre trap music for mainstream audiences. Jenkins began his career in 2001, releasing two independent albums until signing with Def Jam Recordings to release his major label debut, Let's Get It: Thug Motivation 101 (2005).",
+    "ru": "Джей Уэ́йн Дже́нкинс, более известный под псевдонимом Young Jeezy — американский рэпер.",
+    "uz": "Jeezy sahna nomi bilan tanilgan Jey Ueyn Jenkins - amerikalik repper. U Jorjiyadagi boshqa reperlar T.I. va Gucci Mane, asosiy tomoshabinlar uchun hip-hop subjanridagi trap musiqasini yaratgan. Jenkins o'z karerasini 2001 yilda boshlagan va Def Jam Recordings bilan shartnoma imzolagunga qadar ikkita mustaqil albom chiqargan va o'zining yirik yorlig'i \"Let's Get It: Thug Motivation 101\" (2005) ni chiqargan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Jeezy",
+    "ru": "https://ru.wikipedia.org/wiki/Young_Jeezy"
+   },
+   "desc": {
+    "en": "American rapper (born 1977)",
+    "ru": "американский рэпер из Джорджии"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Jeezy": {
    "aliases": [],
@@ -10538,7 +10572,22 @@
    "albums": 42,
    "ytPhotoChecked": "2026-11-30T12:24:31Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCMCqlMhBZnxsgYtI5tcFHbA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCMCqlMhBZnxsgYtI5tcFHbA",
+   "bioChecked": "2026-12-17T20:28:31Z",
+   "bio": {
+    "en": "William Adams, known professionally as will.i.am, is an American rapper, singer, songwriter, record producer, and actor. He is the frontman of the musical group Black Eyed Peas, which he formed in 1995 alongside fellow rappers apl.de.ap and Taboo. The group has released nine studio albums, and saw their highest success with the pop rap albums Elephunk (2003), Monkey Business (2005), The E.N.D. (2009), and The Beginning (2010), during which time he shared lead vocals with fellow singer Fergie.",
+    "ru": "Уильям Джеймс Адамс-младший, более известный под псевдонимом will.i.am , — американский рэпер, мультиинструменталист, актёр и музыкальный продюсер, один из создателей и лидер хип-хоп-группы The Black Eyed Peas, владелец лейбла will.i.am music, филантроп, креативный директор корпорации Intel и компании 3D Systems.",
+    "uz": "William James Adams Jr. — professional tarzda will.i.am sifatida tanilgan amerikalik reper, qoʻshiqchi, qoʻshiqnavis va Produser. U Black Eyed Peas musiqa guruhining asoschisi va yetakchi aʼzosi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Will.i.am",
+    "ru": "https://ru.wikipedia.org/wiki/Will.i.am",
+    "uz": "https://uz.wikipedia.org/wiki/Will.i.am"
+   },
+   "desc": {
+    "en": "American rapper (born 1975)",
+    "ru": "американский рэпер, певец, бизнесмен и продюсер из Калифорнии"
+   }
   },
   "Juelz Santana": {
    "aliases": [],
@@ -16782,7 +16831,7 @@
   "Ana Tijoux": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-10T20:22:55Z",
+   "ytPhotoChecked": "2026-12-17T20:27:57Z",
    "checked": "2026-12-12T18:58:01Z",
    "verifiedAt": "2026-12-12T18:58:01Z",
    "deezerId": 466533,
@@ -16821,7 +16870,7 @@
    "verifiedAt": "2026-12-02T05:35:02Z",
    "fans": 40,
    "albums": 1,
-   "ytPhotoChecked": "2026-12-10T20:22:56Z"
+   "ytPhotoChecked": "2026-12-17T20:27:58Z"
   },
   "Mel Semé": {
    "aliases": [
@@ -16850,7 +16899,7 @@
    "checked": "2026-12-02T05:35:03Z",
    "verifiedAt": "2026-12-02T05:35:03Z",
    "fans": 107,
-   "ytPhotoChecked": "2026-12-10T20:22:57Z"
+   "ytPhotoChecked": "2026-12-17T20:27:59Z"
   },
   "Isa Antonetti": {
    "aliases": [],
@@ -16862,7 +16911,7 @@
    "checked": "2026-12-02T05:35:03Z",
    "verifiedAt": "2026-12-02T05:35:03Z",
    "fans": 0,
-   "ytPhotoChecked": "2026-12-10T20:22:58Z"
+   "ytPhotoChecked": "2026-12-17T20:28:00Z"
   },
   "Wesley Wray": {
    "aliases": [],
@@ -16874,7 +16923,7 @@
    "checked": "2026-12-02T05:35:03Z",
    "verifiedAt": "2026-12-02T05:35:03Z",
    "fans": 11,
-   "ytPhotoChecked": "2026-12-10T20:23:01Z"
+   "ytPhotoChecked": "2026-12-17T20:28:00Z"
   },
   "Bob Marley": {
    "aliases": [],
@@ -16956,13 +17005,13 @@
   "aseaoffaces": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:02Z",
+   "ytPhotoChecked": "2026-12-17T20:28:01Z",
    "checked": "2026-12-12T18:58:03Z"
   },
   "PlanetaCabezon": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:04Z",
+   "ytPhotoChecked": "2026-12-17T20:28:02Z",
    "checked": "2026-12-12T18:58:03Z"
   },
   "Cesare Cremonini": {
@@ -16985,7 +17034,7 @@
   "Radio Italia - Solo musica Italiana": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:05Z",
+   "ytPhotoChecked": "2026-12-17T20:28:03Z",
    "checked": "2026-12-12T19:07:30Z"
   },
   "Vitaa": {
@@ -17031,7 +17080,7 @@
    "verifiedAt": "2026-12-02T06:00:52Z",
    "fans": 7051104,
    "albums": 124,
-   "ytPhotoChecked": "2026-12-10T20:23:05Z"
+   "ytPhotoChecked": "2026-12-17T20:28:04Z"
   },
   "GIMS": {
    "aliases": [],
@@ -17112,7 +17161,7 @@
   "Marie Petitjean": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:07Z",
+   "ytPhotoChecked": "2026-12-17T20:28:04Z",
    "checked": "2026-12-12T19:07:31Z"
   },
   "Alizée": {
@@ -17203,13 +17252,13 @@
   "MrBrightWave": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:08Z",
+   "ytPhotoChecked": "2026-12-17T20:28:05Z",
    "checked": "2026-12-12T19:07:32Z"
   },
   "Rysiek18": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:08Z",
+   "ytPhotoChecked": "2026-12-17T20:28:06Z",
    "checked": "2026-12-12T19:07:33Z"
   },
   "Chris Rea": {
@@ -17398,13 +17447,13 @@
   "satakieli.vladimir": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:09Z",
+   "ytPhotoChecked": "2026-12-17T20:28:07Z",
    "checked": "2026-12-12T19:07:33Z"
   },
   "Priwieriedliwyj": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:10Z",
+   "ytPhotoChecked": "2026-12-17T20:28:07Z",
    "checked": "2026-12-12T19:16:05Z"
   },
   "Ирина Шалаева": {
@@ -17417,48 +17466,48 @@
    "checked": "2026-12-02T06:54:04Z",
    "verifiedAt": "2026-12-02T06:54:04Z",
    "fans": 1,
-   "ytPhotoChecked": "2026-12-10T20:23:10Z"
+   "ytPhotoChecked": "2026-12-17T20:28:08Z"
   },
   "RussianSongsEngSub": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:11Z",
+   "ytPhotoChecked": "2026-12-17T20:28:09Z",
    "checked": "2026-12-12T19:16:06Z"
   },
   "SIINGERS MASKED": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:12Z",
+   "ytPhotoChecked": "2026-12-17T20:28:09Z",
    "checked": "2026-12-12T19:16:07Z"
   },
   "Иннокентий Гудронов": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:12Z",
+   "ytPhotoChecked": "2026-12-17T20:28:10Z",
    "checked": "2026-12-12T19:16:08Z"
   },
   "Union of Soviet Socialist Republics": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:13Z",
+   "ytPhotoChecked": "2026-12-17T20:28:11Z",
    "checked": "2026-12-12T19:16:09Z"
   },
   "Alla Pugacheva | Archive": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:14Z",
+   "ytPhotoChecked": "2026-12-17T20:28:13Z",
    "checked": "2026-12-12T19:16:09Z"
   },
   "Victor-Tsoi": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:14Z",
+   "ytPhotoChecked": "2026-12-17T20:28:14Z",
    "checked": "2026-12-12T20:07:56Z"
   },
   "Leonid Agutin | Fan Channel": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:15Z",
+   "ytPhotoChecked": "2026-12-17T20:28:15Z",
    "checked": "2026-12-12T20:07:56Z"
   },
   "Leonid Agutin": {
@@ -17495,13 +17544,13 @@
   "Erdal Tubay": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:16Z",
+   "ytPhotoChecked": "2026-12-17T20:28:15Z",
    "checked": "2026-12-12T20:07:57Z"
   },
   "Mango Cango": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-10T20:23:17Z",
+   "ytPhotoChecked": "2026-12-17T20:28:16Z",
    "checked": "2026-12-12T20:07:58Z"
   },
   "Elley Duhé": {
