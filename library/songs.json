@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-18T15:49:10Z",
+ "updatedAt": "2026-12-18T20:13:42Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -10914,7 +10914,8 @@
    "image": "library/artists/chill-machine-yt.jpg",
    "color": "#f79408",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCTW3dCv14eHWIEVTqORthuw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCTW3dCv14eHWIEVTqORthuw",
+   "bioChecked": "2026-12-18T20:10:27Z"
   },
   "Redman": {
    "aliases": [],
@@ -10929,7 +10930,23 @@
    "albums": 3,
    "ytPhotoChecked": "2026-11-30T12:24:53Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC9QGE9WThC4e-1l7OOeFhKw"
+   "youtubeMusic": "https://music.youtube.com/channel/UC9QGE9WThC4e-1l7OOeFhKw",
+   "bioChecked": "2026-12-18T20:10:33Z",
+   "bio": {
+    "en": "Michael M. Redman is an American singer who was a member of television's The Lawrence Welk Show from 1980 to 1982 as part of the trio Gail, Ron and Michael, with Ron Anderson and Anderson's wife, Gail Farrell.",
+    "uz": "Maykl M. Redman - amerikalik qo'shiqchi bo'lib, u 1980 yildan 1982 yilgacha Ron Anderson va Andersonning rafiqasi Geyl Farrel bilan birga Geyl, Ron va Maykl triosining bir qismi sifatida \"Lorens Uelk shousi\" a'zosi bo'lgan.",
+    "ru": "Майкл М. Редман - американский певец, который был участником телевизионного шоу Лоуренса Велка с 1980 по 1982 год в составе трио Гейл, Рон и Майкл с Роном Андерсоном и женой Андерсона Гейл Фаррелл."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Michael_Redman_(singer)"
+   },
+   "desc": {
+    "en": "American singer (born 1945)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Lil' Kim": {
    "aliases": [],
@@ -10944,7 +10961,24 @@
    "albums": 22,
    "ytPhotoChecked": "2026-11-30T12:24:53Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCFgj1rqApSf2PQ1HrPrXUGQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCFgj1rqApSf2PQ1HrPrXUGQ",
+   "bioChecked": "2026-12-18T20:10:37Z",
+   "bio": {
+    "en": "Kimberly Denise Jones, known professionally as Lil' Kim, is an American rapper and songwriter. Known for her sexually charged lyrics and performances, and is one of the best-selling female rappers of all time with 45 million records sold. She also gained the nickname \"Queen Bee\".",
+    "ru": "Кимберли Дениз Джонс, более известная под псевдонимом Lil’ Kim — американская хип-хоп-исполнительница, композитор, актриса и модель.",
+    "uz": "Kimberli Denis Jons, professional darajada Lil Kim nomi bilan tanilgan, amerikalik repper va qo'shiq muallifi. O'zining jinsiy aloqada bo'lgan so'zlari va ijrolari bilan tanilgan va 45 million yozuvlari sotilgan barcha davrlarning eng ko'p sotilgan ayol repperlaridan biri hisoblanadi. U shuningdek, \"Queen Bee\" laqabini ham oldi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Lil'_Kim",
+    "ru": "https://ru.wikipedia.org/wiki/Lil%E2%80%99_Kim"
+   },
+   "desc": {
+    "en": "American rapper (born 1974)",
+    "ru": "американская рэперша, актриса и модель из Нью-Йорка"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Mya": {
    "aliases": [
