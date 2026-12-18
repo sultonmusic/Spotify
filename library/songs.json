@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-18T02:54:42Z",
+ "updatedAt": "2026-12-18T09:03:18Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -10780,7 +10780,22 @@
    "albums": 38,
    "ytPhotoChecked": "2026-11-30T12:24:38Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCdOp8DxiQw6hKZ9b2FY6hbg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCdOp8DxiQw6hKZ9b2FY6hbg",
+   "bioChecked": "2026-12-18T09:00:07Z",
+   "bio": {
+    "en": "Avril Ramona Lavigne is a Canadian singer and songwriter. She is credited with boosting the popularity of pop-punk music, in particular for female-driven, punk-influenced pop music in the early 2000s. Her accolades include 10 Juno Awards and eight Grammy Awards nominations.",
+    "ru": "А́врил Рамо́на Лави́н — канадская певица, автор песен, дизайнер и актриса. Её дебютный альбом, Let Go, вышедший в 2002 году, был продан тиражом 16 млн копий. Последующие работы — Under My Skin (2004) и The Best Damn Thing (2007) — возглавляли мировые чарты, в том числе американский Billboard 200. Пять песен Лавин — «Complicated», «Sk8er Boi», «I’m with You», «My Happy Ending» и «Girlfriend» — занимали первые строчки мировых чартов. По всему миру было продано более 30 млн копий её альбомов.",
+    "uz": "Avril Ramona Lavigne — kanadalik qoʻshiqchi va qoʻshiqnavis."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Avril_Lavigne",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B2%D0%B8%D0%BD%2C_%D0%90%D0%B2%D1%80%D0%B8%D0%BB",
+    "uz": "https://uz.wikipedia.org/wiki/Avril_Lavigne"
+   },
+   "desc": {
+    "en": "Canadian singer and songwriter (born 1984)",
+    "ru": "канадская певица, автор-исполнитель, дизайнер, парфюмер и актриса"
+   }
   },
   "Kelly Clarkson": {
    "aliases": [],
@@ -10797,7 +10812,22 @@
    "albums": 121,
    "ytPhotoChecked": "2026-11-30T12:24:39Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCpXP9-cHlJCMapSYCSZThbw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCpXP9-cHlJCMapSYCSZThbw",
+   "bioChecked": "2026-12-18T09:00:10Z",
+   "bio": {
+    "en": "Kelly Brianne, known professionally as Kelly Clarkson, is an American singer, songwriter, and television personality. Rising to fame after winning the first season of American Idol, she has established a multi-decade career in music and television and is credited with having a lasting impact on televised talent shows. Known as a vocal powerhouse and versatile performer, she was ranked one of the 200 Greatest Singers of All Time by Rolling Stone.",
+    "ru": "Ке́лли Бри́анн Кла́рксон — американская певица и актриса. Кларксон обрела известность после участия в телешоу American Idol в 2002 году. Она представляла США в конкурсе «World Idol» в 2003-м. Кларксон также была наставницей на шоу The Voice с четырнадцатого по двадцать первый сезон и в двадцать третьем сезоне.",
+    "uz": "Kelly Brianne Clarkson amerikalik qoʻshiqchi va aktrisadir. Clarkson 2002-yilda American Idol teleshousida ishtirok etib mashhurlikka erishdi. Dastlab, Thankful nomli birinchi albomining chiqishidan soʻng tanqidchilar Clarksonni pop-qoʻshiqchi deb hisoblashar edilar. Bir necha platinum mukofoti olgan ikkinchi Breakaway albomi chiqqanidan soʻng Clarkson rock-musiqa tomon moʻljal ola boshladi. Clarkson 40 million singl va 25 million albom sotib, eng muvaffaqiyatli musiqachilar qatoridan joy olgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Kelly_Clarkson",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B0%D1%80%D0%BA%D1%81%D0%BE%D0%BD%2C_%D0%9A%D0%B5%D0%BB%D0%BB%D0%B8",
+    "uz": "https://uz.wikipedia.org/wiki/Kelly_Clarkson"
+   },
+   "desc": {
+    "en": "American singer-songwriter and TV personality (born 1982)",
+    "ru": "американская певица и актриса"
+   }
   },
   "Karaoke Guru": {
    "aliases": [],
@@ -10812,7 +10842,8 @@
    "albums": 262,
    "ytPhotoChecked": "2026-11-30T12:24:41Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC6Ae3Xu0LQZGlcEoz5C-s4g"
+   "youtubeMusic": "https://music.youtube.com/channel/UC6Ae3Xu0LQZGlcEoz5C-s4g",
+   "bioChecked": "2026-12-18T09:00:14Z"
   },
   "Curtain Calls by Andrew": {
    "aliases": [],
