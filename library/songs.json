@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T23:52:41Z",
+ "updatedAt": "2026-12-18T02:54:42Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -10697,7 +10697,24 @@
    "albums": 161,
    "ytPhotoChecked": "2026-11-30T12:24:35Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC3VBeY60GWWpe3w8b4QWDYQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UC3VBeY60GWWpe3w8b4QWDYQ",
+   "bioChecked": "2026-12-18T02:51:31Z",
+   "bio": {
+    "en": "Tramar Lacel Dillard, known professionally as Flo Rida, is an American rapper and singer. Dillard began rapping professionally in the early 2000s and gained recognition with his five mixtapes between 2003 and 2007. His 2007 debut and breakout single \"Low\" was number 1 for ten weeks in the United States and broke the record for digital download sales at the time of its release.",
+    "ru": "Трэмар Диллард, более известный как Флоу Райда — американский рэпер, наиболее известный синглом «Low», который занимал первое место в Billboard Hot 100 в течение 10 недель в начале 2008 года, а по итогам года стал самым продаваемым синглом в США. Первый дебютный сольный альбом Флоу Райды носил название Mail on Sunday. В начале 2009 года Флоу Райда вернулся на первую строчку в чартах с кавер-версией диско-хита Right Round.",
+    "uz": "Tramar Lacel Dillard, professional ravishda Flo Rida nomi bilan tanilgan, amerikalik repper va qo'shiqchi. Dillard 2000-yillarning boshida professional rap bilan shug'ullana boshlagan va 2003-2007 yillar oralig'ida o'zining beshta mikstayplari bilan e'tirof etilgan. Uning 2007 yildagi debyuti va \"Low\" singli Qo'shma Shtatlarda o'n hafta davomida birinchi o'rinni egalladi va chiqarilgan paytda raqamli yuklab olish savdosi bo'yicha rekord o'rnatdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Flo_Rida",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BB%D0%BE%D1%83_%D0%A0%D0%B0%D0%B9%D0%B4%D0%B0"
+   },
+   "desc": {
+    "en": "American rapper and singer (born 1979)",
+    "ru": "американский рэпер"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Sage The Gemini": {
    "aliases": [],
@@ -10712,7 +10729,23 @@
    "albums": 54,
    "ytPhotoChecked": "2026-11-30T12:24:36Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCwFCoaMCvBRRsNWmpdPU0KA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCwFCoaMCvBRRsNWmpdPU0KA",
+   "bioChecked": "2026-12-18T02:51:35Z",
+   "bio": {
+    "en": "Dominic Wynn Woods, known professionally as Sage the Gemini, is an American rapper and record producer. He is a member of the Bay Area hip-hop collective HBK Gang, and is the only member of the group alongside Kehlani and LoveRance to have signed to a major label.",
+    "uz": "Dominik Uin Vuds, professional ravishda Gemini Sage nomi bilan tanilgan, amerikalik repper va rekord prodyuser. U Bay Area hip-hop jamoasi HBK Gang a'zosi va Kehlani va LoveRance bilan birga yirik yorliqga imzo chekkan guruhning yagona a'zosi.",
+    "ru": "Доминик Винн Вудс, профессионально известный как Sage the Gemini, — американский рэпер и продюсер. Он является участником хип-хоп-коллектива HBK Gang из Bay Area и единственным участником группы, наряду с Келани и LoveRance, подписавшим контракт с крупным лейблом."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Sage_the_Gemini"
+   },
+   "desc": {
+    "en": "American rapper (born 1992)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "LooKas": {
    "aliases": [
@@ -10729,7 +10762,8 @@
    "albums": 78,
    "ytPhotoChecked": "2026-11-30T12:24:37Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCDHn0rewCTvEYwggrYdYJLQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCDHn0rewCTvEYwggrYdYJLQ",
+   "bioChecked": "2026-12-18T02:51:38Z"
   },
   "Avril Lavigne": {
    "aliases": [],
