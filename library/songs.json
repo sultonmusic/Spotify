@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T14:49:44Z",
+ "updatedAt": "2026-12-19T19:00:46Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -11351,7 +11351,23 @@
    "albums": 30,
    "ytPhotoChecked": "2026-12-01T02:52:35Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCUF1dy1UXKDhuDUHfg3q-zA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCUF1dy1UXKDhuDUHfg3q-zA",
+   "bioChecked": "2026-12-19T18:57:38Z",
+   "bio": {
+    "en": "Sevara Nazarkhan is an Uzbek singer, songwriter, and musician. She is awarded as People's artist of Uzbekistan. Her musical style incorporates Uzbek folk and contemporary music. Nazarkhan has achieved worldwide fame and has collaborated with high-profile international artists. In 2004, Nazarkhan received the BBC Radio 3 World Music Award in the category \"Best Asian Artist\".",
+    "ru": "Севара Анваржоновна Назархан (Назарханова) — узбекская поп- и фолк-рок-певица, а также исполнительница традиционной узбекской музыки, композитор. Заслуженная артистка Республики Узбекистан.",
+    "uz": "Sevara Nazarxon, toʻliq ismi Nazarxonova Sevara Anvarjonovna — oʻzbek estrada va folk-rok xonandasi, shuningdek, anʼanaviy oʻzbek musiqasi ijrochisi, bastakor. O‘zbekiston Respublikasi xalq artisti."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Sevara_Nazarkhan",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B7%D0%B0%D1%80%D1%85%D0%B0%D0%BD%2C_%D0%A1%D0%B5%D0%B2%D0%B0%D1%80%D0%B0_%D0%90%D0%BD%D0%B2%D0%B0%D1%80%D0%B6%D0%BE%D0%BD%D0%BE%D0%B2%D0%BD%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Sevara_Nazarxon"
+   },
+   "desc": {
+    "en": "Uzbek singer, songwriter, and musician (born 1976)",
+    "ru": "узбекская певица, автор песен и дотарист (1976 г.р.)",
+    "uz": "Oʻzbek qoʻshiqchisi, qoʻshiq muallifi va dotarchi (1976-yilda tugʻilgan)"
+   }
   },
   "Konsta": {
    "aliases": [],
@@ -11368,7 +11384,23 @@
    "albums": 150,
    "ytPhotoChecked": "2026-12-01T02:52:36Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCm5161gIsAy5ItysBEqm-eQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCm5161gIsAy5ItysBEqm-eQ",
+   "bioChecked": "2026-12-19T18:57:42Z",
+   "bio": {
+    "en": "Konsta Hietanen is a Finnish musician, actor, and former association football player.",
+    "uz": "Konsta Hietanen - Finlyandiyalik musiqachi, aktyor va sobiq assotsiatsiya futbolchisi.",
+    "ru": "Конста Хиетанен — финский музыкант, актер и бывший футболист ассоциации."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Konsta_Hietanen"
+   },
+   "desc": {
+    "en": "Finnish footballer and musician (born 1984)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Shahzoda": {
    "aliases": [
@@ -11385,7 +11417,22 @@
    "verifiedAt": "2026-11-30T13:24:27Z",
    "fans": 3288,
    "albums": 62,
-   "ytPhotoChecked": "2026-12-15T08:36:09Z"
+   "ytPhotoChecked": "2026-12-15T08:36:09Z",
+   "bioChecked": "2026-12-19T18:57:44Z",
+   "bio": {
+    "en": "Zilola Bahodirovna Musaeva, most commonly known by her stage name Shahzoda, is an Uzbek singer and actress. Shahzoda has become a highly popular singer in Uzbekistan and other neighboring countries.",
+    "ru": "Шахзода — узбекская эстрадная певица и актриса, выступающая в жанре поп-фолк.",
+    "uz": "Shahzoda, haqiqiy ismi sharifi Zilola Bahodirovna Musayeva – oʻzbek xonandasi va aktrisasi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Shahzoda",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D1%85%D0%B7%D0%BE%D0%B4%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Shahzoda_(qo%CA%BBshiqchi)"
+   },
+   "desc": {
+    "en": "Musical artist",
+    "ru": "узбекская актриса и певица"
+   }
   },
   "Shoxrux": {
    "aliases": [
