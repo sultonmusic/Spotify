@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T08:47:45Z",
+ "updatedAt": "2026-12-19T14:49:44Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -11264,7 +11264,8 @@
    "checked": "2026-11-30T13:18:27Z",
    "verifiedAt": "2026-11-30T13:18:27Z",
    "fans": 28,
-   "ytPhotoChecked": "2026-12-15T08:36:06Z"
+   "ytPhotoChecked": "2026-12-15T08:36:06Z",
+   "bioChecked": "2026-12-19T14:46:32Z"
   },
   "Cover Love": {
    "aliases": [],
@@ -11279,7 +11280,8 @@
    "albums": 26,
    "ytPhotoChecked": "2026-11-30T13:26:38Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCgEaKYu_OAo3TxM_Hrhe5zA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCgEaKYu_OAo3TxM_Hrhe5zA",
+   "bioChecked": "2026-12-19T14:46:36Z"
   },
   "Yulduz Usmonova": {
    "aliases": [],
@@ -11296,7 +11298,23 @@
    "albums": 101,
    "ytPhotoChecked": "2026-12-01T02:52:31Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCHOQOP_UhZloRNwMn5oE0Yw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCHOQOP_UhZloRNwMn5oE0Yw",
+   "bioChecked": "2026-12-19T14:46:38Z",
+   "bio": {
+    "en": "Yulduz Ibrahimovna Usmonova, also known as Yıldız Usmonova, is an Uzbek singer, songwriter, composer and actress. She is the People's Artist of Uzbekistan and honored artist of Kazakhstan, Turkmenistan and Tajikistan. She has achieved widespread fame in Uzbekistan, other parts of Central Asia, and more recently in Turkey. Usmonova has also acted in a number of Uzbek films.",
+    "ru": "Юлдуз Ибрагимовна Усманова - — известная как «примадонна узбекской эстрады» «королева узбекской эстрады, O’zbekiston Qirolichasi», узбекская эстрадная певица, композитор, поэт-песенник, продюсер, Народная артистка Узбекистана (1998), Народная артистка Казахстана и Таджикистана. Заслуженная артистка Туркменистана.",
+    "uz": "Yulduz Ibragimovna Usmonova – oʻzbek estradasi xonandasi (O'KDM), bastakor, Oʻzbekiston va Qoraqalpogʻiston xalq artisti, Tojikiston xalq artisti, Turkmaniston va Qozogʻistonda xizmat koʻrsatgan artist. Oʻzbekiston Davlat konservatoriyasini tugatgan (1988). Oʻzi tashkil etgan ansamblning yakkaxon xonandasi (1989-yildan), 1800 tadan ziyod ashulalar sohibasi, 70 ga yaqin albomlar egasi. Repertuaridan oʻrin olga koʻplab qoʻshiqlarning muallifi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Yulduz_Usmonova",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A3%D1%81%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%2C_%D0%AE%D0%BB%D0%B4%D1%83%D0%B7_%D0%A3%D1%80%D0%B0%D0%B9%D0%B8%D0%BC%D0%BE%D1%85%D1%83%D0%BD%D0%BE%D0%B2%D0%BD%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Yulduz_Usmonova"
+   },
+   "desc": {
+    "en": "Musical artist",
+    "ru": "Народная артистка Узбекистана",
+    "uz": "Oʻzbek xonandasi"
+   }
   },
   "Yulduz_Usmonova_Music": {
    "aliases": [],
