@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-18T23:48:21Z",
+ "updatedAt": "2026-12-19T02:49:36Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -11092,7 +11092,24 @@
    "albums": 71,
    "ytPhotoChecked": "2026-11-30T12:25:01Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCCy8ziFg2boLhLfJ1h0rhgQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCCy8ziFg2boLhLfJ1h0rhgQ",
+   "bioChecked": "2026-12-19T02:46:27Z",
+   "bio": {
+    "en": "Jason Thomas Mraz is an American singer-songwriter and guitarist. He rose to prominence with the release of his debut studio album, Waiting for My Rocket to Come (2002), which spawned the single \"The Remedy \" that peaked at number 15 on the Billboard Hot 100 chart. His second studio album Mr. A-Z (2005) peaked at number five on the Billboard 200.",
+    "ru": "Дже́йсон То́мас Мраз — американский автор-исполнитель.",
+    "uz": "Jeyson Tomas Mraz - amerikalik qo'shiqchi-qo'shiq muallifi va gitarachi. U Billboard Hot 100 chartida 15-o'rinni egallagan \"The Remedy\" singlini yaratgan \"Witing for My Rocket to Come\" (2002) debyut studiyaviy albomining chiqishi bilan mashhurlikka erishdi. Uning ikkinchi studiya albomi Mr. A-Z (2005) Billboard 200 da beshinchi o'rinni egalladi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Jason_Mraz",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D1%80%D0%B0%D0%B7%2C_%D0%94%D0%B6%D0%B5%D0%B9%D1%81%D0%BE%D0%BD"
+   },
+   "desc": {
+    "en": "American singer-songwriter (born 1977)",
+    "ru": "американский автор-исполнитель"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Colbie Caillat": {
    "aliases": [],
@@ -11107,7 +11124,23 @@
    "albums": 39,
    "ytPhotoChecked": "2026-11-30T12:25:01Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCssMfOd5BU1X9PQMWkzDGbA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCssMfOd5BU1X9PQMWkzDGbA",
+   "bioChecked": "2026-12-19T02:46:29Z",
+   "bio": {
+    "en": "Colbie Marie Caillat is an American singer-songwriter. She rose to fame on the social networking website Myspace in 2005.",
+    "ru": "Коулби Мэри Кэлей — американская поп-певица, автор песен из Малибу, штат Калифорния. В 2007 году дебютировал её альбом \"Коко\", в который вошли хиты \"Bubbly\", \"Realize\", и \"Little Things\". В 2008 году записала дуэт с Джейсон Мраз, \"Lucky\", который выиграл \"Грэмми\".",
+    "uz": "Colbie Marie Caillat - amerikalik qo'shiqchi va qo'shiq muallifi. U 2005 yilda Myspace ijtimoiy tarmog'ida shuhrat qozongan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Colbie_Caillat",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D1%8D%D0%B9%D0%BB%D0%BB%D0%B0%D1%82%2C_%D0%9A%D0%BE%D0%BB%D0%B1%D0%B8"
+   },
+   "desc": {
+    "en": "American singer-songwriter (born 1985)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "John Legend": {
    "aliases": [],
@@ -11124,7 +11157,22 @@
    "albums": 94,
    "ytPhotoChecked": "2026-11-30T12:25:02Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC7wYAi5loaBGEbOQz7VBF2w"
+   "youtubeMusic": "https://music.youtube.com/channel/UC7wYAi5loaBGEbOQz7VBF2w",
+   "bioChecked": "2026-12-19T02:46:31Z",
+   "bio": {
+    "en": "John Roger Stephens, known professionally as John Legend, is an American singer, songwriter, pianist and record producer. He began his musical career working behind the scenes for other artists, playing piano on Lauryn Hill's \"Everything Is Everything\", and performing as an uncredited backing vocalist on Jay-Z's \"Encore\" and Alicia Keys' \"You Don't Know My Name\". He was the first artist to sign with rapper Kanye West's GOOD Music, through which he released his debut studio album, Get Lifted (2004).",
+    "ru": "Джон Ро́джер Сти́венс, известный под сценическим именем Джон Ле́дженд , — американский певец, автор песен и актёр. Обладатель премий «Грэмми», «Оскар», «Тони» и «Эмми».",
+    "uz": "John Roger Stephens — amerikalik qoʻshiqchi, qoʻshiq muallifi, rekord ishlab chiqaruvchi, aktyor, film produseri, teatr direktori va xayriyachi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/John_Legend",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B4%D0%B6%D0%B5%D0%BD%D0%B4%2C_%D0%94%D0%B6%D0%BE%D0%BD",
+    "uz": "https://uz.wikipedia.org/wiki/John_Legend"
+   },
+   "desc": {
+    "en": "American singer and songwriter (born 1978)",
+    "ru": "американский певец, автор песен, продюсер, актёр и филантроп"
+   }
   },
   "André 3000": {
    "aliases": [],
