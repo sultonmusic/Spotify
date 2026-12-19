@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T02:49:36Z",
+ "updatedAt": "2026-12-19T08:47:45Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -11187,7 +11187,23 @@
    "albums": 8,
    "ytPhotoChecked": "2026-11-30T12:25:03Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCqmZ-EtD-ExXjF9Y28LbN2w"
+   "youtubeMusic": "https://music.youtube.com/channel/UCqmZ-EtD-ExXjF9Y28LbN2w",
+   "bioChecked": "2026-12-19T08:44:36Z",
+   "bio": {
+    "en": "André Lauren Benjamin, known professionally as André 3000, is an American rapper, singer, record producer and actor. Born and raised in Atlanta, Georgia, he is one half of the hip-hop duo Outkast along with rapper Big Boi, which they formed in 1992. Often recognized for his early use of rap-singing, he is widely regarded as one of the greatest rappers of all time. In 2025, Benjamin was inducted into the Rock and Roll Hall of Fame as a member of Outkast.",
+    "ru": "Андре Лорен Бенджамин, известный под сценическим именем André 3000 — американский рэпер и актёр известный тем, что он был участником хип-хоп-дуэта «Outkast» наряду с Big Boi. Как актёр, Бенджамин появлялся в ряде фильмов и телесериалов, включая «Щит», «Будь круче!», «Револьвер», «Полупрофессионал», «Кровь за кровь», а также в роли Джими Хендрикса в одноимённом фильме. В настоящее время он играет Фредвинна в сериале-антологии AMC «Послания из другого мира».",
+    "uz": "André Lauren Benjamin, professional ravishda André 3000 nomi bilan tanilgan, amerikalik reper, qo'shiqchi, prodyuser va aktyor. Jorjiya shtatining Atlanta shahrida tug'ilib o'sgan, u 1992 yilda tashkil etilgan reper Big Boi bilan birga Outkast xip-xop duetining yarmidir. Ko'pincha rap-qo'shiqni erta qo'llashi bilan tanilgan, u barcha davrlarning eng buyuk repperlaridan biri sifatida tanilgan. 2025 yilda Benjamin Outkast a'zosi sifatida Rok-n-Roll shon-shuhrat zaliga kiritildi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Andr%C3%A9_3000",
+    "ru": "https://ru.wikipedia.org/wiki/Andr%C3%A9_3000"
+   },
+   "desc": {
+    "en": "American rapper (born 1975)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Gary Clark Jr.": {
    "aliases": [],
@@ -11202,7 +11218,23 @@
    "albums": 2,
    "ytPhotoChecked": "2026-11-30T12:25:04Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCVR9bXK4dTfX-UbBO05Lwlw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCVR9bXK4dTfX-UbBO05Lwlw",
+   "bioChecked": "2026-12-19T08:44:40Z",
+   "bio": {
+    "en": "Gary Lee Clark Jr. is an American guitarist and singer who fuses blues, rock and soul music with elements of hip hop. In 2011, Clark signed with Warner Bros. Records and released The Bright Lights EP. It was followed by the albums Blak and Blu (2012) and The Story of Sonny Boy Slim (2015). Throughout his career, Clark has been a prolific live performer, documented by Gary Clark Jr. Live (2014) and Gary Clark Jr Live/North America (2017).",
+    "ru": "Гэри Ли Кларк-младший ; 15 февраля 1984, Остин, Техас, США — американский блюзовый гитарист, певец и автор песен. Четырёхкратный лауреат премии Грэмми в номинациях «Лучшее исполнение традиционного R&B» (2014), «Лучшее рок-исполнение» (2020), «Лучшая рок-песня» (2020), «Лучший альбом современного блюза» (2020); кроме того ещё номинант Грэмми в номинациях «Лучшая рок-песня» (2014), «Лучшее музыкальное видео» (2020).",
+    "uz": "Gari Li Klark kichik. blyuz, rok va soul musiqasini hip-hop elementlari bilan uyg'unlashtirgan amerikalik gitarachi va qo'shiqchi. 2011 yilda Klark Warner Bros. The Bright Lights EPni yozib oldi va chiqardi. Undan keyin Blak va Blu (2012) va The Story of Sonny Boy Slim (2015) albomlari joy oldi. Faoliyati davomida Klark kichik Gari Klark tomonidan hujjatlashtirilgan jonli ijrochi bo'lgan. Jonli (2014) va Gari Klark Jr Live/Shimoliy Amerika (2017)."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Gary_Clark_Jr.",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B0%D1%80%D0%BA%2C_%D0%93%D1%8D%D1%80%D0%B8"
+   },
+   "desc": {
+    "en": "American blues musician (born 1984)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "The Game": {
    "aliases": [],
@@ -11219,7 +11251,8 @@
    "albums": 79,
    "ytPhotoChecked": "2026-11-30T13:26:36Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC5zGDJcAF5VkW70c8raD-Lw"
+   "youtubeMusic": "https://music.youtube.com/channel/UC5zGDJcAF5VkW70c8raD-Lw",
+   "bioChecked": "2026-12-19T08:44:44Z"
   },
   "Knoc 'Turn 'Al": {
    "aliases": [],
@@ -18924,7 +18957,7 @@
    "verifiedAt": "2026-12-04T09:41:03Z",
    "fans": 204,
    "albums": 498,
-   "ytPhotoChecked": "2026-12-12T03:43:17Z"
+   "ytPhotoChecked": "2026-12-19T08:44:29Z"
   },
   "Garth Brooks Tribute": {
    "aliases": [],
@@ -18946,7 +18979,7 @@
   "videofundgrube": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-12T03:43:18Z",
+   "ytPhotoChecked": "2026-12-19T08:44:30Z",
    "checked": "2026-12-12T20:33:51Z"
   },
   "George Strait": {
@@ -19213,7 +19246,7 @@
   "Yusuf / Cat Stevens": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-12T03:43:18Z",
+   "ytPhotoChecked": "2026-12-19T08:44:31Z",
    "checked": "2026-12-12T20:33:52Z",
    "verifiedAt": "2026-12-12T20:33:52Z",
    "deezerId": 282417,
@@ -19259,7 +19292,7 @@
   "Garfunkel": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-12T03:43:20Z",
+   "ytPhotoChecked": "2026-12-19T08:44:32Z",
    "checked": "2026-12-12T20:46:42Z",
    "verifiedAt": "2026-12-12T20:46:42Z",
    "deezerId": 391862,
