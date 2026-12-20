@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T20:16:44Z",
+ "updatedAt": "2026-12-20T23:43:32Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -12077,7 +12077,8 @@
    "albums": 33,
    "ytPhotoChecked": "2026-12-01T02:53:16Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCQZvNECtCtTW9wQ7GdSUu7Q"
+   "youtubeMusic": "https://music.youtube.com/channel/UCQZvNECtCtTW9wQ7GdSUu7Q",
+   "bioChecked": "2026-12-20T23:40:21Z"
   },
   "Noma'lum ijrochi": {
    "aliases": [],
@@ -12100,7 +12101,8 @@
    "albums": 27,
    "ytPhotoChecked": "2026-12-01T02:53:17Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCTpE6wDPON7Ut-VcPibCXDg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCTpE6wDPON7Ut-VcPibCXDg",
+   "bioChecked": "2026-12-20T23:40:25Z"
   },
   "Jasur Ummon": {
    "aliases": [],
@@ -12113,7 +12115,8 @@
    "verifiedAt": "2026-11-30T13:51:33Z",
    "fans": 1,
    "albums": 4,
-   "ytPhotoChecked": "2026-12-15T08:36:20Z"
+   "ytPhotoChecked": "2026-12-15T08:36:20Z",
+   "bioChecked": "2026-12-20T23:40:29Z"
   },
   "ILYOR ORIPOV": {
    "aliases": [],
