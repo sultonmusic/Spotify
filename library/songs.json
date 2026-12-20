@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T05:50:25Z",
+ "updatedAt": "2026-12-20T11:20:59Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -11752,7 +11752,23 @@
    "albums": 49,
    "ytPhotoChecked": "2026-12-01T02:52:54Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC66HxDreSimnqx7zboKd4DA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC66HxDreSimnqx7zboKd4DA",
+   "bioChecked": "2026-12-20T11:17:45Z",
+   "bio": {
+    "en": "Ozodbek Ahmadovich Nazarbekov is a well-known Uzbek singer, honored artist of Uzbekistan (2010), and honored artist of Karakalpakstan. He is also the Minister of Culture of Uzbekistan and has been serving as the rector of the Uzbek National Institute of Music Art since 2020.",
+    "ru": "Озодбек Ахмадович Назарбеков — узбекский певец, Народный артист Республики Узбекистан (2010), Заслуженный артист Туркменистана (2020), заместитель министра культуры Узбекистана, министр культуры Узбекистана с 22 января 2020 года. Ученик другого известного узбекского певца Мухриддина Холикова.",
+    "uz": "Nazarbekov Ozodbek Ahmadovich — taniqli oʻzbek qoʻshiqchisi, Oʻzbekiston xalq artisti (2010) va Qoraqalpogʻiston, Tojikiston (2024), Qirgʻiziston xalq artisti. Oʻzbekiston Respublikasida xizmat koʻrsatgan madaniyat xodimi (2025). Oʻzbekiston Respublikasi Madaniyat vaziri, Oʻzbek milliy musiqa sanʼati instituti rektori (2020-yildan). Hozirgi kunda madaniyat vaziri lavozimida ishlab kelmoqda."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Ozodbek_Nazarbekov",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B7%D0%B0%D1%80%D0%B1%D0%B5%D0%BA%D0%BE%D0%B2%2C_%D0%9E%D0%B7%D0%BE%D0%B4%D0%B1%D0%B5%D0%BA_%D0%90%D1%85%D0%BC%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%87",
+    "uz": "https://uz.wikipedia.org/wiki/Ozodbek_Nazarbekov"
+   },
+   "desc": {
+    "en": "Uzbekistani singer",
+    "ru": "Узбекский певец и министр культуры (1974–)",
+    "uz": "oʻzbekistonlik qoʻshiqchi va siyosatchi (1974–)"
+   }
   },
   "Javohir Qobuljonov": {
    "aliases": [],
@@ -11781,7 +11797,23 @@
    "albums": 29,
    "ytPhotoChecked": "2026-12-01T02:52:57Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCNS62Y0qwUfx7lDR6RT7wwQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCNS62Y0qwUfx7lDR6RT7wwQ",
+   "bioChecked": "2026-12-20T11:17:51Z",
+   "bio": {
+    "uz": "Goʻzal Jumaniyozova – oʻzbekistonlik qoʻshiqchi va qoʻshiqnavis. „Nihol“ mukofoti sovrindori.",
+    "ru": "Гозал Джуманезова — певица и автор песен из Узбекистана. Лауреат премии «Нихол».",
+    "en": "Gozal Jumanyozova is a singer and songwriter from Uzbekistan. \"Nihol\" award winner."
+   },
+   "wiki": {
+    "uz": "https://uz.wikipedia.org/wiki/Dilso%CA%BBz"
+   },
+   "desc": {
+    "uz": "oʻzbekistonlik qoʻshiqchi va qoʻshiqnavis"
+   },
+   "bioTr": [
+    "ru",
+    "en"
+   ]
   },
   "Sardor Rahimxon": {
    "aliases": [],
@@ -11795,7 +11827,20 @@
    "fans": 267,
    "ytPhotoChecked": "2026-12-01T02:52:58Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCC-Gcbz1JSBpqrO9YkR917A"
+   "youtubeMusic": "https://music.youtube.com/channel/UCC-Gcbz1JSBpqrO9YkR917A",
+   "bioChecked": "2026-12-20T11:17:57Z",
+   "bio": {
+    "uz": "Sardor Rahimxon – taniqli oʻzbek qoʻshiqchisi, radio boshlovchi (2002—2005). Shou-biznes sohasida faoliyat yuritgan (2005—2018). Nihol mukofoti sovrindori (2006). Oʻzbekistonda xizmat koʻrsatgan artist (2009).",
+    "ru": "Сардор Рахимхан – известный узбекский певец, радиоведущий (2002-2005). Работал в шоу-бизнесе (2005-2018). Лауреат премии Нихала (2006). Заслуженный артист Узбекистана (2009).",
+    "en": "Sardor Rahimkhan is a famous Uzbek singer, radio presenter (2002-2005). Worked in show business (2005-2018). Winner of Nihal Award (2006). Honored Artist of Uzbekistan (2009)."
+   },
+   "wiki": {
+    "uz": "https://uz.wikipedia.org/wiki/Sardor_Rahimxon"
+   },
+   "bioTr": [
+    "ru",
+    "en"
+   ]
   },
   "UZTHEATERMIX": {
    "aliases": [],
