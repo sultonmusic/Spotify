@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T00:52:09Z",
+ "updatedAt": "2026-12-20T05:50:25Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -11646,7 +11646,8 @@
    "albums": 72,
    "ytPhotoChecked": "2026-12-01T02:52:48Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCGtKQ1FH9XX5MdTfsAQ_kdw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCGtKQ1FH9XX5MdTfsAQ_kdw",
+   "bioChecked": "2026-12-20T05:47:11Z"
   },
   "Nilufar Usmonova": {
    "aliases": [],
@@ -11663,7 +11664,21 @@
    "albums": 64,
    "ytPhotoChecked": "2026-12-01T02:52:49Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCDsd_zusUS_XL5zuI27659g"
+   "youtubeMusic": "https://music.youtube.com/channel/UCDsd_zusUS_XL5zuI27659g",
+   "bioChecked": "2026-12-20T05:47:13Z",
+   "bio": {
+    "en": "Nilufar Usmanova is an Uzbek singer and actress. She received primary education in school number 18 and number 17. At age 10 her parents sent her to the United Kingdom, where during four years she studied in educational institutions such as the Vinehall School (1996–1999) and Sherborne International College (1999–2000). In 2001 Nilufar returned to Uzbekistan, entered to the Tashkent Ulugbek International School and finished it in 2004.In 2006, Nilufar, aiming to become lawyer, started studying in Tashkent State Law University and graduated in 2013.",
+    "ru": "Нилюфар Ибрагимовна Усманова — узбекская певица и актриса. Занимается сольной карьерой.",
+    "uz": "Nilufar Ibrohimovna Usmonova — oʻzbek qoʻshiqchisi va aktrisasi. Yakkaxon karyera bilan shugʻullanadi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Nilufar_Usmonova",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A3%D1%81%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%2C_%D0%9D%D0%B8%D0%BB%D1%8E%D1%84%D0%B0%D1%80_%D0%98%D0%B1%D1%80%D0%B0%D0%B3%D0%B8%D0%BC%D0%BE%D0%B2%D0%BD%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Nilufar_Usmonova"
+   },
+   "desc": {
+    "en": "Musical artist"
+   }
   },
   "Mirazim Khaydarov": {
    "aliases": [],
@@ -11698,7 +11713,23 @@
    "albums": 41,
    "ytPhotoChecked": "2026-12-01T02:52:52Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCPnmC_A93PyenHrcCCbdzWQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCPnmC_A93PyenHrcCCbdzWQ",
+   "bioChecked": "2026-12-20T05:47:20Z",
+   "bio": {
+    "uz": "Botir Sheraliyevich Qodirov (1981-yil 6-may, andijan uzbekistan— Uzbekistan oʻzbek qoʻshiqchisi. Shou-biznes sohasida 2005-yildan buyon professional sanʼatkor sifatida faoliyat yuritadi. Pop va folklor janrida ijod qiladi. Madaniyat va sanʼat fidokori koʻkrak nishoni sohibi.",
+    "ru": "Ботир Шералиевич Кадыров (6 мая 1981, Андижан, Узбекистан) — узбекский певец. С 2005 года работает как профессиональный артист в шоу-бизнесе. Работает в жанре эстрады и фольклора. Он обладатель знака деятеля культуры и искусства.",
+    "en": "Botir Sheralievich Kadyrov (May 6, 1981, Andijan, Uzbekistan) is an Uzbek singer. He has been working as a professional artist in show business since 2005. He works in the genre of pop and folklore. He is the owner of the badge of the devotee of culture and art."
+   },
+   "wiki": {
+    "uz": "https://uz.wikipedia.org/wiki/Botir_Qodirov"
+   },
+   "desc": {
+    "uz": "oʻzbekistonlik xonanda (1981–)"
+   },
+   "bioTr": [
+    "ru",
+    "en"
+   ]
   },
   "нурилло жон": {
    "aliases": [],
