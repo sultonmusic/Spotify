@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T16:20:26Z",
+ "updatedAt": "2026-12-20T20:16:44Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -11973,7 +11973,8 @@
    "albums": 2,
    "ytPhotoChecked": "2026-12-01T02:53:07Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC802QlVN4iiajUP8l9XmTPg"
+   "youtubeMusic": "https://music.youtube.com/channel/UC802QlVN4iiajUP8l9XmTPg",
+   "bioChecked": "2026-12-20T20:13:36Z"
   },
   "Jaloliddin Arslonov": {
    "aliases": [],
@@ -12018,7 +12019,8 @@
    "checked": "2026-12-03T18:18:53Z",
    "verifiedAt": "2026-12-03T18:18:54Z",
    "itunesId": 1444618071,
-   "apple": "https://music.apple.com/us/artist/zohid/1444618071"
+   "apple": "https://music.apple.com/us/artist/zohid/1444618071",
+   "bioChecked": "2026-12-20T20:13:39Z"
   },
   "Jasur": {
    "aliases": [],
@@ -12043,7 +12045,22 @@
    "albums": 114,
    "ytPhotoChecked": "2026-12-01T02:53:14Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCTvHcq0WCV59xzeNk5WsAuw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCTvHcq0WCV59xzeNk5WsAuw",
+   "bioChecked": "2026-12-20T20:13:43Z",
+   "bio": {
+    "uz": "Sema — mazmun, maʼno jihatining eng kichik birligi, semema ning tarkibiy qismi. Mas, \"atrof\" leksemasining maʼnosi (sememasi) \"hamma\" va \"tomon\" S.laridan iborat. Yoki \"daraxt\" leksemasining sememasi \"predmet\", \"oʻsimlik\", \"erda oʻsuvchi\", \"tanali\", \"ildizli\", \"shoxli\", \"bargli\" va boshqa S.lardan tashkil topadi. Maʼlum leksiksemantik guruhga oid sememalardagi S.lar shu sememalar uchun umumiy yoki xususiy ekaniga koʻra, 2 asosiy turga boʻlinadi; umumiy, birlashtiruvchi (integral) S. va farqlovchi (differensial) S. Umumiy S.",
+    "en": "Seme, the smallest unit of meaning recognized in semantics, refers to a single characteristic of a sememe. These characteristics are defined according to the differences between sememes. The term was introduced by Eric Buyssens in the 1930s and developed by Bernard Pottier in the 1960s. It is the result produced when determining the minimal elements of meaning, which enables one to describe words multilingually. Such elements provide a bridge to componential analysis and the initial work of ontologies.",
+    "ru": "Се́ма — дифференциальный семантический признак, компонент значения, который выявляется при сопоставлении значений разных слов. Является нечленимой составной частью лексического значения (семемы)."
+   },
+   "wiki": {
+    "uz": "https://uz.wikipedia.org/wiki/Sema",
+    "en": "https://en.wikipedia.org/wiki/Seme_(semantics)",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B0"
+   },
+   "desc": {
+    "en": "Smallest unit of meaning",
+    "ru": "минимальная, предельная, далее не членимая составная часть лексического значения (семемы)"
+   }
   },
   "SHOXRUX TJ": {
    "aliases": [],
