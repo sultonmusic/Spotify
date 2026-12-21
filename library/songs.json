@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T02:47:42Z",
- "count": 3218,
+ "updatedAt": "2026-12-21T07:07:48Z",
+ "count": 3219,
  "site": {
   "admins": [
    "7c6f836fcd3926deb5c15a5b3c0a7f496d792e1113684e3fc2de5ec03abf434a"
@@ -2529,7 +2529,13 @@
    "checked": "2026-11-25T17:10:23Z",
    "verifiedAt": "2026-11-25T17:10:23Z",
    "bioChecked": "2026-11-25T17:12:32Z",
-   "ytPhotoChecked": "2026-12-18T15:44:59Z"
+   "ytPhotoChecked": "2026-12-18T15:44:59Z",
+   "deezerId": 120438992,
+   "deezer": "https://www.deezer.com/artist/120438992",
+   "image": "library/artists/1984201184.jpg",
+   "color": "#7b5b4f",
+   "fans": 3987,
+   "albums": 9
   },
   "Imagine Dragons": {
    "aliases": [],
@@ -12231,7 +12237,8 @@
    "albums": 7,
    "ytPhotoChecked": "2026-12-01T02:53:25Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCVRaYSQzD5EUK9PaStGHxUA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCVRaYSQzD5EUK9PaStGHxUA",
+   "bioChecked": "2026-12-21T07:04:40Z"
   },
   "Manzura": {
    "aliases": [],
@@ -12248,7 +12255,8 @@
    "albums": 70,
    "ytPhotoChecked": "2026-12-01T02:53:26Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCVTolEnlWTiUJOpE1s-N3HA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCVTolEnlWTiUJOpE1s-N3HA",
+   "bioChecked": "2026-12-21T07:04:44Z"
   },
   "Ali Niyazimbetov": {
    "aliases": [
@@ -12265,7 +12273,8 @@
    "albums": 2,
    "ytPhotoChecked": "2026-12-01T02:53:28Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCHJKOamU3NXd0xUuNC5I_Ag"
+   "youtubeMusic": "https://music.youtube.com/channel/UCHJKOamU3NXd0xUuNC5I_Ag",
+   "bioChecked": "2026-12-21T07:04:47Z"
   },
   "Feruza Jumaniyozova": {
    "aliases": [
@@ -19844,6 +19853,54 @@
   }
  },
  "songs": [
+  {
+   "id": "3891b881f7",
+   "title": "ما تيسر من سورة البقرة 2",
+   "artist": "عبدالرحمن مسعد",
+   "artists": [
+    "عبدالرحمن مسعد"
+   ],
+   "album": "ما تيسر من سورة البقرة 2 - Single",
+   "year": 2026,
+   "genre": "Religious",
+   "subgenre": "Islamic",
+   "moods": [
+    "calm"
+   ],
+   "language": "ar",
+   "energy": 0.3,
+   "danceability": 0.35,
+   "bpm": null,
+   "tags": [],
+   "description": null,
+   "explicit": false,
+   "duration": 75.99,
+   "src": "https://github.com/sultonmusic/Spotify/releases/download/audio-library-4/3891b881f7.m4a",
+   "cover": "library/covers/3891b881f7.jpg",
+   "color": "#966951",
+   "lyrics": null,
+   "confidence": 0.95,
+   "sources": [
+    "deezer",
+    "itunes",
+    "shazam"
+   ],
+   "tg": {
+    "msgs": [
+     3795,
+     3796
+    ]
+   },
+   "addedAt": "2026-12-21T07:02:36Z",
+   "mime": "audio/mp4",
+   "size": 1230552,
+   "storage": "release",
+   "lufs": -13.4,
+   "gain": -0.6,
+   "via": "audio",
+   "fileKey": "3891b881f73a5777",
+   "story": "library/stories/3891b881f7.jpg"
+  },
   {
    "id": "338b4238f3",
    "title": "Only Love Can Hurt Like This",
