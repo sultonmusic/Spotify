@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T23:43:32Z",
+ "updatedAt": "2026-12-21T02:47:42Z",
  "count": 3218,
  "site": {
   "admins": [
@@ -12139,7 +12139,24 @@
    "albums": 13,
    "ytPhotoChecked": "2026-12-01T02:53:20Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCVm1Yc1Eae7PaMHYe4T6vVw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCVm1Yc1Eae7PaMHYe4T6vVw",
+   "bioChecked": "2026-12-21T02:44:31Z",
+   "bio": {
+    "ru": "Ummon — узбекская музыкальная группа, созданная Захидом Рихсиевым. Группа получила известность в 2007—2008 годах с песней «Sokin tun».",
+    "uz": "Ummon – Zohid Rixsiyev tomonidan tuzilgan musiqiy guruh. Guruh 2007—2008-yillarda Sokin tun qoʻshigʻi bilan shuhrat qozondi.",
+    "en": "Ummon is an Uzbek musical group created by Zahid Rikhsiev. The group gained fame in 2007-2008 with the song “Sokin tun”."
+   },
+   "wiki": {
+    "ru": "https://ru.wikipedia.org/wiki/Ummon_(%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0)",
+    "uz": "https://uz.wikipedia.org/wiki/Ummon_(guruh)"
+   },
+   "desc": {
+    "ru": "узбекская гёрл-группа, созданная Захидом Рихсиевым. Группа получила известность в 2007—2008 годах с песней «Silent Night»",
+    "uz": "O'zbek ayollar musiqa guruhi"
+   },
+   "bioTr": [
+    "en"
+   ]
   },
   "Mohira Tillayeva": {
    "aliases": [],
@@ -12166,7 +12183,8 @@
    "albums": 4,
    "ytPhotoChecked": "2026-12-01T02:53:21Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC__F9G6EXd8Auia8oD1rePw"
+   "youtubeMusic": "https://music.youtube.com/channel/UC__F9G6EXd8Auia8oD1rePw",
+   "bioChecked": "2026-12-21T02:44:34Z"
   },
   "RizaNovaUZ": {
    "aliases": [],
@@ -12189,7 +12207,8 @@
    "albums": 53,
    "ytPhotoChecked": "2026-12-01T02:53:23Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC-TYqhHeVck-r7jnzOJlWvQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UC-TYqhHeVck-r7jnzOJlWvQ",
+   "bioChecked": "2026-12-21T02:44:38Z"
   },
   "UZ Report tv": {
    "aliases": [],
