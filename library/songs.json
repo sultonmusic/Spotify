@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T09:51:37Z",
+ "updatedAt": "2026-12-21T19:38:32Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -12443,7 +12443,23 @@
    "albums": 39,
    "ytPhotoChecked": "2026-12-01T02:53:45Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCrcX-j7HesOS5pLVrnaXluQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCrcX-j7HesOS5pLVrnaXluQ",
+   "bioChecked": "2026-12-21T19:35:20Z",
+   "bio": {
+    "en": "Bakhtiyar Mammadov, known professionally as Jah Khalib is a Kazakh-Azerbaijani rapper, singer and record producer.",
+    "ru": "Jah Khalib — казахстанский рэпер, певец, битмейкер и продюсер.",
+    "uz": "Baxtiyar Mammadov – Jah Khalib nomi bilan tanilgan reper, qoʻshiqchi hamda prodyuser."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Jah_Khalib",
+    "ru": "https://ru.wikipedia.org/wiki/Jah_Khalib",
+    "uz": "https://uz.wikipedia.org/wiki/Jah_Khalib"
+   },
+   "desc": {
+    "en": "Kazakh-Azerbaijani rapper (born 1993)",
+    "ru": "казахстанский рэпер, певец, битмейкер и продюсер",
+    "uz": "Qozoq va ozorbayjon qoʻshiqchisi va prodyuseri"
+   }
   },
   "Aman Future": {
    "aliases": [],
@@ -12460,7 +12476,8 @@
    "albums": 57,
    "ytPhotoChecked": "2026-12-01T02:53:46Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCnc0moLl9xHZrGHov-FbQHQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCnc0moLl9xHZrGHov-FbQHQ",
+   "bioChecked": "2026-12-21T19:35:24Z"
   },
   "Miyagi": {
    "aliases": [],
@@ -12477,7 +12494,23 @@
    "apple": "https://music.apple.com/us/artist/miyagi-%D1%8D%D0%BD%D0%B4%D1%88%D0%BF%D0%B8%D0%BB%D1%8C/1408882613",
    "ytPhotoChecked": "2026-12-01T02:53:47Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCD5cWgbUDzkPcbUJ-QvCtbg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCD5cWgbUDzkPcbUJ-QvCtbg",
+   "bioChecked": "2026-12-21T19:35:27Z",
+   "bio": {
+    "en": "Mariko Miyagi was a Japanese actress, singer, and advocate for children with disabilities. She founded the Kusunoki Gakuen, a school for disabled children.",
+    "uz": "Mariko Miyagi yaponiyalik aktrisa, qo'shiqchi va nogiron bolalar himoyachisi edi. U nogiron bolalar uchun Kusunoki Gakuen maktabiga asos solgan.",
+    "ru": "Марико Мияги — японская актриса, певица и защитница прав детей с ограниченными возможностями. Она основала Кусуноки Гакуэн, школу для детей-инвалидов."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Mariko_Miyagi"
+   },
+   "desc": {
+    "en": "Japanese actress (1927–2020)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Miyagi & Andy Panda": {
    "aliases": [],
