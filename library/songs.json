@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T07:07:48Z",
+ "updatedAt": "2026-12-21T09:51:37Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -12293,7 +12293,23 @@
    "albums": 27,
    "ytPhotoChecked": "2026-12-01T02:53:29Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCwqnEGb2ht_NnS-54PaAjkw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCwqnEGb2ht_NnS-54PaAjkw",
+   "bioChecked": "2026-12-21T09:48:26Z",
+   "bio": {
+    "en": "Feruza Jumaniyozova is an Uzbek pop singer who sings in Uzbek and Tajik. She was born in 1984 in Khorezm province of Uzbekistan. Some of her top songs are \"Vaexo\", \"Yalla Habibi\", \"Yurak Duk Duk\" and \"Kel Azizim\". She got married in October 2010.",
+    "uz": "Feruza Jumaniyozova — Oʻzbek va Tojik tillarida qoʻshiq kuylaydigan oʻzbek estrada xonandasi. 1984-yil 14-fevralda O‘zbekistonning Xorazm viloyatida tug‘ilgan. Uning eng yaxshi qoʻshiqlari orasida \"Vaexo\", \"Yalla Habibi\", \"Yurak Duk Duk\" va \"Kel Azizim\" bor. U 2010-yil oktyabr oyida turmushga chiqdi. 1 nafar farzandi bor.",
+    "ru": "Феруза Джуманиезова — узбекская эстрадная певица, поющая на узбекском и таджикском языках. Родилась в 1984 году в Хорезмской области Узбекистана. Некоторые из ее лучших песен - «Vaexo», «Yalla Habibi», «Yurak Duk Duk» и «Kel Azizim». Она вышла замуж в октябре 2010 года."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Feruza_Jumaniyozova",
+    "uz": "https://uz.wikipedia.org/wiki/Feruza_Jumaniyozova"
+   },
+   "desc": {
+    "en": "Uzbek pop singer (born 1984)"
+   },
+   "bioTr": [
+    "ru"
+   ]
   },
   "flucher": {
    "aliases": [],
@@ -12318,7 +12334,8 @@
    "albums": 60,
    "ytPhotoChecked": "2026-12-01T02:53:31Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC9djoqu42A011nYFlwWbONA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC9djoqu42A011nYFlwWbONA",
+   "bioChecked": "2026-12-21T09:48:30Z"
   },
   "Shams": {
    "aliases": [],
@@ -12333,7 +12350,23 @@
    "albums": 140,
    "ytPhotoChecked": "2026-12-01T02:53:36Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCBlgVf5u6XwNozWYR7NDXCA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCBlgVf5u6XwNozWYR7NDXCA",
+   "bioChecked": "2026-12-21T09:48:34Z",
+   "bio": {
+    "en": "Shams Bandar Naif Al-Aslami, better known by her former stage name Shams El Kuwaitia or simply Shams (شمس), is an Arab singer of the Persian Gulf and actor. She dropped her Arab citizenship denouncing her Arab and Gulf culture and origins.",
+    "uz": "Shams Bandar Naif Al-Aslami, o'zining sobiq sahna nomi Shams El Kuvaytia yoki oddiygina Shams (sẖms) bilan mashhur, Fors ko'rfazining arab qo'shiqchisi va aktyori. U arab va Fors ko'rfazi madaniyati va kelib chiqishini qoralab, arab fuqaroligidan voz kechdi.",
+    "ru": "Шамс Бандар Наиф Аль-Аслами, более известная под своим бывшим сценическим псевдонимом Шамс Эль Кувейтия или просто Шамс (شمس), арабская певица из Персидского залива и актер. Она отказалась от арабского гражданства, осудив свою культуру и происхождение из арабских стран Персидского залива."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Shams_(singer)"
+   },
+   "desc": {
+    "en": "Musical artist"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Yana Yana": {
    "aliases": [],
