@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T19:38:32Z",
+ "updatedAt": "2026-12-22T01:57:08Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -12524,7 +12524,22 @@
    "verifiedAt": "2026-12-04T07:13:06Z",
    "deezerId": 57256202,
    "deezer": "https://www.deezer.com/artist/57256202",
-   "fans": 187197
+   "fans": 187197,
+   "bioChecked": "2026-12-22T01:54:00Z",
+   "bio": {
+    "en": "Miyagi & Endshpil is a Russian hookah rap duo from the city of Vladikavkaz, North Ossetia, formed in 2013. The collective consists of Azamat Kudzaev (Miyagi) & Soslan Burnatsev. The most popular singers from Russia. \"I Got Love\" track has collected more than 1 Billion hits on YouTube, the highest recorded Russian song.",
+    "ru": "Miyagi & Эндшпиль — российский хип-хоп-дуэт из города Владикавказа, Северная Осетия, образованный в 2013 году. Коллектив состоит из Азамата Кудзаева (Miyagi) и Сослана Бурнацева. В 2017 году дуэт создал свой собственный лейбл Hajime Records.",
+    "uz": "MiyaGi & Endi Panda — Shimoliy Osetiyaning Vladikavkaz shahridan 2015 yilda tashkil etilgan xalqaro xip-xop dueti. Jamoa sahna nomi bilan mashhur ikki kishidan iborat: \"MiyaGi\" - Azamat Kudzaev va \"Andi Panda\" - Soslan Burnatsev."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Miyagi_%26_Andy_Panda",
+    "ru": "https://ru.wikipedia.org/wiki/MiyaGi_%26_%D0%AD%D0%BD%D0%B4%D1%88%D0%BF%D0%B8%D0%BB%D1%8C",
+    "uz": "https://uz.wikipedia.org/wiki/Miyagi_%26_Andy_Panda"
+   },
+   "desc": {
+    "en": "Russian musical duo",
+    "ru": "российский хип-хоп-дуэт"
+   }
   },
   "Эндшпиль": {
    "aliases": [],
@@ -12549,7 +12564,23 @@
    "albums": 28,
    "ytPhotoChecked": "2026-12-01T02:53:50Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCtONOeV9u3K12-n8qInb8wA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCtONOeV9u3K12-n8qInb8wA",
+   "bioChecked": "2026-12-22T01:54:04Z",
+   "bio": {
+    "ru": "Рем Ди́гга — российский рэпер и битмейкер, бывший участник группы «Суисайд».",
+    "uz": "Rem Digga - rossiyalik repper va betmeyker, \"Suicide\" guruhining sobiq a'zosi.",
+    "en": "Rem Digga is a Russian rapper and beatmaker, former member of the Suicide group."
+   },
+   "wiki": {
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%BC_%D0%94%D0%B8%D0%B3%D0%B3%D0%B0"
+   },
+   "desc": {
+    "ru": "российский рэпер и битмейкер"
+   },
+   "bioTr": [
+    "uz",
+    "en"
+   ]
   },
   "MiyaGi & Эндшпиль": {
    "aliases": [],
@@ -12563,7 +12594,22 @@
    "verifiedAt": "2026-12-04T07:51:40Z",
    "deezerId": 11028668,
    "deezer": "https://www.deezer.com/artist/11028668",
-   "fans": 351529
+   "fans": 351529,
+   "bioChecked": "2026-12-22T01:54:06Z",
+   "bio": {
+    "ru": "Miyagi & Эндшпиль — российский хип-хоп-дуэт из города Владикавказа, Северная Осетия, образованный в 2013 году. Коллектив состоит из Азамата Кудзаева (Miyagi) и Сослана Бурнацева. В 2017 году дуэт создал свой собственный лейбл Hajime Records.",
+    "en": "Miyagi & Endshpil is a Russian hookah rap duo from the city of Vladikavkaz, North Ossetia, formed in 2013. The collective consists of Azamat Kudzaev (Miyagi) & Soslan Burnatsev. The most popular singers from Russia. \"I Got Love\" track has collected more than 1 Billion hits on YouTube, the highest recorded Russian song.",
+    "uz": "MiyaGi & Endi Panda — Shimoliy Osetiyaning Vladikavkaz shahridan 2015 yilda tashkil etilgan xalqaro xip-xop dueti. Jamoa sahna nomi bilan mashhur ikki kishidan iborat: \"MiyaGi\" - Azamat Kudzaev va \"Andi Panda\" - Soslan Burnatsev."
+   },
+   "wiki": {
+    "ru": "https://ru.wikipedia.org/wiki/MiyaGi_%26_%D0%AD%D0%BD%D0%B4%D1%88%D0%BF%D0%B8%D0%BB%D1%8C",
+    "en": "https://en.wikipedia.org/wiki/Miyagi_%26_Andy_Panda",
+    "uz": "https://uz.wikipedia.org/wiki/Miyagi_%26_Andy_Panda"
+   },
+   "desc": {
+    "ru": "российский хип-хоп-дуэт",
+    "en": "Russian musical duo"
+   }
   },
   "Andy Panda": {
    "aliases": [],
