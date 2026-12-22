@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T01:57:08Z",
+ "updatedAt": "2026-12-22T08:28:58Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -1454,7 +1454,7 @@
    "checked": "2026-10-23T06:52:27Z",
    "verifiedAt": "2026-10-23T06:52:27Z",
    "fans": 264,
-   "bioChecked": "2026-10-23T06:55:58Z",
+   "bioChecked": "2026-12-22T08:25:49Z",
    "ytPhotoChecked": "2026-12-18T15:44:55Z"
   },
   "Mark Eliyahu": {
@@ -12624,7 +12624,22 @@
    "albums": 10,
    "itunesId": 252533,
    "apple": "https://music.apple.com/us/artist/andy-panda/252533",
-   "ytPhotoChecked": "2026-12-15T08:36:29Z"
+   "ytPhotoChecked": "2026-12-15T08:36:29Z",
+   "bioChecked": "2026-12-22T08:25:51Z",
+   "bio": {
+    "en": "Miyagi & Endshpil is a Russian hookah rap duo from the city of Vladikavkaz, North Ossetia, formed in 2013. The collective consists of Azamat Kudzaev (Miyagi) & Soslan Burnatsev. The most popular singers from Russia. \"I Got Love\" track has collected more than 1 Billion hits on YouTube, the highest recorded Russian song.",
+    "ru": "Miyagi & Эндшпиль — российский хип-хоп-дуэт из города Владикавказа, Северная Осетия, образованный в 2013 году. Коллектив состоит из Азамата Кудзаева (Miyagi) и Сослана Бурнацева. В 2017 году дуэт создал свой собственный лейбл Hajime Records.",
+    "uz": "MiyaGi & Endi Panda — Shimoliy Osetiyaning Vladikavkaz shahridan 2015 yilda tashkil etilgan xalqaro xip-xop dueti. Jamoa sahna nomi bilan mashhur ikki kishidan iborat: \"MiyaGi\" - Azamat Kudzaev va \"Andi Panda\" - Soslan Burnatsev."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Miyagi_%26_Andy_Panda",
+    "ru": "https://ru.wikipedia.org/wiki/MiyaGi_%26_%D0%AD%D0%BD%D0%B4%D1%88%D0%BF%D0%B8%D0%BB%D1%8C",
+    "uz": "https://uz.wikipedia.org/wiki/Miyagi_%26_Andy_Panda"
+   },
+   "desc": {
+    "en": "Russian musical duo",
+    "ru": "российский хип-хоп-дуэт"
+   }
   },
   "TumaniYO": {
    "aliases": [],
@@ -12639,7 +12654,8 @@
    "albums": 15,
    "ytPhotoChecked": "2026-12-01T02:53:53Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCQigmH4m2PTEX5b0XSG9dsg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCQigmH4m2PTEX5b0XSG9dsg",
+   "bioChecked": "2026-12-22T08:25:55Z"
   },
   "Mav-d": {
    "aliases": [
