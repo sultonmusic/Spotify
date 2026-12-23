@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T21:31:45Z",
+ "updatedAt": "2026-12-23T01:44:20Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -12878,7 +12878,23 @@
    "apple": "https://music.apple.com/ru/artist/%D0%B5%D0%B3%D0%BE%D1%80-%D0%BA%D1%80%D0%B8%D0%B4/818678567",
    "ytPhotoChecked": "2026-12-01T02:54:07Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCUI0ixoWAsDIUVPKWtTG5Uw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCUI0ixoWAsDIUVPKWtTG5Uw",
+   "bioChecked": "2026-12-23T01:41:12Z",
+   "bio": {
+    "ru": "Его́р Крид — российский певец, рэпер, автор песен, актёр, ютубер, стример и телеведущий. Сольную карьеру начал в 2011 году под псевдонимом KReeD, сейчас выступает под именем Егор Крид. Заслуженный артист Республики Башкортостан (2025).",
+    "en": "Egor Nikolayevich Bulatkin, better known by his stage names Egor Kreed, KReeD, and Egor Split, is a Russian rapper, singer and songwriter. He began his career under his stage name \"KReeD\" in 2014, but later changed it to \"Egor Kreed\".",
+    "uz": "Yegor Krid - rossiyalik pop qoʻshiqchi. \"Black Star Mafia\" guruhining aʼzolaridan biri."
+   },
+   "wiki": {
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D0%B4%2C_%D0%95%D0%B3%D0%BE%D1%80",
+    "en": "https://en.wikipedia.org/wiki/Egor_Kreed",
+    "uz": "https://uz.wikipedia.org/wiki/Yegor_Krid"
+   },
+   "desc": {
+    "ru": "российский певец, рэпер, автор песен и актёр",
+    "en": "Russian singer (born 1994)",
+    "uz": "rossiyalik qoʻshiqchi"
+   }
   },
   "Egor Kreed": {
    "aliases": [],
@@ -12891,7 +12907,23 @@
    "image": "library/artists/egor-kreed-yt.jpg",
    "color": "#8f6e67",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCOgp3uaMmy3uwNh78rtqHNA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCOgp3uaMmy3uwNh78rtqHNA",
+   "bioChecked": "2026-12-23T01:41:14Z",
+   "bio": {
+    "en": "Egor Nikolayevich Bulatkin, better known by his stage names Egor Kreed, KReeD, and Egor Split, is a Russian rapper, singer and songwriter. He began his career under his stage name \"KReeD\" in 2014, but later changed it to \"Egor Kreed\".",
+    "ru": "Его́р Крид — российский певец, рэпер, автор песен, актёр, ютубер, стример и телеведущий. Сольную карьеру начал в 2011 году под псевдонимом KReeD, сейчас выступает под именем Егор Крид. Заслуженный артист Республики Башкортостан (2025).",
+    "uz": "Yegor Krid - rossiyalik pop qoʻshiqchi. \"Black Star Mafia\" guruhining aʼzolaridan biri."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Egor_Kreed",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D0%B4%2C_%D0%95%D0%B3%D0%BE%D1%80",
+    "uz": "https://uz.wikipedia.org/wiki/Yegor_Krid"
+   },
+   "desc": {
+    "en": "Russian singer (born 1994)",
+    "ru": "российский певец, рэпер, автор песен и актёр",
+    "uz": "rossiyalik qoʻshiqchi"
+   }
   },
   "Дневник Егора Крида": {
    "aliases": [],
@@ -12946,7 +12978,22 @@
    "albums": 125,
    "ytPhotoChecked": "2026-12-01T02:54:14Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC1m6MDYJOl9pBgiph2FDDqw"
+   "youtubeMusic": "https://music.youtube.com/channel/UC1m6MDYJOl9pBgiph2FDDqw",
+   "bioChecked": "2026-12-23T01:41:17Z",
+   "bio": {
+    "en": "Basta, also known by the stage name Noggano, is a Russian rapper, singer, producer, and radio host.",
+    "ru": "Ба́ста — российский рэпер, музыкант, битмейкер, композитор, ютубер, теле- и радиоведущий, актёр, сценарист, режиссёр и продюсер. Также известен под творческими псевдонимами Баста Хрю и Баста Басти́лио, а также проектами Ногга́но, N1nt3nd0, Gorilla Zippo. Бывший участник коллективов Street Sound (1996—1998), «Объединённая каста» (1997—1998), «Свободная зона» (1999—2001) и Bratia Stereo (2011—2018). На 2024 год с доходом более шести миллионов долларов занимал шестое место среди «самых богатых звёзд российского шоу-бизнеса».",
+    "uz": "Vasiliy Mixaylovich Vakulenko — rossiyalik reper, prodyuser va teleboshlovchi. Vasiliy Rossiyaning Ukrainaga bosqinini qoʻllab-quvvatlagani uchun Ukraina unga nisbatan 2023-yil yanvar oyida sanksiyalar kiritdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Basta_(rapper)",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D1%82%D0%B0_(%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BD%D1%82)",
+    "uz": "https://uz.wikipedia.org/wiki/Basta_(musiqachi)"
+   },
+   "desc": {
+    "en": "Russian rapper (born 1980)",
+    "ru": "российский музыкант, телерадиоведущий, актёр, сценарист, режиссёр и продюсер"
+   }
   },
   "Сергей Бобунец": {
    "aliases": [],
