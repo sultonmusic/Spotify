@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T07:58:54Z",
+ "updatedAt": "2026-12-23T20:58:39Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -13105,7 +13105,24 @@
    "albums": 36,
    "ytPhotoChecked": "2026-12-01T02:54:18Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCNTlnH6N6YR1aDaran3pKXQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCNTlnH6N6YR1aDaran3pKXQ",
+   "bioChecked": "2026-12-23T20:55:28Z",
+   "bio": {
+    "en": "SunSay is a Ukrainian fusion-funk-reggae music band founded in 2007 by Andriy Zaporozhets, a Ukrainian singer-songwriter and front man of the 5'nizza group. The band's initial stock of songs was based on reworked tracks of the unreleased third album of 5'nizza. SunSay performs songs in Russian, Ukrainian, and English.",
+    "ru": "SunSay — украинская фьюжн-фанк-рэгги группа, основанная Андреем Запорожцем, вокалистом «5'nizza». Основана в 2007 году, изначальный репертуар составляет переработанный материал третьего неизданного альбома группы 5’nizza. Песни исполняются на русском, украинском и английском языках.",
+    "uz": "SunSay - 2007 yilda ukrainalik qo'shiqchi-qo'shiq muallifi va 5'nizza guruhining solisti Andrey Zaporojets tomonidan asos solingan ukrainalik fyujyon-funk-reggi musiqiy guruhi. Guruhning dastlabki qo'shiqlar zaxirasi 5'nizza ning chiqmagan uchinchi albomining qayta ishlangan treklariga asoslangan edi. SunSay rus, ukrain va ingliz tillarida qo'shiqlar ijro etadi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Sunsay",
+    "ru": "https://ru.wikipedia.org/wiki/SunSay"
+   },
+   "desc": {
+    "en": "Ukrainian band",
+    "ru": "украинская музыкальная группа"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Скриптонит": {
    "aliases": [],
@@ -13118,7 +13135,24 @@
    "verifiedAt": "2026-11-30T14:31:16Z",
    "fans": 274580,
    "albums": 112,
-   "ytPhotoChecked": "2026-12-22T16:06:35Z"
+   "ytPhotoChecked": "2026-12-22T16:06:35Z",
+   "bioChecked": "2026-12-23T20:55:30Z",
+   "bio": {
+    "en": "Ädıl Oralbekūly Jälelov, known professionally as Skryptonite, is a Kazakh rapper, singer, songwriter, and music producer. He is the founder of the record label Musica36.",
+    "ru": "Скриптони́т — казахстанский рэпер и музыкальный продюсер, основатель лейбла Musica36.",
+    "uz": "Ädil Oralbekūly Jälelov, professional darajada skriptonit nomi bilan tanilgan, qozoq reperi, qo'shiqchi, qo'shiq muallifi va musiqa prodyuseri. U Musica36 yozuv yorlig'ining asoschisi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Skryptonite",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D0%BE%D0%BD%D0%B8%D1%82"
+   },
+   "desc": {
+    "en": "Kazakh rapper (born 1990)",
+    "ru": "казахстанский рэпер"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Ант": {
    "aliases": [],
@@ -13133,7 +13167,23 @@
    "albums": 9,
    "ytPhotoChecked": "2026-12-01T02:54:20Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCybzObwb59p4udeM6nH5kXA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCybzObwb59p4udeM6nH5kXA",
+   "bioChecked": "2026-12-23T20:55:34Z",
+   "bio": {
+    "ru": "Анто́н Влади́мирович Завья́лов, более известный под сценическим псевдонимом Ант — российский рэп и рок исполнитель, битмейкер, профессиональный саунд-продюсер и аранжировщик. Участник популярной рэп-группы «25/17», бывший участник групп «Отрицательное Влияние» и «Дэфолиант». В 2008 году стал победителем первого телевизионного хип-хоп-шоу «Битва за респект» на телеканале Муз-ТВ.",
+    "uz": "Anton Vladimirovich Zavyalov, ya'ni Ant sahna nomi bilan mashhur, rossiyalik rep va rok ijrochisi, betmeyker, professional ovoz prodyuseri va aranjirovkachisi. Mashhur \"25/17\" rep guruhining a'zosi, \"Salbiy ta'sir\" va \"Defoliant\" guruhlarining sobiq a'zosi. 2008 yilda u Muz-TV kanalidagi \"Hurmat uchun jang\" birinchi televizion xip-xop shousida g'olib chiqdi.",
+    "en": "Anton Vladimirovich Zavyalov, better known by his stage name Ant, is a Russian rap and rock performer, beatmaker, professional sound producer and arranger. Member of the popular rap group “25/17”, former member of the groups “Negative Influence” and “Defoliant”. In 2008, he won the first television hip-hop show “Battle for Respect” on the Muz-TV channel."
+   },
+   "wiki": {
+    "ru": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D1%82_(%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BD%D1%82)"
+   },
+   "desc": {
+    "ru": "российский рэп-исполнитель"
+   },
+   "bioTr": [
+    "uz",
+    "en"
+   ]
   },
   "Guf": {
    "aliases": [],
