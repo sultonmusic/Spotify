@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T01:44:20Z",
+ "updatedAt": "2026-12-23T07:58:54Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -13008,7 +13008,23 @@
    "albums": 51,
    "ytPhotoChecked": "2026-12-01T02:54:15Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCJS6I78_RtUV7ZuUih3Ctcw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCJS6I78_RtUV7ZuUih3Ctcw",
+   "bioChecked": "2026-12-23T07:55:41Z",
+   "bio": {
+    "ru": "Серге́й Станисла́вович Бобуне́ц — советский и российский рок-музыкант, певец, гитарист, поэт, продюсер. С 1989 по 2017 г. лидер рок-группы «Смысловые галлюцинации», затем занимается сольной карьерой.",
+    "uz": "Sergey Stanislavovich Bobunets - sovet va rus rok musiqachisi, qo'shiqchi, gitarachi, shoir, prodyuser. 1989 yildan 2017 yilgacha \"Semantic Gallucinations\" rok guruhining rahbari, keyin yakkaxon karerasini davom ettiradi.",
+    "en": "Sergei Stanislavovich Bobunets is a Soviet and Russian rock musician, singer, guitarist, poet, producer. From 1989 to 2017 leader of the rock band “Semantic Hallucinations”, then pursues a solo career."
+   },
+   "wiki": {
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%B1%D1%83%D0%BD%D0%B5%D1%86%2C_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A1%D1%82%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%D0%BE%D0%B2%D0%B8%D1%87"
+   },
+   "desc": {
+    "ru": "советский и российский рок-музыкант, певец, гитарист, поэт, продюсер"
+   },
+   "bioTr": [
+    "uz",
+    "en"
+   ]
   },
   "Диана Арбенина": {
    "aliases": [],
@@ -13023,7 +13039,24 @@
    "albums": 17,
    "ytPhotoChecked": "2026-12-01T02:54:16Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCgP2wLOnml7dS3WeLhm6GIQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCgP2wLOnml7dS3WeLhm6GIQ",
+   "bioChecked": "2026-12-23T07:55:46Z",
+   "bio": {
+    "en": "Diana Sergeyevna Arbenina is a Russian singer, musician, poet, and leader of the rock group Nochnye Snaipery.",
+    "ru": "Диа́на Серге́евна Арбе́нина — российская певица, поэтесса, музыкант, художница и писательница. Основатель и лидер рок-группы «Ночные снайперы». Заслуженная артистка Чеченской Республики (2006).",
+    "uz": "Diana Sergeyevna Arbenina - rossiyalik qo'shiqchi, musiqachi, shoir va \"Nochnye Snaipery\" rok guruhi rahbari."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Diana_Arbenina",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D0%B1%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C_%D0%94%D0%B8%D0%B0%D0%BD%D0%B0_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2%D0%BD%D0%B0"
+   },
+   "desc": {
+    "en": "Russian singer (born 1974)",
+    "ru": "российская писательница, поэтесса, рок-музыкант, основательница и вокалистка группы «Ночные снайперы»"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Александр Ф. Скляр": {
    "aliases": [],
@@ -13038,7 +13071,24 @@
    "albums": 31,
    "ytPhotoChecked": "2026-12-01T02:54:17Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC41RsUGEFNFM2MEx7GYSd9Q"
+   "youtubeMusic": "https://music.youtube.com/channel/UC41RsUGEFNFM2MEx7GYSd9Q",
+   "bioChecked": "2026-12-23T07:55:51Z",
+   "bio": {
+    "ru": "Алекса́ндр Фе́ликсович Скляр — советский и российский рок-музыкант, автор песен, теле- и радиоведущий, актёр, писатель; заслуженный артист Российской Федерации (2015). Основатель и лидер рок-группы «Ва-БанкЪ». Организатор и вдохновитель фестиваля альтернативной музыки «Учитесь плавать».",
+    "en": "Alexander Felixovich Sklyar is a Russian rock musician, radio presenter, actor and author. Sklyar, who in the 1980s and early 1990s fronted the popular punk metal band Va-bank, later moved into the traditional Russian singer-songwriter territory covering the vast stylistic spectrum.",
+    "uz": "Aleksandr Feliksovich Sklyar - rus rok musiqachisi, radio boshlovchisi, aktyor va yozuvchi. 1980-yillar va 1990-yillarning boshlarida mashhur punk-metal guruhi Va-bankning oldida bo'lgan Sklyar, keyinchalik keng stilistik spektrni qamrab olgan an'anaviy rus qo'shiqchi-qo'shiq muallifi hududiga ko'chib o'tdi."
+   },
+   "wiki": {
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BB%D1%8F%D1%80%2C_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%A4%D0%B5%D0%BB%D0%B8%D0%BA%D1%81%D0%BE%D0%B2%D0%B8%D1%87",
+    "en": "https://en.wikipedia.org/wiki/Alexander_F._Sklyar"
+   },
+   "desc": {
+    "ru": "советский и российский музыкант, автор песен, радиоведущий, актёр",
+    "en": "Russian musician (born 1958)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Sunsay": {
    "aliases": [
@@ -13727,7 +13777,7 @@
    "checked": "2026-11-30T15:08:26Z",
    "verifiedAt": "2026-11-30T15:08:26Z",
    "fans": 1,
-   "ytPhotoChecked": "2026-12-16T03:59:20Z"
+   "ytPhotoChecked": "2026-12-23T07:54:59Z"
   },
   "Robert Chauvigny": {
    "aliases": [],
@@ -13739,7 +13789,7 @@
    "checked": "2026-11-30T15:08:26Z",
    "verifiedAt": "2026-11-30T15:08:26Z",
    "fans": 1,
-   "ytPhotoChecked": "2026-12-16T03:59:22Z"
+   "ytPhotoChecked": "2026-12-23T07:54:59Z"
   },
   "Charles Aznavour": {
    "aliases": [],
@@ -13765,7 +13815,7 @@
    "apple": "https://music.apple.com/ru/artist/pictomusic-karaok%C3%A9/290619068",
    "checked": "2026-11-30T15:09:38Z",
    "verifiedAt": "2026-11-30T15:09:38Z",
-   "ytPhotoChecked": "2026-12-16T03:59:22Z"
+   "ytPhotoChecked": "2026-12-23T07:55:00Z"
   },
   "Joe Dassin": {
    "aliases": [],
@@ -13795,7 +13845,7 @@
    "verifiedAt": "2026-11-30T15:10:45Z",
    "fans": 16988,
    "albums": 197,
-   "ytPhotoChecked": "2026-12-16T03:59:23Z"
+   "ytPhotoChecked": "2026-12-23T07:55:01Z"
   },
   "Serge Gainsbourg": {
    "aliases": [],
@@ -13866,7 +13916,7 @@
   "Jeff Broccia": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:24Z",
+   "ytPhotoChecked": "2026-12-23T07:55:01Z",
    "checked": "2026-12-05T18:13:37Z"
   },
   "Amr Diab": {
@@ -13891,13 +13941,13 @@
   "alamfan": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:25Z",
+   "ytPhotoChecked": "2026-12-23T07:55:02Z",
    "checked": "2026-12-05T18:13:37Z"
   },
   "Lufashion": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:25Z",
+   "ytPhotoChecked": "2026-12-23T07:55:03Z",
    "checked": "2026-12-05T18:13:38Z"
   },
   "Angela Dimitriou": {
@@ -13929,7 +13979,7 @@
    "verifiedAt": "2026-11-30T15:15:52Z",
    "fans": 521683,
    "albums": 98,
-   "ytPhotoChecked": "2026-12-16T03:59:26Z"
+   "ytPhotoChecked": "2026-12-23T07:55:03Z"
   },
   "Ziad Rahbani": {
    "aliases": [],
@@ -13959,7 +14009,7 @@
   "Mufid Lewis": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:27Z",
+   "ytPhotoChecked": "2026-12-23T07:55:04Z",
    "checked": "2026-12-06T00:17:20Z"
   },
   "Evergreen Ensemble": {
@@ -13985,13 +14035,13 @@
   "أرشيف موسيقى فيروزFAIRUZ MUSIC ARCHIVE": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:28Z",
+   "ytPhotoChecked": "2026-12-23T07:55:04Z",
    "checked": "2026-12-06T00:17:22Z"
   },
   "Ataraxia Piano Dose | 🎶 دوزنة لاونج": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:29Z",
+   "ytPhotoChecked": "2026-12-23T07:55:05Z",
    "checked": "2026-12-06T07:52:20Z"
   },
   "Yakooza": {
@@ -14007,31 +14057,31 @@
   "nailissuf": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:29Z",
+   "ytPhotoChecked": "2026-12-23T07:55:06Z",
    "checked": "2026-12-06T07:52:21Z"
   },
   "أبو الليل - روائع أغانى الزمن الجميل": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:30Z",
+   "ytPhotoChecked": "2026-12-23T07:55:06Z",
    "checked": "2026-12-06T07:52:22Z"
   },
   "عشاق الخيل": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:31Z",
+   "ytPhotoChecked": "2026-12-23T07:55:07Z",
    "checked": "2026-12-06T07:52:22Z"
   },
   "Dror Teboul: Daret El Ayam": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:32Z",
+   "ytPhotoChecked": "2026-12-23T07:55:08Z",
    "checked": "2026-12-06T07:52:22Z"
   },
   "AlArab Mazika": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:33Z",
+   "ytPhotoChecked": "2026-12-23T07:55:08Z",
    "checked": "2026-12-06T16:43:27Z"
   },
   "I love music": {
@@ -14057,12 +14107,12 @@
    "verifiedAt": "2026-11-30T15:19:41Z",
    "fans": 248462,
    "albums": 23,
-   "ytPhotoChecked": "2026-12-16T03:59:33Z"
+   "ytPhotoChecked": "2026-12-23T07:55:09Z"
   },
   "wassimelbenny": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:34Z",
+   "ytPhotoChecked": "2026-12-23T07:55:10Z",
    "checked": "2026-12-06T16:43:28Z"
   },
   "ihab ismail": {
@@ -14078,13 +14128,13 @@
   "ByMB": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:35Z",
+   "ytPhotoChecked": "2026-12-23T07:55:11Z",
    "checked": "2026-12-06T16:43:29Z"
   },
   "أغاني القلوب الدافئة": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:35Z",
+   "ytPhotoChecked": "2026-12-23T07:55:11Z",
    "checked": "2026-12-06T16:43:30Z"
   },
   "Maher Zain": {
@@ -14107,7 +14157,7 @@
   "Nzzek": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:36Z",
+   "ytPhotoChecked": "2026-12-23T07:55:12Z",
    "checked": "2026-12-06T22:59:21Z"
   },
   "Mohamed Ramadan": {
@@ -14142,13 +14192,13 @@
   "Maryouma Harrachia": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:37Z",
+   "ytPhotoChecked": "2026-12-23T07:55:13Z",
    "checked": "2026-12-06T22:59:23Z"
   },
   "منتظر الربيعي Manthzer al_rubaie": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:37Z",
+   "ytPhotoChecked": "2026-12-23T07:55:13Z",
    "checked": "2026-12-06T22:59:23Z"
   },
   "Nancy Ajram": {
@@ -14171,37 +14221,37 @@
   "Kenan NATTurkey": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:38Z",
+   "ytPhotoChecked": "2026-12-23T07:55:14Z",
    "checked": "2026-12-06T22:59:24Z"
   },
   "Jamaika Jamal": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:39Z",
+   "ytPhotoChecked": "2026-12-23T07:55:14Z",
    "checked": "2026-12-06T22:59:25Z"
   },
   "Frank “Frank” Coffman": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:40Z",
+   "ytPhotoChecked": "2026-12-23T07:55:15Z",
    "checked": "2026-12-07T04:12:57Z"
   },
   "HaifaWehbe2308": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:41Z",
+   "ytPhotoChecked": "2026-12-23T07:55:16Z",
    "checked": "2026-12-07T04:12:58Z"
   },
   "Alia LebGirl": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:41Z",
+   "ytPhotoChecked": "2026-12-23T07:55:17Z",
    "checked": "2026-12-07T04:12:58Z"
   },
   "baghdad123abc": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:42Z",
+   "ytPhotoChecked": "2026-12-23T07:55:17Z",
    "checked": "2026-12-07T04:12:59Z"
   },
   "David Vendetta": {
@@ -14241,7 +14291,7 @@
   "REGINA 999": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:43Z",
+   "ytPhotoChecked": "2026-12-23T07:55:18Z",
    "checked": "2026-12-07T04:12:59Z"
   },
   "Goodmood": {
@@ -14257,7 +14307,7 @@
   "Midou Dz (MiiyDoo)": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:43Z",
+   "ytPhotoChecked": "2026-12-23T07:55:18Z",
    "checked": "2026-12-07T15:32:54Z"
   },
   "Khaled": {
@@ -14280,13 +14330,13 @@
   "Rai Avenue": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:44Z",
+   "ytPhotoChecked": "2026-12-23T07:55:19Z",
    "checked": "2026-12-07T15:32:55Z"
   },
   "Cheb Khaled": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-16T03:59:45Z",
+   "ytPhotoChecked": "2026-12-23T07:55:20Z",
    "checked": "2026-12-07T15:32:56Z",
    "verifiedAt": "2026-12-07T15:32:56Z",
    "deezerId": 75354,
@@ -14298,7 +14348,7 @@
   "البيضة مون امور": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:46Z",
+   "ytPhotoChecked": "2026-12-23T07:55:21Z",
    "checked": "2026-12-07T15:32:57Z"
   },
   "Ahmed": {
@@ -14314,19 +14364,19 @@
   "Mohamed Cedra 27 Mosta": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:47Z",
+   "ytPhotoChecked": "2026-12-23T07:55:21Z",
    "checked": "2026-12-07T15:32:58Z"
   },
   "Folk Songs International": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:47Z",
+   "ytPhotoChecked": "2026-12-23T07:55:22Z",
    "checked": "2026-12-08T04:38:11Z"
   },
   "Özcan Zöngör": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:48Z",
+   "ytPhotoChecked": "2026-12-23T07:55:23Z",
    "checked": "2026-12-08T04:38:13Z"
   },
   "Anatolian Kiss": {
@@ -14342,7 +14392,7 @@
   "Sisters Shahrazad Maria a n d Lizi": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:49Z",
+   "ytPhotoChecked": "2026-12-23T07:55:23Z",
    "checked": "2026-12-08T04:38:14Z"
   },
   "Ufuk Uğuriş": {
@@ -14368,19 +14418,19 @@
   "Turkish Echo Music": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:50Z",
+   "ytPhotoChecked": "2026-12-23T07:55:24Z",
    "checked": "2026-12-08T16:11:47Z"
   },
   "Leah Uijterlinde": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:50Z",
+   "ytPhotoChecked": "2026-12-23T07:55:25Z",
    "checked": "2026-12-08T16:11:48Z"
   },
   "Rd'CA Channel I": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:51Z",
+   "ytPhotoChecked": "2026-12-23T07:55:25Z",
    "checked": "2026-12-08T16:11:49Z"
   },
   "Tarkan": {
@@ -14522,7 +14572,7 @@
   "HadiseVEVO": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:52Z",
+   "ytPhotoChecked": "2026-12-23T07:55:26Z",
    "checked": "2026-12-08T16:11:50Z"
   },
   "İbrahim Tatlıses": {
@@ -14872,7 +14922,7 @@
   "Ganesh Chandanshive": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-16T03:59:53Z",
+   "ytPhotoChecked": "2026-12-23T07:55:27Z",
    "checked": "2026-12-08T16:25:58Z",
    "verifiedAt": "2026-12-08T16:25:58Z",
    "deezerId": 7230072,
@@ -14898,7 +14948,7 @@
   "Shahdab Faridi": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-16T03:59:54Z",
+   "ytPhotoChecked": "2026-12-23T07:55:27Z",
    "checked": "2026-12-08T16:25:59Z",
    "verifiedAt": "2026-12-08T16:26:00Z",
    "deezerId": 2536611,
@@ -14910,7 +14960,7 @@
   "Altmash Faridi and Farhan Sabri": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:54Z",
+   "ytPhotoChecked": "2026-12-23T07:55:28Z",
    "checked": "2026-12-08T16:26:00Z"
   },
   "Ankit Tiwari": {
@@ -15014,13 +15064,15 @@
    "itunesId": 278819365,
    "deezer": "https://www.deezer.com/artist/1532482",
    "apple": "https://music.apple.com/us/artist/ajay-atul/278819365",
-   "image": "library/artists/ajay-atul.jpg",
-   "color": "#2e3982",
+   "image": "library/artists/ajay-atul-yt.jpg",
+   "color": "#6e3d21",
    "checked": "2026-11-30T16:14:10Z",
    "verifiedAt": "2026-11-30T16:14:10Z",
    "fans": 4528,
    "albums": 102,
-   "ytPhotoChecked": "2026-12-16T03:59:55Z"
+   "ytPhotoChecked": "2026-12-23T07:55:29Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCydVTh4ercNX9cKyYFhuxMw"
   },
   "Swaroop Khan": {
    "aliases": [],
@@ -15080,7 +15132,7 @@
    "verifiedAt": "2026-11-30T16:15:20Z",
    "fans": 7731,
    "albums": 239,
-   "ytPhotoChecked": "2026-12-16T03:59:56Z"
+   "ytPhotoChecked": "2026-12-23T07:55:30Z"
   },
   "Jaideep Sahni": {
    "aliases": [],
@@ -15100,13 +15152,13 @@
   "Salim-Sulaiman, Rahat Fateh Ali Khan, Jaideep Sahni": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:57Z",
+   "ytPhotoChecked": "2026-12-23T07:55:30Z",
    "checked": "2026-12-09T01:49:19Z"
   },
   "Rahat Fateh Ali Khan | Shreya Ghoshal": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-16T03:59:58Z",
+   "ytPhotoChecked": "2026-12-23T07:55:31Z",
    "checked": "2026-12-09T01:49:20Z",
    "verifiedAt": "2026-12-09T01:49:21Z",
    "deezerId": 126453,
@@ -15118,13 +15170,13 @@
   "Vinay Ki Nazar Se": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T03:59:59Z",
+   "ytPhotoChecked": "2026-12-23T07:55:32Z",
    "checked": "2026-12-09T01:49:21Z"
   },
   "HD SONGS 5.1 SOUND": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T04:00:00Z",
+   "ytPhotoChecked": "2026-12-23T07:55:32Z",
    "checked": "2026-12-09T01:49:21Z"
   },
   "Shankar Ehsaan Loy": {
@@ -15218,7 +15270,7 @@
   "Mahalaxmi Iyer": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-16T04:00:01Z",
+   "ytPhotoChecked": "2026-12-23T07:55:33Z",
    "checked": "2026-12-09T13:47:54Z",
    "verifiedAt": "2026-12-09T13:47:55Z",
    "deezerId": 144344,
@@ -15287,12 +15339,12 @@
    "verifiedAt": "2026-11-30T16:30:07Z",
    "fans": 1034,
    "albums": 14,
-   "ytPhotoChecked": "2026-12-16T04:00:02Z"
+   "ytPhotoChecked": "2026-12-23T07:55:34Z"
   },
   "Dileep Bajaj": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T04:00:03Z",
+   "ytPhotoChecked": "2026-12-23T07:55:35Z",
    "checked": "2026-12-09T13:47:56Z"
   },
   "Hema Sardesai": {
@@ -15366,7 +15418,7 @@
   "Hetal Art": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-16T04:00:03Z",
+   "ytPhotoChecked": "2026-12-23T07:55:35Z",
    "checked": "2026-12-09T13:47:57Z"
   },
   "Abhijeet Bhattacharya": {
@@ -15420,7 +15472,7 @@
    "verifiedAt": "2026-11-30T16:33:14Z",
    "fans": 0,
    "albums": 1,
-   "ytPhotoChecked": "2026-12-16T04:00:04Z"
+   "ytPhotoChecked": "2026-12-23T07:55:36Z"
   },
   "Chitra": {
    "aliases": [],
