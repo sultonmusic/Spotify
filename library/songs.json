@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T20:58:39Z",
+ "updatedAt": "2026-12-24T01:15:20Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -13216,7 +13216,22 @@
    "albums": 66,
    "ytPhotoChecked": "2026-12-01T02:54:23Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCr_ERgEkwLWmNOiSC2tmWoA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCr_ERgEkwLWmNOiSC2tmWoA",
+   "bioChecked": "2026-12-24T01:13:42Z",
+   "bio": {
+    "en": "Ioann Zhani Kuznetsov, known professionally as Andro, is a Ukrainian-born Russian Roma rapper and singer.",
+    "ru": "Иоанн Жани Кузнецов — украинский рэп-исполнитель цыганского происхождения.",
+    "uz": "Ioann Jani Kuznetsov – professional taxallusi Andro boʻlgan, Ukrainada tugʻilgan, romani millatiga mansub rossiyalik reper va qoʻshiqchi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Andro_(singer)",
+    "ru": "https://ru.wikipedia.org/wiki/Andro",
+    "uz": "https://uz.wikipedia.org/wiki/Andro"
+   },
+   "desc": {
+    "en": "Russian rapper (born 2001)",
+    "ru": "украинский рэп-исполнитель цыганского происхождения"
+   }
   },
   "Тати": {
    "aliases": [],
@@ -13231,7 +13246,8 @@
    "albums": 34,
    "ytPhotoChecked": "2026-12-01T02:54:24Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCK0tqJjGr7MDPe5OwwkTorQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCK0tqJjGr7MDPe5OwwkTorQ",
+   "bioChecked": "2026-12-24T01:13:45Z"
   },
   "Земфира": {
    "aliases": [
@@ -13250,7 +13266,22 @@
    "albums": 17,
    "ytPhotoChecked": "2026-12-01T02:54:26Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCtLrP5nolWFZtT6z8y80uQw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCtLrP5nolWFZtT6z8y80uQw",
+   "bioChecked": "2026-12-24T01:13:47Z",
+   "bio": {
+    "en": "Zemfira Talgatovna Ramazanova, mononymously known as Zemfira, is a Russian rock musician. She has been performing since 1998 and has been popular in Russia and other former Soviet republics. To date Zemfira has sold over 3 million records.",
+    "ru": "Земфи́ра Талга́товна Рамаза́нова , более известна мононимно как Земфи́ра, — российская рок-певица, автор-исполнитель, музыкант, композитор и музыкальный продюсер.",
+    "uz": "Zemfira Talgatovna Ramazanova — rus rok musiqachisi. U 1998-yildan beri ijro etib keladi va Rossiya va boshqa sobiq Sovet respublikalarida mashhur rok ijrochisi boʻlgan. Bugungi kunga qadar Zemfira 3 milliondan ortiq yozuvlarni ommaga sotgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Zemfira",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D1%84%D0%B8%D1%80%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Zemfira"
+   },
+   "desc": {
+    "en": "Russian rock musician and songwriter (born 1976)",
+    "ru": "российская певица, поэт и композитор"
+   }
   },
   "Би-2": {
    "aliases": [
