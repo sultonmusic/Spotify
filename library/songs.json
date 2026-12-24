@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T15:11:05Z",
+ "updatedAt": "2026-12-24T20:44:11Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -13505,7 +13505,22 @@
    "albums": 28,
    "ytPhotoChecked": "2026-12-01T02:54:35Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCei9tS4JsJlB5NljtACMMzQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCei9tS4JsJlB5NljtACMMzQ",
+   "bioChecked": "2026-12-24T20:40:59Z",
+   "bio": {
+    "ru": "«Руки Вверх!» — российская музыкальная поп-группа. До августа 2006 года состояла из Сергея Жукова и Алексея Потехина.",
+    "en": "Ruki Vverh! is the name of Russian pop and dance musician Sergey Zhukov. They were originally a duo which consisted of Zhukov and Aleksey Potekhin. The duo came to prominence in the 1990s.",
+    "uz": "\"Ruki Vverx!\" — Rus musiqiy pop guruhi. 2006-yil avgustigacha u Sergey Jukov va Aleksey Potexindan iborat boʻlgan."
+   },
+   "wiki": {
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D0%BA%D0%B8_%D0%B2%D0%B2%D0%B5%D1%80%D1%85!",
+    "en": "https://en.wikipedia.org/wiki/Ruki_Vverh!",
+    "uz": "https://uz.wikipedia.org/wiki/Ruki_Vverx!"
+   },
+   "desc": {
+    "ru": "российская музыкальная поп-группа",
+    "en": "Russian pop and techno band"
+   }
   },
   "ZZR MEDIA": {
    "aliases": [],
@@ -13543,7 +13558,22 @@
    "albums": 21,
    "ytPhotoChecked": "2026-12-01T02:54:38Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCf1mikbq4HBbt1VtW-CrYYQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCf1mikbq4HBbt1VtW-CrYYQ",
+   "bioChecked": "2026-12-24T20:41:02Z",
+   "bio": {
+    "en": "Marina Sergeyevna Abrosimova, better known under her stage name MakSim is a Russian singer, songwriter, and music producer.",
+    "ru": "МакSи́м — российская певица, автор-исполнитель и музыкальный продюсер. Заслуженная артистка Карачаево-Черкесской Республики (2013), заслуженная артистка Республики Татарстан (2016).",
+    "uz": "Marina Sergeyevna Maksimova oʻzining sahna nomi bilan mashhur MakSim — rossiyalik qoʻshiqchi, qoʻshiq muallifi va musiqa prodyuseri."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/MakSim",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BAS%D0%B8%D0%BC",
+    "uz": "https://uz.wikipedia.org/wiki/MakSim"
+   },
+   "desc": {
+    "en": "Russian singer (born 1983)",
+    "ru": "российская певица"
+   }
   },
   "ICO": {
    "aliases": [],
@@ -13599,7 +13629,22 @@
    "deezer": "https://www.deezer.com/artist/4398405",
    "fans": 210079,
    "image": "library/artists/polina-gagarina.jpg",
-   "color": "#132387"
+   "color": "#132387",
+   "bioChecked": "2026-12-24T20:41:06Z",
+   "bio": {
+    "en": "Polina Sergeyevna Gagarina is a Russian singer, songwriter, composer, and actress. Merited Artist of the Russian Federation (2026). People's Artist of the Republic of Bashkortostan (2024).",
+    "ru": "Поли́на Серге́евна Гага́рина — российская эстрадная певица, композитор, фотомодель, актриса кино, озвучивания и дубляжа. Заслуженная артистка Российской Федерации (2026). Народная артистка Республики Башкортостан (2024). Лауреат премии «Золотой граммофон».",
+    "uz": "Polina Sergeyevna Gagarina – rossiyalik qoʻshiqchi, televideniye, ovoz va dublyaj aktrisasi, bastakor va model. Birinchi kanalning „Fabrika zvyozd-2“ loyihasi ishtirokchisi va gʻolibi (2003). 2015-yilgi Euriviosn qoʻshiq tanlovida Rossiya nomidan qatnashib, ikkinchi oʻrinni egallagan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Polina_Gagarina",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0%2C_%D0%9F%D0%BE%D0%BB%D0%B8%D0%BD%D0%B0_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2%D0%BD%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Polina_Gagarina"
+   },
+   "desc": {
+    "en": "Russian singer and songwriter (born 1987)",
+    "ru": "российская эстрадная певица, композитор, актриса, модель"
+   }
   },
   "stanozavr🦖": {
    "aliases": [],
@@ -17866,7 +17911,7 @@
   "Ana Tijoux": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-17T20:27:57Z",
+   "ytPhotoChecked": "2026-12-24T20:40:36Z",
    "checked": "2026-12-12T18:58:01Z",
    "verifiedAt": "2026-12-12T18:58:01Z",
    "deezerId": 466533,
@@ -17905,7 +17950,7 @@
    "verifiedAt": "2026-12-02T05:35:02Z",
    "fans": 40,
    "albums": 1,
-   "ytPhotoChecked": "2026-12-17T20:27:58Z"
+   "ytPhotoChecked": "2026-12-24T20:40:37Z"
   },
   "Mel Semé": {
    "aliases": [
@@ -17934,7 +17979,7 @@
    "checked": "2026-12-02T05:35:03Z",
    "verifiedAt": "2026-12-02T05:35:03Z",
    "fans": 107,
-   "ytPhotoChecked": "2026-12-17T20:27:59Z"
+   "ytPhotoChecked": "2026-12-24T20:40:38Z"
   },
   "Isa Antonetti": {
    "aliases": [],
@@ -17946,7 +17991,7 @@
    "checked": "2026-12-02T05:35:03Z",
    "verifiedAt": "2026-12-02T05:35:03Z",
    "fans": 0,
-   "ytPhotoChecked": "2026-12-17T20:28:00Z"
+   "ytPhotoChecked": "2026-12-24T20:40:39Z"
   },
   "Wesley Wray": {
    "aliases": [],
@@ -17958,7 +18003,7 @@
    "checked": "2026-12-02T05:35:03Z",
    "verifiedAt": "2026-12-02T05:35:03Z",
    "fans": 11,
-   "ytPhotoChecked": "2026-12-17T20:28:00Z"
+   "ytPhotoChecked": "2026-12-24T20:40:39Z"
   },
   "Bob Marley": {
    "aliases": [],
@@ -18040,13 +18085,13 @@
   "aseaoffaces": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:01Z",
+   "ytPhotoChecked": "2026-12-24T20:40:40Z",
    "checked": "2026-12-12T18:58:03Z"
   },
   "PlanetaCabezon": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:02Z",
+   "ytPhotoChecked": "2026-12-24T20:40:41Z",
    "checked": "2026-12-12T18:58:03Z"
   },
   "Cesare Cremonini": {
@@ -18069,7 +18114,7 @@
   "Radio Italia - Solo musica Italiana": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:03Z",
+   "ytPhotoChecked": "2026-12-24T20:40:41Z",
    "checked": "2026-12-12T19:07:30Z"
   },
   "Vitaa": {
@@ -18115,7 +18160,7 @@
    "verifiedAt": "2026-12-02T06:00:52Z",
    "fans": 7051104,
    "albums": 124,
-   "ytPhotoChecked": "2026-12-17T20:28:04Z"
+   "ytPhotoChecked": "2026-12-24T20:40:42Z"
   },
   "GIMS": {
    "aliases": [],
@@ -18196,7 +18241,7 @@
   "Marie Petitjean": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:04Z",
+   "ytPhotoChecked": "2026-12-24T20:40:43Z",
    "checked": "2026-12-12T19:07:31Z"
   },
   "Alizée": {
@@ -18287,13 +18332,13 @@
   "MrBrightWave": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:05Z",
+   "ytPhotoChecked": "2026-12-24T20:40:43Z",
    "checked": "2026-12-12T19:07:32Z"
   },
   "Rysiek18": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:06Z",
+   "ytPhotoChecked": "2026-12-24T20:40:44Z",
    "checked": "2026-12-12T19:07:33Z"
   },
   "Chris Rea": {
@@ -18482,13 +18527,13 @@
   "satakieli.vladimir": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:07Z",
+   "ytPhotoChecked": "2026-12-24T20:40:45Z",
    "checked": "2026-12-12T19:07:33Z"
   },
   "Priwieriedliwyj": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:07Z",
+   "ytPhotoChecked": "2026-12-24T20:40:47Z",
    "checked": "2026-12-12T19:16:05Z"
   },
   "Ирина Шалаева": {
@@ -18501,48 +18546,48 @@
    "checked": "2026-12-02T06:54:04Z",
    "verifiedAt": "2026-12-02T06:54:04Z",
    "fans": 1,
-   "ytPhotoChecked": "2026-12-17T20:28:08Z"
+   "ytPhotoChecked": "2026-12-24T20:40:47Z"
   },
   "RussianSongsEngSub": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:09Z",
+   "ytPhotoChecked": "2026-12-24T20:40:48Z",
    "checked": "2026-12-12T19:16:06Z"
   },
   "SIINGERS MASKED": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:09Z",
+   "ytPhotoChecked": "2026-12-24T20:40:49Z",
    "checked": "2026-12-12T19:16:07Z"
   },
   "Иннокентий Гудронов": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:10Z",
+   "ytPhotoChecked": "2026-12-24T20:40:50Z",
    "checked": "2026-12-12T19:16:08Z"
   },
   "Union of Soviet Socialist Republics": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:11Z",
+   "ytPhotoChecked": "2026-12-24T20:40:51Z",
    "checked": "2026-12-12T19:16:09Z"
   },
   "Alla Pugacheva | Archive": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:13Z",
+   "ytPhotoChecked": "2026-12-24T20:40:51Z",
    "checked": "2026-12-12T19:16:09Z"
   },
   "Victor-Tsoi": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:14Z",
+   "ytPhotoChecked": "2026-12-24T20:40:52Z",
    "checked": "2026-12-12T20:07:56Z"
   },
   "Leonid Agutin | Fan Channel": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:15Z",
+   "ytPhotoChecked": "2026-12-24T20:40:53Z",
    "checked": "2026-12-12T20:07:56Z"
   },
   "Leonid Agutin": {
@@ -18579,13 +18624,13 @@
   "Erdal Tubay": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:15Z",
+   "ytPhotoChecked": "2026-12-24T20:40:54Z",
    "checked": "2026-12-12T20:07:57Z"
   },
   "Mango Cango": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-17T20:28:16Z",
+   "ytPhotoChecked": "2026-12-24T20:40:54Z",
    "checked": "2026-12-12T20:07:58Z"
   },
   "Elley Duhé": {
