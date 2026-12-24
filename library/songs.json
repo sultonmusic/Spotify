@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T01:15:20Z",
+ "updatedAt": "2026-12-24T07:34:54Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -13300,7 +13300,24 @@
    "albums": 76,
    "ytPhotoChecked": "2026-12-01T02:54:27Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCAbByxN5lRm8SIkq3YYVuYQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCAbByxN5lRm8SIkq3YYVuYQ",
+   "bioChecked": "2026-12-24T07:31:44Z",
+   "bio": {
+    "en": "Bi-2 is a Belarusian pop-rock band, formed in 1988 in Babruysk. During their career, Bi-2 achieved international success in Eastern Europe.",
+    "ru": "«Би-2» — рок-группа, образованная в 1988 году в Бобруйске. Основатели и бессменные участники — Шура Би-2 и Лёва Би-2. В состав команды также входят Макс Лакмус (бас-гитара), Борис Лифшиц, Ян Николенко, Константин Чалых (гитара).",
+    "uz": "Bi-2 - 1988 yilda Babruyskda tashkil etilgan Belarus pop-rok guruhi. O'z faoliyati davomida Bi-2 Sharqiy Evropada xalqaro muvaffaqiyatlarga erishdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Bi-2",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8-2"
+   },
+   "desc": {
+    "en": "Belarusian pop-rock band",
+    "ru": "советская и белорусская рок-группа"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Юлия Чичерина": {
    "aliases": [],
@@ -13313,7 +13330,22 @@
    "verifiedAt": "2026-11-30T14:34:57Z",
    "fans": 88,
    "albums": 1,
-   "ytPhotoChecked": "2026-12-22T16:06:37Z"
+   "ytPhotoChecked": "2026-12-22T16:06:37Z",
+   "bioChecked": "2026-12-24T07:31:47Z",
+   "bio": {
+    "en": "Chicherina, officially Yulia Dmitriyevna Chicherina, is a Russian pop-rock artist. She has been performing since 1997 and is part of the wave of Uralic rock along with Nautilus Pompilius and Chaif.",
+    "ru": "Ю́лия Дми́триевна Чиче́рина — российская рок-певица, музыкант, актриса, автор и исполнитель своих песен. Заслуженная артистка Российской Федерации (2022).",
+    "uz": "Yuliya Dmitrievna Chicherina — rus rok qoʻshiqchisi, musiqachi, aktrisa, muallif va qoʻshiqlar ijrochisi. Rossiya Federatsiyasida xizmat koʻrsatgan artist (2022)."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Yulia_Chicherina",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B8%D1%87%D0%B5%D1%80%D0%B8%D0%BD%D0%B0%2C_%D0%AE%D0%BB%D0%B8%D1%8F_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%BD%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Yuliya_Chicherina"
+   },
+   "desc": {
+    "en": "Russian singer (born 1978)",
+    "ru": "российская певица"
+   }
   },
   "Brainstorm": {
    "aliases": [],
@@ -13328,7 +13360,23 @@
    "albums": 35,
    "ytPhotoChecked": "2026-12-01T02:54:29Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC_YawdhcmtVmPciQdfuUxUA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC_YawdhcmtVmPciQdfuUxUA",
+   "bioChecked": "2026-12-24T07:31:51Z",
+   "bio": {
+    "en": "Brainstorm is a German power metal band formed in 1989 by guitarists Torsten Ihlenfeld and Milan Loncaric, and drummer Dieter Bernert. The band features lead singer Andy B. Franck, who is also noted for his other band, Symphorce. They are known to play a somewhat darker style of music than most power metal groups.",
+    "ru": "Brainstorm — немецкая пауэр-метал-группа. Создана в 1989 году. Лицом группы является вокалист Энди Б. Франк, также известный участием в Symphorce и прогрессив-группе Ivanhoe. Brainstorm отличается более «тёмным» стилем музыки от большинства пауэр-метал-команд.",
+    "uz": "Brainstorm - 1989 yilda gitarachilar Torsten Ihlenfeld va Milan Lonkarik va barabanchi Diter Bernert tomonidan tashkil etilgan nemis power metal guruhi. Guruhda etakchi qo'shiqchi Endi B. Frank o'zining boshqa guruhi, Symphorce bilan ham mashhur. Ma'lumki, ular ko'pchilik power metal guruhlariga qaraganda bir oz quyuqroq musiqa uslubini ijro etishadi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Brainstorm_(German_band)",
+    "ru": "https://ru.wikipedia.org/wiki/Brainstorm_(%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F_%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0)"
+   },
+   "desc": {
+    "en": "German power metal band"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Кино": {
    "aliases": [],
