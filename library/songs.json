@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T07:13:53Z",
+ "updatedAt": "2026-12-25T14:51:29Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -13896,7 +13896,8 @@
    "checked": "2026-11-30T14:57:11Z",
    "verifiedAt": "2026-11-30T14:57:11Z",
    "fans": 0,
-   "ytPhotoChecked": "2026-12-22T16:06:49Z"
+   "ytPhotoChecked": "2026-12-22T16:06:49Z",
+   "bioChecked": "2026-12-25T14:49:34Z"
   },
   "Мари Краймбрери": {
    "aliases": [],
@@ -13913,7 +13914,24 @@
    "albums": 91,
    "ytPhotoChecked": "2026-12-01T20:18:22Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCqWcxmaqW_79ftm3r-vuScg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCqWcxmaqW_79ftm3r-vuScg",
+   "bioChecked": "2026-12-25T14:49:39Z",
+   "bio": {
+    "en": "Marina Vadimovna Zhadan, known professionally as Mari Kraimbrery, is a Russian singer, songwriter, and record producer.",
+    "ru": "Мари́ Кра́ймбрери — российский автор-исполнитель украинского происхождения. Состоит в лейбле Velvet Music с 2017 года.",
+    "uz": "Marina Vadimovna Jadan, professional tarzda Mari Kraimbrery nomi bilan tanilgan, rossiyalik qo'shiqchi, qo'shiq muallifi va prodyuser."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Mari_Kraimbrery",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B8_%D0%9A%D1%80%D0%B0%D0%B9%D0%BC%D0%B1%D1%80%D0%B5%D1%80%D0%B8"
+   },
+   "desc": {
+    "en": "Ukrainian-Russian singer (born 1992)",
+    "ru": "российская певица"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Клава Кока": {
    "aliases": [],
@@ -13930,7 +13948,22 @@
    "albums": 96,
    "ytPhotoChecked": "2026-12-01T20:18:24Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCvrAykRTs5XLxayUDylmLFw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCvrAykRTs5XLxayUDylmLFw",
+   "bioChecked": "2026-12-25T14:49:41Z",
+   "bio": {
+    "en": "Klavdiya Vadimovna Vysokova, known professionally as Klava Koka, is a Russian singer, songwriter, and YouTuber. Vysokova began her professional career in 2015, being signed to Russian record label Black Star after winning the casting show Molodaya krov.",
+    "ru": "Кла́ва Ко́ка — российская певица, автор песен, видеоблогер, телеведущая, продюсер, актриса кино и дубляжа. После победы в 2015 году в кастинге-шоу «Молодая кровь» с ней подписал контракт лейбл Black Star.",
+    "uz": "Klava Koka – rossiyalik qoʻshiqchi, videobloger, qoʻshiqlar muallifi, teleboshlovchi. 2015-yilda „Molodaya krov“ shousida gʻalaba qozonganidan soʻng, Black Star leybl bilan shartnoma imzolagan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Klava_Koka",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B0%D0%B2%D0%B0_%D0%9A%D0%BE%D0%BA%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Klava_Koka"
+   },
+   "desc": {
+    "en": "Russian singer (born 1995)",
+    "ru": "российская певица, автор песен, видеоблогер, телеведущая и продюсер"
+   }
   },
   "NILETTO": {
    "aliases": [],
