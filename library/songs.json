@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T20:44:11Z",
+ "updatedAt": "2026-12-25T00:54:23Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -13699,7 +13699,22 @@
    "verifiedAt": "2026-11-30T14:47:06Z",
    "fans": 71447,
    "albums": 49,
-   "ytPhotoChecked": "2026-12-22T16:06:47Z"
+   "ytPhotoChecked": "2026-12-22T16:06:47Z",
+   "bioChecked": "2026-12-25T00:51:14Z",
+   "bio": {
+    "en": "Dima Nikolayevich Bilan is a Russian singer. In 2002, Bilan participated in the first edition of New Wave. At the end of the contest, he finished in fourth place. He represented Russia at the Eurovision Song Contest 2006 with \"Never Let You Go\", finishing second, and he won the contest in 2008 in Belgrade, with the song \"Believe\".",
+    "ru": "Ди́ма Никола́евич Била́н — российский певец, автор песен, актёр кино и дубляжа; заслуженный артист Российской Федерации (2018), народный артист Кабардино-Балкарской Республики (2008), народный артист Карачаево-Черкесской Республики (2026), заслуженный артист Чеченской Республики (2007), заслуженный артист Республики Ингушетия (2007).",
+    "uz": "Dima Bilan – rossiyalik pop artist. Eurovision 2006 tanlovida Never Let You Go qoʻshigʻi bilan Rossiyani taqdim etgan va ikkinchi oʻrinni egallagan. 2008-yilda Dima Bilan takroran Rossiyadan Eurovisionga Believe qoʻshigʻi bilan vakil boʻlib borgan va bu safar birinchi oʻringa sazovor boʻlgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Dima_Bilan",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%BB%D0%B0%D0%BD%2C_%D0%94%D0%B8%D0%BC%D0%B0_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87",
+    "uz": "https://uz.wikipedia.org/wiki/Dima_Bilan"
+   },
+   "desc": {
+    "en": "Russian singer and model (born 1981)",
+    "ru": "российский певец, автор песен, актёр кино и дубляжа"
+   }
   },
   "Yaroslava": {
    "aliases": [],
@@ -13732,7 +13747,23 @@
    "albums": 51,
    "ytPhotoChecked": "2026-12-01T02:54:54Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCHhV79vwD5W4UZJdJPGE1DQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCHhV79vwD5W4UZJdJPGE1DQ",
+   "bioChecked": "2026-12-25T00:51:16Z",
+   "bio": {
+    "en": "Yulia Dmitrievna Zivert, known professionally as Zivert, is a Russian singer, songwriter and model.",
+    "ru": "Zivert — российская поп-певица. Стала известна в 2017 году с песнями «Чак» и «Анестезия». Широкую популярность получила в конце 2018 года после выхода трека «Life».",
+    "uz": "Zivert – rus estrada xonandasi. 2017-yilda „Chak“ va „Anesteziya“ qoʻshiqlari bilan mashhur boʻlgan. 2018-yil oxirida „Life“ treki chiqqandan keyin keng mashhurlikka erishadi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Zivert",
+    "ru": "https://ru.wikipedia.org/wiki/Zivert",
+    "uz": "https://uz.wikipedia.org/wiki/Zivert"
+   },
+   "desc": {
+    "en": "Russian singer",
+    "ru": "российская поп-певица",
+    "uz": "rus qoʻshiqchisi["
+   }
   },
   "ОЛЕЖЭ": {
    "aliases": [],
@@ -13755,7 +13786,20 @@
    "albums": 11,
    "ytPhotoChecked": "2026-12-01T02:54:56Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC1Mr8nwp7wEIg6hC0Dtp0XQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UC1Mr8nwp7wEIg6hC0Dtp0XQ",
+   "bioChecked": "2026-12-25T00:51:20Z",
+   "bio": {
+    "en": "Artyom Igorevich Umrikhin, better known as Artik, is a Ukrainian singer, director, producer, and composer. He is the recipient of \"Pesnya goda 2011\", as well as \"Golden Gramophone 2011\" for the music to the song \"Отпусти\" by GeeGun & Yulia Savicheva.",
+    "ru": "Артём Игоревич Умрихин (более известен под псевдонимом Артик, Шаблон:Род. 9 декабря 1985, Запорожье, Украинская ССР, СССР) — украинский исполнитель, режиссер, продюсер, композитор. Лауреат телефестиваля «Песня года — 2011», обладатель премии «Золотой Граммофон — 2011» за музыку к песне Джигана и Юлии Савичевой «Отпусти»."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Artik_(singer)",
+    "ru": "https://ru.wikipedia.org/wiki/Artik"
+   },
+   "desc": {
+    "en": "Ukrainian singer & composer (born 1985)",
+    "ru": "украинский исполнитель"
+   }
   },
   "ASTI": {
    "aliases": [],
