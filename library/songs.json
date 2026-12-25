@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T14:51:29Z",
+ "updatedAt": "2026-12-25T20:20:46Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -1249,7 +1249,7 @@
    "verified": false,
    "checked": "2026-12-10T20:22:51Z",
    "bioChecked": "2026-10-11T16:50:41Z",
-   "ytPhotoChecked": "2026-12-18T15:44:54Z"
+   "ytPhotoChecked": "2026-12-25T20:20:21Z"
   },
   "Lord Huron": {
    "aliases": [],
@@ -1455,7 +1455,7 @@
    "verifiedAt": "2026-10-23T06:52:27Z",
    "fans": 264,
    "bioChecked": "2026-12-22T08:25:49Z",
-   "ytPhotoChecked": "2026-12-18T15:44:55Z"
+   "ytPhotoChecked": "2026-12-25T20:20:22Z"
   },
   "Mark Eliyahu": {
    "aliases": [],
@@ -1724,7 +1724,7 @@
    "fans": 3103,
    "albums": 3,
    "bioChecked": "2026-11-12T09:36:32Z",
-   "ytPhotoChecked": "2026-12-18T15:44:55Z"
+   "ytPhotoChecked": "2026-12-25T20:20:22Z"
   },
   "John Metcalfe": {
    "aliases": [],
@@ -1770,7 +1770,7 @@
    "fans": 6128,
    "albums": 5,
    "bioChecked": "2026-11-12T10:28:22Z",
-   "ytPhotoChecked": "2026-12-18T15:44:56Z"
+   "ytPhotoChecked": "2026-12-25T20:20:23Z"
   },
   "Nigina Amonqulova": {
    "aliases": [],
@@ -2016,7 +2016,7 @@
    "verified": false,
    "checked": "2026-12-16T22:45:03Z",
    "bioChecked": "2026-11-16T18:26:59Z",
-   "ytPhotoChecked": "2026-12-18T15:44:58Z"
+   "ytPhotoChecked": "2026-12-25T20:20:24Z"
   },
   "GØZEN": {
    "aliases": [],
@@ -2398,7 +2398,7 @@
    "bioTr": [
     "uz"
    ],
-   "ytPhotoChecked": "2026-12-18T15:44:58Z"
+   "ytPhotoChecked": "2026-12-25T20:20:25Z"
   },
   "Emelie Hollow": {
    "aliases": [],
@@ -2529,7 +2529,7 @@
    "checked": "2026-11-25T17:10:23Z",
    "verifiedAt": "2026-11-25T17:10:23Z",
    "bioChecked": "2026-11-25T17:12:32Z",
-   "ytPhotoChecked": "2026-12-18T15:44:59Z",
+   "ytPhotoChecked": "2026-12-25T20:20:25Z",
    "deezerId": 120438992,
    "deezer": "https://www.deezer.com/artist/120438992",
    "image": "library/artists/1984201184.jpg",
@@ -5993,7 +5993,7 @@
    "checked": "2026-11-27T03:25:03Z",
    "verifiedAt": "2026-11-27T03:25:03Z",
    "fans": 122,
-   "ytPhotoChecked": "2026-12-18T15:45:00Z",
+   "ytPhotoChecked": "2026-12-25T20:20:26Z",
    "bioChecked": "2026-12-03T18:20:10Z"
   },
   "Ramses DeNile": {
@@ -6006,7 +6006,7 @@
    "checked": "2026-11-27T03:25:03Z",
    "verifiedAt": "2026-11-27T03:25:03Z",
    "fans": 35,
-   "ytPhotoChecked": "2026-12-18T15:45:01Z",
+   "ytPhotoChecked": "2026-12-25T20:20:27Z",
    "bioChecked": "2026-12-03T18:20:13Z"
   },
   "Monster High": {
@@ -7653,7 +7653,7 @@
   "Selena Gomez & The Scene": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-18T15:45:01Z",
+   "ytPhotoChecked": "2026-12-25T20:20:28Z",
    "checked": "2026-11-27T18:19:52Z",
    "verifiedAt": "2026-11-27T18:19:52Z",
    "deezerId": 294631,
@@ -13978,7 +13978,22 @@
    "albums": 68,
    "ytPhotoChecked": "2026-12-01T20:18:26Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCDuh32s-b2KqSxIv0CG9ZuA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCDuh32s-b2KqSxIv0CG9ZuA",
+   "bioChecked": "2026-12-25T20:20:39Z",
+   "bio": {
+    "en": "Danil Sergeyevich Prytkov, better known by his stage name Niletto, is a Russian singer and dancer. He is a member of the project «Песни» on the channel ТНТ, and is also a member of «Русский ниндзя» on «Channel One Russia».",
+    "ru": "Niletto — российский певец, танцор. Участник проекта «Песни» на телеканале ТНТ, а также проекта «Русский ниндзя».",
+    "uz": "Danil Sergeevich Prytkov da tugʻilgan. Niletto taxallusi bilan mashhur, rus qoʻshiqchisi va raqqosi. TNTdagi \"Qoʻshiqlar \" loyihasining ishtirokchisi, shuningdek, Birinchi kanaldagi <<Ruskiy ninzya>> loyihasi ishtirokchisi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Niletto",
+    "ru": "https://ru.wikipedia.org/wiki/Niletto",
+    "uz": "https://uz.wikipedia.org/wiki/Niletto"
+   },
+   "desc": {
+    "en": "Russian singer (born 1991)",
+    "ru": "российский певец и танцор"
+   }
   },
   "MORGENSHTERN": {
    "aliases": [
@@ -13995,7 +14010,23 @@
    "albums": 59,
    "ytPhotoChecked": "2026-12-01T20:18:27Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCK0E138ftvcNWus81A4zQ2A"
+   "youtubeMusic": "https://music.youtube.com/channel/UCK0E138ftvcNWus81A4zQ2A",
+   "bioChecked": "2026-12-25T20:20:42Z",
+   "bio": {
+    "en": "Alisher Tagirovich Morgenshtern, known professionally as Morgenshtern, is a Russian-Israeli rapper, singer-songwriter, and record producer. In June 2026, he legally changed his name to Israel Yehuda Morgenshtern following his conversion to Judaism.",
+    "ru": "Моргенште́рн — российский музыкант и ютубер.",
+    "uz": "Alisher Tagirovich Morgenshtern(asl familiyasi Valeyev; 1998-yil 17-fevralda tug‘ilgan), sahna nomi bilan MORGENSHTERN — rossiyalik rep ijrochisi, hip-hop, pop va rok yo‘nalishlarida kuylovchi xonanda, qo‘shiq muallifi, musiqiy prodyuser va shoumen."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Morgenshtern",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D0%B3%D0%B5%D0%BD%D1%88%D1%82%D0%B5%D1%80%D0%BD",
+    "uz": "https://uz.wikipedia.org/wiki/Morgenshtern"
+   },
+   "desc": {
+    "en": "Russian and Israeli rapper (born 1998)",
+    "ru": "российский музыкант",
+    "uz": "rossiyalik reper, prodyuser va qoʻshiq muallifi"
+   }
   },
   "TEMNEE": {
    "aliases": [
@@ -14014,7 +14045,8 @@
    "albums": 41,
    "ytPhotoChecked": "2026-12-01T20:18:29Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UClD9OKjrVwUA7hpmqsJXdFA"
+   "youtubeMusic": "https://music.youtube.com/channel/UClD9OKjrVwUA7hpmqsJXdFA",
+   "bioChecked": "2026-12-25T20:20:46Z"
   },
   "JHØNMAKER": {
    "aliases": [],
@@ -18799,7 +18831,7 @@
    "apple": "https://music.apple.com/us/artist/the-jimi-hendrix-experience/62819",
    "checked": "2026-12-04T07:12:48Z",
    "verifiedAt": "2026-12-04T07:12:48Z",
-   "ytPhotoChecked": "2026-12-18T15:45:02Z"
+   "ytPhotoChecked": "2026-12-25T20:20:28Z"
   },
   "Jimi Hendrix": {
    "aliases": [],
@@ -18853,7 +18885,7 @@
   "Black Sabbitch": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-18T15:45:03Z",
+   "ytPhotoChecked": "2026-12-25T20:20:29Z",
    "checked": "2026-12-12T20:07:59Z",
    "verifiedAt": "2026-12-12T20:08:00Z",
    "itunesId": 1837175948,
@@ -19294,7 +19326,7 @@
   "Pharrell Williams and Nile Rodgers": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-18T15:45:03Z",
+   "ytPhotoChecked": "2026-12-25T20:20:30Z",
    "checked": "2026-12-12T20:24:32Z"
   },
   "Julian Casablancas": {
@@ -19535,7 +19567,7 @@
   "Noel Gallagher's High Flying Birds": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-18T15:45:04Z",
+   "ytPhotoChecked": "2026-12-25T20:20:31Z",
    "checked": "2026-12-12T20:24:33Z"
   },
   "Beck": {
@@ -19588,19 +19620,19 @@
   "DoubleTheEffort2": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-18T15:45:05Z",
+   "ytPhotoChecked": "2026-12-25T20:20:31Z",
    "checked": "2026-12-12T20:24:35Z"
   },
   "Scotto Moore": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-18T15:45:05Z",
+   "ytPhotoChecked": "2026-12-25T20:20:32Z",
    "checked": "2026-12-12T20:24:36Z"
   },
   "Jасk Lоndоn": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-18T15:45:06Z",
+   "ytPhotoChecked": "2026-12-25T20:20:33Z",
    "checked": "2026-12-12T20:24:37Z"
   },
   "Jean-Michel Jarre": {
@@ -19625,19 +19657,19 @@
   "keyboardcovers": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-18T15:45:07Z",
+   "ytPhotoChecked": "2026-12-25T20:20:34Z",
    "checked": "2026-12-12T20:33:49Z"
   },
   "EuroMusicForever": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-18T15:45:07Z",
+   "ytPhotoChecked": "2026-12-25T20:20:34Z",
    "checked": "2026-12-12T20:33:49Z"
   },
   "casper67cz": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-18T15:45:08Z",
+   "ytPhotoChecked": "2026-12-25T20:20:35Z",
    "checked": "2026-12-12T20:33:50Z"
   },
   "M83": {
