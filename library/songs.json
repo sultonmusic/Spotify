@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T00:54:23Z",
+ "updatedAt": "2026-12-25T07:13:53Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -13823,7 +13823,22 @@
    "verifiedAt": "2026-12-05T18:13:36Z",
    "deezerId": 4315121,
    "deezer": "https://www.deezer.com/artist/4315121",
-   "fans": 251254
+   "fans": 251254,
+   "bioChecked": "2026-12-25T07:10:46Z",
+   "bio": {
+    "en": "Artik & Asti is a Ukrainian pop group, formed in 2010 by producer and singer Artyom Umrikhin. The group currently consists of Seville.",
+    "ru": "Artik & Asti — украинская поп-группа, основанная в 2010 году продюсером и исполнителем Артёмом Умрихиным. В состав группы входит Artik и Seville.",
+    "uz": "Artik & Asti — 2010-yilda prodyuser va ijrochi Artyom Umrixin tomonidan tashkil etilgan ukraina estrada guruhi. Guruh tarkibiga 2021-yil noyabr oyida guruhni tark etgan Asti oʻrniga Artik va Sevil kiradi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Artik_%26_Asti",
+    "ru": "https://ru.wikipedia.org/wiki/Artik_%26_Asti",
+    "uz": "https://uz.wikipedia.org/wiki/Artik_%26_Asti"
+   },
+   "desc": {
+    "en": "Russian music duo",
+    "ru": "украинская музыкальная группа"
+   }
   },
   "Seville": {
    "aliases": [],
@@ -13838,7 +13853,22 @@
    "albums": 48,
    "ytPhotoChecked": "2026-12-01T02:55:01Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCg-NLoTSiIFWLeRpzQtlF7g"
+   "youtubeMusic": "https://music.youtube.com/channel/UCg-NLoTSiIFWLeRpzQtlF7g",
+   "bioChecked": "2026-12-25T07:10:48Z",
+   "bio": {
+    "ru": "Artik & Asti — украинская поп-группа, основанная в 2010 году продюсером и исполнителем Артёмом Умрихиным. В состав группы входит Artik и Seville.",
+    "en": "Artik & Asti is a Ukrainian pop group, formed in 2010 by producer and singer Artyom Umrikhin. The group currently consists of Seville.",
+    "uz": "Artik & Asti — 2010-yilda prodyuser va ijrochi Artyom Umrixin tomonidan tashkil etilgan ukraina estrada guruhi. Guruh tarkibiga 2021-yil noyabr oyida guruhni tark etgan Asti oʻrniga Artik va Sevil kiradi."
+   },
+   "wiki": {
+    "ru": "https://ru.wikipedia.org/wiki/Artik_%26_Asti",
+    "en": "https://en.wikipedia.org/wiki/Artik_%26_Asti",
+    "uz": "https://uz.wikipedia.org/wiki/Artik_%26_Asti"
+   },
+   "desc": {
+    "ru": "украинская музыкальная группа",
+    "en": "Russian music duo"
+   }
   },
   "MG ZEA": {
    "aliases": [],
@@ -13853,7 +13883,8 @@
    "albums": 9,
    "ytPhotoChecked": "2026-12-01T02:55:02Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCW0A8j1JKKC1DamBQJTZIpA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCW0A8j1JKKC1DamBQJTZIpA",
+   "bioChecked": "2026-12-25T07:10:51Z"
   },
   "Selen Orchestra": {
    "aliases": [],
