@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T20:20:46Z",
+ "updatedAt": "2026-12-26T00:21:23Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -14073,7 +14073,22 @@
    "albums": 18,
    "ytPhotoChecked": "2026-12-01T20:18:31Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC0Jtyp9fC2lW9LaW-sDpCkw"
+   "youtubeMusic": "https://music.youtube.com/channel/UC0Jtyp9fC2lW9LaW-sDpCkw",
+   "bioChecked": "2026-12-26T00:21:18Z",
+   "bio": {
+    "en": "Paul Van Haver, better known by his stage name Stromae, is a Belgian singer, rapper, songwriter and record producer. He is best known for his blend of hip-hop and electronic music styles. Stromae gained mainstream attention in 2009 with his song \"Alors on danse\", which became a number one in several European countries. In 2013, his second album Racine carrée was a commercial success, selling two million copies in France and yielding chart-topping singles \"Papaoutai\" and \"Formidable\".",
+    "ru": "Поль Ван А́вер, более известный как Stromae — бельгийский певец, рэпер, музыкант и автор песен.",
+    "uz": "Paul van Haver, Stromae (fr), – belgiyalik qoʻshiqchi, repper, qoʻshiq muallifi va prodyuser. U asosan hip hop va elektron musiqa aralashtirilgan musiqa uslubi bilan tanilgan. Stromae 2009-yilda Yevropaning bir qancha mamlakatlarida birinchi oʻrinni egallagan „Alors on danse“ qoʻshigʻi bilan keng jamoatchilik eʼtiboriga tushdi. 2013-yilda uning ikkinchi albomi Racine carrée katta tijoriy muvaffaqiyatiga erishdi, albom Fransiyada ikki million nusxada sotildi, shuningdek „Papaoutai“ va „Formidable“ qoʻshiqlari koʻplab chartlarda birinchi oʻrinni egalladi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Stromae",
+    "ru": "https://ru.wikipedia.org/wiki/Stromae",
+    "uz": "https://uz.wikipedia.org/wiki/Stromae"
+   },
+   "desc": {
+    "en": "Belgian musician and producer (born 1985)",
+    "ru": "бельгийский певец, рэпер"
+   }
   },
   "Zaz": {
    "aliases": [
@@ -14092,7 +14107,22 @@
    "apple": "https://music.apple.com/ru/artist/zaz/67103434",
    "ytPhotoChecked": "2026-12-01T20:18:32Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCs_xoLvRP3JN3UJUmuGKdzA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCs_xoLvRP3JN3UJUmuGKdzA",
+   "bioChecked": "2026-12-26T00:21:21Z",
+   "bio": {
+    "en": "Isabelle Geffroy, known professionally as Zaz, is a French singer and songwriter who mixes jazz, French variety, soul and acoustic. She is best known for her single \"Je veux\", taken from her self-titled debut album, released on 10 May 2010. She has six studio albums: Zaz, Recto verso, Paris, Effet miroir, Isa, and Sains et saufs as well as two live albums: Sans tsu tsou and Sur la route. Worldwide as of February 2023 Zaz has sold over 5 million albums, including 2 million outside France.",
+    "ru": "Изабе́ль Жеффруа́ — французская певица, выступающая под псевдонимом Zaz (Заз). В своём творчестве использует и смешивает жанры: шансон, эстрадная песня, фолк, джаз, акустическая музыка.",
+    "uz": "Isabelle Geffroy – Zaz taxallusi ostida ijod qiluvchi fransuz qoʻshiqchisi. Uning ijodi shanson, estrada, folk, jaz va akustik musiqa janrlarini oʻz ichiga oladi. Uning hozirda beshta studiyaviy albomi – Zaz, Recto verso, Paris, Effet miroir, Isa va ikkita jonli chiqishlari yozilgan albomi – Sans tsu tsou va Sur la route bor. 2023-yil fevraliga koʻra, Zazning butun dunyo boʻylab 5 million albomi sotilgan, shundan 2 millioni Fransiya tashqarisida sotilgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Zaz_(singer)",
+    "ru": "https://ru.wikipedia.org/wiki/Zaz",
+    "uz": "https://uz.wikipedia.org/wiki/Zaz"
+   },
+   "desc": {
+    "en": "French singer and songwriter",
+    "ru": "французская певица"
+   }
   },
   "Édith Piaf": {
    "aliases": [
@@ -14111,7 +14141,22 @@
    "albums": 36,
    "ytPhotoChecked": "2026-12-01T20:18:34Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCcCTCPAfYzX33mBk8KUU-dQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCcCTCPAfYzX33mBk8KUU-dQ",
+   "bioChecked": "2026-12-26T00:21:23Z",
+   "bio": {
+    "en": "Édith Giovanna Gassion, known as Édith Piaf, was a French singer and lyricist. She is regarded as France's greatest popular singer and one of the most celebrated performers in the world. She is best known for performing songs in the cabaret and modern chanson genres.",
+    "ru": "Эди́т Пиа́ф, настоящее имя Эди́т Джова́нна Гассьо́н — французская певица, шансонье, киноактриса и исполнительница таких песен, как «Non, je ne regrette rien», «La Vie en rose», «Hymne à l’amour», «Mon légionnaire», «La Foule», «Milord», «Tu es partout», «Mon Dieu» и «L’Accordéoniste».",
+    "uz": "Édith Piaf, asl ismi — Édith Giovanna Gassion, fransuz qoʻshiqchisi va aktrisa boʻlgan. Piaf Fransiyaning milliy divasiga va eng taniqli xalqaro yulduzlaridan biriga aylangan. Piaf ashulalari uning hayotini aks ettirib, shanson va balladalarida sevgi, yoʻqotish va qaygʻu haqida kuylanadi. Eng mashhur qoʻshiqlari sirasiga „La Vie en rose“ (1946), „Non, je ne regrette rien“ (1960), „Hymne à l'amour“ (1949), „Milord“ (1959), „La Foule“ (1957), „l’Accordéoniste“ (1955) va „Padam … Padam …“ (1951) kiradi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/%C3%89dith_Piaf",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%B0%D1%84%2C_%D0%AD%D0%B4%D0%B8%D1%82",
+    "uz": "https://uz.wikipedia.org/wiki/%C3%89dith_Piaf"
+   },
+   "desc": {
+    "en": "French singer (1915–1963)",
+    "ru": "французская певица"
+   }
   },
   "Legendis Orchestra": {
    "aliases": [],
