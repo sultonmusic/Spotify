@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T13:36:27Z",
+ "updatedAt": "2026-12-26T18:23:57Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -14289,7 +14289,8 @@
    "verifiedAt": "2026-11-30T15:10:45Z",
    "fans": 16988,
    "albums": 197,
-   "ytPhotoChecked": "2026-12-23T07:55:01Z"
+   "ytPhotoChecked": "2026-12-23T07:55:01Z",
+   "bioChecked": "2026-12-26T18:23:51Z"
   },
   "Serge Gainsbourg": {
    "aliases": [],
@@ -14306,7 +14307,24 @@
    "albums": 63,
    "ytPhotoChecked": "2026-12-01T20:18:42Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCNzSA-g1Lwoxas3xCEzXBsw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCNzSA-g1Lwoxas3xCEzXBsw",
+   "bioChecked": "2026-12-26T18:23:55Z",
+   "bio": {
+    "en": "Serge Gainsbourg was a French singer-songwriter, actor, composer, and director. Regarded as one of the most important figures in French pop, he was renowned for often provocative releases which caused uproar in France, dividing public opinion. His artistic output ranged from his early work in jazz, chanson, and yé-yé to later efforts in rock, zouk, funk, reggae, and electronica. Gainsbourg's varied musical style and individuality make him difficult to categorise, although his legacy has been firmly established and he is often regarded as one of the world's most influential popular musicians.",
+    "ru": "Серж Генсбу́р — французский поэт, композитор, автор и исполнитель песен, кинорежиссёр, актёр и сценарист. Считается одной из самых важных фигур в мировой популярной музыке. Во Франции его творчество носит легендарный характер, и он является одним из самых почитаемых музыкантов.",
+    "uz": "Serj Gainsbourg frantsuz qo'shiqchisi, qo'shiq muallifi, aktyor, bastakor va rejissyor edi. Frantsuz estradasining eng muhim namoyandalaridan biri sifatida u ko'pincha provokatsion chiqishlari bilan mashhur bo'lib, Frantsiyada shov-shuvga sabab bo'lib, jamoatchilik fikrini ikkiga bo'ldi. Uning badiiy chiqishi jazz, shanson va yé-yedagi dastlabki ishidan tortib, rok, zouk, fank, reggi va elektronikadagi keyingi harakatlarigacha bo'lgan. Gainsbourgning turli musiqiy uslubi va individualligi uni tasniflashni qiyinlashtiradi, garchi uning merosi mustahkam o'rnatilgan va u ko'pincha dunyodagi eng nufuzli mashhur musiqachilardan biri sifatida qabul qilinadi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Serge_Gainsbourg",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%B6_%D0%93%D0%B5%D0%BD%D1%81%D0%B1%D1%83%D1%80"
+   },
+   "desc": {
+    "en": "French musician and actor (1928–1991)",
+    "ru": "французский поэт, композитор, автор и исполнитель песен, актёр и режиссёр (1928–1991)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Jane Birkin": {
    "aliases": [],
@@ -14321,7 +14339,22 @@
    "albums": 33,
    "ytPhotoChecked": "2026-12-01T20:18:43Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCgjSSqAhESRq4oYqqIJ6-qA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCgjSSqAhESRq4oYqqIJ6-qA",
+   "bioChecked": "2026-12-26T18:23:57Z",
+   "bio": {
+    "en": "Jane Mallory Birkin was an Anglo-French actress and singer. She had a prolific career as an actress, mostly in French cinema.",
+    "ru": "Джейн Мэ́ллори Би́ркин — англо-французская актриса, певица. Достигла международной известности и славы благодаря актерской карьере в британском и французском кинематографе, а также музыкальной деятельности, в частности в сотрудничестве с Сержем Генсбуром.",
+    "uz": "Jane Mallory Birkin – britaniyalik-fransuz aktrisasi va qoʻshiqchisi. Birkin aktrisa sifatida, asosan fransuz kinosida sermahsul karyeraga ega edi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Jane_Birkin",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D1%80%D0%BA%D0%B8%D0%BD%2C_%D0%94%D0%B6%D0%B5%D0%B9%D0%BD",
+    "uz": "https://uz.wikipedia.org/wiki/Jane_Birkin"
+   },
+   "desc": {
+    "en": "British actress and singer (1946–2023)",
+    "ru": "британско-французская актриса и певица"
+   }
   },
   "Brigitte Bardot": {
    "aliases": [],
