@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T06:23:08Z",
+ "updatedAt": "2026-12-26T13:36:27Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -14215,7 +14215,24 @@
    "albums": 239,
    "ytPhotoChecked": "2026-12-01T20:18:38Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCBXuYofc_KsFOp-LxYz_exg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCBXuYofc_KsFOp-LxYz_exg",
+   "bioChecked": "2026-12-26T13:36:21Z",
+   "bio": {
+    "en": "Charles Aznavour was a French and Armenian singer-songwriter, actor, and diplomat. Aznavour was known for his distinctive vibrato tenor voice: clear and ringing in its upper reaches, with gravelly and profound low notes. In a career as a singer and songwriter, spanning over 70 years, he recorded more than 1,200 songs, in various languages. Moreover, he wrote or co-wrote more than 1,000 songs for himself and others. Aznavour is regarded as one of the greatest songwriters in history and an icon of 20th-century pop culture.",
+    "ru": "Шарль Азнаву́р — французский шансонье, композитор, поэт, писатель и актёр армянского происхождения. Национальный герой Армении (2004). Согласно совместному опросу журнала Time и телеканала CNN, Азнавур признан лучшим эстрадным исполнителем XX века, внесён в зал славы песенных авторов.",
+    "uz": "Charlz Aznavur frantsuz va arman qo'shiqchi-qo'shiq muallifi, aktyor va diplomat edi. Aznavur o'zining o'ziga xos tebranish tenor ovozi bilan mashhur edi: uning yuqori qismida tiniq va jarangdor, shag'al va chuqur past notalar bilan. 70 yildan ortiq vaqt davomida qo'shiqchi va qo'shiq yozuvchisi sifatida u turli tillarda 1200 dan ortiq qo'shiq yozgan. Bundan tashqari, u o'zi va boshqalar uchun 1000 dan ortiq qo'shiqlar yozgan yoki yozgan. Aznavur tarixdagi eng buyuk qo'shiq mualliflaridan biri va 20-asr pop madaniyatining ramzi sifatida qabul qilinadi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Charles_Aznavour",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%90%D0%B7%D0%BD%D0%B0%D0%B2%D1%83%D1%80%2C_%D0%A8%D0%B0%D1%80%D0%BB%D1%8C"
+   },
+   "desc": {
+    "en": "French singer and songwriter (1924–2018)",
+    "ru": "французский певец и актёр армянского происхождения"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Pictomusic Karaoké": {
    "aliases": [],
@@ -14224,7 +14241,8 @@
    "apple": "https://music.apple.com/ru/artist/pictomusic-karaok%C3%A9/290619068",
    "checked": "2026-11-30T15:09:38Z",
    "verifiedAt": "2026-11-30T15:09:38Z",
-   "ytPhotoChecked": "2026-12-23T07:55:00Z"
+   "ytPhotoChecked": "2026-12-23T07:55:00Z",
+   "bioChecked": "2026-12-26T13:36:24Z"
   },
   "Joe Dassin": {
    "aliases": [],
@@ -14241,7 +14259,24 @@
    "albums": 33,
    "ytPhotoChecked": "2026-12-01T20:18:40Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC3Sx_dnrySfTOdFxb1U8WsQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UC3Sx_dnrySfTOdFxb1U8WsQ",
+   "bioChecked": "2026-12-26T13:36:27Z",
+   "bio": {
+    "en": "Joseph Ira Dassin was an American singer-songwriter. He sang in multiple languages but found his greatest successes in France and the French-speaking world. In total, he sold nearly 25 million records worldwide.",
+    "ru": "Джо Дассе́н — французский певец, композитор и музыкант еврейско-американского происхождения.",
+    "uz": "Jozef Ira Dassin amerikalik qo'shiqchi-qo'shiq muallifi edi. U ko'p tillarda kuyladi, lekin o'zining eng katta muvaffaqiyatlarini Frantsiyada va frantsuz tilida so'zlashuvchi dunyoda topdi. Umuman olganda, u butun dunyo bo'ylab 25 millionga yaqin yozuvlarni sotgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Joe_Dassin",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D1%81%D1%81%D0%B5%D0%BD%2C_%D0%94%D0%B6%D0%BE"
+   },
+   "desc": {
+    "en": "American musician (1938–1980)",
+    "ru": "французский певец, композитор и музыкант"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "The Alexandrov Red Army Chorus": {
    "aliases": [],
@@ -19946,7 +19981,7 @@
    "verifiedAt": "2026-12-04T09:41:03Z",
    "fans": 204,
    "albums": 498,
-   "ytPhotoChecked": "2026-12-19T08:44:29Z"
+   "ytPhotoChecked": "2026-12-26T13:36:13Z"
   },
   "Garth Brooks Tribute": {
    "aliases": [],
@@ -19968,7 +20003,7 @@
   "videofundgrube": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-19T08:44:30Z",
+   "ytPhotoChecked": "2026-12-26T13:36:14Z",
    "checked": "2026-12-12T20:33:51Z"
   },
   "George Strait": {
@@ -20235,7 +20270,7 @@
   "Yusuf / Cat Stevens": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-19T08:44:31Z",
+   "ytPhotoChecked": "2026-12-26T13:36:15Z",
    "checked": "2026-12-12T20:33:52Z",
    "verifiedAt": "2026-12-12T20:33:52Z",
    "deezerId": 282417,
@@ -20281,7 +20316,7 @@
   "Garfunkel": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-19T08:44:32Z",
+   "ytPhotoChecked": "2026-12-26T13:36:16Z",
    "checked": "2026-12-12T20:46:42Z",
    "verifiedAt": "2026-12-12T20:46:42Z",
    "deezerId": 391862,
