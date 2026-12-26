@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T00:21:23Z",
+ "updatedAt": "2026-12-26T06:23:08Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -14171,7 +14171,8 @@
    "albums": 4,
    "ytPhotoChecked": "2026-12-01T20:18:35Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCYZK-HFLYa776xzGOBJoUog"
+   "youtubeMusic": "https://music.youtube.com/channel/UCYZK-HFLYa776xzGOBJoUog",
+   "bioChecked": "2026-12-26T06:23:01Z"
   },
   "Choir and the Berns Grand Orchestra": {
    "aliases": [],
@@ -14183,7 +14184,8 @@
    "checked": "2026-11-30T15:08:26Z",
    "verifiedAt": "2026-11-30T15:08:26Z",
    "fans": 1,
-   "ytPhotoChecked": "2026-12-23T07:54:59Z"
+   "ytPhotoChecked": "2026-12-23T07:54:59Z",
+   "bioChecked": "2026-12-26T06:23:04Z"
   },
   "Robert Chauvigny": {
    "aliases": [],
@@ -14195,7 +14197,8 @@
    "checked": "2026-11-30T15:08:26Z",
    "verifiedAt": "2026-11-30T15:08:26Z",
    "fans": 1,
-   "ytPhotoChecked": "2026-12-23T07:54:59Z"
+   "ytPhotoChecked": "2026-12-23T07:54:59Z",
+   "bioChecked": "2026-12-26T06:23:08Z"
   },
   "Charles Aznavour": {
    "aliases": [],
