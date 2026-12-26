@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T18:23:57Z",
+ "updatedAt": "2026-12-26T22:17:01Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -7986,7 +7986,7 @@
    "aliases": [],
    "verified": false,
    "checked": "2026-11-28T14:17:17Z",
-   "ytPhotoChecked": "2026-12-19T22:00:58Z"
+   "ytPhotoChecked": "2026-12-26T22:16:52Z"
   },
   "Chart Collective": {
    "aliases": [],
@@ -8005,7 +8005,7 @@
    "verifiedAt": "2026-11-28T14:17:19Z",
    "itunesId": 63729,
    "apple": "https://music.apple.com/us/artist/c%C3%A9line-dion/63729",
-   "ytPhotoChecked": "2026-12-19T22:00:59Z",
+   "ytPhotoChecked": "2026-12-26T22:16:53Z",
    "bioChecked": "2026-12-10T04:46:55Z"
   },
   "Cooltone Karaoke": {
@@ -14371,7 +14371,22 @@
    "albums": 15,
    "ytPhotoChecked": "2026-12-01T20:18:44Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC6-YkxMhgQ0MhjO2ck9-0JA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC6-YkxMhgQ0MhjO2ck9-0JA",
+   "bioChecked": "2026-12-26T22:16:56Z",
+   "bio": {
+    "en": "Brigitte Anne-Marie Bardot, often referred to by her initials B.B., was a French actress, singer, model, and animal rights activist. She became one of the best-known symbols of the sexual revolution and gained international fame for portraying characters associated with hedonistic lifestyles. Although she withdrew from the entertainment industry in 1973, she remained a major pop culture icon. She appeared in 47 films, performed in several musicals, and recorded more than 60 songs. She was awarded the Legion of Honour in 1985.",
+    "ru": "Брижи́т Анн-Мари́ Бардо́ — французская киноактриса, певица, фотомодель, писательница и активистка движения за права животных. Основательница и глава фонда защиты животных «Фонд Брижит Бардо». Являлась одним из секс-символов 1950—1960-х годов.",
+    "uz": "Brigitte Anne-Marie Bardot — fransuz qoʻshiqchisi, aktrisasi va modeli boʻlgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Brigitte_Bardot",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%80%D0%B4%D0%BE%2C_%D0%91%D1%80%D0%B8%D0%B6%D0%B8%D1%82",
+    "uz": "https://uz.wikipedia.org/wiki/Brigitte_Bardot"
+   },
+   "desc": {
+    "en": "French actress and activist (1934–2025)",
+    "ru": "французская актриса, певица и активистка (1934—2025)"
+   }
   },
   "Karaoké Playback Français": {
    "aliases": [],
@@ -14388,7 +14403,8 @@
    "albums": 463,
    "ytPhotoChecked": "2026-12-01T20:18:46Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCl9PKYxszoxv9rYTli5LIyw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCl9PKYxszoxv9rYTli5LIyw",
+   "bioChecked": "2026-12-26T22:16:59Z"
   },
   "Jeff Broccia": {
    "aliases": [],
@@ -14413,7 +14429,22 @@
    "albums": 76,
    "ytPhotoChecked": "2026-12-01T20:18:48Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCaA0_e02nT85T8h3xMclMvA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCaA0_e02nT85T8h3xMclMvA",
+   "bioChecked": "2026-12-26T22:17:01Z",
+   "bio": {
+    "en": "Amr Abdel Basset Abdel Azeez Diab is an Egyptian singer, composer and actor. He has established himself as a globally acclaimed recording artist and author. He is a Guinness World Record holder, the best selling Middle Eastern artist, a seven-times winner of World Music Awards and five-times winner of Platinum Records, and six-times winner of African Music Awards.",
+    "ru": "Амр Абдель Бассет Абдель Азиз Диаб — египетский певец и композитор.",
+    "uz": "Amr Diyab — misrlik qoʻshiqchi, bastakor va aktyor boʻlib, eng mashhur arablar Top 30 taligidan joy olgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Amr_Diab",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%90%D0%BC%D1%80_%D0%94%D0%B8%D0%B0%D0%B1",
+    "uz": "https://uz.wikipedia.org/wiki/Amr_Diyab"
+   },
+   "desc": {
+    "en": "Egyptian singer and actor (born 1961)",
+    "ru": "египетский певец и композитор"
+   }
   },
   "alamfan": {
    "aliases": [],
