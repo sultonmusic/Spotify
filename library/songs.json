@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T15:00:23Z",
+ "updatedAt": "2026-12-27T19:39:45Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -7648,7 +7648,7 @@
    "color": "#474747",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UC1_LtUFd2ujCg7lUxDgPfSA",
-   "checked": "2026-11-27T18:19:51Z"
+   "checked": "2026-12-27T19:39:35Z"
   },
   "Selena Gomez & The Scene": {
    "aliases": [],
@@ -14935,7 +14935,21 @@
    "apple": "https://music.apple.com/us/artist/haifa-wehbe/161512847",
    "ytPhotoChecked": "2026-12-01T20:19:28Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCavNRDlJrTS4yKneG5ci-qw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCavNRDlJrTS4yKneG5ci-qw",
+   "bioChecked": "2026-12-27T19:39:38Z",
+   "bio": {
+    "en": "Haifa Mohammed Wehbe is a Lebanese singer and actress. She is considered one of Lebanon's most famous and successful singers, and one of the best-known artists in the Arab world.",
+    "ru": "Хайфа Вахби — ливанская актриса и певица, популярная на Ближнем Востоке.",
+    "uz": "Hayfa Vehbe, livanlik / misrlik qoʻshiqchi va aktrisa. U oʻzining ish faoliyati davomida aktrisalik, qoʻshiqchilik va ijrochilik nominatsiyalarida koʻplab mukofotlarga sazovor boʻlgan. U bir qancha albomlar va musiqiy video kliplari bilan mashhurdir. U AskMen.com ma'lumotlariga koʻra 99 ta \"orzudagi ayollar\" roʻyxatida 49-oʻrinni egallagan. Hayfa Vehbe Amerikaning People jurnalining eng goʻzal ayollar roʻyxatiga kiritilgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Haifa_Wehbe",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D1%85%D0%B1%D0%B8%2C_%D0%A5%D0%B0%D0%B9%D1%84%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Hayfa_Vehbe"
+   },
+   "desc": {
+    "en": "Lebanese singer and actress (born 1976)"
+   }
   },
   "REGINA 999": {
    "aliases": [],
@@ -14974,7 +14988,24 @@
    "albums": 34,
    "ytPhotoChecked": "2026-12-01T20:19:32Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC5MRTNHuttkEx0zgmawMmXw"
+   "youtubeMusic": "https://music.youtube.com/channel/UC5MRTNHuttkEx0zgmawMmXw",
+   "bioChecked": "2026-12-27T19:39:43Z",
+   "bio": {
+    "en": "Khaled Hadj Ibrahim, better known by his mononym Khaled (خالد), is an Algerian raï musician and singer-songwriter. He began recording in his early teens under the name Cheb Khaled.",
+    "ru": "Халед Хадж Ибрагим — французский певец и музыкант алжирского происхождения в стиле раи — смеси арабской, берберской и южно-европейской музыки. Наибольшую известность ему принесло исполнение песен «Didi», «Aïcha» и «C’est la vie».",
+    "uz": "Xolid Hadj Ibrohim, o'zining Xolid (kạld) mononimi bilan tanilgan, jazoirlik raï musiqachisi va qo'shiqchi-qo'shiq yozuvchisi. U yoshligida Cheb Khaled nomi bilan yozishni boshlagan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Khaled_(musician)",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BB%D0%B5%D0%B4_(%D0%BF%D0%B5%D0%B2%D0%B5%D1%86)"
+   },
+   "desc": {
+    "en": "Algerian singer-songwriter and musician (born 1960)",
+    "ru": "алжирский певец и музыкант в стиле раи"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Rai Avenue": {
    "aliases": [],
@@ -14992,7 +15023,24 @@
    "deezer": "https://www.deezer.com/artist/75354",
    "fans": 713653,
    "image": "library/artists/cheb-xaled.jpg",
-   "color": "#2a9065"
+   "color": "#2a9065",
+   "bioChecked": "2026-12-27T19:39:44Z",
+   "bio": {
+    "en": "Khaled Hadj Ibrahim, better known by his mononym Khaled (خالد), is an Algerian raï musician and singer-songwriter. He began recording in his early teens under the name Cheb Khaled.",
+    "ru": "Халед Хадж Ибрагим — французский певец и музыкант алжирского происхождения в стиле раи — смеси арабской, берберской и южно-европейской музыки. Наибольшую известность ему принесло исполнение песен «Didi», «Aïcha» и «C’est la vie».",
+    "uz": "Xolid Hadj Ibrohim, o'zining Xolid (kạld) mononimi bilan tanilgan, jazoirlik raï musiqachisi va qo'shiqchi-qo'shiq yozuvchisi. U yoshligida Cheb Khaled nomi bilan yozishni boshlagan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Khaled_(musician)",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BB%D0%B5%D0%B4_(%D0%BF%D0%B5%D0%B2%D0%B5%D1%86)"
+   },
+   "desc": {
+    "en": "Algerian singer-songwriter and musician (born 1960)",
+    "ru": "алжирский певец и музыкант в стиле раи"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "البيضة مون امور": {
    "aliases": [],
