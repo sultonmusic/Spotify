@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T07:52:31Z",
+ "updatedAt": "2026-12-27T15:00:23Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -6407,7 +6407,7 @@
   "The Hit Machine": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-27T08:19:33Z",
+   "checked": "2026-12-27T15:00:05Z",
    "ytPhotoChecked": "2026-11-27T08:20:01Z",
    "image": "library/artists/the-hit-machine-yt.jpg",
    "color": "#9a8565",
@@ -6417,7 +6417,7 @@
   "Inc": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-27T08:19:34Z",
+   "checked": "2026-12-27T15:00:07Z",
    "ytPhotoChecked": "2026-11-27T08:20:02Z",
    "image": "library/artists/inc-yt.jpg",
    "color": "#00248f",
@@ -6492,7 +6492,7 @@
   "Elecro Party Inc": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-27T08:19:35Z",
+   "checked": "2026-12-27T15:00:08Z",
    "ytPhotoChecked": "2026-11-27T08:20:06Z",
    "image": "library/artists/elecro-party-inc-yt.jpg",
    "color": "#05158a",
@@ -6632,7 +6632,7 @@
    "color": "#754733",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCqV-zKBsxwGl-1uUSIoEcUw",
-   "checked": "2026-11-27T09:21:55Z"
+   "checked": "2026-12-27T15:00:09Z"
   },
   "Disciples": {
    "aliases": [],
@@ -6642,7 +6642,7 @@
    "color": "#aa515a",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCTuGvNt3an5TOvYUk87K39g",
-   "checked": "2026-11-27T09:21:56Z"
+   "checked": "2026-12-27T15:00:10Z"
   },
   "Pharrell Williams": {
    "aliases": [
@@ -7216,7 +7216,7 @@
    "color": "#000a8f",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCIYvLyhPf3cg19zn7zvcEmw",
-   "checked": "2026-11-27T09:21:59Z"
+   "checked": "2026-12-27T15:00:11Z"
   },
   "Tomine Harket": {
    "aliases": [],
@@ -14788,7 +14788,24 @@
    "albums": 69,
    "ytPhotoChecked": "2026-12-01T20:19:17Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCRt1IZSea7AwnXhZGnAlr1Q"
+   "youtubeMusic": "https://music.youtube.com/channel/UCRt1IZSea7AwnXhZGnAlr1Q",
+   "bioChecked": "2026-12-27T15:00:16Z",
+   "bio": {
+    "en": "Sanjay Navin Bhansali, known professionally as Sanjay Leela Bhansali, is an Indian filmmaker and music composer, who works in Hindi cinema. He is the recipient of several awards, including seven National Film Awards and thirteen Filmfare Awards, in addition to a BAFTA Award nomination. In 2015, the Government of India honoured him with the Padma Shri, the fourth-highest civilian award. Bhansali is best known for his use of aesthetics and musical vision, particularly in period dramas.",
+    "ru": "Санджа́й Ли́ла Бханса́ли — известный индийский режиссёр, продюсер, сценарист и композитор. Выпускник института кинематографии и телевидения Индии, ученик известного на весь мир кинорежиссёра, актёра и критика Раджа Капура. Бхансали принял второе имя «Лила», как дань уважения своей матери Лиле Бхансали. В 2015 году был награждён четвёртой по высоте гражданской наградой Индии — Падма Шри.",
+    "uz": "Sanjay Navin Bhansali, professional darajada Sanjay Leela Bhansali nomi bilan tanilgan, hind kinoijodkori va musiqa bastakori, hind kinosida ishlaydi. U BAFTA mukofoti nominatsiyasidan tashqari, ettita Milliy Film mukofoti va o'n uchta Filmfare mukofotini o'z ichiga olgan bir qancha mukofotlar sohibidir. 2015 yilda Hindiston hukumati uni to'rtinchi eng yuqori fuqarolik mukofoti bo'lgan Padma Shri bilan taqdirladi. Bhansali, ayniqsa, davr dramalarida estetika va musiqiy qarashlardan foydalanishi bilan mashhur."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Sanjay_Leela_Bhansali",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%91%D1%85%D0%B0%D0%BD%D1%81%D0%B0%D0%BB%D0%B8%2C_%D0%A1%D0%B0%D0%BD%D0%B4%D0%B6%D0%B0%D0%B9_%D0%9B%D0%B8%D0%BB%D0%B0"
+   },
+   "desc": {
+    "en": "Indian filmmaker (born 1963)",
+    "ru": "индийский режиссёр"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Maryouma Harrachia": {
    "aliases": [],
@@ -14817,7 +14834,21 @@
    "albums": 76,
    "ytPhotoChecked": "2026-12-01T20:19:19Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCon_-FivLncfeatzAPn0jWw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCon_-FivLncfeatzAPn0jWw",
+   "bioChecked": "2026-12-27T15:00:19Z",
+   "bio": {
+    "en": "Nancy Nabil Ajram is a Lebanese singer and television personality. With the support of her father, she began performing as a child and appeared on several television shows in her early years. By the age of 15, Ajram signed a recording contract with EMI and released her debut studio album Mihtagalak (1998). In spite of being under the legal age, Ajram was accepted to the Syndicate of Professional Artists in Lebanon. In 2001, she released her second album, Sheel Oyoonak Anni.",
+    "ru": "Нэнси Набиль Аджрам — ливанская поп-исполнительница, поёт на арабском языке.",
+    "uz": "Nancy Nabil Ajram 1983-yil 16-mayda tugʻilgan — livanlik qoʻshiqchi, telehakam va ishbilarmon ayol. Spotify tomonidan „arab pop qirolichasi“ deb nom olgan. Nancy XXI asrda arab pop musiqasining tiklanishiga taʼsir koʻrsatgan. Otasining koʻmagi bilan u bolaligida kontsert berishni boshlagan va faoliyatining birinchi yillarida bir nechta telekoʻrsatuvlarda qatnashgan. 15 yoshida Ajram EMI bilan ovoz yozish shartnomasini imzolagan va oʻzining Mihtagalak (1998) debyut studiyaviy albomini chiqargan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Nancy_Ajram",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%90%D0%B4%D0%B6%D1%80%D0%B0%D0%BC%2C_%D0%9D%D1%8D%D0%BD%D1%81%D0%B8",
+    "uz": "https://uz.wikipedia.org/wiki/Nancy_Ajram"
+   },
+   "desc": {
+    "en": "Lebanese singer (born 1983)"
+   }
   },
   "Kenan NATTurkey": {
    "aliases": [],
@@ -14870,7 +14901,24 @@
    "albums": 58,
    "ytPhotoChecked": "2026-12-01T20:19:26Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCAVv9PIvPunKRikVG45Sjzg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCAVv9PIvPunKRikVG45Sjzg",
+   "bioChecked": "2026-12-27T15:00:22Z",
+   "bio": {
+    "en": "David Paparusso, better known by his stage name David Vendetta, is a French dance producer and DJ.",
+    "ru": "Давид Вендетта, настоящее имя — Давид Папаруссо — французский диджей и продюсер.",
+    "uz": "Devid Paparusso, Devid Vendetta nomi bilan mashhur, frantsuz raqs prodyuseri va DJ."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/David_Vendetta",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BD%D0%B4%D0%B5%D1%82%D1%82%D0%B0%2C_%D0%94%D0%B0%D0%B2%D0%B8%D0%B4"
+   },
+   "desc": {
+    "en": "Musical artist",
+    "ru": "французский диджей и продюсер"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Haifa Wehbe": {
    "aliases": [],
