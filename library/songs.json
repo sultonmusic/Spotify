@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T19:39:45Z",
+ "updatedAt": "2026-12-27T23:19:33Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -15145,7 +15145,21 @@
    "albums": 35,
    "ytPhotoChecked": "2026-12-01T20:19:48Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCQm-Fc8TAF3c1hJffBPjxgw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCQm-Fc8TAF3c1hJffBPjxgw",
+   "bioChecked": "2026-12-27T23:19:27Z",
+   "bio": {
+    "en": "Tarkan Tevetoğlu is a German-born Turkish singer-songwriter.",
+    "ru": "Хюсаметти́н Тарка́н Тевето́глу, более известный под своим мононимом Тарка́н — турецкий певец, композитор, автор-исполнитель и продюсер. В Турции известен как «Принц поп-музыки». Выпустил несколько платиновых альбомов, проданных в количестве около 19 миллионов экземпляров. Владелец музыкальной компании «HITT Music», созданной в 1997 году. Также Таркан стал первым и единственным музыкальным исполнителем из Турции, получившим премию «The World Music Awards».",
+    "uz": "Tarkan Tevetoğlu — turk pop qoʻshiqchisidir."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Tarkan_(singer)",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%80%D0%BA%D0%B0%D0%BD",
+    "uz": "https://uz.wikipedia.org/wiki/Tarkan"
+   },
+   "desc": {
+    "en": "Turkish singer-songwriter (born 1972)"
+   }
   },
   "Sezen Aksu": {
    "aliases": [],
@@ -15162,7 +15176,22 @@
    "albums": 7,
    "ytPhotoChecked": "2026-12-01T20:19:49Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCNaGLJRPE3ohleIDM7RFtlQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCNaGLJRPE3ohleIDM7RFtlQ",
+   "bioChecked": "2026-12-27T23:19:29Z",
+   "bio": {
+    "en": "Fatma Sezen Yıldırım, known professionally as Sezen Aksu, is a Turkish singer, songwriter, composer and producer. She is one of the most successful singers in Turkey, having sold over 40 million albums worldwide. Her nicknames include the \"Queen of Turkish Pop\" and \"Minik Serçe\".",
+    "ru": "Сезе́н Аксу́ — турецкая поп-певица, продюсер и автор многих песен, известная как в Турции, так и за рубежом.",
+    "uz": "Sezen Aksu - turk pop qoʻshiqchisi, prodyuseri va koʻplab qoʻshiqlar muallifi, Turkiyada va chet elda tanilgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Sezen_Aksu",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B7%D0%B5%D0%BD_%D0%90%D0%BA%D1%81%D1%83",
+    "uz": "https://uz.wikipedia.org/wiki/Sezen_Aksu"
+   },
+   "desc": {
+    "en": "Turkish singer, songwriter and producer (born 1954)",
+    "ru": "турецкая поп-певица, продюсер и автор песен"
+   }
   },
   "Ajda Pekkan": {
    "aliases": [],
@@ -15179,7 +15208,24 @@
    "albums": 66,
    "ytPhotoChecked": "2026-12-01T20:19:50Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCcXz1CiVCvia6WqsPKVJDVA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCcXz1CiVCvia6WqsPKVJDVA",
+   "bioChecked": "2026-12-27T23:19:33Z",
+   "bio": {
+    "en": "Ayşe Ajda Pekkan is a Turkish singer. She is known by the title \"superstar\" in the Turkish media.The queen of Turkish pop music. Pekkan became a prominent figure of Turkish pop music with her songs, which feature strong female figures. By keeping with the times and being influenced by Western elements, she managed to become one of Turkey's modern and enduring icons for over 50 years.",
+    "ru": "Айше́ Ажда́ Пекка́н — турецкая поп-певица и актриса, одна из наиболее популярных певиц страны. Выпустила более 20 альбомов с тиражом более 30 миллионов копий. Как актриса сыграла около 50 ролей. Государственный артист Турции (1998).",
+    "uz": "Ayshe Ajda Pekkan - turk qo'shiqchisi. U turk matbuotida \"super yulduz\" unvoni bilan tanilgan. Turk estradasining malikasi. Pekkan kuchli ayol obrazlarini aks ettirgan qoʻshiqlari bilan turk pop musiqasining koʻzga koʻringan namoyandasiga aylandi. U zamon bilan hamnafas bo‘lib, G‘arb unsurlari ta’sirida 50 yildan ortiq Turkiyaning zamonaviy va mustahkam ikonalaridan biriga aylanishga muvaffaq bo‘ldi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Ajda_Pekkan",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D0%BA%D0%BA%D0%B0%D0%BD%2C_%D0%90%D0%B6%D0%B4%D0%B0"
+   },
+   "desc": {
+    "en": "Turkish singer (born 1946)",
+    "ru": "турецкая певица и актриса"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Mustafa Sandal": {
    "aliases": [],
