@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T22:17:01Z",
+ "updatedAt": "2026-12-27T01:43:55Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -14470,7 +14470,23 @@
    "verifiedAt": "2026-12-06T00:17:20Z",
    "deezerId": 73956,
    "deezer": "https://www.deezer.com/artist/73956",
-   "fans": 809
+   "fans": 809,
+   "bioChecked": "2026-12-27T01:43:49Z",
+   "bio": {
+    "en": "Angeliki Kiourtsaki, known as Angela Dimitriou, is a Greek singer. She is one of the top 10 most popular and commercially successful Greek female singers, with album sales reaching 1.5 million in Greece and 2.4 million internationally.",
+    "uz": "Anjeliki Kiourtsaki, Anjela Dimitriu nomi bilan tanilgan, yunon qo'shiqchisi. U eng mashhur va tijoriy jihatdan muvaffaqiyatli yunon ayol qo'shiqchilarining 10 taligidan biri bo'lib, albom sotuvi Gretsiyada 1,5 millionga va xalqaro miqyosda 2,4 millionga yetdi.",
+    "ru": "Анжелики Киурцаки, известная как Анжела Димитриу, — греческая певица. Она входит в десятку самых популярных и коммерчески успешных греческих певиц, продажи альбомов которой достигают 1,5 миллиона в Греции и 2,4 миллиона за рубежом."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Angela_Dimitriou"
+   },
+   "desc": {
+    "en": "Greek pop folk singer (born 1954)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Fairouz": {
    "aliases": [
@@ -14487,7 +14503,21 @@
    "verifiedAt": "2026-11-30T15:15:52Z",
    "fans": 521683,
    "albums": 98,
-   "ytPhotoChecked": "2026-12-23T07:55:03Z"
+   "ytPhotoChecked": "2026-12-23T07:55:03Z",
+   "bioChecked": "2026-12-27T01:43:51Z",
+   "bio": {
+    "en": "Nouhad Wadie Haddad, known professionally as Fairuz, is a Lebanese singer. She is widely considered an iconic vocalist and one of the most celebrated singers in the Arab world, as well as a symbol of modern Lebanon. She is popularly known as \"The Bird of the East\", \"The Cedar of Lebanon\", \"The Moon's Neighbor\", \"The Voice of Lebanon\", and \"Our Ambassador to the Stars\", among others.",
+    "ru": "Файруз, настоящее имя — Нухад Хаддад — популярная ливанская певица. Певицу часто называют «матерью ливанской нации».",
+    "uz": "Fayruz — livanlik qoʻshiqchi, arab dunyosining eng mashhur qoʻshiqchilaridan biri."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Fairuz",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D1%80%D1%83%D0%B7",
+    "uz": "https://uz.wikipedia.org/wiki/Fayruz"
+   },
+   "desc": {
+    "en": "Lebanese singer (born 1934 or 1935)"
+   }
   },
   "Ziad Rahbani": {
    "aliases": [],
@@ -14502,7 +14532,23 @@
    "albums": 14,
    "ytPhotoChecked": "2026-12-01T20:18:53Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCZo4_agVQ54iiggyh6IdPEA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCZo4_agVQ54iiggyh6IdPEA",
+   "bioChecked": "2026-12-27T01:43:55Z",
+   "bio": {
+    "en": "Ziad Rahbani was a Lebanese composer, musician, playwright, and political commentator. He was the son of Lebanese singer Fairuz and Lebanese composer Assi Rahbani. Many of his musicals satirize Lebanese Sectarian politics both during and after the Lebanese Civil War, and are often critical of the traditional political establishment. He was considered one of the most influential artists in modern Lebanese history, remembered for his wit, creativity, and refusal to conform.",
+    "ru": "Зиад Рахбани — ливанский композитор, пианист, певец, драматург, поэт, левый активист и политический публицист. Сын легендарной певицы Файруз и композитора Асси Рахбани — одного из «братьев Рахбани».",
+    "uz": "Ziyod Rahboniy livanlik bastakor, musiqachi, dramaturg va siyosiy sharhlovchi edi. U livanlik qo'shiqchi Fayruz va livanlik bastakor Assi Rahboniyning o'g'li edi. Uning ko'plab musiqiy asarlari Livandagi fuqarolar urushi paytida ham, undan keyin ham Livan mazhabi siyosatini satirik qiladi va ko'pincha an'anaviy siyosiy tuzumni tanqid qiladi. U zamonaviy Livan tarixidagi eng nufuzli rassomlardan biri hisoblangan, o'zining zukkoligi, ijodkorligi va mos kelishni rad etishi bilan esda qolgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Ziad_Rahbani",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%85%D0%B1%D0%B0%D0%BD%D0%B8%2C_%D0%97%D0%B8%D0%B0%D0%B4"
+   },
+   "desc": {
+    "en": "Lebanese composer (1956–2025)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Lifestyle": {
    "aliases": [],
