@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T01:43:55Z",
+ "updatedAt": "2026-12-27T07:52:31Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -14661,7 +14661,23 @@
    "verifiedAt": "2026-11-30T15:19:41Z",
    "fans": 248462,
    "albums": 23,
-   "ytPhotoChecked": "2026-12-23T07:55:09Z"
+   "ytPhotoChecked": "2026-12-23T07:55:09Z",
+   "bioChecked": "2026-12-27T07:52:25Z",
+   "bio": {
+    "en": "Abdel Halim Ali Shabana, commonly known as Abdel Halim Hafez, was an Egyptian singer, actor, conductor, businessman, music teacher, and film producer.",
+    "ru": "Хафез Абдель Халим Шабана известен как Абдель Халим Хафез; арабский язык: араб. عبد الحليم حافظ‎; 21 июня 1929 — 30 марта 1977) — популярный египетских певец и актёр, был популярен на всём Ближнем Востоке с 1950-х до 1970-х.",
+    "uz": "Abdel Halim Ali Shabana, odatda Abdel Halim Hofiz nomi bilan tanilgan, misrlik qo'shiqchi, aktyor, dirijyor, biznesmen, musiqa o'qituvchisi va kino prodyuseri edi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Abdel_Halim_Hafez",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D1%84%D0%B5%D0%B7%2C_%D0%90%D0%B1%D0%B4%D0%B5%D0%BB%D1%8C_%D0%A5%D0%B0%D0%BB%D0%B8%D0%BC"
+   },
+   "desc": {
+    "en": "Egyptian musician and actor (1929–1977)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "wassimelbenny": {
    "aliases": [],
@@ -14706,7 +14722,22 @@
    "albums": 82,
    "ytPhotoChecked": "2026-12-01T20:19:12Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UClrURYUm1hhYw604g4tW_rQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UClrURYUm1hhYw604g4tW_rQ",
+   "bioChecked": "2026-12-27T07:52:26Z",
+   "bio": {
+    "en": "Maher Mustafa Zain is a Lebanese-Swedish Islamic Nasheeds and R&B singer, songwriter and music producer. He released his debut album Thank You Allah, an internationally successful album produced by Awakening Records, in 2009. He released his follow-up album Forgive Me in April 2012 under the same production company, a third album One in 2016, and one mini album Nour Ala Nour in 2021. Ten years after his third album, he released his fourth album, Back To You in 2026.",
+    "ru": "Махер Зейн — шведский RnB исполнитель ливанского происхождения. В 2009 году он выпустил свой дебютный альбом «Thank You Allah», который получил международное признание. Следующий свой альбом «Forgive Me» Зейн выпустил в апреле 2012.",
+    "uz": "Maher Zain — musulmon qoʻshiqchi va bastakor. Oʻz muhlislarining koʻmagi orqali Maher Zain Islom qoʻshiqchilari orasida zamonaviy Islom mukofotlarini qoʻlga kiritgan. U ilk debyutini Thank you Allah deb nomlaydi. Awakening Records tomonidan yaratilgan albom unga 2009-yilda xalqaro muvaffaqiyatlarni qoʻlga kiritishga imkon beradi. 2012-yilda u oʻsha kompaniya mahsuloti orqali Forgive Me albomini ommaga taqdim etadi. U shu ijodi bilan toʻxtab qolgani yoʻq."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Maher_Zain",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%B9%D0%BD%2C_%D0%9C%D0%B0%D1%85%D0%B5%D1%80",
+    "uz": "https://uz.wikipedia.org/wiki/Maher_Zain"
+   },
+   "desc": {
+    "en": "Lebanese-Swedish R&B singer (born 1981)",
+    "ru": "Махер Заин"
+   }
   },
   "Nzzek": {
    "aliases": [],
@@ -14726,7 +14757,23 @@
    "verifiedAt": "2026-12-06T22:59:23Z",
    "deezerId": 7444722,
    "deezer": "https://www.deezer.com/artist/7444722",
-   "fans": 516723
+   "fans": 516723,
+   "bioChecked": "2026-12-27T07:52:31Z",
+   "bio": {
+    "en": "Mohamed Ramadan is an Egyptian actor and singer. His fans nickname him The Eagle of Upper Egypt. Mohamed Ramadan is known as one of the most prominent stars of Arabic-language television, with each period bringing a role that becomes the subject of widespread interest, attention, and debate. At the peak of his career, he was one of the most prominent actors at the box office and on music charts in Egypt and the Middle East.",
+    "ru": "Моха́мед Рамада́н Махму́д Хиджа́зи – египетский актёр и певец.",
+    "uz": "Muhammad Ramadan misrlik aktyor va qo'shiqchi. Muxlislari uni “Yuqori Misr burguti” deb atashadi. Muhammad Ramazon arab tilidagi televideniyening eng ko'zga ko'ringan yulduzlaridan biri sifatida tanilgan, har bir davr keng ko'lamli qiziqish, e'tibor va munozaralarga sabab bo'ladigan rolni olib keladi. Faoliyatining eng yuqori cho'qqisida u Misr va Yaqin Sharqdagi kassa va musiqiy jadvallarda eng ko'zga ko'ringan aktyorlardan biri edi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Mohamed_Ramadan_(actor_and_singer)",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BC%D0%B0%D0%B4%D0%B0%D0%BD%2C_%D0%9C%D0%BE%D1%85%D0%B0%D0%BC%D0%B5%D0%B4"
+   },
+   "desc": {
+    "en": "Egyptian actor and singer (born 1988)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Sanjay Leela Bhansali": {
    "aliases": [],
