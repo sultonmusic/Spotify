@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T11:14:07Z",
+ "updatedAt": "2026-12-28T21:36:17Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -7975,7 +7975,7 @@
   "Party Tyme Karaoke": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-28T14:17:17Z",
+   "checked": "2026-12-28T21:36:06Z",
    "ytPhotoChecked": "2026-11-28T14:17:20Z",
    "image": "library/artists/party-tyme-karaoke-yt.jpg",
    "color": "#10abee",
@@ -7985,13 +7985,13 @@
   "ZZang KARAOKE": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-28T14:17:17Z",
+   "checked": "2026-12-28T21:36:08Z",
    "ytPhotoChecked": "2026-12-26T22:16:52Z"
   },
   "Chart Collective": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-28T14:17:18Z",
+   "checked": "2026-12-28T21:36:09Z",
    "ytPhotoChecked": "2026-11-28T14:17:22Z",
    "image": "library/artists/chart-collective-yt.jpg",
    "color": "#0086fc",
@@ -15440,7 +15440,19 @@
    "albums": 41,
    "ytPhotoChecked": "2026-12-01T20:20:01Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCzJ9YDydxiTUdHAax7YfAGA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCzJ9YDydxiTUdHAax7YfAGA",
+   "bioChecked": "2026-12-28T21:36:13Z",
+   "bio": {
+    "en": "Hüseyin Yalın, better known by his surname Yalın, is a Turkish pop singer and songwriter. He achieved success with the song \"Zalim\" in 2004.",
+    "uz": "Hüseyin Yalın, Yalın familiyasi bilan mashhur, turk pop qoʻshiqchisi. Yalın 2004-yilda „Zalim“ qoʻshigʻi bilan muvaffaqiyatga erishdi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Yal%C4%B1n",
+    "uz": "https://uz.wikipedia.org/wiki/Yal%C4%B1n"
+   },
+   "desc": {
+    "en": "Turkish pop singer and songwriter (born 1980)"
+   }
   },
   "Mahsun Kırmızıgül": {
    "aliases": [],
@@ -15457,7 +15469,19 @@
    "albums": 35,
    "ytPhotoChecked": "2026-12-01T20:20:02Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCsviScn0QA8wyV1fc9DFytg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCsviScn0QA8wyV1fc9DFytg",
+   "bioChecked": "2026-12-28T21:36:15Z",
+   "bio": {
+    "en": "Mahsun Kırmızıgül is a Turkish - Kurdish singer-songwriter, actor and director, scriptwriter, music composer, and producer of Zaza descent. Mahsun Kırmızıgül is also known as a businessman for his partnership in one of the leading music production companies, Prestij Müzik, in Turkey until 2002.",
+    "ru": "Махсун Кырмызыгюль — турецкий певец и режиссёр-сценарист. По национальности Курд."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Mahsun_K%C4%B1rm%C4%B1z%C4%B1g%C3%BCl",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D1%8B%D1%80%D0%BC%D1%8B%D0%B7%D1%8B%D0%B3%D1%8E%D0%BB%D1%8C%2C_%D0%9C%D0%B0%D1%85%D1%81%D1%83%D0%BD"
+   },
+   "desc": {
+    "en": "Turkish singer, actor, director and screenwriter (born 1969)"
+   }
   },
   "Cem Karaca": {
    "aliases": [],
@@ -15472,7 +15496,20 @@
    "albums": 45,
    "ytPhotoChecked": "2026-12-01T20:20:03Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCt0aQ2guTF1mPicolXtctlA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCt0aQ2guTF1mPicolXtctlA",
+   "bioChecked": "2026-12-28T21:36:17Z",
+   "bio": {
+    "en": "Muhtar Cem Karaca was a Turkish rock musician and one of the most important figures in the Anatolian rock movement. He was a graduate of Robert College. He worked with various Turkish rock bands such as Apaşlar, Kardaşlar, Moğollar and Dervişan. With these bands, he brought a new understanding and interpretation to Turkish rock. He became a defining voice of protest and social commentary in Turkey from the late 1960s through the 1980s.",
+    "ru": "Джем Караджа — турецкий рок-музыкант. Одна из наиболее заметных фигур в анатолийском рок-движении."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Cem_Karaca",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B0%D0%B4%D0%B6%D0%B0%2C_%D0%94%D0%B6%D0%B5%D0%BC"
+   },
+   "desc": {
+    "en": "Turkish rock singer and songwriter (1945–2004)",
+    "ru": "турецкий музыкант"
+   }
   },
   "Arijit Singh": {
    "aliases": [
