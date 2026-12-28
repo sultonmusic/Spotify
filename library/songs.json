@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T23:19:33Z",
+ "updatedAt": "2026-12-28T03:01:28Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -7764,7 +7764,7 @@
    "color": "#43375f",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCk2NI6OWizJgx1n--LFazzg",
-   "checked": "2026-11-28T01:34:05Z"
+   "checked": "2026-12-28T03:01:17Z"
   },
   "Sara Naeini": {
    "aliases": [],
@@ -7804,7 +7804,7 @@
    "color": "#305e5f",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UC7V-h7PuuTmIDhjs2I_ZiYQ",
-   "checked": "2026-11-28T01:34:07Z"
+   "checked": "2026-12-28T03:01:18Z"
   },
   "Rosa Linn": {
    "aliases": [],
@@ -15242,7 +15242,21 @@
    "albums": 68,
    "ytPhotoChecked": "2026-12-01T20:19:51Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCf5RDwBaVfMbfcweXtWjZQg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCf5RDwBaVfMbfcweXtWjZQg",
+   "bioChecked": "2026-12-28T03:01:22Z",
+   "bio": {
+    "en": "Mustafa Sandal is a Turkish singer-songwriter and actor. At the beginning of the 1990s, he wrote and composed a number of songs for other singers and made a reputation for himself in the music industry. He had the leading role in comedy series \"Başrolde Aşk\".",
+    "ru": "Мустафа Сандал — турецкий певец. Является одним из самых популярных турецких певцов, альбомы которого были раскуплены тиражом более чем 17 млн экземпляров. Популярность в Европе получил после того как исполнил песни «All My Life», «Moonlight» и «İsyankar».",
+    "uz": "90-yillar boshida koʻplab qoʻshiqchilar uchun yaratgan kompozitsiyalarbilan musiqa bozorida sezilarli eʼtirofga erishgan sanʼatkor 1994-yilda chiqargan “ Crime Bende ” nomli birinchi studiyaviy albomi bilan sezilarli tijorat muvaffaqiyatiga erishdi. turkiyada taniqli rassom. Debyut albomidan soʻng, u 1996-yilda Shadowde Same albomi bilan koʻplab mukofotlarga sazovor boʻldi. 1998-yilda \" Detail \" asari bilan musiqa bozoriga tez kirib kelgan Mustafo Sandal bu albomi bilan sezilarli tijorat muvaffaqiyatiga erishdi va \" Aya Parlak \" qoʻshigʻi bilan chartlarda birinchi oʻrinni egalladi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Mustafa_Sandal",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BD%D0%B4%D0%B0%D0%BB%2C_%D0%9C%D1%83%D1%81%D1%82%D0%B0%D1%84%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Mustafo_Sandal"
+   },
+   "desc": {
+    "en": "Turkish singer-songwriter (born 1970)"
+   }
   },
   "Zeynep Bastık": {
    "aliases": [],
@@ -15257,7 +15271,24 @@
    "albums": 35,
    "ytPhotoChecked": "2026-12-01T20:19:53Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCL_0QsFMDCF-JCSh-xiMZKg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCL_0QsFMDCF-JCSh-xiMZKg",
+   "bioChecked": "2026-12-28T03:01:26Z",
+   "bio": {
+    "en": "Zeynep Bastık is a Turkish singer, songwriter, dancer, and actress.",
+    "uz": "Zeynep Bastik – turk qoʻshiqchisi, qoʻshiq muallifi, raqqosa va aktrisa.",
+    "ru": "Зейнеп Бастик — турецкая певица, автор песен, танцовщица и актриса."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Zeynep_Bast%C4%B1k",
+    "uz": "https://uz.wikipedia.org/wiki/Zeynep_Bast%C4%B1k"
+   },
+   "desc": {
+    "en": "Turkish singer (born 1993)",
+    "uz": "Zeynep Bastik"
+   },
+   "bioTr": [
+    "ru"
+   ]
   },
   "Kenan Doğulu": {
    "aliases": [
@@ -15276,7 +15307,22 @@
    "albums": 57,
    "ytPhotoChecked": "2026-12-01T20:19:54Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC0NifKphNVMqxmPw1pW2h2w"
+   "youtubeMusic": "https://music.youtube.com/channel/UC0NifKphNVMqxmPw1pW2h2w",
+   "bioChecked": "2026-12-28T03:01:27Z",
+   "bio": {
+    "en": "Kenan Doğulu is a Turkish pop musician. He represented Turkey at the Eurovision Song Contest 2007 in Helsinki, where he was placed fourth, with 163 points. In the summer of 2006, Doğulu released the album Festival, containing the hit single \"Çakkıdı\", in collaboration with Sezen Aksu.",
+    "ru": "Кена́н Догулу́ — турецкий певец.",
+    "uz": "Kenan Doğulu — turkiyalik pop ijrochisi. U Helsinki shahrida oʻtkazilgan „Eurovision–2007“ tanlovida Turkiya nomidan ishtirok etib, 163 ochko bilan toʻrtinchi oʻrinni egallagan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Kenan_Do%C4%9Fulu",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D1%83%D0%BB%D1%83%2C_%D0%9A%D0%B5%D0%BD%D0%B0%D0%BD",
+    "uz": "https://uz.wikipedia.org/wiki/Kenan_Do%C4%9Fulu"
+   },
+   "desc": {
+    "en": "Turkish pop musician",
+    "uz": "Turkiyalik xonanda, „Eurovision–2007“ ishtirokchisi"
+   }
   },
   "Simge": {
    "aliases": [],
