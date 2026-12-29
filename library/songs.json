@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T04:01:59Z",
+ "updatedAt": "2026-12-29T12:22:26Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -15611,7 +15611,23 @@
    "apple": "https://music.apple.com/us/artist/pritam/213157068",
    "ytPhotoChecked": "2026-12-01T20:20:09Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCCTN01plFzn4npREHKT2_9Q"
+   "youtubeMusic": "https://music.youtube.com/channel/UCCTN01plFzn4npREHKT2_9Q",
+   "bioChecked": "2026-12-29T12:22:18Z",
+   "bio": {
+    "en": "Pritam is a given name of Indian origin. Notable people with the name include:Pritam Chakraborty, Indian composer Pritom Hasan, Bangladeshi singer Pritam Singh, Singaporean politician Pritam Singh Panwar, Indian politician Pritam Singh Safir, Indian poet Pritam Singh (gymnast), Indian gymnast Pritam Singh Kasad, Indian poet Pritam Singh, Indian politician Pritam Singh (educationist), Indian educationist Pritam Singh (soldier), Indian soldier Pritam Singh Sandhu, Indian hockey player Pritam Munde, Indian politician Pritam Bhartwan, Indian singer Pritam Kagne, Indian actress Pritam Kotal,,Indian…",
+    "uz": "Pritam - bu hindistonlik ism. Nomga ega taniqli shaxslarga quyidagilar kiradi: Pritam Chakraborti, hind bastakori Pritom Hasan, Bangladeshlik qo'shiqchi Pritam Singx, Singapurlik siyosatchi Pritam Singx Panvar, hind siyosatchisi Pritam Singx Safir, hind shoiri Pritam Singx (gimnast), hind gimnasti Pritam Singx Kasad, hind shoiri Pritam Singx Kasad, hindistonlik shoir Pritam Singx, hindistonlik siyosatchi Pritam Singx (askar), hind askari Pritam Singx Sandhu, hind xokkeychisi Pritam Munde, hind siyosatchisi Pritam Bhartvan, hindistonlik qo'shiqchi Pritam Kagne, hind aktrisasi Pritam Kotal, hind...",
+    "ru": "Притам — имя индийского происхождения. Среди известных людей с этим именем: Притам Чакраборти, индийский композитор Притом Хасан, бангладешский певец Притам Сингх, сингапурский политик Притам Сингх Панвар, индийский политик Притам Сингх Сафир, индийский поэт Притам Сингх (гимнаст), индийский гимнаст Притам Сингх Касад, индийский поэт Притам Сингх, индийский политик Притам Сингх (педагог), индийский педагог Притам Сингх (солдат), индийский солдат Притам Сингх Сандху, индийский хоккеист Притам Мунде, индийский политик Притам Бхартван, индийский певец Притам Канье, индийская актриса Притам Котал, индийская…"
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Pritam"
+   },
+   "desc": {
+    "en": "Name list"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Antara Mitra": {
    "aliases": [],
@@ -15626,7 +15642,23 @@
    "albums": 91,
    "ytPhotoChecked": "2026-12-01T20:20:10Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCMP_D7BDZ5Ni4Gf6L72wW3g"
+   "youtubeMusic": "https://music.youtube.com/channel/UCMP_D7BDZ5Ni4Gf6L72wW3g",
+   "bioChecked": "2026-12-29T12:22:22Z",
+   "bio": {
+    "en": "Antara Mitra is an Indian Bollywood playback singer. She is noted for her wide vocal range and versatility. She has recorded songs for films and albums in different Indian Languages.",
+    "uz": "Antara Mitra hindistonlik Bollivud ijrochisi. U keng ovoz diapazoni va ko'p qirraliligi bilan ajralib turadi. U turli hind tillarida filmlar va albomlar uchun qo'shiqlar yozgan.",
+    "ru": "Антара Митра — индийская певица из Болливуда. Она известна своим широким вокальным диапазоном и универсальностью. Она записала песни для фильмов и альбомов на разных индийских языках."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Antara_Mitra"
+   },
+   "desc": {
+    "en": "Indian Playback singer (born 1987)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Rochak Kohli": {
    "aliases": [],
@@ -15641,7 +15673,8 @@
    "albums": 211,
    "ytPhotoChecked": "2026-12-01T20:20:11Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCtNzg1qT4Q_TWVhZenAMw9w"
+   "youtubeMusic": "https://music.youtube.com/channel/UCtNzg1qT4Q_TWVhZenAMw9w",
+   "bioChecked": "2026-12-29T12:22:26Z"
   },
   "Sachin-Jigar": {
    "aliases": [],
