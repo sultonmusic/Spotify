@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T21:36:17Z",
+ "updatedAt": "2026-12-29T04:01:59Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -15528,7 +15528,24 @@
    "albums": 469,
    "ytPhotoChecked": "2026-12-01T20:20:05Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCDxKh1gFWeYsqePvgVzmPoQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCDxKh1gFWeYsqePvgVzmPoQ",
+   "bioChecked": "2026-12-29T04:01:52Z",
+   "bio": {
+    "en": "Arijit Singh is an Indian singer, composer, and music producer. He rose to prominence whilst working as a playback singer, and has been described by critics as one of the most-influential and commercially successful vocalists in Indian music. Singh is noted for his emotive vocal style and work across multiple genres.",
+    "ru": "Ариджит Сингх — индийский певец, композитор и музыкальный продюсер. Критики называют его одним из самых влиятельных и коммерчески успешных вокалистов в индийской музыке, известным своим эмоциональным вокальным стилем и работой в различных жанрах.",
+    "uz": "Arijit Singx hindistonlik qo'shiqchi, bastakor va musiqa prodyuseri. U ijrochi qo'shiqchi sifatida ishlaganda mashhurlikka erishdi va tanqidchilar tomonidan hind musiqasidagi eng ta'sirli va tijoriy jihatdan muvaffaqiyatli vokalchilardan biri sifatida ta'riflangan. Singx o'zining hissiy vokal uslubi va ko'plab janrlarda ishlashi bilan ajralib turadi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Arijit_Singh",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B3%D1%85%2C_%D0%90%D1%80%D0%B8%D0%B4%D0%B6%D0%B8%D1%82"
+   },
+   "desc": {
+    "en": "Indian singer (born 1987)",
+    "ru": "индийский певец и композитор"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Alka Yagnik": {
    "aliases": [],
@@ -15545,7 +15562,24 @@
    "apple": "https://music.apple.com/us/artist/alka-yagnik/3579411",
    "ytPhotoChecked": "2026-12-01T20:20:07Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCptBkLZ6XRxoyn8SkUMc_Iw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCptBkLZ6XRxoyn8SkUMc_Iw",
+   "bioChecked": "2026-12-29T04:01:55Z",
+   "bio": {
+    "en": "Alka Yagnik is an Indian playback singer who worked predominantly in Hindi cinema from the 1980s to mid 2010s. One of the most prominent singers of 1990s era Bollywood, she has received several accolades including two National Film Awards, two Bengal Film Journalists' Association Awards and seven Filmfare Awards for Best Female Playback Singer from thirty-seven nominations. She was honoured with the Padma Bhushan by the Government of India for her contribution to Indian music and playback singing in 2026.",
+    "ru": "А́лка Я́гник — одна из самых известных закадровых исполнительниц индийского кино. Её карьера в Болливуде охватывает более трёх десятилетий. Обладательница рекордного количества Filmfare Award за лучший женский закадровый вокал, двукратный лауреат Национальной кинопремии, а также нескольких других музыкальных наград. Записала фонограммы более чем к 1000 индийским кинофильмам и исполнила более 2000 песен на разных языках Индии.",
+    "uz": "Alka Yagnik - 1980-yillardan 2010-yillarning o'rtalarigacha asosan hind kinosida ishlagan hind qo'shiqchisi. 1990-yillar Bollivud davrining eng koʻzga koʻringan qoʻshiqchilaridan biri boʻlib, u oʻttiz yetti nominatsiya boʻyicha ikkita Milliy Film mukofoti, ikkita Bengal Kino Jurnalistlari Assotsiatsiyasi mukofoti va yettita Filmfare mukofotining “Eng yaxshi ayol ijrochi qoʻshiqchisi” uchun bir qancha mukofotlarga sazovor boʻlgan. U 2026 yilda hind musiqasiga qo'shgan hissasi va qo'shiq kuylashi uchun Hindiston hukumati tomonidan Padma Bhushan bilan taqdirlangan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Alka_Yagnik",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%AF%D0%B3%D0%BD%D0%B8%D0%BA%2C_%D0%90%D0%BB%D0%BA%D0%B0"
+   },
+   "desc": {
+    "en": "Indian playback singer (born 1966)",
+    "ru": "закадровая исполнительница индийского кино"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "DJ Rik": {
    "aliases": [],
@@ -15560,7 +15594,8 @@
    "albums": 45,
    "ytPhotoChecked": "2026-12-01T20:20:08Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCO846Dti7gX9JPLU69JcPZQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCO846Dti7gX9JPLU69JcPZQ",
+   "bioChecked": "2026-12-29T04:01:59Z"
   },
   "Pritam": {
    "aliases": [],
