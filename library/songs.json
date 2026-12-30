@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T16:27:27Z",
+ "updatedAt": "2026-12-30T22:23:44Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -9458,7 +9458,7 @@
    "color": "#0605ac",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UC7VKmKXRJX74QvDSylT__Vw",
-   "checked": "2026-11-30T13:26:33Z"
+   "checked": "2026-12-30T22:23:30Z"
   },
   "Mr. Hudson": {
    "aliases": [],
@@ -9468,7 +9468,7 @@
    "color": "#7f6164",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UC7UUVnnILodLwKiVcgpGmGQ",
-   "checked": "2026-11-30T13:26:33Z"
+   "checked": "2026-12-30T22:23:31Z"
   },
   "Kacy Hill": {
    "aliases": [],
@@ -9696,13 +9696,13 @@
    "aliases": [],
    "verified": false,
    "ytPhotoChecked": "2026-12-29T20:17:34Z",
-   "checked": "2026-11-30T13:26:34Z"
+   "checked": "2026-12-30T22:23:32Z"
   },
   "RookieSubs": {
    "aliases": [],
    "verified": false,
    "ytPhotoChecked": "2026-12-29T20:17:34Z",
-   "checked": "2026-11-30T13:26:35Z"
+   "checked": "2026-12-30T22:23:33Z"
   },
   "December Rose": {
    "aliases": [],
@@ -9844,13 +9844,13 @@
    "color": "#8b0419",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCh8J8zug9SHIUL1gR-uXxZg",
-   "checked": "2026-11-30T13:26:35Z"
+   "checked": "2026-12-30T22:23:33Z"
   },
   "PSYVideos": {
    "aliases": [],
    "verified": false,
    "ytPhotoChecked": "2026-12-29T20:17:35Z",
-   "checked": "2026-11-30T13:46:23Z"
+   "checked": "2026-12-30T22:23:34Z"
   },
   "Bad Bunny": {
    "aliases": [],
@@ -16029,7 +16029,8 @@
    "deezer": "https://www.deezer.com/artist/2536611",
    "fans": 390,
    "image": "library/artists/shahdab-faridi.jpg",
-   "color": "#2e92d1"
+   "color": "#2e92d1",
+   "bioChecked": "2026-12-30T22:23:39Z"
   },
   "Altmash Faridi and Farhan Sabri": {
    "aliases": [],
@@ -16050,7 +16051,17 @@
    "albums": 264,
    "ytPhotoChecked": "2026-12-01T20:20:31Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC3xhOiFwndOYc57JV1iHCuw"
+   "youtubeMusic": "https://music.youtube.com/channel/UC3xhOiFwndOYc57JV1iHCuw",
+   "bioChecked": "2026-12-30T22:23:42Z",
+   "bio": {
+    "en": "Ankit Tiwari is an Indian playback singer, live performer, music director, and composer. His career began upon meeting Pradeep Sarkar where he got a chance to work on jingles and started composing background music for television programmes. Subsequently, he was offered to compose music for Do Dooni Chaar (2010) and Saheb, Biwi Aur Gangster (2011), where he started his singing career with the song he composed for the latter."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Ankit_Tiwari"
+   },
+   "desc": {
+    "en": "Indian singer"
+   }
   },
   "Mohit Chauhan": {
    "aliases": [],
@@ -16065,7 +16076,17 @@
    "albums": 168,
    "ytPhotoChecked": "2026-12-01T20:20:33Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCPexK6Vq8vDGf_ldYFFbnIg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCPexK6Vq8vDGf_ldYFFbnIg",
+   "bioChecked": "2026-12-30T22:23:44Z",
+   "bio": {
+    "en": "Mohit Chauhan is an Indian playback singer, known for his work in Hindi films. He was a part of the Silk Route band. Chauhan has received two Filmfare Award for Best Male Playback Singer a Maharashtra State Film Award for Best Male Playback Singer and three Zee Cine Award For Best Male Playback Singer awards. He has recorded several songs for films and albums many different languages, and is one of the most prominent Indipop singers."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Mohit_Chauhan"
+   },
+   "desc": {
+    "en": "Indian playback singer (born 1966)"
+   }
   },
   "Gulzar": {
    "aliases": [
