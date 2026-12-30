@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T08:25:43Z",
+ "updatedAt": "2026-12-30T16:27:27Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -8204,7 +8204,7 @@
   "Tiarne Lambert": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-30T12:22:46Z",
+   "checked": "2026-12-30T16:27:10Z",
    "ytPhotoChecked": "2026-12-29T20:17:31Z"
   },
   "Mavis Staples": {
@@ -8497,7 +8497,7 @@
   "Party Tyme": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-30T12:22:46Z",
+   "checked": "2026-12-30T16:27:11Z",
    "ytPhotoChecked": "2026-11-30T12:23:07Z",
    "image": "library/artists/party-tyme-yt.jpg",
    "color": "#15c9ea",
@@ -8897,7 +8897,7 @@
   "Roger Troutman": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-30T12:22:48Z",
+   "checked": "2026-12-30T16:27:12Z",
    "ytPhotoChecked": "2026-11-30T12:23:23Z",
    "image": "library/artists/roger-troutman-yt.jpg",
    "color": "#606060",
@@ -8969,7 +8969,7 @@
   "Danny Boy": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-30T12:22:49Z",
+   "checked": "2026-12-30T16:27:13Z",
    "ytPhotoChecked": "2026-11-30T12:23:25Z",
    "image": "library/artists/danny-boy-yt.jpg",
    "color": "#e31c91",
@@ -9402,7 +9402,7 @@
   "New Tribute Kings": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-30T12:22:50Z",
+   "checked": "2026-12-30T16:27:14Z",
    "ytPhotoChecked": "2026-11-30T12:23:42Z",
    "image": "library/artists/new-tribute-kings-yt.jpg",
    "color": "#3f4d98",
@@ -9417,7 +9417,7 @@
    "color": "#ba0c41",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCkh5KAf15YcuB3VilOrZD0g",
-   "checked": "2026-11-30T13:26:31Z"
+   "checked": "2026-12-30T16:27:16Z"
   },
   "UGK": {
    "aliases": [],
@@ -15972,7 +15972,24 @@
    "albums": 411,
    "ytPhotoChecked": "2026-12-01T20:20:26Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC6GVOwH-1pughw5WYmjAolg"
+   "youtubeMusic": "https://music.youtube.com/channel/UC6GVOwH-1pughw5WYmjAolg",
+   "bioChecked": "2026-12-30T16:27:21Z",
+   "bio": {
+    "en": "Rahat Fateh Ali Khan is a Pakistani Punjabi singer, primarily of Qawwali, a form of Sufi devotional music. Khan is one of the most popular and highest paid singers in Pakistan. He is the nephew of Nusrat Fateh Ali Khan, the son of Farrukh Fateh Ali Khan and the grandson of Qawwali singer Fateh Ali Khan. In addition to Qawwali, he also performs ghazals and other light music. He is also well-known as a playback singer in the Hindi cinema and Pakistan film industry.",
+    "ru": "Рахат Фатех Али Хан — пакистанский певец, преимущественно поющий в жанре каввали. Племянник Нусрата Фатеха Али Хана. Помимо каввали также исполняет газели и другую легкую музыку. Популярный закадровый исполнитель Болливуда и Лолливуда.",
+    "uz": "Rahat Fateh Ali Xon - pokistonlik panjoblik qo'shiqchi, asosan Qavvali, so'fiylarga bag'ishlangan musiqa turi. Xon Pokistondagi eng mashhur va eng ko‘p maosh oluvchi qo‘shiqchilardan biri. U Nusrat Foteh Ali Xonning jiyani, Farrux Foteh Ali Xonning o‘g‘li va Qavvali qo‘shiqchi Fateh Ali Xonning nabirasi. Qavvaliydan tashqari g‘azal va boshqa yengil musiqalar ijro etadi. U hind kinosi va Pokiston kino sanoatida ijrochi qo'shiqchi sifatida ham tanilgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Rahat_Fateh_Ali_Khan",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%85%D0%B0%D1%82_%D0%A4%D0%B0%D1%82%D0%B5%D1%85_%D0%90%D0%BB%D0%B8_%D0%A5%D0%B0%D0%BD"
+   },
+   "desc": {
+    "en": "Pakistani musician (born 1974)",
+    "ru": "пакистанский певец"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Ganesh Chandanshive": {
    "aliases": [],
@@ -15984,7 +16001,8 @@
    "deezer": "https://www.deezer.com/artist/7230072",
    "fans": 347,
    "image": "library/artists/ganesh-chandanshive.jpg",
-   "color": "#7c6a95"
+   "color": "#7c6a95",
+   "bioChecked": "2026-12-30T16:27:24Z"
   },
   "Mujtaba Aziz Naza": {
    "aliases": [],
@@ -15998,7 +16016,8 @@
    "verifiedAt": "2026-12-08T16:25:59Z",
    "deezerId": 9083144,
    "deezer": "https://www.deezer.com/artist/9083144",
-   "fans": 295
+   "fans": 295,
+   "bioChecked": "2026-12-30T16:27:27Z"
   },
   "Shahdab Faridi": {
    "aliases": [],
