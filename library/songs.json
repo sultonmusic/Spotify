@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T20:18:50Z",
+ "updatedAt": "2026-12-30T01:26:49Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -15791,7 +15791,24 @@
    "apple": "https://music.apple.com/us/artist/shreya-ghoshal/19715559",
    "ytPhotoChecked": "2026-12-01T20:20:16Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCrC-7fsdTCYeaRBpwA6j-Eg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCrC-7fsdTCYeaRBpwA6j-Eg",
+   "bioChecked": "2026-12-30T01:26:42Z",
+   "bio": {
+    "en": "Shreya Ghoshal is an Indian playback singer. Noted for her wide vocal range and versatility, she is cited as one of the most prolific and influential singers of India. She has recorded songs for films and albums in various Indian languages, receiving numerous accolades, including five National Film Awards, four Kerala State Film Awards, two Tamil Nadu State Film Awards, two BFJA Awards, seven Filmfare Awards and ten Filmfare Awards South.",
+    "ru": "Шрея Гхошал род. 12 марта 1984 года, Муршидабад, Индия) — индийская закадровая певица. Является одной из популярных певиц в индийской музыкальной индустрии.",
+    "uz": "Shreya Ghoshal - hind ijrochi qo'shiqchisi. Keng vokal diapazoni va ko'p qirraliligi bilan tanilgan u Hindistonning eng sermahsul va nufuzli qo'shiqchilaridan biri sifatida tilga olinadi. U turli hind tillarida filmlar va albomlar uchun qo'shiqlar yozib, ko'plab mukofotlarga sazovor bo'lgan, jumladan, beshta Milliy kino mukofoti, to'rtta Kerala shtati kino mukofoti, ikkita Tamil Nadu shtati kino mukofoti, ikkita BFJA mukofoti, yettita Filmfare mukofoti va o'nta Filmfare Awards South mukofotlari."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Shreya_Ghoshal",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%93%D1%85%D0%BE%D1%88%D0%B0%D0%BB%2C_%D0%A8%D1%80%D0%B5%D1%8F"
+   },
+   "desc": {
+    "en": "Indian playback singer (born 1984)",
+    "ru": "индийская закадровая певица"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Roop Kumar Rathod": {
    "aliases": [],
@@ -15806,7 +15823,23 @@
    "albums": 155,
    "ytPhotoChecked": "2026-12-01T20:20:18Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCfNnEx9cokcGGaRmAmdu9Kw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCfNnEx9cokcGGaRmAmdu9Kw",
+   "bioChecked": "2026-12-30T01:26:46Z",
+   "bio": {
+    "en": "Roopkumar Rathod is an Indian playback singer, pop singer, and music composer. He has performed a number of songs in Hindi, Gujarati, Marathi, Tamil, Telugu, Bengali, Assamese, Odia, Nepali, Bhojpuri and Kannada films.",
+    "uz": "Roopkumar Rathod - hindistonlik ijrochi qo'shiqchi, pop qo'shiqchisi va musiqa bastakori. U hind, gujarot, marathi, tamil, telugu, bengal, assam, odiya, nepal, bxojpuri va kannada filmlarida bir qator qo'shiqlarni ijro etgan.",
+    "ru": "Рупкумар Ратход — индийский певец, исполняющий песни для фильмов, поп-певец и композитор. Он исполнил множество песен в фильмах на хинди, гуджарати, маратхи, тамильском, телугу, бенгальском, ассамском, одия, непальском, бходжпури и каннада."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Roopkumar_Rathod"
+   },
+   "desc": {
+    "en": "Indian musician"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Mithoon": {
    "aliases": [],
@@ -15821,7 +15854,23 @@
    "albums": 229,
    "ytPhotoChecked": "2026-12-01T20:20:19Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCHxwQajTiv8div1Fe-yvWpA"
+   "youtubeMusic": "https://music.youtube.com/channel/UCHxwQajTiv8div1Fe-yvWpA",
+   "bioChecked": "2026-12-30T01:26:49Z",
+   "bio": {
+    "en": "Mithun Sharma, also known as Mithoon, is an Indian music composer, lyricist, and playback singer known for his work in Hindi films.",
+    "uz": "Mithun Sharma, shuningdek, Mithoon nomi bilan ham tanilgan, hind musiqa bastakori, qo'shiq muallifi va hind filmlaridagi faoliyati bilan tanilgan ijrochi qo'shiqchi.",
+    "ru": "Митун Шарма, также известный как Митун, — индийский композитор, автор текстов и исполнитель песен, известный своей работой в фильмах на хинди."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Mithoon"
+   },
+   "desc": {
+    "en": "Indian music composer and singer (born 1985)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Naresh Sharma": {
    "aliases": [],
