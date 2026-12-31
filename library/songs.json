@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T02:55:32Z",
+ "updatedAt": "2026-12-31T10:15:55Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -11532,7 +11532,7 @@
   "DJuraev": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-12-01T02:52:28Z",
+   "checked": "2026-12-31T10:15:42Z",
    "ytPhotoChecked": "2026-12-01T02:52:41Z",
    "image": "library/artists/djuraev-yt.jpg",
    "color": "#545454",
@@ -11558,7 +11558,7 @@
   "Center Beats": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-12-01T02:52:29Z",
+   "checked": "2026-12-31T10:15:43Z",
    "ytPhotoChecked": "2026-12-29T20:17:46Z"
   },
   "Lola": {
@@ -11595,7 +11595,7 @@
   "Bek": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-12-01T02:52:30Z",
+   "checked": "2026-12-31T10:15:44Z",
    "ytPhotoChecked": "2026-12-01T02:52:45Z",
    "image": "library/artists/bek-yt.jpg",
    "color": "#474747",
@@ -12091,7 +12091,7 @@
   "Noma'lum ijrochi": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-11-30T13:46:25Z",
+   "checked": "2026-12-31T10:15:45Z",
    "ytPhotoChecked": "2026-12-29T20:17:58Z"
   },
   "Shohrux Ummon": {
@@ -16184,7 +16184,8 @@
    "verifiedAt": "2026-12-09T01:49:19Z",
    "deezerId": 4491514,
    "deezer": "https://www.deezer.com/artist/4491514",
-   "fans": 127
+   "fans": 127,
+   "bioChecked": "2026-12-31T10:15:48Z"
   },
   "Ajay-Atul": {
    "aliases": [],
@@ -16201,7 +16202,23 @@
    "albums": 102,
    "ytPhotoChecked": "2026-12-23T07:55:29Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCydVTh4ercNX9cKyYFhuxMw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCydVTh4ercNX9cKyYFhuxMw",
+   "bioChecked": "2026-12-31T10:15:52Z",
+   "bio": {
+    "en": "Ajay-Atul is an Indian music composer duo comprising brothers Ajay Ashok Gogavale and Atul Ashok Gogavale. Known for their works in Indian cinema; predominantly in Marathi and Hindi films. They are recipient of a National Film Award, four Filmfare Awards Marathi, three Maharashtra State Film Awards, twelve Mirchi Music Awards, and two Zee Cine Awards. In 2013, the Government of Maharashtra conferred with the V. Shantaram Special Contribution Award.",
+    "uz": "Ajay-Atul - aka-uka Ajay Ashok Gogavale va Atul Ashok Gogavaledan iborat hind musiqa bastakor dueti. Hind kinosidagi asarlari bilan tanilgan; asosan marathi va hind filmlarida. Ular Milliy kino mukofoti, to'rtta Filmfare Marathi mukofoti, uchta Maxarashtra shtati kino mukofoti, o'n ikkita Mirchi musiqa mukofoti va ikkita Zee Cine mukofoti sovrindorlari. 2013 yilda Maxarashtra hukumati V. Shantaram maxsus hissasi mukofoti.",
+    "ru": "Аджай-Атул — дуэт индийских музыкальных композиторов, в состав которого входят братья Аджай Ашок Гогавале и Атул Ашок Гогавале. Известен своими работами в индийском кино; преимущественно в фильмах на маратхи и хинди. Они получили Национальную кинопремию, четыре премии Filmfare Awards Marathi, три кинопремии штата Махараштра, двенадцать музыкальных премий Мирчи и две премии Zee Cine Awards. В 2013 году правительство Махараштры провело встречу с В. Премия Шантарам за особый вклад."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Ajay-Atul"
+   },
+   "desc": {
+    "en": "Indian music duo"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Swaroop Khan": {
    "aliases": [],
@@ -16216,7 +16233,23 @@
    "albums": 53,
    "ytPhotoChecked": "2026-12-01T20:20:39Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC4_g15YQBXe7VsZ8GOVCLLA"
+   "youtubeMusic": "https://music.youtube.com/channel/UC4_g15YQBXe7VsZ8GOVCLLA",
+   "bioChecked": "2026-12-31T10:15:55Z",
+   "bio": {
+    "en": "Swaroop Khan is an Indian playback folk singer from Rajasthan. He is known for his popular songs \"Tharki Chokro\" in PK and Ghoomar in Padmaavat. He had contested in the Indian Idol Season 5 in 2010, and was given his first opportunity in Bollywood to sing on the title track of The Film Emotional Atyachar by composer Bappi Lahiri who was impressed by Swaroop's versatility.",
+    "uz": "Swaroop Khan - Rajastanlik hind xalq qo'shiqchisi. U PKda mashhur \"Tharki Chokro\" va Padmaavatdagi G'umar qo'shiqlari bilan tanilgan. U 2010-yilda Indian Idolning 5-mavsumida ishtirok etgan va Svarupning koʻp qirraliligidan hayratda qolgan bastakor Bappi Lahirining The Film Emotional Atyachar nomli trekida qoʻshiq aytish uchun Bollivuddagi birinchi imkoniyatni olgan.",
+    "ru": "Сваруп Хан — индийский фолк-певец из Раджастана. Он известен своими популярными песнями «Tharki Chokro» в ПК и Ghoomar в Падмавате. Он участвовал в пятом сезоне Indian Idol в 2010 году и получил свою первую возможность в Болливуде спеть в заглавной песне к фильму «Эмоциональный Атьячар» композитора Баппи Лахири, который был впечатлен универсальностью Сварупа."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Swaroop_Khan"
+   },
+   "desc": {
+    "en": "Indian singer"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Neelesh Misra": {
    "aliases": [],
