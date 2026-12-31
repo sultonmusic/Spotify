@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T22:23:44Z",
+ "updatedAt": "2026-12-31T02:55:32Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -10563,7 +10563,7 @@
    "color": "#bd8b42",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCpo3AnV4YNbdNhbbscuB46w",
-   "checked": "2026-11-30T13:46:23Z"
+   "checked": "2026-12-31T02:55:14Z"
   },
   "will.i.am": {
    "aliases": [],
@@ -10855,7 +10855,7 @@
    "aliases": [],
    "verified": false,
    "ytPhotoChecked": "2026-12-29T20:17:38Z",
-   "checked": "2026-11-30T13:46:24Z"
+   "checked": "2026-12-31T02:55:15Z"
   },
   "Sky One Silver": {
    "aliases": [],
@@ -10893,7 +10893,7 @@
    "aliases": [],
    "verified": false,
    "ytPhotoChecked": "2026-12-29T20:17:41Z",
-   "checked": "2026-11-30T13:46:25Z"
+   "checked": "2026-12-31T02:55:16Z"
   },
   "Karaoke - Ameritz": {
    "aliases": [],
@@ -11327,19 +11327,19 @@
   "Yulduz_Usmonova_Music": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-12-01T02:52:26Z",
+   "checked": "2026-12-31T02:55:16Z",
    "ytPhotoChecked": "2026-12-29T20:17:43Z"
   },
   "Hatam Umar": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-12-01T02:52:27Z",
+   "checked": "2026-12-31T02:55:17Z",
    "ytPhotoChecked": "2026-12-29T20:17:43Z"
   },
   "Old School_video": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-12-01T02:52:28Z",
+   "checked": "2026-12-31T02:55:18Z",
    "ytPhotoChecked": "2026-12-29T20:17:44Z"
   },
   "Sevara Nazarkhan": {
@@ -16103,7 +16103,8 @@
    "albums": 161,
    "ytPhotoChecked": "2026-12-01T20:20:34Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCReu0qdKJVNyibOf855SejQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCReu0qdKJVNyibOf855SejQ",
+   "bioChecked": "2026-12-31T02:55:23Z"
   },
   "A. R. Rahman": {
    "aliases": [
@@ -16122,7 +16123,24 @@
    "apple": "https://music.apple.com/us/artist/a-r-rahman/3249567",
    "ytPhotoChecked": "2026-12-01T20:20:35Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCtJe0RYzgPddQXKtWduxz_w"
+   "youtubeMusic": "https://music.youtube.com/channel/UCtJe0RYzgPddQXKtWduxz_w",
+   "bioChecked": "2026-12-31T02:55:27Z",
+   "bio": {
+    "en": "Allah Rakha Rahman, also known as ARR, is an Indian music composer, record producer, singer, songwriter, multi-instrumentalist, and philanthropist known for his works in Indian cinema; predominantly in Tamil and Hindi films, with occasional forays in international cinema. He is a recipient of seven National Film Awards, two Academy Awards, two Grammy Awards, a BAFTA Award, a Golden Globe Award, seven Tamil Nadu State Film Awards, fifteen Filmfare Awards, and eighteen Filmfare Awards South.",
+    "ru": "Алла Ракха Рахман — индийский кинокомпозитор, певец и музыкальный продюсер. Бо́льшей частью пишет музыку для трёх крупнейших киноиндустрий Индии: Колливуда, Толливуда и Болливуда. За пределами Индии наиболее известен своей музыкой к кинофильму «Миллионер из трущоб».",
+    "uz": "Alloh Rakha Rahman, ARR nomi bilan ham tanilgan, hind musiqasi bastakori, prodyuser, qoʻshiqchi, qoʻshiq muallifi, multi-instrumentalist va hind kinosidagi asarlari bilan tanilgan xayriyachi; asosan tamil va hind filmlarida, vaqti-vaqti bilan xalqaro kinematografiyada suratga tushadi. U ettita Milliy kino mukofoti, ikkita Akademiya mukofoti, ikkita Grammy mukofoti, BAFTA mukofoti, Oltin globus mukofoti, yettita Tamil Nadu shtat kino mukofoti, o'n beshta Filmfare mukofoti va o'n sakkizta Janubiy Filmfare mukofoti sovrindori."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/A._R._Rahman",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%85%D0%BC%D0%B0%D0%BD%2C_%D0%90%D0%BB%D0%BB%D0%B0_%D0%A0%D0%B0%D0%BA%D1%85%D0%B0"
+   },
+   "desc": {
+    "en": "Indian composer and musician (born 1967)",
+    "ru": "индийский кинокомпозитор"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Anu Malik": {
    "aliases": [],
@@ -16136,7 +16154,23 @@
    "verifiedAt": "2026-12-08T16:26:01Z",
    "deezerId": 10984,
    "deezer": "https://www.deezer.com/artist/10984",
-   "fans": 7243
+   "fans": 7243,
+   "bioChecked": "2026-12-31T02:55:32Z",
+   "bio": {
+    "en": "Anwar \"Anu\" Malik is an Indian music composer, singer, music arranger and score composer. He is the recipient of a National Film Award and three Filmfare Awards, who primarily composes music for the Hindi film industry. He is the son of Sardar Malik, a film composer active from the 1950s to the 1970s, and is noted for his melodious and classical-based compositions.",
+    "uz": "Anvar \"Anu\" Malik - hind musiqa bastakori, qo'shiqchi, aranjirovkachi va musiqa muallifi. U milliy kino mukofoti va uchta Filmfare mukofoti sovrindori bo'lib, u asosan hind kino sanoati uchun musiqa bastalaydi. U 1950-yillardan 1970-yillargacha faol kino bastakori boʻlgan Sardor Malikning oʻgʻli boʻlib, oʻzining ohangdor va mumtoz kompozitsiyalari bilan mashhur.",
+    "ru": "Анвар «Ану» Малик — индийский музыкальный композитор, певец, аранжировщик и композитор. Он является лауреатом Национальной кинопремии и трех премий Filmfare Awards, в основном сочиняет музыку для киноиндустрии на хинди. Он сын Сардара Малика, кинокомпозитора, работавшего с 1950-х по 1970-е годы, известного своими мелодичными композициями, основанными на классике."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Anu_Malik"
+   },
+   "desc": {
+    "en": "Indian music director and singer (born 1960)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Sayeed Quadri": {
    "aliases": [],
