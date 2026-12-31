@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T10:15:55Z",
+ "updatedAt": "2026-12-31T18:01:12Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -16264,7 +16264,23 @@
    "albums": 50,
    "ytPhotoChecked": "2026-12-01T20:20:40Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCOKzTwpjI8NxZCPIXENFsew"
+   "youtubeMusic": "https://music.youtube.com/channel/UCOKzTwpjI8NxZCPIXENFsew",
+   "bioChecked": "2026-12-31T18:01:04Z",
+   "bio": {
+    "en": "Neelesh Misra is an Indian journalist, author, radio storyteller, scriptwriter and lyricist. He hosted Yaadon Ka IdiotBox on BIG FM 92.7. He is co-founder and editor of Gaonn Connection, a rural newspaper. He is working on \"The Neelesh Misra Show\" on Red FM 93.5 and \"Kahaani Express\" on Saavn.",
+    "uz": "Neelesh Misra - hind jurnalisti, yozuvchi, radio hikoyachisi, ssenariy muallifi va qo'shiq muallifi. U BIG FM 92.7 da Yaadon Ka IdiotBox-ni mezbonlik qildi. U Gaonn Connection qishloq gazetasining hammuassisi va muharriri. U Red FM 93.5 da \"The Neelesh Misra Show\" va Saavn da \"Kahaani Express\" ustida ishlamoqda.",
+    "ru": "Нилеш Мисра — индийский журналист, автор, радиоведущий, сценарист и автор текстов. Он вел Yaadon Ka IdiotBox на BIG FM 92.7. Он является соучредителем и редактором сельской газеты Gaonn Connection. Он работает над «Шоу Нилеша Мисры» на Red FM 93.5 и «Kahaani Express» на Saavn."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Neelesh_Misra"
+   },
+   "desc": {
+    "en": "Indian journalist, writer, and musician"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "VISHAL-SHEKHAR": {
    "aliases": [
@@ -16281,7 +16297,23 @@
    "albums": 219,
    "ytPhotoChecked": "2026-12-01T20:20:42Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCWXJyrk1diAufFuTHCTfQ2A"
+   "youtubeMusic": "https://music.youtube.com/channel/UCWXJyrk1diAufFuTHCTfQ2A",
+   "bioChecked": "2026-12-31T18:01:08Z",
+   "bio": {
+    "en": "Vishal–Shekhar are an Indian music composition, production, singing, and songwriting duo consisting of Vishal Dadlani and Shekhar Ravjiani, from Mumbai. Known predominantly for their work as music composers in Hindi cinema, Vishal–Shekhar have also recorded in Telugu, Tamil and Marathi with the likes of Akon, The Vamps, Imogen Heap and Diplo. They have been streamed over 3 billion times on YouTube, have had 72 number-one singles, and have been featured on over 350 film sound tracks.",
+    "uz": "Vishal-Shekhar - Mumbaylik Vishal Dadlani va Shekhar Ravjianidan iborat hind musiqasi, kompozitsiyasi, qo'shiq kuylash va qo'shiq yozish dueti. Asosan hind kinosida musiqa bastakorlari sifatida tanilgan Vishal-Shekhar Telugu, Tamil va Marathi tillarida Akon, The Vamps, Imogen Heap va Diplo kabi musiqalarni yozgan. Ular YouTube'da 3 milliard martadan ortiq translyatsiya qilingan, 72 ta birinchi singl bor va 350 dan ortiq film saundtreklarida namoyish etilgan.",
+    "ru": "Vishal-Shekhar — индийский дуэт музыкальных композиций, продюсирования, пения и написания песен, состоящий из Вишала Дадлани и Шекхара Равджиани из Мумбаи. Известные преимущественно своей работой в качестве композиторов музыки в кино на хинди, Вишал-Шекхар также записывался на телугу, тамильском и маратхи с такими музыкантами, как Akon, The Vamps, Imogen Heap и Diplo. Их транслировали на YouTube более 3 миллиардов раз, у них было 72 сингла номер один, и они были включены в саундтреки к более чем 350 фильмам."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Vishal%E2%80%93Shekhar"
+   },
+   "desc": {
+    "en": "Indian music duo"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Salim-Sulaiman": {
    "aliases": [],
@@ -16294,7 +16326,23 @@
    "verifiedAt": "2026-11-30T16:15:20Z",
    "fans": 7731,
    "albums": 239,
-   "ytPhotoChecked": "2026-12-30T08:25:23Z"
+   "ytPhotoChecked": "2026-12-30T08:25:23Z",
+   "bioChecked": "2026-12-31T18:01:11Z",
+   "bio": {
+    "en": "Salim–Sulaiman are an Indian music composer duo consisting of siblings Salim and Sulaiman Merchant. The duo has composed music predominantly for Hindi films.",
+    "uz": "Salim-Sulaymon - aka-uka Salim va Sulaymon Merchantdan iborat hind musiqa bastakor dueti. Duet asosan hind filmlari uchun musiqa bastalagan.",
+    "ru": "Салим-Сулейман — дуэт индийских музыкальных композиторов, состоящий из братьев и сестер Салима и Сулеймана Мерчанта. Дуэт сочиняет музыку преимущественно для фильмов на хинди."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Salim%E2%80%93Sulaiman"
+   },
+   "desc": {
+    "en": "Indian musician and composer duo"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Jaideep Sahni": {
    "aliases": [],
@@ -16662,7 +16710,7 @@
    "verifiedAt": "2026-11-30T16:33:58Z",
    "fans": 4,
    "albums": 2,
-   "ytPhotoChecked": "2026-12-24T15:07:27Z"
+   "ytPhotoChecked": "2026-12-31T18:00:28Z"
   },
   "Badshah": {
    "aliases": [
@@ -16834,17 +16882,19 @@
    "verified": true,
    "deezerId": 6446042,
    "deezer": "https://www.deezer.com/artist/6446042",
-   "image": "library/artists/lucky-noor.jpg",
-   "color": "#49699c",
+   "image": "library/artists/lucky-noor-yt.jpg",
+   "color": "#922d1e",
    "checked": "2026-11-30T16:42:05Z",
    "verifiedAt": "2026-11-30T16:42:05Z",
    "fans": 2,
-   "ytPhotoChecked": "2026-12-24T15:07:28Z"
+   "ytPhotoChecked": "2026-12-31T18:00:29Z",
+   "imageSource": "ytmusic",
+   "youtubeMusic": "https://music.youtube.com/channel/UCbCEfGWtzDzv6eWJKpT51Ew"
   },
   "AS Music Ltd": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:29Z",
+   "ytPhotoChecked": "2026-12-31T18:00:30Z",
    "checked": "2026-12-10T04:46:12Z"
   },
   "YO YO HONEY SINGH": {
@@ -16869,13 +16919,13 @@
   "LILL GOLLU": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:30Z",
+   "ytPhotoChecked": "2026-12-31T18:00:31Z",
    "checked": "2026-12-10T04:46:13Z"
   },
   "Planet Recordz": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:32Z",
+   "ytPhotoChecked": "2026-12-31T18:00:32Z",
    "checked": "2026-12-10T04:46:14Z"
   },
   "Singhsta": {
@@ -16904,7 +16954,7 @@
    "verifiedAt": "2026-11-30T16:43:36Z",
    "fans": 2,
    "albums": 5,
-   "ytPhotoChecked": "2026-12-24T15:07:32Z"
+   "ytPhotoChecked": "2026-12-31T18:00:33Z"
   },
   "Sean": {
    "aliases": [],
@@ -17018,7 +17068,7 @@
   "Gurinder Gill | AP Dhillon new song": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:33Z",
+   "ytPhotoChecked": "2026-12-31T18:00:34Z",
    "checked": "2026-12-10T04:46:15Z"
   },
   "Sidhu Moose Wala": {
@@ -17073,7 +17123,7 @@
   "Moose wala": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-24T15:07:34Z",
+   "ytPhotoChecked": "2026-12-31T18:00:35Z",
    "checked": "2026-12-10T04:46:16Z",
    "verifiedAt": "2026-12-10T04:46:17Z",
    "itunesId": 1257856923,
@@ -17295,7 +17345,7 @@
   "Durha King": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:35Z",
+   "ytPhotoChecked": "2026-12-31T18:00:36Z",
    "checked": "2026-12-10T20:22:51Z"
   },
   "Super King": {
@@ -17311,7 +17361,7 @@
   "SEVENTEEN(세븐틴)": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-24T15:07:36Z",
+   "ytPhotoChecked": "2026-12-31T18:00:37Z",
    "checked": "2026-12-10T20:22:53Z",
    "verifiedAt": "2026-12-10T20:22:54Z",
    "deezerId": 240582,
@@ -17376,13 +17426,13 @@
   "Milliy TV": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:37Z",
+   "ytPhotoChecked": "2026-12-31T18:00:37Z",
    "checked": "2026-12-10T20:22:54Z"
   },
   "Arapça Şarkılar": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:37Z",
+   "ytPhotoChecked": "2026-12-31T18:00:38Z",
    "checked": "2026-12-10T20:22:55Z"
   },
   "Kavita Krishnamurthy": {
@@ -17486,13 +17536,13 @@
   "Gabriella Moon dances El Atlal": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:38Z",
+   "ytPhotoChecked": "2026-12-31T18:00:40Z",
    "checked": "2026-12-11T10:31:47Z"
   },
   "EK Team": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:39Z",
+   "ytPhotoChecked": "2026-12-31T18:00:40Z",
    "checked": "2026-12-11T10:31:47Z"
   },
   "YOUZAPROD": {
@@ -17515,7 +17565,7 @@
   "МаксМ555": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:40Z",
+   "ytPhotoChecked": "2026-12-31T18:00:41Z",
    "checked": "2026-12-11T10:31:48Z"
   },
   "Prince": {
@@ -17548,7 +17598,7 @@
   "Prince And The Revolution": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-24T15:07:40Z",
+   "ytPhotoChecked": "2026-12-31T18:00:41Z",
    "checked": "2026-12-11T10:31:49Z",
    "verifiedAt": "2026-12-11T10:31:50Z",
    "deezerId": 633455,
@@ -17577,7 +17627,7 @@
   "Karaoke - Celine Dion": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:41Z",
+   "ytPhotoChecked": "2026-12-31T18:00:42Z",
    "checked": "2026-12-11T10:31:51Z"
   },
   "Ricky Martin": {
@@ -17765,7 +17815,7 @@
    "checked": "2026-12-02T03:22:02Z",
    "verifiedAt": "2026-12-02T03:22:02Z",
    "fans": 32,
-   "ytPhotoChecked": "2026-12-24T15:07:42Z"
+   "ytPhotoChecked": "2026-12-31T18:00:43Z"
   },
   "Anastacia": {
    "aliases": [],
@@ -17795,7 +17845,7 @@
    "verifiedAt": "2026-12-02T03:25:21Z",
    "fans": 535870,
    "albums": 5,
-   "ytPhotoChecked": "2026-12-24T15:07:43Z"
+   "ytPhotoChecked": "2026-12-31T18:00:44Z"
   },
   "League Of Legends": {
    "aliases": [],
@@ -17923,7 +17973,7 @@
   "Puff Daddy": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:44Z",
+   "ytPhotoChecked": "2026-12-31T18:00:46Z",
    "checked": "2026-12-12T03:43:12Z"
   },
   "112": {
@@ -18190,7 +18240,7 @@
   "Arash Ghamkhar": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:45Z",
+   "ytPhotoChecked": "2026-12-31T18:00:47Z",
    "checked": "2026-12-12T03:43:16Z"
   },
   "Arash": {
@@ -18262,31 +18312,31 @@
   "Bshara Shammas": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:46Z",
+   "ytPhotoChecked": "2026-12-31T18:00:48Z",
    "checked": "2026-12-12T03:43:16Z"
   },
   "Ihab's": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:47Z",
+   "ytPhotoChecked": "2026-12-31T18:00:49Z",
    "checked": "2026-12-12T13:15:13Z"
   },
   "Mohamed El Abassy": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:47Z",
+   "ytPhotoChecked": "2026-12-31T18:00:49Z",
    "checked": "2026-12-12T13:15:14Z"
   },
   "CHAABI - World Mix": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:48Z",
+   "ytPhotoChecked": "2026-12-31T18:00:50Z",
    "checked": "2026-12-12T13:15:14Z"
   },
   "Saad Lamjarred Ghaltana": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:49Z",
+   "ytPhotoChecked": "2026-12-31T18:00:51Z",
    "checked": "2026-12-12T13:15:15Z"
   },
   "VISHAL BHARDWAJ": {
@@ -18456,7 +18506,7 @@
   "Music Remastered ♪": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:51Z",
+   "ytPhotoChecked": "2026-12-31T18:00:52Z",
    "checked": "2026-12-12T13:15:17Z"
   },
   "S.P. Balasubrahmanyam": {
@@ -18559,7 +18609,7 @@
   "Yuvraj Soundalagi Patil": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:52Z",
+   "ytPhotoChecked": "2026-12-31T18:00:53Z",
    "checked": "2026-12-12T13:30:41Z"
   },
   "Majrooh Sultanpuri": {
@@ -18575,13 +18625,13 @@
   "Pixel Melodies": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:52Z",
+   "ytPhotoChecked": "2026-12-31T18:00:54Z",
    "checked": "2026-12-12T13:30:42Z"
   },
   "gta  nasim": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:53Z",
+   "ytPhotoChecked": "2026-12-31T18:00:55Z",
    "checked": "2026-12-12T13:30:43Z"
   },
   "Ryuichi Sakamoto": {
@@ -18614,7 +18664,7 @@
    "albums": 79,
    "itunesId": 18756224,
    "apple": "https://music.apple.com/us/artist/hikaru-utada/18756224",
-   "ytPhotoChecked": "2026-12-24T15:07:54Z"
+   "ytPhotoChecked": "2026-12-31T18:00:56Z"
   },
   "Columbia Music Box": {
    "aliases": [],
@@ -18634,7 +18684,7 @@
   "FJ channel AKA fujoshijanuary": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:55Z",
+   "ytPhotoChecked": "2026-12-31T18:00:56Z",
    "checked": "2026-12-12T14:24:59Z"
   },
   "Monica": {
@@ -18660,13 +18710,13 @@
   "fuyuka hiiragi": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:56Z",
+   "ytPhotoChecked": "2026-12-31T18:00:57Z",
    "checked": "2026-12-12T14:25:02Z"
   },
   "Ahmad Izzat": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-24T15:07:56Z",
+   "ytPhotoChecked": "2026-12-31T18:00:58Z",
    "checked": "2026-12-12T14:25:03Z"
   },
   "JAPAN": {
