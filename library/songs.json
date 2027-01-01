@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T03:59:56Z",
+ "updatedAt": "2027-01-01T12:35:56Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -16563,7 +16563,23 @@
    "verifiedAt": "2026-12-09T01:49:23Z",
    "deezerId": 4717745,
    "deezer": "https://www.deezer.com/artist/4717745",
-   "fans": 3709
+   "fans": 3709,
+   "bioChecked": "2027-01-01T12:35:48Z",
+   "bio": {
+    "en": "Tulsi Kumar, is an Indian playback singer, radio jockey, musician, and actress in the Bollywood industry. She was born to businessman Gulshan Kumar, the former owner of T Series who also worked as a singer, and his wife Sudesh Kumari. She is also the sister of film producer Bhushan Kumar and actress Khushalii Kumar. She also owns Kids Hut, a YouTube channel owned by record label T-Series, featuring children's content including nursery rhymes and stories.",
+    "uz": "Tulsi Kumar Dua xalq orasida Tulsi Kumar nomi bilan tanilgan hind ijrochisi, musiqachi va Bollywood sanoatidagi aktrisadir. U T Series egasi boʻlgan biznesmen Gulshan Kumar va uning rafiqasi Sudesh Kumari oilasida tugʻilgan. U kino prodyuseri Bhushan Kumar va aktrisa Khushali Kumarning singlisi. U, shuningdek, T-Series yozuvlar yorligʻiga tegishli YouTubeda Kids Hut kanaliga ega boʻlib, bu kanal bolalar uchun qoʻshiqlar va hikoyalarni oʻz ichiga olagan.",
+    "ru": "Тулси Кумар - индийская певица, радиожокей, музыкант и актриса Болливуда. Она родилась у бизнесмена Гульшана Кумара, бывшего владельца T Series, который также работал певцом, и его жены Судеш Кумари. Она также является сестрой кинопродюсера Бхушана Кумара и актрисы Хушали Кумар. Ей также принадлежит Kids Hut, канал на YouTube, принадлежащий звукозаписывающей компании T-Series, на котором представлен детский контент, включая детские стишки и рассказы."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Tulsi_Kumar",
+    "uz": "https://uz.wikipedia.org/wiki/Tulsi_Kumar"
+   },
+   "desc": {
+    "en": "Indian singer (born 1986)"
+   },
+   "bioTr": [
+    "ru"
+   ]
   },
   "Irshad Kamil": {
    "aliases": [],
@@ -16585,7 +16601,23 @@
    "deezer": "https://www.deezer.com/artist/144344",
    "fans": 327,
    "image": "library/artists/mahalaxmi-iyer.jpg",
-   "color": "#93643d"
+   "color": "#93643d",
+   "bioChecked": "2027-01-01T12:35:51Z",
+   "bio": {
+    "en": "Mahalakshmi Iyer is an Indian playback singer known for her contributions to Hindi, Assamese and Tamil film music. She has also recorded songs in several other Indian languages, including Telugu, Marathi, Bengali, Odia, Gujarati and Kannada. Shortly after completing her graduation, she began her professional career by lending her voice to advertising jingles. Although she recorded her first song in 1997 for the unreleased film Dus with the composer trio Shankar–Ehsaan–Loy, her first officially released film song came in 1998 with A. R. Rahman in Dil Se...",
+    "uz": "Mahalakshmi Iyer - hind, assam va tamil filmlari musiqasiga qo'shgan hissasi bilan tanilgan hind ijrochisi. U shuningdek, telugu, marati, bengal, odia, gujarati va kannada kabi boshqa hind tillarida qo'shiqlar yozgan. O'qishni tugatgandan ko'p o'tmay, u o'zining professional faoliyatini reklama jingllariga ovoz berish orqali boshladi. U o'zining birinchi qo'shig'ini 1997 yilda namoyish etilmagan \"Dus\" filmi uchun Shankar-Ehson-Loy bastakor triosi bilan yozgan bo'lsa-da, uning birinchi rasman kino qo'shig'i 1998 yilda A. R. Dil Seda Rahmon...",
+    "ru": "Махалакшми Айер — индийская певица, известная своим вкладом в музыку к фильмам на хинди, ассамском и тамильском языках. Она также записала песни на нескольких других индийских языках, включая телугу, маратхи, бенгали, одиа, гуджарати и каннада. Вскоре после окончания учебы она начала свою профессиональную карьеру, озвучивая рекламные джинглы. Хотя свою первую песню она записала в 1997 году для неизданного фильма «Дус» с композиторским трио Шанкар-Эхсаан-Лой, ее первая официально выпущенная песня из фильма появилась в 1998 году с А. Р. Рахман в Дил Се..."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Mahalakshmi_Iyer"
+   },
+   "desc": {
+    "en": "Indian singer (born 1976)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Sonu Nigam": {
    "aliases": [],
@@ -16602,7 +16634,23 @@
    "apple": "https://music.apple.com/us/artist/sonu-nigam/18056658",
    "ytPhotoChecked": "2026-12-01T20:21:02Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCsC4u-BJAd4OX1hJXtwXSOQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCsC4u-BJAd4OX1hJXtwXSOQ",
+   "bioChecked": "2027-01-01T12:35:56Z",
+   "bio": {
+    "en": "Sonu Nigam is an Indian playback singer, music director, dubbing artist and actor. He is considered one of the most versatile singers in India, with a wide vocal range. His performances include a wide range of genres, like classical music, devotional music, ghazals, qawwali, rock and pop music, among others. Nigam sings predominantly in Hindi- and Kannada-language films. He has recorded over 6,000 songs in more than 32 languages throughout his career. He has released a number of non-film albums and acted in some Hindi films.",
+    "ru": "Сону Нигам — индийский закадровый певец, чей голос звучит преимущественно в фильмах на хинди (Болливуд). Также записал несколько песен для фильмов на каннада, малаялам, маратхи, панджаби, телугу, тамильском языке и фильмов Пакистана на урду.",
+    "uz": "Sonu Nigam - hind ijrochisi, musiqa rejissyori, dublyaj rassomi va aktyori. U Hindistondagi eng ko'p qirrali qo'shiqchilardan biri hisoblanadi, keng ovoz diapazoni bilan. Uning spektakllari klassik musiqa, bag'ishlovchi musiqa, g'azal, qavvali, rok va estrada kabi turli janrlarni o'z ichiga oladi. Nigam asosan hind va kannada tillaridagi filmlarda kuylaydi. U butun faoliyati davomida 32 dan ortiq tilda 6000 dan ortiq qoʻshiq yozgan. U bir qancha kinodan tashqari albomlarni chiqargan va ba'zi hind filmlarida rol o'ynagan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Sonu_Nigam",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B3%D0%B0%D0%BC%2C_%D0%A1%D0%BE%D0%BD%D1%83"
+   },
+   "desc": {
+    "en": "Indian playback singer (born 1973)"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Lata Mangeshkar": {
    "aliases": [],
