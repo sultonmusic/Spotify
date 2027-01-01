@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T12:35:56Z",
+ "updatedAt": "2027-01-01T20:31:42Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -1188,7 +1188,7 @@
   "Walter Tee": {
    "aliases": [],
    "verified": false,
-   "checked": "2026-12-02T16:16:16Z",
+   "checked": "2027-01-01T20:31:06Z",
    "bioChecked": "2026-10-02T18:25:29Z",
    "ytPhotoChecked": "2026-11-26T20:52:22Z",
    "image": "library/artists/walter-tee-yt.jpg",
@@ -1249,7 +1249,7 @@
    "verified": false,
    "checked": "2026-12-10T20:22:51Z",
    "bioChecked": "2026-10-11T16:50:41Z",
-   "ytPhotoChecked": "2026-12-25T20:20:21Z"
+   "ytPhotoChecked": "2027-01-01T20:31:10Z"
   },
   "Lord Huron": {
    "aliases": [],
@@ -1455,7 +1455,7 @@
    "verifiedAt": "2026-10-23T06:52:27Z",
    "fans": 264,
    "bioChecked": "2026-12-22T08:25:49Z",
-   "ytPhotoChecked": "2026-12-25T20:20:22Z"
+   "ytPhotoChecked": "2027-01-01T20:31:11Z"
   },
   "Mark Eliyahu": {
    "aliases": [],
@@ -1724,7 +1724,7 @@
    "fans": 3103,
    "albums": 3,
    "bioChecked": "2026-11-12T09:36:32Z",
-   "ytPhotoChecked": "2026-12-25T20:20:22Z"
+   "ytPhotoChecked": "2027-01-01T20:31:12Z"
   },
   "John Metcalfe": {
    "aliases": [],
@@ -1770,7 +1770,7 @@
    "fans": 6128,
    "albums": 5,
    "bioChecked": "2026-11-12T10:28:22Z",
-   "ytPhotoChecked": "2026-12-25T20:20:23Z"
+   "ytPhotoChecked": "2027-01-01T20:31:14Z"
   },
   "Nigina Amonqulova": {
    "aliases": [],
@@ -2016,7 +2016,7 @@
    "verified": false,
    "checked": "2026-12-16T22:45:03Z",
    "bioChecked": "2026-11-16T18:26:59Z",
-   "ytPhotoChecked": "2026-12-25T20:20:24Z"
+   "ytPhotoChecked": "2027-01-01T20:31:14Z"
   },
   "GØZEN": {
    "aliases": [],
@@ -2398,7 +2398,7 @@
    "bioTr": [
     "uz"
    ],
-   "ytPhotoChecked": "2026-12-25T20:20:25Z"
+   "ytPhotoChecked": "2027-01-01T20:31:16Z"
   },
   "Emelie Hollow": {
    "aliases": [],
@@ -2529,7 +2529,7 @@
    "checked": "2026-11-25T17:10:23Z",
    "verifiedAt": "2026-11-25T17:10:23Z",
    "bioChecked": "2026-11-25T17:12:32Z",
-   "ytPhotoChecked": "2026-12-25T20:20:25Z",
+   "ytPhotoChecked": "2027-01-01T20:31:17Z",
    "deezerId": 120438992,
    "deezer": "https://www.deezer.com/artist/120438992",
    "image": "library/artists/1984201184.jpg",
@@ -5993,7 +5993,7 @@
    "checked": "2026-11-27T03:25:03Z",
    "verifiedAt": "2026-11-27T03:25:03Z",
    "fans": 122,
-   "ytPhotoChecked": "2026-12-25T20:20:26Z",
+   "ytPhotoChecked": "2027-01-01T20:31:18Z",
    "bioChecked": "2026-12-03T18:20:10Z"
   },
   "Ramses DeNile": {
@@ -6006,7 +6006,7 @@
    "checked": "2026-11-27T03:25:03Z",
    "verifiedAt": "2026-11-27T03:25:03Z",
    "fans": 35,
-   "ytPhotoChecked": "2026-12-25T20:20:27Z",
+   "ytPhotoChecked": "2027-01-01T20:31:19Z",
    "bioChecked": "2026-12-03T18:20:13Z"
   },
   "Monster High": {
@@ -7653,7 +7653,7 @@
   "Selena Gomez & The Scene": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-25T20:20:28Z",
+   "ytPhotoChecked": "2027-01-01T20:31:19Z",
    "checked": "2026-11-27T18:19:52Z",
    "verifiedAt": "2026-11-27T18:19:52Z",
    "deezerId": 294631,
@@ -11788,7 +11788,7 @@
    "aliases": [],
    "verified": false,
    "ytPhotoChecked": "2026-12-29T20:17:52Z",
-   "checked": "2026-12-02T16:16:17Z"
+   "checked": "2027-01-01T20:31:07Z"
   },
   "Dilso'z": {
    "aliases": [],
@@ -11854,13 +11854,13 @@
    "aliases": [],
    "verified": false,
    "ytPhotoChecked": "2026-12-29T20:17:53Z",
-   "checked": "2026-12-02T16:16:18Z"
+   "checked": "2027-01-01T20:31:08Z"
   },
   "Production House": {
    "aliases": [],
    "verified": false,
    "ytPhotoChecked": "2026-12-29T20:17:54Z",
-   "checked": "2026-12-02T16:16:18Z"
+   "checked": "2027-01-01T20:31:08Z"
   },
   "Ulug'bek Rahmatullayev": {
    "aliases": [
@@ -11905,13 +11905,13 @@
    "color": "#90836f",
    "imageSource": "ytmusic",
    "youtubeMusic": "https://music.youtube.com/channel/UCtXE75E-zqJPYMOiiD_CSyA",
-   "checked": "2026-12-02T16:16:19Z"
+   "checked": "2027-01-01T20:31:09Z"
   },
   "NevoMusic": {
    "aliases": [],
    "verified": false,
    "ytPhotoChecked": "2026-12-29T20:17:55Z",
-   "checked": "2026-12-02T16:16:20Z"
+   "checked": "2027-01-01T20:31:10Z"
   },
   "Shaxri": {
    "aliases": [],
@@ -16667,7 +16667,22 @@
    "albums": 95,
    "ytPhotoChecked": "2026-12-01T20:21:03Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCOq_phR9Fi_eUwNweVXlQIw"
+   "youtubeMusic": "https://music.youtube.com/channel/UCOq_phR9Fi_eUwNweVXlQIw",
+   "bioChecked": "2027-01-01T20:31:30Z",
+   "bio": {
+    "en": "Lata Deenanath Mangeshkar was an Indian playback singer and occasional music composer. She is considered to be one of the greatest and most influential singers of the Indian subcontinent. Her contribution to the Indian music industry in a career spanning eight decades gained her honorific titles such as the \"Queen of Melody\" and \"Voice of the Millennium\".",
+    "ru": "Лата Мангешкар — индийская певица, кинокомпозитор, кинопродюсер и актриса, одна из самых известных и уважаемых закадровых исполнительниц в Индии. Лата — вторая индийская певица, получившая Бхарат Ратна — самую высокую гражданскую награду в Индии. У Латы есть три младшие сестры — Аша Бхосле, Уша Мангешкар, Мина Мангешкар — и брат Хридайнатх Мангешкар. Во всем мире Лата Мангешкар известна как «Соловей» индийского кино.",
+    "uz": "Lata Mangeshkar — hind xonandasi. Sangit Natak akademiyasining faxriy doktori (1989). Nihoyatda jozibali, maftunkor, mayin va keng diapazonli ovoz sohibasi. L.M. 9 yoshidan katta sahnalarda xonanda sifatida tanilgan. 1941-yilLahor shahrida „Art Pikchers“ kinostudiyasi tanlovida gʻolib chiqib, kinofilm qoʻshiqlarini ijro eta boshlagan. Jami 1000 ga yaqin film qoʻshiqlarini katta mahorat, nozik did bilan ijro etgan. Konsert dasturlaridan hind mumtoz, oʻzga xalq lar va zamonaviy mualliflar qoʻshiqlari oʻrin olgan."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B3%D0%B5%D1%88%D0%BA%D0%B0%D1%80%2C_%D0%9B%D0%B0%D1%82%D0%B0",
+    "uz": "https://uz.wikipedia.org/wiki/Lata_Mangeshkar"
+   },
+   "desc": {
+    "en": "Indian singer (1929–2022)",
+    "ru": "индийская певица"
+   }
   },
   "Javed Akhtar": {
    "aliases": [],
@@ -16682,7 +16697,8 @@
    "albums": 159,
    "ytPhotoChecked": "2026-12-01T20:21:04Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCZMjRLt0ef0YZJFRjoPt4Ww"
+   "youtubeMusic": "https://music.youtube.com/channel/UCZMjRLt0ef0YZJFRjoPt4Ww",
+   "bioChecked": "2027-01-01T20:31:35Z"
   },
   "Late Madan Mohan": {
    "aliases": [],
@@ -16695,7 +16711,23 @@
    "verifiedAt": "2026-11-30T16:30:07Z",
    "fans": 1034,
    "albums": 14,
-   "ytPhotoChecked": "2026-12-30T08:25:28Z"
+   "ytPhotoChecked": "2026-12-30T08:25:28Z",
+   "bioChecked": "2027-01-01T20:31:42Z",
+   "bio": {
+    "en": "Madan Mohan Kohli, better known as Madan Mohan, was an Indian music director of the 1950s, 1960s and the 1970s. He is considered one of the most melodious and skilled music directors of the Hindi film industry. He is particularly remembered for the immortal ghazals he composed for Hindi films. Some of his best works are with singers Lata Mangeshkar, Mohammed Rafi and Talat Mahmood, the three singers he worked with frequently, for most of his career.",
+    "uz": "Madan Mohan Kohli, Madan Mohan nomi bilan tanilgan, 1950, 1960 va 1970-yillardagi hind musiqa direktori edi. U hind kino sanoatining eng ohangdor va mohir musiqiy direktorlaridan biri hisoblanadi. U, ayniqsa, hind filmlari uchun bastalagan o'lmas g'azallari bilan yodda qoladi. Uning eng yaxshi asarlaridan ba'zilari qo'shiqchilar Lata Mangeshkar, Muhammad Rafi va Talat Mahmud bilan bog'liq bo'lib, u faoliyatining ko'p qismida tez-tez birga ishlagan uchta qo'shiqchi bilan bog'liq.",
+    "ru": "Мадан Мохан Кохли, более известный как Мадан Мохан, был индийским композитором 1950-х, 1960-х и 1970-х годов. Он считается одним из самых мелодичных и талантливых композиторов индийского кино. Его особенно помнят за бессмертные газели, которые он сочинил для хинди-фильмов. Некоторые из его лучших работ были созданы с певцами Латой Мангешкар, Мохаммедом Рафи и Талатом Махмудом — тремя исполнителями, с которыми он часто сотрудничал на протяжении большей части своей карьеры."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Madan_Mohan_(composer)"
+   },
+   "desc": {
+    "en": "Indian composer and singer (1924–1975)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Dileep Bajaj": {
    "aliases": [],
@@ -19828,7 +19860,7 @@
    "apple": "https://music.apple.com/us/artist/the-jimi-hendrix-experience/62819",
    "checked": "2026-12-04T07:12:48Z",
    "verifiedAt": "2026-12-04T07:12:48Z",
-   "ytPhotoChecked": "2026-12-25T20:20:28Z"
+   "ytPhotoChecked": "2027-01-01T20:31:20Z"
   },
   "Jimi Hendrix": {
    "aliases": [],
@@ -19882,7 +19914,7 @@
   "Black Sabbitch": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-25T20:20:29Z",
+   "ytPhotoChecked": "2027-01-01T20:31:21Z",
    "checked": "2026-12-12T20:07:59Z",
    "verifiedAt": "2026-12-12T20:08:00Z",
    "itunesId": 1837175948,
@@ -20323,7 +20355,7 @@
   "Pharrell Williams and Nile Rodgers": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-25T20:20:30Z",
+   "ytPhotoChecked": "2027-01-01T20:31:22Z",
    "checked": "2026-12-12T20:24:32Z"
   },
   "Julian Casablancas": {
@@ -20564,7 +20596,7 @@
   "Noel Gallagher's High Flying Birds": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-25T20:20:31Z",
+   "ytPhotoChecked": "2027-01-01T20:31:23Z",
    "checked": "2026-12-12T20:24:33Z"
   },
   "Beck": {
@@ -20617,19 +20649,19 @@
   "DoubleTheEffort2": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-25T20:20:31Z",
+   "ytPhotoChecked": "2027-01-01T20:31:23Z",
    "checked": "2026-12-12T20:24:35Z"
   },
   "Scotto Moore": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-25T20:20:32Z",
+   "ytPhotoChecked": "2027-01-01T20:31:24Z",
    "checked": "2026-12-12T20:24:36Z"
   },
   "Jасk Lоndоn": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-25T20:20:33Z",
+   "ytPhotoChecked": "2027-01-01T20:31:25Z",
    "checked": "2026-12-12T20:24:37Z"
   },
   "Jean-Michel Jarre": {
@@ -20654,19 +20686,19 @@
   "keyboardcovers": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-25T20:20:34Z",
+   "ytPhotoChecked": "2027-01-01T20:31:26Z",
    "checked": "2026-12-12T20:33:49Z"
   },
   "EuroMusicForever": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-25T20:20:34Z",
+   "ytPhotoChecked": "2027-01-01T20:31:27Z",
    "checked": "2026-12-12T20:33:49Z"
   },
   "casper67cz": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-25T20:20:35Z",
+   "ytPhotoChecked": "2027-01-01T20:31:28Z",
    "checked": "2026-12-12T20:33:50Z"
   },
   "M83": {
