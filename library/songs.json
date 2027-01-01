@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T23:28:49Z",
+ "updatedAt": "2027-01-01T03:59:56Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -16470,7 +16470,24 @@
    "albums": 483,
    "ytPhotoChecked": "2026-12-01T20:20:52Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCX4g5pMVYlYN9K6D8n6HmGg"
+   "youtubeMusic": "https://music.youtube.com/channel/UCX4g5pMVYlYN9K6D8n6HmGg",
+   "bioChecked": "2027-01-01T03:59:49Z",
+   "bio": {
+    "en": "Shankar Mahadevan is an Indian singer and composer who is part of the Shankar–Ehsaan–Loy trio that makes music for Indian films. In 2023, he was awarded an honorary doctorate by Birmingham City University.",
+    "ru": "Шанка́р Махаде́ван — индийский закадровый исполнитель, певец и композитор. Участник музыкального трио композиторов Шанкар-Эхсан-Лой.",
+    "uz": "Shankar Mahadevan hindistonlik qoʻshiqchi va bastakor boʻlib, hind filmlari uchun musiqa yaratuvchi Shankar-Ehson-Loy triosining bir qismidir. 2023 yilda Birmingem Siti Universiteti tomonidan faxriy doktor unvoniga sazovor bo'ldi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Shankar_Mahadevan",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%BD%D0%BA%D0%B0%D1%80_%D0%9C%D0%B0%D1%85%D0%B0%D0%B4%D0%B5%D0%B2%D0%B0%D0%BD"
+   },
+   "desc": {
+    "en": "Indian singer (born 1967)",
+    "ru": "индийский певец и композитор"
+   },
+   "bioTr": [
+    "uz"
+   ]
   },
   "Richa Sharma": {
    "aliases": [],
@@ -16485,7 +16502,23 @@
    "albums": 150,
    "ytPhotoChecked": "2026-12-01T20:20:53Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCMVK08yx952MforfWeGSc-A"
+   "youtubeMusic": "https://music.youtube.com/channel/UCMVK08yx952MforfWeGSc-A",
+   "bioChecked": "2027-01-01T03:59:53Z",
+   "bio": {
+    "en": "Richa Sharma is an Indian film playback singer as well as a devotional singer. In 2006, she sang Bollywood's longest track, the bidaai song, in film Baabul.",
+    "uz": "Richa Sharma - hind filmlarini ijro etish qo'shiqchisi, shuningdek, fidoyi qo'shiqchi. 2006 yilda u \"Baabul\" filmida Bollivudning eng uzun treki - bidaai qo'shig'ini kuyladi.",
+    "ru": "Рича Шарма - певец из индийских фильмов, а также религиозный певец. В 2006 году она спела самый длинный трек Болливуда, песню «бидаай», в фильме «Баабул»."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Richa_Sharma_(singer)"
+   },
+   "desc": {
+    "en": "Indian singer (born 1974)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Momina Mustehsan": {
    "aliases": [],
@@ -16500,7 +16533,23 @@
    "albums": 22,
    "ytPhotoChecked": "2026-12-01T20:20:55Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCvNrmfBlYKTkVyGbynn7g7w"
+   "youtubeMusic": "https://music.youtube.com/channel/UCvNrmfBlYKTkVyGbynn7g7w",
+   "bioChecked": "2027-01-01T03:59:56Z",
+   "bio": {
+    "en": "Momina Mustehsan is a Pakistani singer. In 2017, BBC named her one of the 100 most influential women, and the following year, Forbes featured her among its \"30 Under 30\" Asia list along with nine other Pakistani individuals. That same year, Mustehsan was honored by Stony Brook University, which named her among their \"40 most successful graduates.\"",
+    "uz": "Mo'mina Mustehsan - pokistonlik qo'shiqchi. 2017-yilda BBC uni 100 ta eng nufuzli ayol ro‘yxatiga kiritdi va keyingi yili Forbes uni Osiyo bo‘yicha “30 yoshgacha bo‘lgan 30 nafar” ro‘yxatiga boshqa to‘qqiz pokistonlik shaxs bilan birga kiritdi. O'sha yili Mustehsan Stony Bruk universiteti tomonidan taqdirlandi va uni \"40 ta eng muvaffaqiyatli bitiruvchilar\" qatoriga kiritdi.",
+    "ru": "Момина Мустехсан — пакистанская певица. В 2017 году BBC назвала ее одной из 100 самых влиятельных женщин, а в следующем году Forbes включил ее в свой азиатский список «30 до 30» вместе с девятью другими пакистанцами. В том же году Мустехсан была удостоена награды Университета Стоуни-Брук, который включил ее в число «40 самых успешных выпускников»."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Momina_Mustehsan"
+   },
+   "desc": {
+    "en": "Pakistani singer, song-writer"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Tulsi Kumar": {
    "aliases": [],
