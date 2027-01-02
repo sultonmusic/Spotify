@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T08:31:14Z",
+ "updatedAt": "2027-01-02T15:48:26Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -16940,7 +16940,8 @@
    "verifiedAt": "2026-11-30T16:33:14Z",
    "fans": 0,
    "albums": 1,
-   "ytPhotoChecked": "2026-12-30T08:25:30Z"
+   "ytPhotoChecked": "2026-12-30T08:25:30Z",
+   "bioChecked": "2027-01-02T15:48:17Z"
   },
   "Chitra": {
    "aliases": [],
@@ -16955,7 +16956,23 @@
    "albums": 77,
    "ytPhotoChecked": "2026-12-02T16:16:20Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCqal_s07qdOSPJerhZTcicQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCqal_s07qdOSPJerhZTcicQ",
+   "bioChecked": "2027-01-02T15:48:21Z",
+   "bio": {
+    "en": "Chitra Singh is an Indian ghazal singer. She, alongside her second husband, Jagjit Singh, popularised the ghazal genre. Respectfully known as the \"king and queen of the Ghazal world,\" the husband and wife duo created some of the most successful Indian music of the 1970s and '80s.",
+    "uz": "Chitra Singx - hind g'azal qo'shiqchisi. U ikkinchi eri Jagjit Singx bilan birga g'azal janrini ommalashtirdi. \"G'azal olamining shohi va malikasi\" sifatida hurmat bilan tanilgan er va xotin dueti 1970 va 80-yillardagi eng muvaffaqiyatli hind musiqalarini yaratdilar.",
+    "ru": "Читра Сингх — индийская певица газелей. Вместе со своим вторым мужем Джагджитом Сингхом она популяризировала жанр газели. Дуэт мужа и жены, уважительно известный как «король и королева мира газелей», создал одни из самых успешных индийских музыкальных произведений 1970-х и 80-х годов."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Chitra_Singh"
+   },
+   "desc": {
+    "en": "Bengali Indian ghazal singer"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Ibrahim Ashq": {
    "aliases": [],
@@ -16968,7 +16985,23 @@
    "verifiedAt": "2026-11-30T16:33:58Z",
    "fans": 4,
    "albums": 2,
-   "ytPhotoChecked": "2026-12-31T18:00:28Z"
+   "ytPhotoChecked": "2026-12-31T18:00:28Z",
+   "bioChecked": "2027-01-02T15:48:26Z",
+   "bio": {
+    "en": "Ibrahim Khan Ghauri was an Indian Hindi and Urdu poet, journalist, actor and film lyricist. He wrote under the pen name Ashk. He is popular for his lyrics in Hritik Roshan's debut film, Kaho Naa Pyaar Hai. Ashk is well known as a lyricist, and script writer of some well-known films and TV serials. He wrote more than 700 ghazals that were sung by various popular ghazal singers such as Talat Aziz, Jagjit Singh, Chandan Das, Pankaj Udhas, Penaz Masani, Anuradha Paudhwal, Bhupinder Mitali and others in the 80s and 90s.",
+    "uz": "Ibrohim Xon G'auri hind hind va urdu shoiri, jurnalist, aktyor va kino lirikasi edi. U Ashk taxallusi bilan yozgan. U Xritik Roshanning \"Kaho Naa Pyaar Xay\" debyut filmidagi so'zlari bilan mashhur. Ashk lirik, shuningdek, ba'zi taniqli filmlar va teleseriallarning ssenariy muallifi sifatida tanilgan. U 80—90-yillarda Talat Aziz, Jagjit Singx, Chandan Das, Pankaj Udhas, Penaz Masani, Anuradha Paudxval, Bhupinder Mitali va boshqalar kabi mashhur gʻazal ijrochilari tomonidan kuylangan 700 dan ortiq gʻazallar yozgan.",
+    "ru": "Ибрагим Хан Гаури был индийским поэтом на хинди и урду, журналистом, актером и автором текстов для фильмов. Он писал под псевдонимом Ашк. Он популярен благодаря своим текстам в дебютном фильме Ритика Рошана «Kaho Naa Pyaar Hai». Ашк известен как автор текстов и сценарист ряда известных фильмов и сериалов. Он написал более 700 газелей, которые в 80-х и 90-х годах исполняли различные популярные певцы-газели, такие как Талат Азиз, Джагджит Сингх, Чандан Дас, Панкадж Удхас, Пеназ Масани, Анурадха Паудхвал, Бхупиндер Митали и другие."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Ibrahim_Ashk"
+   },
+   "desc": {
+    "en": "Indian poet and lyricist (1951–2022)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Badshah": {
    "aliases": [
@@ -21007,7 +21040,7 @@
    "verifiedAt": "2026-12-04T09:41:03Z",
    "fans": 204,
    "albums": 498,
-   "ytPhotoChecked": "2026-12-26T13:36:13Z"
+   "ytPhotoChecked": "2027-01-02T15:48:10Z"
   },
   "Garth Brooks Tribute": {
    "aliases": [],
@@ -21029,7 +21062,7 @@
   "videofundgrube": {
    "aliases": [],
    "verified": false,
-   "ytPhotoChecked": "2026-12-26T13:36:14Z",
+   "ytPhotoChecked": "2027-01-02T15:48:11Z",
    "checked": "2026-12-12T20:33:51Z"
   },
   "George Strait": {
@@ -21296,7 +21329,7 @@
   "Yusuf / Cat Stevens": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-26T13:36:15Z",
+   "ytPhotoChecked": "2027-01-02T15:48:12Z",
    "checked": "2026-12-12T20:33:52Z",
    "verifiedAt": "2026-12-12T20:33:52Z",
    "deezerId": 282417,
@@ -21342,7 +21375,7 @@
   "Garfunkel": {
    "aliases": [],
    "verified": true,
-   "ytPhotoChecked": "2026-12-26T13:36:16Z",
+   "ytPhotoChecked": "2027-01-02T15:48:12Z",
    "checked": "2026-12-12T20:46:42Z",
    "verifiedAt": "2026-12-12T20:46:42Z",
    "deezerId": 391862,
