@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T01:36:03Z",
+ "updatedAt": "2027-01-02T08:31:14Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -16848,7 +16848,23 @@
    "albums": 108,
    "ytPhotoChecked": "2026-12-01T20:21:11Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCuciiVhyZh3Fcb0_cy-C5jQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCuciiVhyZh3Fcb0_cy-C5jQ",
+   "bioChecked": "2027-01-02T08:31:07Z",
+   "bio": {
+    "en": "Jatin–Lalit is an Indian music director duo consisting of brothers Jatin Pandit and Lalit Pandit. They are widely known for their contributions to Hindi cinema during the 1990s and early 2000s. The duo is known for their melodious compositions and has been associated with several hit films. Some of their most famous works include Dilwale Dulhania Le Jayenge, Kuch Kuch Hota Hai, Mohabbatein, Kabhi Khushi Kabhie Gham, and Pyaar To Hona Hi Tha.",
+    "uz": "Jatin-Lalit - aka-uka Jatin Pandit va Lalit Panditdan iborat hind musiqa direktori dueti. Ular 1990-yillar va 2000-yillarning boshlarida hind kinosiga qoʻshgan hissalari bilan mashhur. Bu duet o‘zining ohangdor kompozitsiyalari bilan mashhur bo‘lib, bir qancha xit filmlar bilan bog‘langan. Ularning eng mashhur asarlaridan ba'zilari Dilwale Dulhania Le Jayenge, Kuch Kuch Hota Xai, Mohabbatein, Kabhi Khushi Kabhie Gham va Pyaar To Hona Hi Tha.",
+    "ru": "Джатин-Лалит — индийский дуэт музыкальных руководителей, состоящий из братьев Джатина Пандита и Лалита Пандита. Они широко известны своим вкладом в хинди-кино в 1990-х и начале 2000-х годов. Дуэт известен своими мелодичными композициями и снялся в нескольких популярных фильмах. Некоторые из их самых известных работ включают Dilwale Dulhania Le Jayenge, Kuch Kuch Hota Hai, Mohabbatein, Kabhi Khushi Kabhie Gham и Pyaar To Hona Hi Tha."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Jatin%E2%80%93Lalit"
+   },
+   "desc": {
+    "en": "Musical artist"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Hetal Art": {
    "aliases": [],
@@ -16879,7 +16895,8 @@
    "albums": 297,
    "ytPhotoChecked": "2026-12-01T20:21:14Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCYq5ZMuHH92ycGGDqZDJmww"
+   "youtubeMusic": "https://music.youtube.com/channel/UCYq5ZMuHH92ycGGDqZDJmww",
+   "bioChecked": "2027-01-02T08:31:10Z"
   },
   "Sadhana Sargam": {
    "aliases": [],
@@ -16894,7 +16911,23 @@
    "albums": 492,
    "ytPhotoChecked": "2026-12-01T20:21:15Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCSPd0Wvy-02QYbZM5QckSag"
+   "youtubeMusic": "https://music.youtube.com/channel/UCSPd0Wvy-02QYbZM5QckSag",
+   "bioChecked": "2027-01-02T08:31:14Z",
+   "bio": {
+    "en": "Sadhana Sargam is an Indian singer known for her playback career in Indian cinema predominantly in Hindi, Marathi, Bengali, Kannada, Nepali, Tamil and Telugu language films. She is a recipient of the National Film Award and two Filmfare Awards South. She has also won three Maharashtra State Film Awards, four Gujarat State Film Awards and one Orissa State Film Award. She has recorded songs in more than 35 languages.",
+    "uz": "Sadhana Sargam hindistonlik qo'shiqchi bo'lib, hind kinosida asosan hind, marathi, bengal, kannada, nepal, tamil va telugu tillarida ishlangan filmlardagi ijro karerasi bilan tanilgan. U Milliy kino mukofoti va ikkita Filmfare Janubiy mukofoti sovrindori. Shuningdek, u uchta Maxarashtra shtati kino mukofoti, to'rtta Gujarat shtati kino mukofoti va bitta Orissa shtati kino mukofotiga sazovor bo'lgan. U 35 dan ortiq tilda qo'shiq yozgan.",
+    "ru": "Садхана Саргам - индийская певица, известная своей карьерой в индийском кино, преимущественно в фильмах на языках хинди, маратхи, бенгали, каннада, непальском, тамильском и телугу. Она является лауреатом Национальной кинопремии и двух наград Filmfare Awards South. Она также выиграла три кинопремии штата Махараштра, четыре кинопремии штата Гуджарат и одну кинопремию штата Орисса. Она записала песни более чем на 35 языках."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Sadhana_Sargam"
+   },
+   "desc": {
+    "en": "Indian playback singer (born 1969)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Kavita Subrahmanyam": {
    "aliases": [],
