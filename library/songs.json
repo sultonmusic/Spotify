@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T20:31:42Z",
+ "updatedAt": "2027-01-02T01:36:03Z",
  "count": 3219,
  "site": {
   "admins": [
@@ -16748,7 +16748,23 @@
    "albums": 29,
    "ytPhotoChecked": "2026-12-01T20:21:07Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCwdwU04zpqiKXzFyUq1R5og"
+   "youtubeMusic": "https://music.youtube.com/channel/UCwdwU04zpqiKXzFyUq1R5og",
+   "bioChecked": "2027-01-02T01:35:58Z",
+   "bio": {
+    "en": "Hema Sardesai is an Indian playback singer and lyricist based in Goa, India. Born in Bombay, Maharashtra, she shot to fame in the 1990s with songs from movies like Sapnay, Soldier, Biwi No.1 and Jaanam Samjha Karo.",
+    "uz": "Hema Sardesai - Hindistonning Goa shahrida joylashgan hind qo'shiqchisi va so'z muallifi. Maxarashtra shtatining Bombey shahrida tug'ilgan u 1990-yillarda Sapnay, Soldier, Biwi No.1 va Jaanam Samja Karo kabi filmlardagi qo'shiqlar bilan shuhrat qozongan.",
+    "ru": "Хема Сардесай — индийская певица и автор текстов из Гоа, Индия. Родившаяся в Бомбее, штат Махараштра, она прославилась в 1990-х годах благодаря песням из таких фильмов, как «Сапнай», «Солдат», «Биви № 1» и «Джанам Самджха Каро»."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Hema_Sardesai"
+   },
+   "desc": {
+    "en": "Indian playback singer"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Udit Narayan": {
    "aliases": [],
@@ -16765,7 +16781,22 @@
    "apple": "https://music.apple.com/us/artist/udit-narayan/18485031",
    "ytPhotoChecked": "2026-12-01T20:21:08Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UC13ToEQgfmTe8_GW19LYtCg"
+   "youtubeMusic": "https://music.youtube.com/channel/UC13ToEQgfmTe8_GW19LYtCg",
+   "bioChecked": "2027-01-02T01:36:00Z",
+   "bio": {
+    "en": "Udit Narayan Jha is an Indian playback singer whose songs are featured in Indian cinema, primarily Hindi films.",
+    "ru": "Уди́т Нарая́н Джа — непальский и индийский певец, актёр, телеведущий и кинопродюсер. Один из самых известных закадровых исполнителей индийского кино. Исполнил более 25 000 песен на более чем 34 языках, включая хинди, телугу, тамили, каннада, малаялам, ория, бходжпури, майтхили, непальский и неварский. Пятикратный лауреат Filmfare Award, трёхкратный лауреат Национальной кинопремии, а также многих других музыкальных наград. Награждён правительственными наградами Непала и Индии: Орденом Правой руки Гуркки (2001), Падма Шри (2009) и Падма Бхушан (2016).",
+    "uz": "Udit Narayan — hind qoʻshiqchisi, qoʻshiqlari asosan hind filmlarida qoʻshiqlar kuylaydi."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Udit_Narayan",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A3%D0%B4%D0%B8%D1%82_%D0%9D%D0%B0%D1%80%D0%B0%D1%8F%D0%BD",
+    "uz": "https://uz.wikipedia.org/wiki/Udit_Narayan"
+   },
+   "desc": {
+    "en": "Indian playback singer (born 1955)",
+    "ru": "непальский и индийский певец"
+   }
   },
   "Kumar Sanu": {
    "aliases": [],
@@ -16782,7 +16813,23 @@
    "albums": 489,
    "ytPhotoChecked": "2026-12-01T20:21:09Z",
    "imageSource": "ytmusic",
-   "youtubeMusic": "https://music.youtube.com/channel/UCQd9dydn5gaib_uuVVkYZTQ"
+   "youtubeMusic": "https://music.youtube.com/channel/UCQd9dydn5gaib_uuVVkYZTQ",
+   "bioChecked": "2027-01-02T01:36:03Z",
+   "bio": {
+    "en": "Kumar Sanu is an Indian playback singer who gained recognition in Hindi cinema during the 1990s and early 2000s. He is known for his melodious voice and prolific output, recording songs in multiple languages including Hindi, Bengali, Nepali, Marathi, Tamil, Telugu, Kannada, Malayalam, Gujarati, Punjabi, Bhojpuri and Odia.",
+    "uz": "Kumar Sanu - 1990-yillar va 2000-yillarning boshlarida hind kinosida tan olingan hind ijrochisi. U hind, bengal, nepal, marathi, tamil, telugu, kannada, malayalam, gujarati, panjobi, bxojpuri va odia tillarida qoʻshiqlar yozib, oʻzining ohangdor ovozi va serhosil chiqishi bilan tanilgan.",
+    "ru": "Кумар Сану — индийский певец, получивший признание в хинди-кино в 1990-х и начале 2000-х годов. Он известен своим мелодичным голосом и плодотворной работой, записывая песни на нескольких языках, включая хинди, бенгали, непальский, маратхи, тамильский, телугу, каннада, малаялам, гуджарати, пенджаби, бходжпури и одиа."
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Kumar_Sanu"
+   },
+   "desc": {
+    "en": "Indian playback singer (born 1957)"
+   },
+   "bioTr": [
+    "uz",
+    "ru"
+   ]
   },
   "Jatin Lalit": {
    "aliases": [
